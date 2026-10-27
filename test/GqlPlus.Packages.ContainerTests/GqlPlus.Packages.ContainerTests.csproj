@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <IsTestProject>true</IsTestProject>
+    <GqlPlusPackageVersion Condition="'$(GqlPlusPackageVersion)' == ''">0.0.0-local</GqlPlusPackageVersion>
+    <GqlPlusPackageFeed>$(MSBuildThisFileDirectory)..\..\artifacts\packages</GqlPlusPackageFeed>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Shouldly" />
+    <PackageReference Include="GqlPlus.Parser" VersionOverride="$(GqlPlusPackageVersion)" />
+    <PackageReference Include="GqlPlus.Verifier" VersionOverride="$(GqlPlusPackageVersion)" />
+    <PackageReference Include="GqlPlus.Schema.Modeller" VersionOverride="$(GqlPlusPackageVersion)" />
+    <PackageReference Include="GqlPlus.Schema.Codec" VersionOverride="$(GqlPlusPackageVersion)" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Reflection.AssemblyMetadataAttribute">
+      <_Parameter1>GqlPlusPackageVersion</_Parameter1>
+      <_Parameter2>$(GqlPlusPackageVersion)</_Parameter2>
+    </AssemblyAttribute>
+    <AssemblyAttribute Include="System.Reflection.AssemblyMetadataAttribute">
+      <_Parameter1>GqlPlusPackageFeed</_Parameter1>
+      <_Parameter2>$([System.IO.Path]::GetFullPath('$(GqlPlusPackageFeed)'))</_Parameter2>
+    </AssemblyAttribute>
+  </ItemGroup>
+
+</Project>

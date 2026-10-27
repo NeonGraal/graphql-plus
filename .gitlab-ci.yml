@@ -4,6 +4,12 @@ workflow:
     - if: '$CI_PIPELINE_SOURCE == "web"'
     - when: never
 
+stages:
+  - build
+  - test
+  - package
+  - deploy
+
 variables:
   DOTNET_VERSION: "10.0"
   DOTNET_SKIP_FIRST_TIME_EXPERIENCE: "1"
@@ -74,6 +80,32 @@ test-each:
       - results-*/
       - ./summary.md
       - test/Html/
+
+package-publish:
+  stage: package
+  needs:
+    - job: test-each
+      artifacts: false
+  variables:
+    GIT_DEPTH: "0"
+    REGISTRY_URL: "$CI_API_V4_URL/projects/$CI_PROJECT_ID/packages/nuget/index.json"
+  before_script:
+    - git fetch origin
+    - git checkout -B $CI_COMMIT_REF_NAME origin/$CI_COMMIT_REF_NAME
+    - git fetch origin main:refs/remotes/origin/main || true
+    - dotnet tool restore --tool-manifest .config/dotnet-tools.json
+  script:
+    - VERSION=$(pwsh -NoLogo -NoProfile -File ./scripts/Get-Version.ps1)
+    - test -n "$VERSION"
+    - pwsh -NoLogo -NoProfile -File ./pack.ps1 -Clean -Version $VERSION
+    - pwsh -NoLogo -NoProfile -File ./test-packages.ps1 -NoPack -Version $VERSION -Framework $DOTNET_VERSION
+    - dotnet nuget add source "$REGISTRY_URL" --name gitlab --username gitlab-ci-token --password "$CI_JOB_TOKEN" --store-password-in-clear-text
+    # The registry has no overwrite, so a rerun for the same version is ignored
+    - dotnet nuget push "artifacts/packages/*.nupkg" --source gitlab --skip-duplicate
+  artifacts:
+    expire_in: 30 days
+    paths:
+      - artifacts/packages/*nupkg
 
 deploy-test-pages:
   stage: deploy

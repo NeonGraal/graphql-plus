@@ -2,6 +2,7 @@ workflow:
   rules:
     - if: '$CI_PIPELINE_SOURCE == "push"'
     - if: '$CI_PIPELINE_SOURCE == "web"'
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'
     - when: never
 
 stages:
@@ -23,6 +24,8 @@ default:
 
 build-all:
   stage: build
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
   before_script:
     - git fetch origin
     - git checkout -B $CI_COMMIT_REF_NAME origin/$CI_COMMIT_REF_NAME
@@ -39,6 +42,8 @@ build-all:
 
 test-each:
   stage: test
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
   parallel:
     matrix:
       - DOTNET_VERSION:
@@ -83,6 +88,8 @@ test-each:
 
 package-publish:
   stage: package
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
   needs:
     - job: test-each
       artifacts: false
@@ -107,8 +114,20 @@ package-publish:
     paths:
       - artifacts/packages/*nupkg
 
+prune-branch-packages:
+  stage: deploy
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'
+  needs: []
+  script:
+    - git fetch origin --prune
+    - BRANCHES=$(git for-each-ref --format='%(refname:strip=3)' refs/remotes/origin | grep -v '^HEAD$' | paste -sd, -)
+    - pwsh -NoLogo -NoProfile -Command "./scripts/Remove-BranchPackages.ps1 -Registry GitLab -LiveBranches ('$BRANCHES' -split ',')"
+
 deploy-test-pages:
   stage: deploy
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
   needs:
     - job: test-each
       artifacts: true

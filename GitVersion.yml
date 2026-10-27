@@ -1,13 +1,13 @@
 mode: ContinuousDelivery
 next-version: 0.5.0
-tag-prefix: '[vV]?'
+tag-prefix: "[vV]?"
 branches:
   main:
     label: main
     increment: Patch
     regex: ^(master|main)$
   release:
-    label: ''
+    label: ""
     regex: ^release/(?<BranchName>\d+\.\d+)$
     is-release-branch: true
     source-branches: [main]
@@ -16,7 +16,7 @@ branches:
     regex: ^(pull|pull\-requests|pr)[/-]
     source-branches: [main, release]
   feature:
-    label: '{BranchName}'
+    label: "{BranchName}"
     increment: Patch
     regex: ^(?<BranchName>.+)$
     source-branches: [main, release]

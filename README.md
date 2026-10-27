@@ -48,6 +48,18 @@ dotnet build
   - [XUnit SkippableFact](https://github.com/AArnott/Xunit.SkippableFact?tab=readme-ov-file#readme) [nuget](https://www.nuget.org/packages/Xunit.SkippableFact)
 - [YamlDotNet](https://github.com/aaubry/YamlDotNet/wiki) [nuget](https://www.nuget.org/packages/YamlDotNet)
 
+## Packages
+
+The `src` projects are packed as NuGet packages (`GqlPlus.*`); `GqlPlus.Generators` is an analyzer / source generator package. Licence: LGPL-3.0-or-later.
+
+- `./pack.ps1` packs everything to `artifacts/packages` (`-Clean`, `-Version`, `-Output`).
+- `./test-packages.ps1` packs then runs the package use tests (`test/GqlPlus.Packages.ContainerTests`, net9.0 and net10.0, including a test that the packaged generator works) against that local feed. These tests are not part of `GqlPlus.slnx`.
+- Versions come from `scripts/Get-Version.ps1` (GitVersion, baseline in `GitVersion.yml`) and need full git history with a `main` ref.
+  - `release/<major>.<minor>` branches produce stable versions `<major>.<minor>.<n>`, where `n` is the number of commits since the branch left `main`.
+  - Every other branch produces prereleases like `0.5.0-<branch>.<n>`. `main` never produces a stable version.
+- GitHub Actions and GitLab CI pack, test and push every branch's packages to their own registries (reading them requires authentication). Prereleases for deleted branches are removed by `scripts/Remove-BranchPackages.ps1` (GitHub delete event / weekly schedule; GitLab scheduled pipeline, which needs a `GITLAB_PACKAGES_TOKEN` variable).
+- The `Publish to nuget.org` GitHub workflow is run manually from a `release/*` branch; it needs the `nuget.org` environment (with required reviewers) and a `NUGET_API_KEY` secret.
+
 ## Dotnet local tools
 
 - [Coverage](https://learn.microsoft.com/en-us/dotnet/core/additional-tools/dotnet-coverage) [nuget](https://www.nuget.org/packages/dotnet-coverage)

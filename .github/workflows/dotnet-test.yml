@@ -119,6 +119,53 @@ jobs:
         with:
           path: test/Html
 
+  package:
+    runs-on: ubuntu-latest
+    needs: tests
+    name: Package
+    permissions:
+      contents: read
+      packages: write
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Ensure main branch ref
+        run: git fetch origin main:refs/remotes/origin/main || true
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: |
+            10.0.x
+            9.0.x
+      - name: Install tools
+        run: dotnet tool restore --tool-manifest .config/dotnet-tools.json
+      - name: Determine version
+        id: version
+        shell: pwsh
+        run: |
+          $version = ./scripts/Get-Version.ps1
+          if (-not $version) { throw 'No version determined' }
+          "version=$version" >> $env:GITHUB_OUTPUT
+      - name: Pack
+        run: pwsh pack.ps1 -Clean -Version ${{ steps.version.outputs.version }}
+      - name: Package tests
+        run: pwsh test-packages.ps1 -NoPack -Version ${{ steps.version.outputs.version }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: packages
+          path: artifacts/packages/*nupkg
+          retention-days: 30
+      - name: Push to GitHub Packages
+        # Forks can't write packages
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        run: >
+          dotnet nuget push "artifacts/packages/*.nupkg"
+          --source https://nuget.pkg.github.com/${{ github.repository_owner }}/index.json
+          --api-key ${{ secrets.GITHUB_TOKEN }}
+          --skip-duplicate
+
   # Deployment job
   deploy:
     environment:

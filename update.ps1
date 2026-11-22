@@ -17,7 +17,7 @@ if (-not $DryRun) {
     $status = @(git status -sb)
     $branch = ($status[0] -split ' |\.')[1]
     $clean = $status.Length -eq 1
-    dotnet outdated .\GqlPlus.slnx -vl minor -u
+    dotnet outdated GqlPlus.slnx -vl minor -u
 
     if ($clean) {
         if ($branch -eq 'main') {
@@ -26,20 +26,20 @@ if (-not $DryRun) {
         }
 
         git commit -a -m "Update packages to latest patch version"
-        dotnet outdated .\GqlPlus.slnx -vl major -u
+        dotnet outdated GqlPlus.slnx -vl major -u
     } else {
-        dotnet outdated .\GqlPlus.slnx -vl major
+        dotnet outdated GqlPlus.slnx -vl major
     }
 
-    dotnet list .\GqlPlus.slnx package --deprecated
-    dotnet list .\GqlPlus.slnx package --vulnerable --include-transitive
+    dotnet list GqlPlus.slnx package --deprecated
+    dotnet list GqlPlus.slnx package --vulnerable --include-transitive
 
     dprint fmt
 } else {
     Write-Host "Nuget ..."
 }
 
-dotnet outdated .\GqlPlus.slnx @exclusions
+dotnet outdated GqlPlus.slnx @exclusions
 
 Write-Host "Dotnet Tools ..."
 dotnet tools-outdated

@@ -30,8 +30,8 @@ build-all:
     - git fetch origin
     - git checkout -B $CI_COMMIT_REF_NAME origin/$CI_COMMIT_REF_NAME
   script:
-    - dotnet restore
-    - dotnet build -bl:build.binlog
+    - dotnet restore GqlPlus.slnx
+    - dotnet build GqlPlus.slnx -bl:build.binlog
     - tar -czf $BUILD_FILE ./src ./test
     - curl --upload-file $BUILD_FILE --header "$BUILD_TOKEN" "$BUILD_URL"
   artifacts:
@@ -67,7 +67,7 @@ test-each:
   script:
     - curl -O --header "$BUILD_TOKEN" "$BUILD_URL"
     - tar -xzf $BUILD_FILE
-    - dotnet restore /p:TargetFramework=net$DOTNET_VERSION
+    - dotnet restore GqlPlus.slnx /p:TargetFramework=net$DOTNET_VERSION
     - pwsh -NoLogo -NoProfile -File ./just-coverage.ps1 $FW_ARG $CT_ARG
     - dotnet reportgenerator  $RG_REPORTS $RG_TARGET $RG_TYPES
     - pwsh -NoLogo -NoProfile -File ./make-summary.ps1 $FW_ARG $CT_ARG

@@ -3,7 +3,7 @@ Install-Module -Name powershell-yaml
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
 
 Restore-DotnetTools
-dotnet build --disable-build-servers
+dotnet build GqlPlus.slnx --disable-build-servers
 
 New-Item per-class -ItemType Directory -ErrorAction Ignore | Out-Null
 

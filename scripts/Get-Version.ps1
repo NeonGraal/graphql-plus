@@ -34,7 +34,7 @@ if ($Branch -match '^release/(\d+)\.(\d+)$') {
   $patch = [int](git rev-list --count HEAD --not $MainRef)
   $version = "$($Matches[1]).$($Matches[2]).$patch"
 } else {
-  $json = dotnet dotnet-gitversion --no-cache -o json
+  $json = dotnet gitversion --no-cache -o json
   if ($LASTEXITCODE -ne 0) {
     throw 'GitVersion failed.'
   }

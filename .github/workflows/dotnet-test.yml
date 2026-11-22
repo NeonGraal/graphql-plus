@@ -23,9 +23,9 @@ jobs:
             11.0.x
             10.0.x
       - name: Install dependencies
-        run: dotnet restore
+        run: dotnet restore GqlPlus.slnx
       - name: Build
-        run: dotnet build
+        run: dotnet build GqlPlus.slnx
       - uses: actions/upload-artifact@v7
         with:
           name: build
@@ -54,7 +54,7 @@ jobs:
         with:
           name: build
       - name: Install dependencies
-        run: dotnet restore /p:TargetFramework=net${{ matrix.version }}
+        run: dotnet restore GqlPlus.slnx /p:TargetFramework=net${{ matrix.version }}
       - name: Install tools
         run: |
           chmod 777 -R .

@@ -27,7 +27,7 @@ try {
     Remove-Item $Output -Recurse -Force
   }
 
-  dotnet pack GqlPlus.Packages.slnf -c Release -o $Output "-p:Version=$Version"
+  dotnet pack GqlPlus.Packages.Pack.slnf -c Release -o $Output "-p:Version=$Version"
   if ($LASTEXITCODE -ne 0) {
     Write-Error 'Pack failed.'
     exit $LASTEXITCODE

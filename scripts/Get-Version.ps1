@@ -32,14 +32,26 @@ if ($Branch -match '^release/(\d+)\.(\d+)$') {
   }
 
   $patch = [int](git rev-list --count HEAD --not $MainRef)
-  "$($Matches[1]).$($Matches[2]).$patch"
+  $version = "$($Matches[1]).$($Matches[2]).$patch"
 } else {
-  $json = dotnet dotnet-gitversion /nocache /output json
+  $json = dotnet dotnet-gitversion --no-cache -o json
   if ($LASTEXITCODE -ne 0) {
     throw 'GitVersion failed.'
   }
 
   # SemVer's prerelease number does not advance per commit, so use the commit count to keep versions unique.
   $info = $json | ConvertFrom-Json
-  "$($info.MajorMinorPatch)-$($info.PreReleaseLabel).$($info.CommitsSinceVersionSource)"
+  $version = "$($info.MajorMinorPatch)-$($info.PreReleaseLabel).$($info.VersionSourceDistance)"
 }
+
+$artifacts = Join-Path $PSScriptRoot '..\artifacts'
+New-Item -ItemType Directory -Path $artifacts -Force -ErrorAction Stop | Out-Null
+@"
+<Project>
+  <PropertyGroup>
+    <GqlPlusPackageVersion>$version</GqlPlusPackageVersion>
+  </PropertyGroup>
+</Project>
+"@ | Set-Content -Path (Join-Path $artifacts 'GqlPlusPackageVersion.props') -Encoding utf8 -ErrorAction Stop
+
+$version

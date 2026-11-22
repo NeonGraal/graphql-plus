@@ -1,7 +1,7 @@
 [CmdletBinding()]
 param (
   [string]$Version = '',
-  [string]$Framework = '',
+  [string]$Framework = '11.0',
   [switch]$NoPack
 )
 
@@ -28,10 +28,9 @@ try {
     Where-Object { Test-Path $_ } |
     Remove-Item -Recurse -Force
 
-  $project = 'test/GqlPlus.Packages.ContainerTests/GqlPlus.Packages.ContainerTests.csproj'
   $fwArgs = $Framework ? @('-f', "net$Framework") : @()
 
-  dotnet test --project $project "-p:GqlPlusPackageVersion=$Version" @fwArgs
+  dotnet test --solution GqlPlus.Packages.Tests.slnx @fwArgs
   exit $LASTEXITCODE
 } finally {
   Pop-Location

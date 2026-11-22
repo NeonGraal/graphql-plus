@@ -1,22 +1,29 @@
-mode: ContinuousDelivery
-next-version: 0.5.0
-tag-prefix: "[vV]?"
-branches:
-  main:
-    label: main
-    increment: Patch
-    regex: ^(master|main)$
-  release:
-    label: ""
-    regex: ^release/(?<BranchName>\d+\.\d+)$
-    is-release-branch: true
-    source-branches: [main]
-  pull-request:
-    label: pr{Number}
-    regex: ^(pull|pull\-requests|pr)[/-]
-    source-branches: [main, release]
-  feature:
-    label: "{BranchName}"
-    increment: Patch
-    regex: ^(?<BranchName>.+)$
-    source-branches: [main, release]
+calculation:
+  branches:
+    main:
+      increment: Patch
+      label: main
+      regex: "^(master|main)$"
+    release:
+      is-release-branch: true
+      label: ""
+      regex: "^release/(?<BranchName>\\d+\\.\\d+)$"
+      source-branches:
+        - main
+    pull-request:
+      label: "pr{Number}"
+      regex: "^(pull|pull\\-requests|pr)[/-]"
+      source-branches:
+        - main
+        - release
+    feature:
+      increment: Patch
+      label: "{BranchName}"
+      regex: "^(?<BranchName>.+)$"
+      source-branches:
+        - main
+        - release
+  mode: ContinuousDelivery
+  next-version: 0.5.0
+  tag-prefix: "[vV]?"
+output: {}

@@ -12,17 +12,10 @@ public static class DiFluid
 
   private static readonly FluidParser s_parser = new();
   private static readonly Map<IFluidTemplate> s_templates = [];
-  private static readonly TemplateOptions s_options = new();
-
-  static DiFluid()
-  {
-    s_options.FileProvider = new EmbeddedFileProvider(Assembly.GetAssembly(typeof(DiFluid))!, "GqlPlus.DI");
-    s_options.MemberAccessStrategy.Register<DiLink>();
-    s_options.MemberAccessStrategy.Register<DiTree>();
-  }
-
-  public static void Register<T>() where T : class
-    => s_options.MemberAccessStrategy.Register<T>();
+  private static readonly EmbeddedFileProvider s_files = new(Assembly.GetAssembly(typeof(DiFluid))!, "GqlPlus.DI");
+  private static readonly TemplateOptions s_options = new TemplateOptionsBuilder()
+    .WithFileProvider(new FileProviderTemplateFileProvider(s_files))
+    .Build();
 
   private static IFluidTemplate GetTemplate(string template)
   {
@@ -35,9 +28,7 @@ public static class DiFluid
 
   public static void CheckFiles(string label)
   {
-    IFileProvider files = s_options.FileProvider;
-
-    IDirectoryContents contents = files.GetDirectoryContents("");
+    IDirectoryContents contents = s_files.GetDirectoryContents("");
 
     contents.ShouldSatisfyAllConditions(label,
       c => c.Exists.ShouldBeTrue(),

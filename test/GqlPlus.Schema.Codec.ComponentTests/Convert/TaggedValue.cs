@@ -1,4 +1,3 @@
-using System.Globalization;
 using System.Text.Encodings.Web;
 
 using Fluid;
@@ -24,9 +23,11 @@ internal sealed class TaggedValue
 
   public override bool Equals(FluidValue other) => _value.Equals(other);
 
-  public override bool Contains(FluidValue value) => _value.Contains(value);
+  public override ValueTask<bool> ContainsAsync(FluidValue value, TemplateContext context)
+    => _value.ContainsAsync(value, context);
 
-  public override IEnumerable<FluidValue> Enumerate(TemplateContext context) => _value.Enumerate(context);
+  public override IAsyncEnumerable<FluidValue> EnumerateAsync(TemplateContext context)
+    => _value.EnumerateAsync(context);
 
   public override bool Equals(object? obj) => _value.Equals(obj);
 
@@ -38,25 +39,16 @@ internal sealed class TaggedValue
 
   public override bool IsNil() => _value.IsNil();
 
-  public override bool ToBooleanValue() => _value.ToBooleanValue();
+  public override bool ToBooleanValue(TemplateContext context) => _value.ToBooleanValue(context);
 
-  public override decimal ToNumberValue() => _value.ToNumberValue();
+  public override decimal ToNumberValue(TemplateContext context) => _value.ToNumberValue(context);
 
-  public override object ToObjectValue() => _value.ToObjectValue();
+  public override object ToObjectValue(TemplateContext context) => _value.ToObjectValue(context);
 
   public override string? ToString() => _value.ToString();
 
-  public override string ToStringValue() => _value.ToStringValue();
-  public override ValueTask WriteToAsync(TextWriter writer, TextEncoder encoder, CultureInfo cultureInfo)
-  {
-    AssertWriteToParameters(writer, encoder, cultureInfo);
-    return _value.WriteToAsync(writer, encoder, cultureInfo);
-  }
+  public override string ToStringValue(TemplateContext context) => _value.ToStringValue(context);
 
-  [Obsolete]
-  public override void WriteTo(TextWriter writer, TextEncoder encoder, CultureInfo cultureInfo)
-  {
-    AssertWriteToParameters(writer, encoder, cultureInfo);
-    _value.WriteTo(writer, encoder, cultureInfo);
-  }
+  public override ValueTask WriteToAsync(IFluidOutput output, TextEncoder encoder, TemplateContext context)
+    => _value.WriteToAsync(output, encoder, context);
 }

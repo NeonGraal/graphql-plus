@@ -17,7 +17,7 @@ function Invoke-DotnetBuild {
     [string[]]$Arguments = @()
   )
 
-  dotnet build -bl:build.binlog @Arguments
+  dotnet build GqlPlus.slnx -bl:build.binlog @Arguments
 
   if ($LASTEXITCODE -ne 0) {
     Write-Host "Build failed, exiting."
@@ -83,6 +83,8 @@ function New-DotnetTestArguments {
     $dotnetTestArgs += "--project","test/$projectName/$projectName.csproj"
   } elseif ($ClassTests) {
     $dotnetTestArgs += @("GqlPlus.ClassTests.slnf")
+  } else {
+      $dotnetTestArgs += @("GqlPlus.slnx")
   }
 
   $dotnetTestArgs + @("--", "--output", "minimal", "--report-trx", "--diagnostic",

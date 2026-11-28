@@ -9,16 +9,20 @@ namespace GqlPlus.Convert;
 public static class RenderFluid
 {
   private static readonly FluidParser s_parser = new();
-  private static readonly TemplateOptions s_options = new();
   private static readonly Map<IFluidTemplate> s_templates = [];
-
-  static RenderFluid()
-    => s_options.ValueConverters.Add(RenderConverter);
+  private static IFileProvider s_files = new NullFileProvider();
+  private static TemplateOptions s_options = new TemplateOptionsBuilder()
+    .AddValueConverter(RenderConverter)
+    .Build();
 
   public static void Setup(IFileProvider provider)
   {
-    s_options.FileProvider = provider;
-    s_options.Filters.AddFilter("tag", TagFilter);
+    s_files = provider;
+    s_options = new TemplateOptionsBuilder()
+      .WithFileProvider(new FileProviderTemplateFileProvider(provider))
+      .AddFilter("tag", TagFilter)
+      .AddValueConverter(RenderConverter)
+      .Build();
   }
 
   private static IFluidTemplate GetTemplate(string template)
@@ -32,7 +36,7 @@ public static class RenderFluid
 
   private static ValueTask<FluidValue> TagFilter(FluidValue input, FilterArguments arguments, TemplateContext context)
     => input is TaggedValue tagged
-      ? new StringValue(tagged.Tag)
+      ? StringValue.Create(tagged.Tag)
       : EmptyValue.Instance;
 
   internal static IGqlpValue Links(this IEnumerable<string> list, Func<string, string> mapper)
@@ -65,7 +69,7 @@ public static class RenderFluid
     FluidValue result = EmptyValue.Instance;
 
     if (model is GqlpList list) {
-      result = new ArrayValue([.. list.Items.Select(RenderStructureConverter)]);
+      result = ArrayValue.Create([.. list.Items.Select(RenderStructureConverter)]);
     } else if (model is GqlpMap map) {
       Dictionary<string, FluidValue> dict = map.Entries
         .ToDictionary(
@@ -73,7 +77,7 @@ public static class RenderFluid
           kv => RenderStructureConverter(kv.Value)
         );
 
-      result = new DictionaryValue(new FluidValueDictionaryFluidIndexable(dict));
+      result = DictionaryValue.Create(new FluidValueDictionaryFluidIndexable(dict));
     } else if (model is IGqlpScalar value) {
       result = RenderValueConverter(value);
     }
@@ -98,9 +102,7 @@ public static class RenderFluid
 
   public static void CheckFluidFiles()
   {
-    IFileProvider files = s_options.FileProvider;
-
-    IDirectoryContents contents = files.GetDirectoryContents("");
+    IDirectoryContents contents = s_files.GetDirectoryContents("");
 
     contents.ShouldSatisfyAllConditions(
       c => c.Exists.ShouldBeTrue(),

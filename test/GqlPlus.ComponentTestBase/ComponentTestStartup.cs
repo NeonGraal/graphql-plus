@@ -25,8 +25,6 @@ public static class ComponentTestStartup
   static ComponentTestStartup()
   {
     DiffRunner.MaxInstancesToLaunch(20);
-    DiFluid.Register<DiService>();
-    DiFluid.Register<TypeIdName>();
   }
 
   public static IServiceCollection AddComponentTest(this IServiceCollection services, bool checkEnv = true)

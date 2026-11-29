@@ -27,14 +27,23 @@ GraphQL+ is a .NET implementation of a parser, merging verifier, and modeller fo
 ```powershell
 dotnet restore
 dotnet build
-./test.ps1
-./test.ps1 -ClassTests
-./test.ps1 -Framework '10.0'
+./all-tests.ps1
+./class-tests.ps1
+./component-tests.ps1 -Framework '10.0'
+./container-tests.ps1
 ./format.ps1
 ./coverage.ps1
 ```
 
 `format.ps1` runs Dprint for files, then `dotnet format whitespace`, `dotnet format style`, and `dotnet format analyzers`.
+
+The class, component, and container scripts run their respective solution test projects. They accept `-Project`, `-Section`,
+`-Filter`, `-Generate`, `-NoBuild`, `-Html`, and `-Framework`; `-Project` is the project name between `GqlPlus.` and the test group.
+`all-tests.ps1` runs those three groups and the separate package tests, building the main solution once. It accepts `-Framework`,
+`-NoBuild`, and `-Html`. `-NoBuild` skips the main solution build, not package packing or the package-consumer build.
+The aggregate also checks HTML links after the class and component groups have generated their pages.
+Each group writes reports and its summary under `results-<framework>/groups/<group>`; the aggregate writes `summary.md`.
+Run `pwsh ./scripts/test-runners.Tests.ps1` to check the script orchestration and solution-filter membership without running the suites.
 
 ### Dotnet Packages
 
@@ -53,7 +62,7 @@ dotnet build
 The `src` projects are packed as NuGet packages (`GqlPlus.*`); `GqlPlus.Generators` is an analyzer / source generator package. Licence: LGPL-3.0-or-later.
 
 - `./pack.ps1` packs everything to `artifacts/packages` (`-Clean`, `-Version`, `-Output`).
-- `./test-packages.ps1` packs then runs the package use tests (`test/GqlPlus.Packages.ContainerTests`, net9.0 and net10.0, including a test that the packaged generator works) against that local feed. These tests are not part of `GqlPlus.slnx`.
+- `./package-tests.ps1` packs then runs the package use tests (`test/GqlPlus.Packages.ContainerTests`, net11.0 and net10.0, including a test that the packaged generator works) against that local feed. These tests are not part of `GqlPlus.slnx`. Use `-NoPack -Version <version>` to test an existing feed.
 - Versions come from `scripts/Get-Version.ps1` (GitVersion, baseline in `GitVersion.yml`) and need full git history with a `main` ref.
   - `release/<major>.<minor>` branches produce stable versions `<major>.<minor>.<n>`, where `n` is the number of commits since the branch left `main`.
   - Every other branch produces prereleases like `0.5.0-<branch>.<n>`. `main` never produces a stable version.

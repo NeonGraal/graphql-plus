@@ -137,8 +137,8 @@ jobs:
       - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: |
+            11.0.x
             10.0.x
-            9.0.x
       - name: Install tools
         run: dotnet tool restore --tool-manifest .config/dotnet-tools.json
       - name: Determine version
@@ -151,7 +151,7 @@ jobs:
       - name: Pack
         run: pwsh pack.ps1 -Clean -Version ${{ steps.version.outputs.version }}
       - name: Package tests
-        run: pwsh test-packages.ps1 -NoPack -Version ${{ steps.version.outputs.version }}
+        run: pwsh package-tests.ps1 -NoPack -Version ${{ steps.version.outputs.version }}
       - uses: actions/upload-artifact@v7
         with:
           name: packages

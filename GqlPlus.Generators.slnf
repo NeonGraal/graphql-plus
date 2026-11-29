@@ -24,7 +24,7 @@
       "test\\GqlPlus.StarWars.ContainerTests\\GqlPlus.StarWars.ContainerTests.csproj",
       "test\\GqlPlus.StarWars.GraphQlPlus\\GqlPlus.StarWars.GraphQlPlus.csproj",
       "test\\GqlPlus.TestBase\\GqlPlus.TestBase.csproj",
-      "test\\GqlPlus.TestGenerators.Tests\\GqlPlus.TestGenerators.Tests.csproj",
+      "test\\GqlPlus.TestGenerators.ClassTests\\GqlPlus.TestGenerators.ClassTests.csproj",
       "test\\GqlPlus.TestGeneratorsBase\\GqlPlus.TestGeneratorsBase.csproj",
       "test\\GqlPlus.TestGenerators\\GqlPlus.TestGenerators.csproj",
       "test\\GqlPlus.VerifyTestBase\\GqlPlus.VerifyTestBase.csproj"

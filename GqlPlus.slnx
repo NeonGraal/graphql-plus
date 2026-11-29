@@ -16,7 +16,11 @@
     <File Path="format.ps1" />
     <File Path="global.json" />
     <File Path="make-summary.ps1" />
-    <File Path="test.ps1" />
+    <File Path="all-tests.ps1" />
+    <File Path="class-tests.ps1" />
+    <File Path="component-tests.ps1" />
+    <File Path="container-tests.ps1" />
+    <File Path="package-tests.ps1" />
     <File Path="update.ps1" />
   </Folder>
   <Folder Name="/Solution Items/Coverage/">
@@ -94,7 +98,7 @@
     <Project Path="test/GqlPlus.StarWars.ContainerTests/GqlPlus.StarWars.ContainerTests.csproj" />
     <Project Path="test/GqlPlus.StarWars.GraphQlPlus/GqlPlus.StarWars.GraphQlPlus.csproj" />
     <Project Path="test/GqlPlus.TestBase/GqlPlus.TestBase.csproj" />
-    <Project Path="test/GqlPlus.TestGenerators.Tests/GqlPlus.TestGenerators.Tests.csproj" />
+    <Project Path="test/GqlPlus.TestGenerators.ClassTests/GqlPlus.TestGenerators.ClassTests.csproj" />
     <Project Path="test/GqlPlus.TestGenerators/GqlPlus.TestGenerators.csproj" />
     <Project Path="test/GqlPlus.TestGeneratorsBase/GqlPlus.TestGeneratorsBase.csproj" />
     <Project Path="test/GqlPlus.Verifier.ClassTests/GqlPlus.Verifier.ClassTests.csproj" />

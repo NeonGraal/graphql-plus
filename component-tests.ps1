@@ -1,0 +1,16 @@
+#Requires -Version 7.0
+[CmdletBinding()]
+param (
+  [string]$Project = "",
+  [string]$Section = "",
+  [string]$Filter = "",
+  [ValidateSet("Html", "Plain", "Yaml", "Json", "")]
+  [string]$Generate = "",
+  [switch]$NoBuild,
+  [switch]$Html,
+  [ValidatePattern('^\d+\.\d+$')]
+  [string]$Framework = "11.0"
+)
+
+& "$PSScriptRoot/scripts/run-tests.ps1" -Group Component @PSBoundParameters
+exit $LASTEXITCODE

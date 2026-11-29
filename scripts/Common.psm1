@@ -58,7 +58,7 @@ function Get-TestSetLabel {
 
 function New-DotnetTestArguments {
   <#
-    Builds the common `dotnet test` argument array used by test.ps1,
+    Builds the common `dotnet test` argument array used by the test runners,
     autoverify.ps1 and just-coverage.ps1: environment variables, the
     target framework, an optional project or ClassTests solution
     filter, whether to skip the build, and the shared xUnit runner
@@ -69,18 +69,27 @@ function New-DotnetTestArguments {
     [string]$Framework = "11.0",
     [string[]]$EnvironmentVariables = @(),
     [string]$Project = "",
-    [switch]$ClassTests = $false
+    [switch]$ClassTests = $false,
+    [ValidateSet("", "Class", "Component", "Container")]
+    [string]$Group = "",
+    [string]$ResultsDirectory = ""
   )
 
   $dotnetTestArgs = @(
       $EnvironmentVariables | ForEach-Object { "-e", $_ }
   )
 
-  $dotnetTestArgs += "--framework", "net$Framework", "--results-directory", "results-$Framework", "--no-build"
+  if (-not $ResultsDirectory) {
+    $ResultsDirectory = "results-$Framework"
+  }
+  $dotnetTestArgs += "--framework", "net$Framework", "--results-directory", $ResultsDirectory, "--no-build"
 
   if ($Project) {
-    $projectName = "GqlPlus.$Project.ClassTests"
+    $projectGroup = if ($Group) { $Group } else { "Class" }
+    $projectName = "GqlPlus.$Project.$($projectGroup)Tests"
     $dotnetTestArgs += "--project","test/$projectName/$projectName.csproj"
+  } elseif ($Group) {
+    $dotnetTestArgs += "GqlPlus.$($Group)Tests.slnf"
   } elseif ($ClassTests) {
     $dotnetTestArgs += @("GqlPlus.ClassTests.slnf")
   } else {

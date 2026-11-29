@@ -5,12 +5,27 @@ param (
   [Switch]$ShowGithub = $false,
   [switch]$ClassTests = $false,
   [switch]$ShowFailures = $false,
-  $Framework = "11.0"
+  $Framework = "11.0",
+  [string]$ResultsDirectory = "",
+  [string]$SummaryPath = "summary.md",
+  [string]$TestSet = "",
+  [switch]$RequireResults = $false
 )
 
+$ErrorActionPreference = "Stop"
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
 
-$testSet = Get-TestSetLabel -ClassTests:$ClassTests
+if (-not $TestSet) {
+  $TestSet = Get-TestSetLabel -ClassTests:$ClassTests
+}
+if (-not $ResultsDirectory) {
+  $ResultsDirectory = "results-$Framework"
+}
+if ($RequireResults -and (-not (Test-Path $ResultsDirectory) -or
+    -not (Get-ChildItem $ResultsDirectory -Recurse -Filter "*.trx" -ErrorAction SilentlyContinue))) {
+  Write-Error "No test results found in $ResultsDirectory."
+  exit 1
+}
 
 function Get-Badge($params, $label, $body, $colour, $prefix = "") {
   $labelText = $label -f $params
@@ -84,12 +99,12 @@ function Write-Coverage($cover, $prefix = "") {
   Write-Host "$prefix$message"
 }
 
-[PsObject]$allCoverage = @{label = $testSet; linesCovered = 0; linesValid = 0; lineRate = 100.0 }
+[PsObject]$allCoverage = @{label = $TestSet; linesCovered = 0; linesValid = 0; lineRate = 100.0 }
 
-$NoCoverage = $NoCoverage -or -not (Test-Path results-$Framework/Coverage.xml)
+$NoCoverage = $NoCoverage -or -not (Test-Path "$ResultsDirectory/Coverage.xml")
 
 if (-not $NoCoverage) {
-  $coverage = Get-ChildItem results-$Framework -Filter "Coverage.xml" | ForEach-Object {
+  $coverage = Get-ChildItem $ResultsDirectory -Filter "Coverage.xml" | ForEach-Object {
     [xml]$coverageXml = Get-Content $_.FullName
     $lines = $coverageXml.coverage
 
@@ -104,10 +119,10 @@ if (-not $NoCoverage) {
   } | Sort-Object label
 }
 
-[PsObject]$allTests = @{label = "$testSet tests"; total = 0; skipped = 0; passed = 0; failed = 0; error = 0 }
+[PsObject]$allTests = @{label = "$TestSet tests"; total = 0; skipped = 0; passed = 0; failed = 0; error = 0 }
 $allErrors = @{}
 
-$tests = Get-ChildItem results-$Framework -Recurse -Filter "*.trx" -Exclude "merged-*" | ForEach-Object {
+$tests = Get-ChildItem $ResultsDirectory -Recurse -Filter "*.trx" -Exclude "merged-*" | ForEach-Object {
   [xml]$trx = Get-Content $_.FullName
 
   $name = $_.BaseName -replace "GqlPlus\.","" -replace "_.*","" -replace "\."," "
@@ -124,11 +139,11 @@ $tests = Get-ChildItem results-$Framework -Recurse -Filter "*.trx" -Exclude "mer
   $allTests.error += $counts.error
 
   if ($NoCoverage -and $summary.outcome -eq "Failed") {
-    $allErrors[$name] = $summary.RunInfos.RunInfo | Where-Object {
+    $allErrors[$name] = @($summary.RunInfos.RunInfo | Where-Object {
       $_.outcome -eq "Failed" -or $_.outcome -eq "Error"
     } | ForEach-Object {
-      ($_.Text -split '     ')[1].Trim()
-    }
+      ($_.Text -split '     ', 2)[-1].Trim()
+    })
   }
 
   @{label = $name
@@ -139,18 +154,18 @@ $tests = Get-ChildItem results-$Framework -Recurse -Filter "*.trx" -Exclude "mer
     skipped = $skipped }
 } | Sort-Object label
 
-Set-Content summary.md "# Summary"
+Set-Content $SummaryPath "# Summary"
 
 Write-Tests $allTests
-Convert-Tests $allTests "`n" | Add-Content summary.md
+Convert-Tests $allTests "`n" | Add-Content $SummaryPath
 if ($tests.Count -gt 1) {
   $tests | ForEach-Object { Write-Tests $_ "- " }
-  $tests | ForEach-Object { Convert-Tests $_ "- " | Add-Content summary.md }
+  $tests | ForEach-Object { Convert-Tests $_ "- " | Add-Content $SummaryPath }
 
   if ($ShowFailures) {
     $allErrors.Keys | ForEach-Object {
       Write-Host "* $_ FAILURES"
-      $allErrors[$_].ForEach({ Write-Host "  - $_" })
+      $allErrors[$_] | ForEach-Object { Write-Host "  - $_" }
     }
   }
 }
@@ -164,10 +179,10 @@ if ($NoCoverage) {
 }
 
 Write-Coverage $allCoverage
-Convert-Coverage $allCoverage "`n" | Add-Content summary.md
+Convert-Coverage $allCoverage "`n" | Add-Content $SummaryPath
 if ($coverage.Count -gt 1) {
   $coverage | ForEach-Object { Write-Coverage $_ "- " }
-  $coverage | ForEach-Object { Convert-Coverage $_ "- " | Add-Content summary.md }
+  $coverage | ForEach-Object { Convert-Coverage $_ "- " | Add-Content $SummaryPath }
 }
 
 if ($ShowGithub) {

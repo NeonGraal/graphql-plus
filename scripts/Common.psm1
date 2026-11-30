@@ -70,7 +70,7 @@ function New-DotnetTestArguments {
     [string[]]$EnvironmentVariables = @(),
     [string]$Project = "",
     [switch]$ClassTests = $false,
-    [ValidateSet("", "Class", "Component", "Container")]
+    [ValidateSet("", "Class", "Component")]
     [string]$Group = "",
     [string]$ResultsDirectory = ""
   )

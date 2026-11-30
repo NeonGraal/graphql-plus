@@ -1,0 +1,10 @@
+<Project>
+  <Import Project="$(MSBuildThisFileDirectory)..\artifacts\GqlPlusPackageVersion.props"
+          Condition="Exists('$(MSBuildThisFileDirectory)..\artifacts\GqlPlusPackageVersion.props')" />
+
+  <PropertyGroup>
+    <GqlPlusPackageTestsImported>true</GqlPlusPackageTestsImported>
+    <GqlPlusPackageVersion Condition="'$(GqlPlusPackageVersion)' == ''">0.0.0-local</GqlPlusPackageVersion>
+    <GqlPlusPackageFeed>$(MSBuildThisFileDirectory)..\artifacts\packages</GqlPlusPackageFeed>
+  </PropertyGroup>
+</Project>

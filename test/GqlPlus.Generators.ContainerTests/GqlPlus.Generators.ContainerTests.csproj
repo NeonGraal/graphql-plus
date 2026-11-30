@@ -4,14 +4,19 @@
     <IsTestProject>true</IsTestProject>
   </PropertyGroup>
 
+  <Import Project="..\PackageTests.props" Condition="'$(GqlPlusPackageTestsImported)' != 'true'" />
+
   <ItemGroup>
     <PackageReference Include="Microsoft.CodeAnalysis.CSharp" />
     <PackageReference Include="Verify.SourceGenerators" />
+    <PackageReference Include="GqlPlus.Common" VersionOverride="$(GqlPlusPackageVersion)" />
+    <PackageReference Include="GqlPlus.Generators" VersionOverride="$(GqlPlusPackageVersion)" GeneratePathProperty="true" ExcludeAssets="all" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\GqlPlus.Common\GqlPlus.Common.csproj" />
-    <ProjectReference Include="..\..\src\GqlPlus.Generators\GqlPlus.Generators.csproj" PrivateAssets="contentfiles;build" />
+    <Reference Include="GqlPlus.Generators">
+      <HintPath>$(PkgGqlPlus_Generators)\analyzers\dotnet\cs\GqlPlus.Generators.dll</HintPath>
+    </Reference>
     <ProjectReference Include="..\GqlPlus.ComponentTestBase\GqlPlus.ComponentTestBase.csproj" />
     <ProjectReference Include="..\GqlPlus.GeneratorsTestBase\GqlPlus.GeneratorsTestBase.csproj" />
   </ItemGroup>

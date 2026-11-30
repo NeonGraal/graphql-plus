@@ -1,9 +1,0 @@
-{
-  "solution": {
-    "path": "GqlPlus.slnx",
-    "projects": [
-      "test\\GqlPlus.Generators.ContainerTests\\GqlPlus.Generators.ContainerTests.csproj",
-      "test\\GqlPlus.StarWars.ContainerTests\\GqlPlus.StarWars.ContainerTests.csproj"
-    ]
-  }
-}

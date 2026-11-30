@@ -10,7 +10,7 @@ param (
 Push-Location $PSScriptRoot
 try {
   $results = "results-$Framework/groups"
-  foreach ($group in @("Class", "Component", "Container", "Package")) {
+  foreach ($group in @("Class", "Component", "Package")) {
     $groupResults = Join-Path $results $group
     if (Test-Path $groupResults) {
       Remove-Item -LiteralPath $groupResults -Recurse -Force -ErrorAction Stop
@@ -25,8 +25,8 @@ try {
     if ($LASTEXITCODE -ne 0) {
       $buildSucceeded = $false
       $status = 1
-      Write-Host "Main solution build failed; class, component, and container tests will not run."
-      foreach ($group in @("Class", "Component", "Container")) {
+      Write-Host "Main solution build failed; class and component tests will not run."
+      foreach ($group in @("Class", "Component")) {
         $outcomes[$group] = "Not run (build failed)"
       }
       $outcomes["HTML links"] = "Not run (build failed)"
@@ -34,7 +34,7 @@ try {
   }
 
   if ($buildSucceeded) {
-    foreach ($group in @("class", "component", "container")) {
+    foreach ($group in @("class", "component")) {
       try {
         & "$PSScriptRoot/$group-tests.ps1" -Framework $Framework -NoBuild
         if ($LASTEXITCODE -ne 0) {

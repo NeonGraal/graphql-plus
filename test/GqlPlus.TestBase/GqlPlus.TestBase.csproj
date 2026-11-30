@@ -21,8 +21,12 @@
     <PackageReference Include="Xunit.Combinatorial" />
   </ItemGroup>
 
-  <ItemGroup>
+  <ItemGroup Condition="'$(GqlPlusUsePackages)' != 'true'">
     <ProjectReference Include="..\..\src\GqlPlus.Core\GqlPlus.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(GqlPlusUsePackages)' == 'true'">
+    <PackageReference Include="GqlPlus.Core" VersionOverride="$(GqlPlusPackageVersion)" />
   </ItemGroup>
 
 </Project>

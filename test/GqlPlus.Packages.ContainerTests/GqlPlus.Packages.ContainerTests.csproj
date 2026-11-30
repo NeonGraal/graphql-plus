@@ -1,12 +1,9 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
-  <Import Project="$(MSBuildThisFileDirectory)..\..\artifacts\GqlPlusPackageVersion.props"
-          Condition="Exists('$(MSBuildThisFileDirectory)..\..\artifacts\GqlPlusPackageVersion.props')" />
+  <Import Project="..\PackageTests.props" Condition="'$(GqlPlusPackageTestsImported)' != 'true'" />
 
   <PropertyGroup>
     <IsTestProject>true</IsTestProject>
-    <GqlPlusPackageVersion Condition="'$(GqlPlusPackageVersion)' == ''">0.0.0-local</GqlPlusPackageVersion>
-    <GqlPlusPackageFeed>$(MSBuildThisFileDirectory)..\..\artifacts\packages</GqlPlusPackageFeed>
   </PropertyGroup>
 
   <ItemGroup>

@@ -2,7 +2,7 @@
 [CmdletBinding()]
 param (
   [Parameter(Mandatory)]
-  [ValidateSet("Class", "Component", "Container")]
+  [ValidateSet("Class", "Component")]
   [string]$Group,
   [string]$Project = "",
   [string]$Section = "",

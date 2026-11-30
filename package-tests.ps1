@@ -8,8 +8,8 @@ param (
 )
 
 <#
-  Runs the package use tests (GqlPlus.Packages.ContainerTests) against packages
-  from the local feed (artifacts/packages), packing them first unless -NoPack is given.
+  Runs all container tests against packages from the local feed
+  (artifacts/packages), packing them first unless -NoPack is given.
 #>
 
 Push-Location $PSScriptRoot
@@ -42,8 +42,8 @@ try {
 
   $fwArgs = $Framework ? @('-f', "net$Framework") : @()
 
-  dotnet test --solution GqlPlus.Packages.Tests.slnx @fwArgs --results-directory $results `
-    "-p:GqlPlusPackageVersion=$Version" -- --output minimal --report-trx --report-junit `
+  dotnet test --solution GqlPlus.Packages.Tests.slnx @fwArgs -e GQLPLUS_NO_ATTACHMENTS=true --results-directory $results `
+    "-p:GqlPlusPackageVersion=$Version" "-p:GqlPlusUsePackages=true" -- --output minimal --report-trx --report-junit `
     --report-junit-filename '{asm}_{tfm}_{arch}-junit.xml'
   $status = $LASTEXITCODE
   & "$PSScriptRoot/make-summary.ps1" -NoCoverage -Framework $resultFramework -TestSet Package `

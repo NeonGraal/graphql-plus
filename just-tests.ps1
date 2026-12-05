@@ -36,25 +36,14 @@ Invoke-InLocation -Path $PSScriptRoot -ScriptBlock {
     $environment += "GQLPLUS_AUTOVERIFY=true"
   }
 
-  if ($Group -eq "Container") {
-    if (-not $Version) {
-      Write-Error "-Version is required for Container tests."
-      exit 1
-    }
-
-    $test = @("--solution", "GqlPlus.ContainerTests.slnx")
-    if ($Framework) {
-      $test += "-f", "net$Framework"
-    }
-    $test += $environment | ForEach-Object { "-e", $_ }
-    $test += "--results-directory", $ResultsDirectory, "-p:GqlPlusPackageVersion=$Version", "-p:GqlPlusUsePackages=true",
-      "--", "--output", "minimal", "--report-trx", "--report-junit", "--report-junit-filename", "{asm}_{tfm}_{arch}-junit.xml"
-    $binlog = @()
-  } else {
-    $test = New-DotnetTestArguments -Framework $Framework -Project $Project -Group $Group `
-      -ResultsDirectory $ResultsDirectory -EnvironmentVariables $environment
-    $binlog = @("-bl:$Group-tests.binlog")
+  if ($Group -eq "Container" -and -not $Version) {
+    Write-Error "-Version is required for Container tests."
+    exit 1
   }
+
+  $test = New-DotnetTestArguments -Framework $Framework -Project $Project -Group $Group `
+    -ResultsDirectory $ResultsDirectory -EnvironmentVariables $environment -PackageVersion $Version
+  $binlog = $Group -eq "Container" ? @() : @("-bl:$Group-tests.binlog")
 
   if ($Generate) {
     $test += "--filter-trait", "Generate=$Generate"

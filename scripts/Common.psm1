@@ -81,14 +81,28 @@ function New-DotnetTestArguments {
     [string[]]$EnvironmentVariables = @(),
     [string]$Project = "",
     [switch]$ClassTests = $false,
-    [ValidateSet("", "Class", "Component")]
+    [ValidateSet("", "Class", "Component", "Container")]
     [string]$Group = "",
-    [string]$ResultsDirectory = ""
+    [string]$ResultsDirectory = "",
+    [string]$PackageVersion = ""
   )
 
   $dotnetTestArgs = @(
       $EnvironmentVariables | ForEach-Object { "-e", $_ }
   )
+
+  if ($Group -eq "Container") {
+    # Container tests build themselves against the packed feed, so there is no --no-build or diagnostic output.
+    if (-not $PackageVersion) {
+      throw "PackageVersion is required for Container tests."
+    }
+    if ($Framework) {
+      $dotnetTestArgs += "--framework", "net$Framework"
+    }
+    return @("--solution", "GqlPlus.ContainerTests.slnx") + $dotnetTestArgs + @("--results-directory", $ResultsDirectory,
+      "-p:GqlPlusPackageVersion=$PackageVersion", "-p:GqlPlusUsePackages=true", "--", "--output", "minimal", "--report-trx",
+      "--report-junit", "--report-junit-filename", "{asm}_{tfm}_{arch}-junit.xml")
+  }
 
   if (-not $ResultsDirectory) {
     $ResultsDirectory = "results-$Framework"

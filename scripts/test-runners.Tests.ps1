@@ -97,7 +97,8 @@ try {
     $global:LASTEXITCODE = 0
     if ($args[0] -eq 'build') {
       "Build output"
-      if ($global:failBuild) {
+      if (($global:failBuild -and $args -notcontains 'GqlPlus.ContainerTests.slnx') -or
+          ($global:failContainerBuild -and $args -contains 'GqlPlus.ContainerTests.slnx')) {
         $global:LASTEXITCODE = 7
       }
       return
@@ -224,7 +225,7 @@ try {
     $global:calls = @()
     & "$fixture/all-tests.ps1"
     Assert ($LASTEXITCODE -eq 0) "Successful aggregate run failed."
-    Assert (@($global:calls | Where-Object { $_[0] -eq 'build' }).Count -eq 1) "Expected one main solution build."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'build' -and $_ -notcontains 'GqlPlus.ContainerTests.slnx' }).Count -eq 1) "Expected one main solution build."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 3) "Expected three test invocations."
     Assert ($global:linkChecks -eq 1) "Expected one aggregate link check."
     foreach ($group in @("Class", "Component", "Container")) {
@@ -238,7 +239,7 @@ try {
     & "$fixture/all-tests.ps1" -NoBuild
     Assert ($LASTEXITCODE -ne 0) "Aggregate hid a component failure."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 3) "Aggregate did not continue after a failure."
-    Assert (@($global:calls | Where-Object { $_[0] -eq 'build' }).Count -eq 0) "NoBuild did not skip the main build."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'build' -and $_ -notcontains 'GqlPlus.ContainerTests.slnx' }).Count -eq 0) "NoBuild did not skip the main build."
     Assert ((Get-Content summary.md -Raw) -match 'component: Failed') "Summary hid the group failure."
 
     $global:failGroup = ''
@@ -269,9 +270,20 @@ try {
     Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 0) "Container tests ran after packing failed."
 
     $global:failPack = $false
+    $global:failContainerBuild = $true
+    $global:calls = @()
+    & "$fixture/container-tests.ps1" -NoPack -Version '1.2.3-test'
+    Assert ($LASTEXITCODE -eq 7) "Container runner hid a build failure."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 0) "Container tests ran after the build failed."
+    $global:failContainerBuild = $false
+
     $global:calls = @()
     & "$fixture/container-tests.ps1" -NoPack -Version '1.2.3-test' -Framework '10.0'
     Assert ($LASTEXITCODE -eq 0) "NoPack container run failed."
+    $buildCall = @($global:calls | Where-Object { $_[0] -eq 'build' })[0]
+    Assert (($buildCall -contains 'GqlPlus.ContainerTests.slnx') -and ($buildCall -contains '-p:GqlPlusUsePackages=true') -and
+      ($buildCall -contains '-p:GqlPlusPackageVersion=1.2.3-test')) "Container solution was not built in package mode."
+    Assert (($global:calls | Where-Object { $_[0] -eq 'test' }) -contains '--no-build') "Container tests were not run without building."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'pack' }).Count -eq 0) "NoPack ran a pack."
     Assert (($global:calls | Where-Object { $_[0] -eq 'test' }) -contains '-p:GqlPlusPackageVersion=1.2.3-test') "Package version was not forwarded."
     Assert (($global:calls | Where-Object { $_[0] -eq 'test' }) -contains '-p:GqlPlusUsePackages=true') "Package dependency mode was not forwarded."
@@ -289,7 +301,7 @@ try {
     Assert (($testCalls[1] -join ' ') -match 'GqlPlus\.ContainerTests\.slnx' -and
       $testCalls[1] -contains '-p:GqlPlusUsePackages=true') "Auto-verify did not run container tests in package mode."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'pack' }).Count -eq 1) "Auto-verify did not pack container dependencies."
-    Assert (@($global:calls | Where-Object { $_[0] -eq 'build' }).Count -eq 0) "Auto-verify NoBuild did not skip the main build."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'build' -and $_ -notcontains 'GqlPlus.ContainerTests.slnx' }).Count -eq 0) "Auto-verify NoBuild did not skip the main build."
     Assert (-not (Test-Path 'test/GqlPlus.Parser.ComponentTests/sample.verified.txt')) "Old snapshots were not removed."
     Assert (-not (Test-Path 'test/Html/generated')) "Generated HTML was not removed."
     Assert ((Get-Content 'summary.md' -Raw) -match '2_passed') "Auto-verify summary omitted a test run."

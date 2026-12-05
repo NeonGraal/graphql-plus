@@ -14,13 +14,14 @@ function Invoke-DotnetBuild {
   [CmdletBinding()]
   param (
     [switch]$NoBuild,
-    [string[]]$Arguments = @()
+    [string[]]$Arguments = @(),
+    [string]$Solution = "GqlPlus.slnx"
   )
   if ($NoBuild) {
     return 0
   }
 
-  dotnet build GqlPlus.slnx -bl:build.binlog @Arguments | Out-Host
+  dotnet build $Solution -bl:build.binlog @Arguments | Out-Host
 
   if ($LASTEXITCODE -ne 0) {
     Write-Host "Build failed, exiting."
@@ -92,14 +93,14 @@ function New-DotnetTestArguments {
   )
 
   if ($Group -eq "Container") {
-    # Container tests build themselves against the packed feed, so there is no --no-build or diagnostic output.
+    # Container tests build themselves against the packed feed, so there is no diagnostic output.
     if (-not $PackageVersion) {
       throw "PackageVersion is required for Container tests."
     }
     if ($Framework) {
       $dotnetTestArgs += "--framework", "net$Framework"
     }
-    return @("--solution", "GqlPlus.ContainerTests.slnx") + $dotnetTestArgs + @("--results-directory", $ResultsDirectory,
+    return @("--solution", "GqlPlus.ContainerTests.slnx") + $dotnetTestArgs + @("--results-directory", $ResultsDirectory, "--no-build",
       "-p:GqlPlusPackageVersion=$PackageVersion", "-p:GqlPlusUsePackages=true", "--", "--output", "minimal", "--report-trx",
       "--report-junit", "--report-junit-filename", "{asm}_{tfm}_{arch}-junit.xml")
   }

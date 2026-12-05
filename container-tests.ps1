@@ -4,7 +4,9 @@ param (
   [string]$Version = '',
   [ValidatePattern('^(\d+\.\d+)?$')]
   [string]$Framework = '11.0',
-  [switch]$NoPack
+  [switch]$NoPack,
+  [switch]$AutoVerify,
+  [string]$ResultsDirectory = ''
 )
 
 <#
@@ -21,7 +23,7 @@ Invoke-InLocation -Path $PSScriptRoot -ScriptBlock {
   }
 
   $resultFramework = if ($Framework) { $Framework } else { 'all' }
-  $results = "results-$resultFramework/groups/Container"
+  $results = if ($ResultsDirectory) { $ResultsDirectory } else { "results-$resultFramework/groups/Container" }
   Clear-GroupTestResults $results
 
   if (-not $NoPack) {
@@ -40,8 +42,9 @@ Invoke-InLocation -Path $PSScriptRoot -ScriptBlock {
     Remove-Item -Recurse -Force
 
   $fwArgs = $Framework ? @('-f', "net$Framework") : @()
+  $verifyArgs = $AutoVerify ? @('-e', 'GQLPLUS_AUTOVERIFY=true') : @()
 
-  dotnet test --solution GqlPlus.ContainerTests.slnx @fwArgs -e GQLPLUS_NO_ATTACHMENTS=true --results-directory $results `
+  dotnet test --solution GqlPlus.ContainerTests.slnx @fwArgs @verifyArgs -e GQLPLUS_NO_ATTACHMENTS=true --results-directory $results `
     "-p:GqlPlusPackageVersion=$Version" "-p:GqlPlusUsePackages=true" -- --output minimal --report-trx --report-junit `
     --report-junit-filename '{asm}_{tfm}_{arch}-junit.xml'
   $status = $LASTEXITCODE

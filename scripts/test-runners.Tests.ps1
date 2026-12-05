@@ -80,9 +80,10 @@ foreach ($name in @("Generators", "StarWars")) {
 $fixture = Join-Path ([System.IO.Path]::GetTempPath()) "graphql-plus-runners-$([guid]::NewGuid())"
 $oldPackages = $env:NUGET_PACKAGES
 try {
-  New-Item -ItemType Directory -Path "$fixture/scripts", "$fixture/test/GqlPlus.Parser.ComponentTests", "$fixture/cache" -Force | Out-Null
+  New-Item -ItemType Directory -Path "$fixture/scripts", "$fixture/test/GqlPlus.Parser.ComponentTests",
+    "$fixture/test/Html/generated", "$fixture/cache" -Force | Out-Null
   foreach ($file in @("all-tests.ps1", "class-tests.ps1", "component-tests.ps1",
-      "container-tests.ps1", "pack.ps1", "make-summary.ps1", "coverage.ps1", "just-coverage.ps1", "coverage.runsettings")) {
+      "container-tests.ps1", "autoverify.ps1", "pack.ps1", "make-summary.ps1", "coverage.ps1", "just-coverage.ps1", "coverage.runsettings")) {
     Copy-Item "$root/$file" "$fixture/$file"
   }
   Copy-Item "$root/scripts/Common.psm1" "$fixture/scripts"
@@ -274,6 +275,46 @@ try {
     Assert (@($global:calls | Where-Object { $_[0] -eq 'pack' }).Count -eq 0) "NoPack ran a pack."
     Assert (($global:calls | Where-Object { $_[0] -eq 'test' }) -contains '-p:GqlPlusPackageVersion=1.2.3-test') "Package version was not forwarded."
     Assert (($global:calls | Where-Object { $_[0] -eq 'test' }) -contains '-p:GqlPlusUsePackages=true') "Package dependency mode was not forwarded."
+    Assert (($global:calls | Where-Object { $_[0] -eq 'test' }) -notcontains 'GQLPLUS_AUTOVERIFY=true') "Normal container runs enabled auto-verify."
+
+    Set-Content 'test/GqlPlus.Parser.ComponentTests/sample.verified.txt' 'old snapshot'
+    $global:calls = @()
+    & "$fixture/autoverify.ps1" -NoBuild
+    Assert ($LASTEXITCODE -eq 0) "Auto-verify run failed."
+    $testCalls = @($global:calls | Where-Object { $_[0] -eq 'test' })
+    Assert ($testCalls.Count -eq 2) "Auto-verify did not run both solutions."
+    foreach ($call in $testCalls) {
+      Assert ($call -contains 'GQLPLUS_AUTOVERIFY=true') "Auto-verify environment variable was not forwarded."
+    }
+    Assert (($testCalls[1] -join ' ') -match 'GqlPlus\.ContainerTests\.slnx' -and
+      $testCalls[1] -contains '-p:GqlPlusUsePackages=true') "Auto-verify did not run container tests in package mode."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'pack' }).Count -eq 1) "Auto-verify did not pack container dependencies."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'build' }).Count -eq 0) "Auto-verify NoBuild did not skip the main build."
+    Assert (-not (Test-Path 'test/GqlPlus.Parser.ComponentTests/sample.verified.txt')) "Old snapshots were not removed."
+    Assert (-not (Test-Path 'test/Html/generated')) "Generated HTML was not removed."
+    Assert ((Get-Content 'summary.md' -Raw) -match '2_passed') "Auto-verify summary omitted a test run."
+
+    $global:failGroup = 'GqlPlus\.slnx'
+    $global:calls = @()
+    & "$fixture/autoverify.ps1" -NoBuild
+    Assert ($LASTEXITCODE -ne 0) "Auto-verify hid the main test failure."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 2) "Container tests did not run after main tests failed."
+    $global:failGroup = 'ContainerTests\.slnx'
+    & "$fixture/autoverify.ps1" -NoBuild
+    Assert ($LASTEXITCODE -ne 0) "Auto-verify hid the container test failure."
+    $global:failGroup = ''
+    $global:failPack = $true
+    & "$fixture/autoverify.ps1" -NoBuild
+    Assert ($LASTEXITCODE -ne 0) "Auto-verify hid a package failure."
+    $global:failPack = $false
+    $global:failBuild = $true
+    $global:calls = @()
+    Set-Content 'test/GqlPlus.Parser.ComponentTests/sample.verified.txt' 'keep snapshot'
+    & "$fixture/autoverify.ps1"
+    Assert ($LASTEXITCODE -eq 7) "Auto-verify did not preserve the build failure."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 0) "Auto-verify ran tests after a build failure."
+    Assert (Test-Path 'test/GqlPlus.Parser.ComponentTests/sample.verified.txt') "Auto-verify removed snapshots after a build failure."
+    $global:failBuild = $false
 
     $global:omitReports = $true
     & "$fixture/all-tests.ps1" -NoBuild

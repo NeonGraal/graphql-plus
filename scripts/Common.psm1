@@ -9,20 +9,23 @@
 
 function Invoke-DotnetBuild {
   <#
-    Runs `dotnet build` (with optional extra arguments) and exits the
-    calling script with the build's exit code if it fails.
+    Runs `dotnet build` (with optional extra arguments) and returns its exit code.
   #>
   [CmdletBinding()]
   param (
+    [switch]$NoBuild,
     [string[]]$Arguments = @()
   )
+  if ($NoBuild) {
+    return 0
+  }
 
-  dotnet build GqlPlus.slnx -bl:build.binlog @Arguments
+  dotnet build GqlPlus.slnx -bl:build.binlog @Arguments | Out-Host
 
   if ($LASTEXITCODE -ne 0) {
     Write-Host "Build failed, exiting."
-    exit $LASTEXITCODE
   }
+  return $LASTEXITCODE
 }
 
 function Restore-DotnetTools {
@@ -37,6 +40,14 @@ function Restore-DotnetTools {
 
 function Clear-TestResults {
   Remove-Item "results*" -Recurse -Force -ErrorAction Ignore
+}
+
+function Clear-GroupTestResults {
+  param ([string]$Path)
+
+  if (Test-Path $Path) {
+    Remove-Item -LiteralPath $Path -Recurse -Force -ErrorAction Stop
+  }
 }
 
 function Get-TestSetLabel {
@@ -122,5 +133,113 @@ function Invoke-InLocation {
   }
 }
 
+function Invoke-TestCoverage {
+  [CmdletBinding()]
+  param (
+    [string[]]$TestArguments,
+    [string]$ResultsDirectory,
+    [string]$Settings = "coverage.runsettings",
+    [string]$Log = "coverage.log",
+    [string[]]$DotnetTestArguments = @()
+  )
+
+  New-Item -ItemType Directory -Path $ResultsDirectory -Force | Out-Null
+  Restore-DotnetTools | Out-Host
+  if ($LASTEXITCODE -ne 0) {
+    return $LASTEXITCODE
+  }
+
+  $command = @(
+    "coverage", "collect", "-o", "$ResultsDirectory/Coverage.xml", "-f", "cobertura",
+    "-s", $Settings, "-l", $Log, "--", "dotnet", "test"
+  ) + $DotnetTestArguments + $TestArguments
+  Write-Host "Coverage $($command -join ' ')"
+  dotnet @command | Out-Host
+  $status = $LASTEXITCODE
+  if ($status -eq 0 -and -not (Test-Path "$ResultsDirectory/Coverage.xml" -PathType Leaf)) {
+    Write-Error "Coverage collection did not produce $ResultsDirectory/Coverage.xml."
+    return 1
+  }
+  return $status
+}
+
+function Invoke-GroupTests {
+  [CmdletBinding()]
+  param (
+    [Parameter(Mandatory)]
+    [ValidateSet("Class", "Component")]
+    [string]$Group,
+    [string]$Project = "",
+    [string]$Section = "",
+    [string]$Filter = "",
+    [ValidateSet("Html", "Plain", "Yaml", "Json", "")]
+    [string]$Generate = "",
+    [switch]$NoBuild,
+    [switch]$Html,
+    [switch]$Coverage,
+    [ValidatePattern('^\d+\.\d+$')]
+    [string]$Framework = "11.0"
+  )
+
+  $root = Split-Path $PSScriptRoot -Parent
+  Push-Location $root
+  try {
+    if ($Project) {
+      $projectName = "GqlPlus.$Project.$($Group)Tests"
+      if (-not (Test-Path "test/$projectName/$projectName.csproj" -PathType Leaf)) {
+        Write-Error "Project '$projectName' does not exist."
+        return 1
+      }
+    }
+
+    $results = "results-$Framework/groups/$Group"
+    Clear-GroupTestResults $results
+
+    $buildStatus = Invoke-DotnetBuild -NoBuild:$NoBuild
+    if ($buildStatus -ne 0) {
+      return $buildStatus
+    }
+
+    $test = New-DotnetTestArguments -Framework $Framework -Project $Project -Group $Group `
+      -ResultsDirectory $results -EnvironmentVariables @("GQLPLUS_NO_ATTACHMENTS=true")
+    if ($Generate) {
+      $test += "--filter-trait", "Generate=$Generate"
+    }
+    if ($Section) {
+      $test += "--filter-namespace", "*$Section*"
+    }
+    if ($Filter) {
+      $test += "--filter-method", "*$Filter*"
+    }
+
+    if ($Generate -eq "Html") {
+      Get-ChildItem test/Html -Exclude index.html | Remove-Item -Recurse -Force -ErrorAction Stop
+    }
+
+    Write-Host "Test $($test -join ' ')"
+    if ($Coverage) {
+      $status = Invoke-TestCoverage -TestArguments $test -ResultsDirectory $results `
+        -Log "$results/coverage.log" -DotnetTestArguments @("-bl:$Group-tests.binlog")
+    } else {
+      dotnet test "-bl:$Group-tests.binlog" @test | Out-Host
+      $status = $LASTEXITCODE
+    }
+
+    if ($status -ne 0 -and -not (Get-ChildItem $results -Recurse -Filter "*.trx" -ErrorAction SilentlyContinue)) {
+      return $status
+    }
+
+    & "$root/make-summary.ps1" -NoCoverage:(-not $Coverage) -Html:$Html -Framework $Framework -TestSet $Group `
+      -ResultsDirectory $results -SummaryPath "$results/summary.md" -ShowFailures -RequireResults
+    if ($LASTEXITCODE -ne 0) {
+      $status = 1
+    }
+    return $status
+  } finally {
+    Pop-Location
+  }
+}
+
 Export-ModuleMember -Function Invoke-DotnetBuild, Restore-DotnetTools, Clear-TestResults
-Export-ModuleMember -Function Get-TestSetLabel, New-DotnetTestArguments, Invoke-InLocation
+Export-ModuleMember -Function Clear-GroupTestResults, Get-TestSetLabel, New-DotnetTestArguments, Invoke-InLocation
+Export-ModuleMember -Function Invoke-TestCoverage, Invoke-GroupTests

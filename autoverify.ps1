@@ -4,8 +4,9 @@ param(
 
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
 
-if (-not $NoBuild) {
-  Invoke-DotnetBuild
+$buildStatus = Invoke-DotnetBuild -NoBuild:$NoBuild
+if ($buildStatus -ne 0) {
+  exit $buildStatus
 }
 
 Get-ChildItem test -Filter "*.verified.*" -Recurse | Remove-Item -Force

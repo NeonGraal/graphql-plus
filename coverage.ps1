@@ -11,8 +11,9 @@ param (
 
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
 
-if (-not $NoBuild) {
-  Invoke-DotnetBuild
+$buildStatus = Invoke-DotnetBuild -NoBuild:$NoBuild
+if ($buildStatus -ne 0) {
+  exit $buildStatus
 }
 
 if ($Project) {
@@ -20,6 +21,9 @@ if ($Project) {
 }
 
 ./just-coverage.ps1 -Project $Project -ClassTests:$ClassTests -IncludeTests:$IncludeTests -Framework $Framework
+if ($LASTEXITCODE -ne 0) {
+  exit $LASTEXITCODE
+}
 
 Write-Host "`n# Coverage Summary"
 ./make-summary.ps1 -Html:$Html -Framework $Framework -ClassTests:$ClassTests

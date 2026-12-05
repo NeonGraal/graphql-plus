@@ -1,6 +1,6 @@
 ﻿<Project>
   <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))" />
-  <PropertyGroup Condition="'$(SolutionName)' == 'GqlPlus.Packages.Tests'">
+  <PropertyGroup Condition="'$(SolutionName)' == 'GqlPlus.ContainerTests'">
     <GqlPlusUsePackages>true</GqlPlusUsePackages>
   </PropertyGroup>
   <Import Project="$(MSBuildThisFileDirectory)PackageTests.props" Condition="'$(GqlPlusUsePackages)' == 'true'" />
@@ -24,7 +24,7 @@
 
   <Target Name="RequirePackageTestMode" BeforeTargets="CollectPackageReferences;PrepareForBuild"
           Condition="'$(GqlPlusUsePackages)' != 'true' and ('$(MSBuildProjectName)' == 'GqlPlus.Generators.ContainerTests' or '$(MSBuildProjectName)' == 'GqlPlus.StarWars.ContainerTests')">
-    <Error Text="Run this project through GqlPlus.Packages.Tests.slnx or set GqlPlusUsePackages=true." />
+    <Error Text="Run this project through GqlPlus.ContainerTests.slnx or set GqlPlusUsePackages=true." />
   </Target>
 
 </Project>

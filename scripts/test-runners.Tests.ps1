@@ -20,13 +20,13 @@ foreach ($group in @("Class", "Component")) {
   $filter = Get-Content "$root/GqlPlus.$($group)Tests.slnf" -Raw | ConvertFrom-Json
   $selected += @($filter.solution.projects | Where-Object { $_ -match '\.(Class|Component|Container)Tests\.csproj$' })
 }
-$packageSolution = [xml](Get-Content "$root/GqlPlus.Packages.Tests.slnx" -Raw)
-$packageProjects = @($packageSolution.Solution.Folder.Project | ForEach-Object Path)
-Assert ($packageProjects.Count -eq 3) "Unexpected package test membership."
+$containerSolution = [xml](Get-Content "$root/GqlPlus.ContainerTests.slnx" -Raw)
+$containerProjects = @($containerSolution.Solution.Folder.Project | ForEach-Object Path)
+Assert ($containerProjects.Count -eq 3) "Unexpected container test membership."
 foreach ($name in @("Generators", "Packages", "StarWars")) {
-  Assert (@($packageProjects | Where-Object { $_ -match "GqlPlus\.$name\.ContainerTests/" }).Count -eq 1) "Missing $name container tests."
+  Assert (@($containerProjects | Where-Object { $_ -match "GqlPlus\.$name\.ContainerTests/" }).Count -eq 1) "Missing $name container tests."
 }
-$allProjects = @($solutionTests) + @($packageProjects | ForEach-Object { $_.Replace('/', '\') })
+$allProjects = @($solutionTests) + @($containerProjects | ForEach-Object { $_.Replace('/', '\') })
 $diskTests = @(Get-ChildItem "$root/test" -Directory | ForEach-Object {
   Get-ChildItem $_.FullName -Filter '*.csproj' | ForEach-Object {
     $project = [xml](Get-Content $_.FullName -Raw)
@@ -38,7 +38,7 @@ $diskTests = @(Get-ChildItem "$root/test" -Directory | ForEach-Object {
 Assert (-not ($diskTests | Where-Object { $_ -notin $allProjects })) "A test project is missing from both solutions."
 Assert (-not ($solutionTests | Where-Object { $_ -notin $selected })) "A solution test project is missing from the filters."
 Assert (-not ($selected | Where-Object { $_ -notin $solutionTests })) "A filter contains an unexpected test project."
-Assert (-not ($packageProjects | Where-Object { $_.Replace('/', '\') -in $solutionTests })) "Package tests overlap the main solution."
+Assert (-not ($containerProjects | Where-Object { $_.Replace('/', '\') -in $solutionTests })) "Container tests overlap the main solution."
 Assert (-not ($selected | Group-Object | Where-Object Count -gt 1)) "Test filters overlap."
 foreach ($group in @("Class", "Component")) {
   $filter = Get-Content "$root/GqlPlus.$($group)Tests.slnf" -Raw | ConvertFrom-Json
@@ -66,7 +66,7 @@ foreach ($helper in @(
 }
 
 $solutionMode = dotnet msbuild (Join-Path $root 'test/GqlPlus.TestBase/GqlPlus.TestBase.csproj') `
-  -p:SolutionName=GqlPlus.Packages.Tests '-getItem:ProjectReference,PackageReference' '-getProperty:DefaultItemExcludes' | ConvertFrom-Json
+  -p:SolutionName=GqlPlus.ContainerTests '-getItem:ProjectReference,PackageReference' '-getProperty:DefaultItemExcludes' | ConvertFrom-Json
 Assert (-not ($solutionMode.Items.ProjectReference | Where-Object { $_.FullPath -match '[/\\]src[/\\]' })) "Package solution mode references a source project."
 Assert ($solutionMode.Items.PackageReference.Identity -contains 'GqlPlus.Core') "Package solution mode omits GqlPlus.Core."
 Assert ($solutionMode.Properties.DefaultItemExcludes -match 'obj/\*\*' -and
@@ -82,10 +82,10 @@ $oldPackages = $env:NUGET_PACKAGES
 try {
   New-Item -ItemType Directory -Path "$fixture/scripts", "$fixture/test/GqlPlus.Parser.ComponentTests", "$fixture/cache" -Force | Out-Null
   foreach ($file in @("all-tests.ps1", "class-tests.ps1", "component-tests.ps1",
-      "package-tests.ps1", "pack.ps1", "make-summary.ps1", "coverage.runsettings")) {
+      "container-tests.ps1", "pack.ps1", "make-summary.ps1", "coverage.ps1", "just-coverage.ps1", "coverage.runsettings")) {
     Copy-Item "$root/$file" "$fixture/$file"
   }
-  Copy-Item "$root/scripts/Common.psm1", "$root/scripts/run-tests.ps1" "$fixture/scripts"
+  Copy-Item "$root/scripts/Common.psm1" "$fixture/scripts"
   Set-Content "$fixture/scripts/Get-Version.ps1" "'1.2.3-test'"
   Set-Content "$fixture/check-links.ps1" '$global:linkChecks++; if ($global:failLinks) { exit 1 }; exit 0'
   Set-Content "$fixture/test/GqlPlus.Parser.ComponentTests/GqlPlus.Parser.ComponentTests.csproj" '<Project />'
@@ -94,8 +94,15 @@ try {
   function global:dotnet {
     $global:calls += ,@($args)
     $global:LASTEXITCODE = 0
-    if ($args[0] -eq 'build' -and $global:failBuild) {
-      $global:LASTEXITCODE = 7
+    if ($args[0] -eq 'build') {
+      "Build output"
+      if ($global:failBuild) {
+        $global:LASTEXITCODE = 7
+      }
+      return
+    }
+    if ($args[0] -eq 'tool' -and $global:failToolRestore) {
+      $global:LASTEXITCODE = 6
       return
     }
     if ($args[0] -eq 'pack' -and $global:failPack) {
@@ -134,7 +141,9 @@ try {
           '<ResultSummary outcome="Completed"><Counters total="1" executed="1" passed="1" failed="0" error="0" /></ResultSummary>'
         }
         Set-Content "$results/mock.trx" "<TestRun>$summary</TestRun>"
-        Set-Content $args[$outputIndex + 1] '<coverage lines-covered="1" lines-valid="2" line-rate="0.5"><packages /></coverage>'
+        if (-not $global:omitCoverage) {
+          Set-Content $args[$outputIndex + 1] '<coverage lines-covered="1" lines-valid="2" line-rate="0.5"><packages /></coverage>'
+        }
       }
       if ($failed) {
         $global:LASTEXITCODE = 9
@@ -147,10 +156,20 @@ try {
     $global:calls = @()
     $global:linkChecks = 0
     $global:failBuild = $false
+    $global:failToolRestore = $false
     $global:failPack = $false
     $global:failGroup = ''
     $global:failLinks = $false
     $global:omitReports = $false
+    $global:omitCoverage = $false
+    & "$fixture/component-tests.ps1"
+    Assert ($LASTEXITCODE -eq 0) "Successful build output was interpreted as a failure."
+    $global:failBuild = $true
+    $global:calls = @()
+    & "$fixture/component-tests.ps1"
+    Assert ($LASTEXITCODE -eq 7) "Standalone runner did not preserve the build failure code."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 0) "Tests ran after a build failure."
+    $global:failBuild = $false
     & "$fixture/component-tests.ps1" -NoBuild -Framework '10.0' -Project Parser -Section Schema -Filter Parse -Generate Json
     Assert ($LASTEXITCODE -eq 0) "Filtered standalone run failed."
     $testCall = @($global:calls | Where-Object { $_[0] -eq 'test' })[0]
@@ -180,6 +199,24 @@ try {
       "Class coverage options or test selection were not forwarded."
     Assert ((Get-Content 'results-11.0/groups/Class/summary.md' -Raw) -match 'Class_Coverage-50\.00%25_covered') `
       "Class coverage was not included in the group summary."
+    $global:omitCoverage = $true
+    & "$fixture/component-tests.ps1" -NoBuild -Coverage -Project Parser
+    Assert ($LASTEXITCODE -ne 0) "Missing coverage output did not fail the run."
+    $global:omitCoverage = $false
+    $global:failToolRestore = $true
+    $global:calls = @()
+    & "$fixture/just-coverage.ps1" -Project Parser -ClassTests
+    Assert ($LASTEXITCODE -eq 6) "Coverage runner hid tool restore failure."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'coverage' }).Count -eq 0) "Coverage ran after tool restore failed."
+    & "$fixture/coverage.ps1" -NoBuild -Project Parser
+    Assert ($LASTEXITCODE -eq 6) "Coverage orchestration hid tool restore failure."
+    $global:failToolRestore = $false
+    $global:calls = @()
+    & "$fixture/just-coverage.ps1" -Project Parser -ClassTests
+    Assert ($LASTEXITCODE -eq 0) "Standalone coverage run failed."
+    $coverageCall = @($global:calls | Where-Object { $_[0] -eq 'coverage' })[0]
+    Assert (($coverageCall -join ' ') -match 'Parser\.ClassTests' -and
+      (Test-Path 'results-11.0/Coverage.xml')) "Standalone coverage did not preserve its test selection and output."
     & "$fixture/class-tests.ps1" -NoBuild -Project Parser
     Assert ($LASTEXITCODE -ne 0) "A project missing from the selected group succeeded."
 
@@ -189,7 +226,7 @@ try {
     Assert (@($global:calls | Where-Object { $_[0] -eq 'build' }).Count -eq 1) "Expected one main solution build."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 3) "Expected three test invocations."
     Assert ($global:linkChecks -eq 1) "Expected one aggregate link check."
-    foreach ($group in @("Class", "Component", "Package")) {
+    foreach ($group in @("Class", "Component", "Container")) {
       Assert (Test-Path "results-11.0/groups/$group/mock.trx") "$group results were lost."
       Assert (Test-Path "results-11.0/groups/$group/summary.md") "$group summary was lost."
     }
@@ -211,29 +248,29 @@ try {
     $global:failLinks = $false
 
     $global:calls = @()
-    $global:failGroup = 'Packages\.Tests\.slnx'
+    $global:failGroup = 'ContainerTests\.slnx'
     & "$fixture/all-tests.ps1" -NoBuild
-    Assert ($LASTEXITCODE -ne 0) "Aggregate hid a package failure."
+    Assert ($LASTEXITCODE -ne 0) "Aggregate hid a container test failure."
 
     $global:calls = @()
     $global:failGroup = ''
     $global:failBuild = $true
     & "$fixture/all-tests.ps1"
     Assert ($LASTEXITCODE -ne 0) "Aggregate hid a build failure."
-    Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 1) "Package tests should run after a main build failure."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 1) "Container tests should run after a main build failure."
     Assert (-not (Test-Path 'results-11.0/groups/Class')) "Stale class results survived a failed build."
 
     $global:failBuild = $false
     $global:failPack = $true
     $global:calls = @()
-    & "$fixture/package-tests.ps1"
-    Assert ($LASTEXITCODE -ne 0) "Package runner hid a pack failure."
-    Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 0) "Package tests ran after packing failed."
+    & "$fixture/container-tests.ps1"
+    Assert ($LASTEXITCODE -ne 0) "Container runner hid a pack failure."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 0) "Container tests ran after packing failed."
 
     $global:failPack = $false
     $global:calls = @()
-    & "$fixture/package-tests.ps1" -NoPack -Version '1.2.3-test' -Framework '10.0'
-    Assert ($LASTEXITCODE -eq 0) "NoPack package run failed."
+    & "$fixture/container-tests.ps1" -NoPack -Version '1.2.3-test' -Framework '10.0'
+    Assert ($LASTEXITCODE -eq 0) "NoPack container run failed."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'pack' }).Count -eq 0) "NoPack ran a pack."
     Assert (($global:calls | Where-Object { $_[0] -eq 'test' }) -contains '-p:GqlPlusPackageVersion=1.2.3-test') "Package version was not forwarded."
     Assert (($global:calls | Where-Object { $_[0] -eq 'test' }) -contains '-p:GqlPlusUsePackages=true') "Package dependency mode was not forwarded."

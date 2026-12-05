@@ -39,8 +39,8 @@ jobs:
           "version=$version" >> $env:GITHUB_OUTPUT
       - name: Pack
         run: pwsh pack.ps1 -Clean -Version ${{ steps.version.outputs.version }}
-      - name: Package tests
-        run: pwsh package-tests.ps1 -NoPack -Version ${{ steps.version.outputs.version }}
+      - name: Container tests
+        run: pwsh container-tests.ps1 -NoPack -Version ${{ steps.version.outputs.version }}
       - name: Push to nuget.org
         run: >
           dotnet nuget push "artifacts/packages/*.nupkg"

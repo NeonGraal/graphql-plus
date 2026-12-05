@@ -30,7 +30,7 @@ dotnet build
 ./all-tests.ps1
 ./class-tests.ps1
 ./component-tests.ps1 -Framework '10.0'
-./package-tests.ps1
+./container-tests.ps1
 ./format.ps1
 ./coverage.ps1
 ```
@@ -41,7 +41,7 @@ The class and component scripts run their respective solution test projects. The
 `-Filter`, `-Generate`, `-NoBuild`, `-Html`, `-Coverage`, and `-Framework`.
 `-Project` is the project name between `GqlPlus.` and the test group.
 `-Coverage` collects Cobertura coverage for the selected tests and includes it in the group summary.
-`all-tests.ps1` runs class, component, and package-based container tests, building the main solution once. It accepts `-Framework`,
+`all-tests.ps1` runs class, component, and container tests, building the main solution once. It accepts `-Framework`,
 `-NoBuild`, and `-Html`. `-NoBuild` skips the main solution build, not package packing or the package-consumer build.
 The aggregate also checks HTML links after the class and component groups have generated their pages.
 Each group writes reports and its summary under `results-<framework>/groups/<group>`; the aggregate writes `summary.md`.
@@ -64,7 +64,7 @@ Run `pwsh ./scripts/test-runners.Tests.ps1` to check the script orchestration an
 The `src` projects are packed as NuGet packages (`GqlPlus.*`); `GqlPlus.Generators` is an analyzer / source generator package. Licence: LGPL-3.0-or-later.
 
 - `./pack.ps1` packs everything to `artifacts/packages` (`-Clean`, `-Version`, `-Output`).
-- `./package-tests.ps1` packs then runs the container tests against that local feed, including the packaged generator and Star Wars API tests. These projects target net11.0 and net10.0 and are in `GqlPlus.Packages.Tests.slnx`, not `GqlPlus.slnx`. Use `-NoPack -Version <version>` to test an existing feed.
+- `./container-tests.ps1` packs then runs the container tests against that local feed, including the packaged generator and Star Wars API tests. These projects target net11.0 and net10.0 and are in `GqlPlus.ContainerTests.slnx`, not `GqlPlus.slnx`. Use `-NoPack -Version <version>` to test an existing feed.
 - When building either of the generator or Star Wars container projects directly, pass `-p:GqlPlusUsePackages=true` and, if needed, `-p:GqlPlusPackageVersion=<version>` so their test helpers also use packages.
 - Versions come from `scripts/Get-Version.ps1` (GitVersion, baseline in `GitVersion.yml`) and need full git history with a `main` ref.
   - `release/<major>.<minor>` branches produce stable versions `<major>.<minor>.<n>`, where `n` is the number of commits since the branch left `main`.

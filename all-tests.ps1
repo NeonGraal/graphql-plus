@@ -7,30 +7,27 @@ param (
   [string]$Framework = "11.0"
 )
 
+Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
+
 Push-Location $PSScriptRoot
 try {
   $results = "results-$Framework/groups"
-  foreach ($group in @("Class", "Component", "Package")) {
+  foreach ($group in @("Class", "Component", "Container")) {
     $groupResults = Join-Path $results $group
-    if (Test-Path $groupResults) {
-      Remove-Item -LiteralPath $groupResults -Recurse -Force -ErrorAction Stop
-    }
+    Clear-GroupTestResults $groupResults
   }
 
   $status = 0
   $outcomes = [ordered]@{}
   $buildSucceeded = $true
-  if (-not $NoBuild) {
-    dotnet build GqlPlus.slnx -bl:build.binlog
-    if ($LASTEXITCODE -ne 0) {
-      $buildSucceeded = $false
-      $status = 1
-      Write-Host "Main solution build failed; class and component tests will not run."
-      foreach ($group in @("Class", "Component")) {
-        $outcomes[$group] = "Not run (build failed)"
-      }
-      $outcomes["HTML links"] = "Not run (build failed)"
+  if (Invoke-DotnetBuild -NoBuild:$NoBuild) {
+    $buildSucceeded = $false
+    $status = 1
+    Write-Host "Main solution build failed; class and component tests will not run."
+    foreach ($group in @("Class", "Component")) {
+      $outcomes[$group] = "Not run (build failed)"
     }
+    $outcomes["HTML links"] = "Not run (build failed)"
   }
 
   if ($buildSucceeded) {
@@ -65,17 +62,17 @@ try {
   }
 
   try {
-    & "$PSScriptRoot/package-tests.ps1" -Framework $Framework
+    & "$PSScriptRoot/container-tests.ps1" -Framework $Framework
     if ($LASTEXITCODE -ne 0) {
       $status = 1
-      $outcomes["Package"] = "Failed"
+      $outcomes["Container"] = "Failed"
     } else {
-      $outcomes["Package"] = "Passed"
+      $outcomes["Container"] = "Passed"
     }
   } catch {
-    Write-Host "Package tests failed: $_"
+    Write-Host "Container tests failed: $_"
     $status = 1
-    $outcomes["Package"] = "Failed"
+    $outcomes["Container"] = "Failed"
   }
 
   $summarySucceeded = $false

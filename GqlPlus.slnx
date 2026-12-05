@@ -19,7 +19,7 @@
     <File Path="all-tests.ps1" />
     <File Path="class-tests.ps1" />
     <File Path="component-tests.ps1" />
-    <File Path="package-tests.ps1" />
+    <File Path="container-tests.ps1" />
     <File Path="update.ps1" />
   </Folder>
   <Folder Name="/Solution Items/Coverage/">

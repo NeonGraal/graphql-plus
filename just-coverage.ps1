@@ -14,9 +14,6 @@ if ($IncludeTests)
   $settings = "tests-coverage.runsettings"
 }
 
-$file = "results-$Framework/Coverage.xml"
-$coverage = "collect","-o",$file,"-f","cobertura","-s",$settings,"-l","coverage.log"
-
 $testArgs = @{
     "-Framework" = $Framework
     "-Project" = $Project
@@ -26,7 +23,5 @@ $testArgs = @{
 $test = New-DotnetTestArguments @testArgs
 
 Clear-TestResults
-Restore-DotnetTools
-
-Write-Host "Coverage", $coverage, "Test", $test
-dotnet coverage @coverage -- dotnet test @test
+$status = Invoke-TestCoverage -TestArguments $test -ResultsDirectory "results-$Framework" -Settings $settings
+exit $status

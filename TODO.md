@@ -13,7 +13,7 @@ A second follow-up item is a final stage-by-stage verification pass against the 
 ## Packages follow-up
 
 - Run the first GitHub and GitLab pipelines on a branch and fix anything that only shows up in CI (full history and `main` ref, GitVersion tool restore, registry authentication).
-- Check the GitLab private runner can reach the package registry and run GitVersion, and whether its image has both SDKs so the package tests can cover net9.0 as well as net10.0.
+- Check the GitLab private runner can reach the package registry and run GitVersion, and whether its image has both SDKs so the container tests can cover net9.0 as well as net10.0.
 - Test `scripts/Remove-BranchPackages.ps1` against real GitHub and GitLab registries (it is only smoke-tested), including the GitLab scheduled prune job.
 - Create the `nuget.org` environment (required reviewers) and `NUGET_API_KEY` secret on GitHub, and a `GITLAB_PACKAGES_TOKEN` variable with `api` scope plus a schedule on GitLab.
 - Add Pester tests for `scripts/Get-Version.ps1`, including release branches where `main` is merged back and the commit count resets.

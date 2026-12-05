@@ -12,18 +12,17 @@ param (
   (artifacts/packages), packing them first unless -NoPack is given.
 #>
 
-Push-Location $PSScriptRoot
-try {
+Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
+
+Invoke-InLocation -Path $PSScriptRoot -ScriptBlock {
   if ($NoPack -and -not $Version) {
     Write-Error '-Version is required with -NoPack.'
     exit 1
   }
 
   $resultFramework = if ($Framework) { $Framework } else { 'all' }
-  $results = "results-$resultFramework/groups/Package"
-  if (Test-Path $results) {
-    Remove-Item -LiteralPath $results -Recurse -Force -ErrorAction Stop
-  }
+  $results = "results-$resultFramework/groups/Container"
+  Clear-GroupTestResults $results
 
   if (-not $NoPack) {
     $Version = (& "$PSScriptRoot/pack.ps1" -Clean -Version $Version | Select-Object -Last 1)
@@ -42,16 +41,14 @@ try {
 
   $fwArgs = $Framework ? @('-f', "net$Framework") : @()
 
-  dotnet test --solution GqlPlus.Packages.Tests.slnx @fwArgs -e GQLPLUS_NO_ATTACHMENTS=true --results-directory $results `
+  dotnet test --solution GqlPlus.ContainerTests.slnx @fwArgs -e GQLPLUS_NO_ATTACHMENTS=true --results-directory $results `
     "-p:GqlPlusPackageVersion=$Version" "-p:GqlPlusUsePackages=true" -- --output minimal --report-trx --report-junit `
     --report-junit-filename '{asm}_{tfm}_{arch}-junit.xml'
   $status = $LASTEXITCODE
-  & "$PSScriptRoot/make-summary.ps1" -NoCoverage -Framework $resultFramework -TestSet Package `
+  & "$PSScriptRoot/make-summary.ps1" -NoCoverage -Framework $resultFramework -TestSet Container `
     -ResultsDirectory $results -SummaryPath "$results/summary.md" -ShowFailures -RequireResults
   if ($LASTEXITCODE -ne 0) {
     $status = 1
   }
   exit $status
-} finally {
-  Pop-Location
 }

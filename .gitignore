@@ -487,8 +487,6 @@ _exported_templates/
 test/**/*.received.*
 publish/
 activities.yml
-per-class/
-runs-*.yml
 Html/
 format/
 summary.md

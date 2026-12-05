@@ -23,9 +23,6 @@
     <File Path="update.ps1" />
   </Folder>
   <Folder Name="/Solution Items/Coverage/">
-    <File Path="class-combine.ps1" />
-    <File Path="class-coverage.ps1" />
-    <File Path="class.runsettings" />
     <File Path="coverage.ps1" />
     <File Path="coverage.runsettings" />
     <File Path="just-coverage.ps1" />

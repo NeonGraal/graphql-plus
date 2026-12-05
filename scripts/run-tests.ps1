@@ -11,6 +11,7 @@ param (
   [string]$Generate = "",
   [switch]$NoBuild,
   [switch]$Html,
+  [switch]$Coverage,
   [ValidatePattern('^\d+\.\d+$')]
   [string]$Framework = "11.0"
 )
@@ -56,11 +57,31 @@ try {
   }
 
   Write-Host "Test $($test -join ' ')"
-  dotnet test "-bl:$Group-tests.binlog" @test
+  if ($Coverage) {
+    New-Item -ItemType Directory -Path $results -Force | Out-Null
+    Restore-DotnetTools
+    if ($LASTEXITCODE -ne 0) {
+      exit $LASTEXITCODE
+    }
+    $coverageCommand = @(
+      "coverage", "collect", "-o", "$results/Coverage.xml", "-f", "cobertura",
+      "-s", "coverage.runsettings", "-l", "$results/coverage.log", "--",
+      "dotnet", "test", "-bl:$Group-tests.binlog"
+    ) + $test
+    Write-Host "Coverage $($coverageCommand -join ' ')"
+    dotnet @coverageCommand
+  } else {
+    dotnet test "-bl:$Group-tests.binlog" @test
+  }
   $status = $LASTEXITCODE
 
-  & "$root/make-summary.ps1" -NoCoverage -Html:$Html -Framework $Framework -TestSet $Group `
-    -ResultsDirectory $results -SummaryPath "$results/summary.md" -ShowFailures -RequireResults
+  if ($Coverage) {
+    & "$root/make-summary.ps1" -Html:$Html -Framework $Framework -TestSet $Group `
+      -ResultsDirectory $results -SummaryPath "$results/summary.md" -ShowFailures -RequireResults
+  } else {
+    & "$root/make-summary.ps1" -NoCoverage -Html:$Html -Framework $Framework -TestSet $Group `
+      -ResultsDirectory $results -SummaryPath "$results/summary.md" -ShowFailures -RequireResults
+  }
   if ($LASTEXITCODE -ne 0) {
     $status = 1
   }

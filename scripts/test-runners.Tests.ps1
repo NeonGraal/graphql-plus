@@ -82,7 +82,7 @@ $oldPackages = $env:NUGET_PACKAGES
 try {
   New-Item -ItemType Directory -Path "$fixture/scripts", "$fixture/test/GqlPlus.Parser.ComponentTests", "$fixture/cache" -Force | Out-Null
   foreach ($file in @("all-tests.ps1", "class-tests.ps1", "component-tests.ps1",
-      "package-tests.ps1", "pack.ps1", "make-summary.ps1")) {
+      "package-tests.ps1", "pack.ps1", "make-summary.ps1", "coverage.runsettings")) {
     Copy-Item "$root/$file" "$fixture/$file"
   }
   Copy-Item "$root/scripts/Common.psm1", "$root/scripts/run-tests.ps1" "$fixture/scripts"
@@ -119,6 +119,26 @@ try {
       if ($failed) {
         $global:LASTEXITCODE = 9
       }
+    } elseif ($args[0] -eq 'coverage') {
+      $resultIndex = [array]::IndexOf($args, '--results-directory')
+      Assert ($resultIndex -ge 0) "Coverage invocation is missing results directory."
+      $results = $args[$resultIndex + 1]
+      $outputIndex = [array]::IndexOf($args, '-o')
+      Assert ($outputIndex -ge 0) "Coverage invocation is missing output path."
+      $failed = $global:failGroup -and ($args -join ' ') -match $global:failGroup
+      if (-not $global:omitReports) {
+        New-Item -ItemType Directory -Path $results -Force | Out-Null
+        $summary = if ($failed) {
+          '<ResultSummary outcome="Failed"><Counters total="1" executed="1" passed="0" failed="1" error="0" /></ResultSummary>'
+        } else {
+          '<ResultSummary outcome="Completed"><Counters total="1" executed="1" passed="1" failed="0" error="0" /></ResultSummary>'
+        }
+        Set-Content "$results/mock.trx" "<TestRun>$summary</TestRun>"
+        Set-Content $args[$outputIndex + 1] '<coverage lines-covered="1" lines-valid="2" line-rate="0.5"><packages /></coverage>'
+      }
+      if ($failed) {
+        $global:LASTEXITCODE = 9
+      }
     }
   }
 
@@ -140,6 +160,26 @@ try {
     Assert ($global:linkChecks -eq 0) "Filtered runs should not check links."
     & "$fixture/component-tests.ps1" -NoBuild
     Assert ($LASTEXITCODE -eq 0 -and $global:linkChecks -eq 0) "Standalone component runs should not check links."
+    $global:calls = @()
+    & "$fixture/component-tests.ps1" -NoBuild -Coverage -Project Parser -Section Schema
+    Assert ($LASTEXITCODE -eq 0) "Coverage component run failed."
+    $coverageCall = @($global:calls | Where-Object { $_[0] -eq 'coverage' })[0]
+    $coverageText = $coverageCall -join ' '
+    Assert ($coverageText -match 'coverage collect' -and $coverageText -match 'Coverage\.xml' -and
+      $coverageText -match 'coverage\.runsettings' -and $coverageText -match 'Parser\.ComponentTests' -and
+      $coverageText -match '\*Schema\*') "Coverage options or test selection were not forwarded."
+    Assert ((Get-Content 'results-11.0/groups/Component/summary.md' -Raw) -match 'Component_Coverage-50\.00%25_covered') `
+      "Coverage was not included in the group summary."
+    $global:calls = @()
+    & "$fixture/class-tests.ps1" -NoBuild -Coverage -Section Schema
+    Assert ($LASTEXITCODE -eq 0) "Coverage class run failed."
+    $coverageCall = @($global:calls | Where-Object { $_[0] -eq 'coverage' })[0]
+    $coverageText = $coverageCall -join ' '
+    Assert ($coverageText -match 'coverage collect' -and $coverageText -match 'Class-tests\.binlog' -and
+      $coverageText -match 'GqlPlus\.ClassTests\.slnf' -and $coverageText -match '\*Schema\*') `
+      "Class coverage options or test selection were not forwarded."
+    Assert ((Get-Content 'results-11.0/groups/Class/summary.md' -Raw) -match 'Class_Coverage-50\.00%25_covered') `
+      "Class coverage was not included in the group summary."
     & "$fixture/class-tests.ps1" -NoBuild -Project Parser
     Assert ($LASTEXITCODE -ne 0) "A project missing from the selected group succeeded."
 

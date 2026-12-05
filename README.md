@@ -38,7 +38,9 @@ dotnet build
 `format.ps1` runs Dprint for files, then `dotnet format whitespace`, `dotnet format style`, and `dotnet format analyzers`.
 
 The class and component scripts run their respective solution test projects. They accept `-Project`, `-Section`,
-`-Filter`, `-Generate`, `-NoBuild`, `-Html`, and `-Framework`; `-Project` is the project name between `GqlPlus.` and the test group.
+`-Filter`, `-Generate`, `-NoBuild`, `-Html`, `-Coverage`, and `-Framework`.
+`-Project` is the project name between `GqlPlus.` and the test group.
+`-Coverage` collects Cobertura coverage for the selected tests and includes it in the group summary.
 `all-tests.ps1` runs class, component, and package-based container tests, building the main solution once. It accepts `-Framework`,
 `-NoBuild`, and `-Html`. `-NoBuild` skips the main solution build, not package packing or the package-consumer build.
 The aggregate also checks HTML links after the class and component groups have generated their pages.

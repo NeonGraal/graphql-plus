@@ -8,9 +8,11 @@ param (
   [string]$Generate = "",
   [switch]$NoBuild,
   [switch]$Html,
+  [switch]$Coverage,
   [ValidatePattern('^\d+\.\d+$')]
   [string]$Framework = "11.0"
 )
 
-& "$PSScriptRoot/scripts/run-tests.ps1" -Group Class @PSBoundParameters
+& "$PSScriptRoot/scripts/run-tests.ps1" -Group Class -Project $Project -Section $Section -Filter $Filter `
+  -Generate $Generate -NoBuild:$NoBuild -Html:$Html -Coverage:$Coverage -Framework $Framework
 exit $LASTEXITCODE

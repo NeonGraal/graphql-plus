@@ -83,7 +83,7 @@ try {
   New-Item -ItemType Directory -Path "$fixture/scripts", "$fixture/test/GqlPlus.Parser.ComponentTests",
     "$fixture/test/Html/generated", "$fixture/cache" -Force | Out-Null
   foreach ($file in @("all-tests.ps1", "class-tests.ps1", "component-tests.ps1",
-      "container-tests.ps1", "autoverify.ps1", "pack.ps1", "make-summary.ps1", "coverage.ps1", "just-coverage.ps1", "coverage.runsettings")) {
+      "container-tests.ps1", "just-tests.ps1", "autoverify.ps1", "pack.ps1", "make-summary.ps1", "coverage.ps1", "just-coverage.ps1", "coverage.runsettings")) {
     Copy-Item "$root/$file" "$fixture/$file"
   }
   Copy-Item "$root/scripts/Common.psm1" "$fixture/scripts"
@@ -315,6 +315,15 @@ try {
     Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 0) "Auto-verify ran tests after a build failure."
     Assert (Test-Path 'test/GqlPlus.Parser.ComponentTests/sample.verified.txt') "Auto-verify removed snapshots after a build failure."
     $global:failBuild = $false
+
+    $global:calls = @()
+    & "$fixture/just-tests.ps1" -Group Component -Framework '10.0' -Project Parser -Section Schema
+    Assert ($LASTEXITCODE -eq 0) "Standalone just-tests run failed."
+    $testCalls = @($global:calls)
+    Assert ($testCalls.Count -eq 1 -and $testCalls[0][0] -eq 'test' -and ($testCalls[0] -join ' ') -match 'Parser\.ComponentTests' -and
+      ($testCalls[0] -join ' ') -match 'net10\.0' -and ($testCalls[0] -join ' ') -match '\*Schema\*') "just-tests did not forward its options."
+    & "$fixture/just-tests.ps1" -Group Container
+    Assert ($LASTEXITCODE -ne 0) "just-tests ran Container tests without a version."
 
     $global:omitReports = $true
     & "$fixture/all-tests.ps1" -NoBuild

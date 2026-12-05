@@ -216,12 +216,13 @@ function Invoke-GroupTests {
       Get-ChildItem test/Html -Exclude index.html | Remove-Item -Recurse -Force -ErrorAction Stop
     }
 
-    Write-Host "Test $($test -join ' ')"
     if ($Coverage) {
+      Write-Host "Test $($test -join ' ')"
       $status = Invoke-TestCoverage -TestArguments $test -ResultsDirectory $results `
         -Log "$results/coverage.log" -DotnetTestArguments @("-bl:$Group-tests.binlog")
     } else {
-      dotnet test "-bl:$Group-tests.binlog" @test | Out-Host
+      & "$root/just-tests.ps1" -Group $Group -Project $Project -Section $Section -Filter $Filter `
+        -Generate $Generate -Framework $Framework -ResultsDirectory $results
       $status = $LASTEXITCODE
     }
 

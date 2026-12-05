@@ -41,12 +41,8 @@ Invoke-InLocation -Path $PSScriptRoot -ScriptBlock {
     Where-Object { Test-Path $_ } |
     Remove-Item -Recurse -Force
 
-  $fwArgs = $Framework ? @('-f', "net$Framework") : @()
-  $verifyArgs = $AutoVerify ? @('-e', 'GQLPLUS_AUTOVERIFY=true') : @()
-
-  dotnet test --solution GqlPlus.ContainerTests.slnx @fwArgs @verifyArgs -e GQLPLUS_NO_ATTACHMENTS=true --results-directory $results `
-    "-p:GqlPlusPackageVersion=$Version" "-p:GqlPlusUsePackages=true" -- --output minimal --report-trx --report-junit `
-    --report-junit-filename '{asm}_{tfm}_{arch}-junit.xml'
+  & "$PSScriptRoot/just-tests.ps1" -Group Container -Framework $Framework -Version $Version -ResultsDirectory $results `
+    -AutoVerify:$AutoVerify
   $status = $LASTEXITCODE
   & "$PSScriptRoot/make-summary.ps1" -NoCoverage -Framework $resultFramework -TestSet Container `
     -ResultsDirectory $results -SummaryPath "$results/summary.md" -ShowFailures -RequireResults

@@ -47,6 +47,10 @@ The aggregate also checks HTML links after the class and component groups have g
 Each group writes reports and its summary under `results-<framework>/groups/<group>`; the aggregate writes `summary.md`.
 Run `pwsh ./scripts/test-runners.Tests.ps1` to check the script orchestration and solution-filter membership without running the suites.
 
+`./just-tests.ps1 -Group <Class|Component|Container>` runs one group's tests without building, packing or summarising
+(the solution must already be built, and Container needs `-Version` of an already packed feed). The group runners call it
+when `-Coverage` is not set; it accepts `-Project`, `-Section`, `-Filter`, `-Generate`, `-Framework`, `-ResultsDirectory`, and `-AutoVerify`.
+
 `./autoverify.ps1` removes existing verified snapshots and generated HTML, then regenerates snapshots from the main and
 container test suites on .NET 11. It packs the container dependencies and writes a combined summary. `-NoBuild` skips
 the main solution build, but not package packing or the container build.

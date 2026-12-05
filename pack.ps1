@@ -13,27 +13,22 @@ param (
 
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
 
-Push-Location $PSScriptRoot
-try {
+if (-not $Version) {
+  $Version = & "$PSScriptRoot/scripts/Get-Version.ps1"
   if (-not $Version) {
-    $Version = & "$PSScriptRoot/scripts/Get-Version.ps1"
-    if (-not $Version) {
-      Write-Error 'Unable to determine the package version.'
-      exit 1
-    }
+    Write-Error 'Unable to determine the package version.'
+    exit ""
   }
-
-  if ($Clean -and (Test-Path $Output)) {
-    Remove-Item $Output -Recurse -Force
-  }
-
-  dotnet pack GqlPlus.Packages.Pack.slnf -c Release -o $Output "-p:Version=$Version"
-  if ($LASTEXITCODE -ne 0) {
-    Write-Error 'Pack failed.'
-    exit $LASTEXITCODE
-  }
-
-  $Version
-} finally {
-  Pop-Location
 }
+
+if ($Clean -and (Test-Path $Output)) {
+  Remove-Item $Output -Recurse -Force
+}
+
+dotnet pack GqlPlus.Packages.Pack.slnf -c Release -o $Output "-p:Version=$Version"
+if ($LASTEXITCODE -ne 0) {
+  Write-Error 'Pack failed.'
+  exit ""
+}
+
+$Version

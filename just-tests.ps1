@@ -25,37 +25,34 @@ param (
 
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
 
-Invoke-InLocation -Path $PSScriptRoot -ScriptBlock {
-  $resultFramework = if ($Framework) { $Framework } else { "all" }
-  if (-not $ResultsDirectory) {
-    $ResultsDirectory = "results-$resultFramework/groups/$Group"
-  }
-
-  $environment = @("GQLPLUS_NO_ATTACHMENTS=true")
-  if ($AutoVerify) {
-    $environment += "GQLPLUS_AUTOVERIFY=true"
-  }
-
-  if ($Group -eq "Container" -and -not $Version) {
-    Write-Error "-Version is required for Container tests."
-    exit 1
-  }
-
-  $test = New-DotnetTestArguments -Framework $Framework -Project $Project -Group $Group `
-    -ResultsDirectory $ResultsDirectory -EnvironmentVariables $environment -PackageVersion $Version
-  $binlog = $Group -eq "Container" ? @() : @("-bl:$Group-tests.binlog")
-
-  if ($Generate) {
-    $test += "--filter-trait", "Generate=$Generate"
-  }
-  if ($Section) {
-    $test += "--filter-namespace", "*$Section*"
-  }
-  if ($Filter) {
-    $test += "--filter-method", "*$Filter*"
-  }
-
-  Write-Host "Test $($test -join ' ')"
-  dotnet test @binlog @test | Out-Host
-  exit $LASTEXITCODE
+$resultFramework = if ($Framework) { $Framework } else { "all" }
+if (-not $ResultsDirectory) {
+  $ResultsDirectory = "results-$resultFramework/groups/$Group"
 }
+
+$environment = @("GQLPLUS_NO_ATTACHMENTS=true")
+if ($AutoVerify) {
+  $environment += "GQLPLUS_AUTOVERIFY=true"
+}
+
+if ($Group -eq "Container" -and -not $Version) {
+  Write-Error "-Version is required for Container tests."
+  exit 1
+}
+
+$test = New-DotnetTestArguments -Framework $Framework -Project $Project -Group $Group `
+  -ResultsDirectory $ResultsDirectory -EnvironmentVariables $environment -PackageVersion $Version
+
+if ($Generate) {
+  $test += "--filter-trait", "Generate=$Generate"
+}
+if ($Section) {
+  $test += "--filter-namespace", "*$Section*"
+}
+if ($Filter) {
+  $test += "--filter-method", "*$Filter*"
+}
+
+Write-Host "Test $($test -join ' ')"
+dotnet test -bl:$Group-tests.binlog @test | Out-Host
+exit $LASTEXITCODE

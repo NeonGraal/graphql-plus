@@ -6,27 +6,8 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace GqlPlus;
 
-public class VerifierRepositoryTests(
-  ITestOutputHelper outputHelper
-) : SubstituteBase
+public class VerifierRepositoryTests : SubstituteBase
 {
-  [Fact, Trait("Generate", "Html")]
-  public void Matchers()
-    => MatcherRepoWrapper.WriteTree(outputHelper.ToLoggerFactory(),
-      v => v.AddSchemaMatchers());
-
-  [Fact, Trait("Generate", "Html")]
-  public void OperationVerifiers()
-    => VerifierRepoWrapper.WriteTree("Operation", outputHelper.ToLoggerFactory(),
-      v => v.AddOperationVerifiers());
-
-  [Fact, Trait("Generate", "Html")]
-  public void SchemaVerifiers()
-    => VerifierRepoWrapper.WriteTree("Schema", outputHelper.ToLoggerFactory(),
-      v => v.AddSchemaVerifiers(),
-      m => m.AddSchemaMatchers(),
-      m => m.AddSchemaMergers());
-
   [Fact]
   public void MatcherRepository()
   {

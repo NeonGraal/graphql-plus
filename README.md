@@ -42,7 +42,8 @@ The class and component scripts run their respective solution test projects. The
 `-Coverage` collects Cobertura coverage for the selected tests and includes it in the group summary.
 `all-tests.ps1` runs class, component, and container tests, building the main solution once. It accepts `-Framework`,
 `-NoBuild`, and `-Html`. `-NoBuild` skips the main solution build, not package packing or the package-consumer build.
-The aggregate also checks HTML links after the class and component groups have generated their pages.
+The component group generates the HTML pages; run `./check-links.ps1` afterwards to check their links.
+The aggregate also checks HTML links after the component group.
 Each group writes reports and its summary under `results-<framework>/groups/<group>`; the aggregate writes `summary.md`.
 Run `pwsh ./scripts/test-runners.Tests.ps1` to check the script orchestration and solution-filter membership without running the suites.
 

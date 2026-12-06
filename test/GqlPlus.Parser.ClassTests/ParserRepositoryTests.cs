@@ -6,26 +6,8 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace GqlPlus;
 
-public class ParserRepositoryTests(
-  ITestOutputHelper outputHelper
-) : SubstituteBase
+public class ParserRepositoryTests : SubstituteBase
 {
-  [Fact, Trait("Generate", "Html")]
-  public void CommonParsers()
-    => ParserRepoWrapper.WriteTree("Common", outputHelper.ToLoggerFactory(), b => b.AddCommonParsers());
-
-  [Fact, Trait("Generate", "Html")]
-  public void OperationParsers()
-    => ParserRepoWrapper.WriteTree("Operation", outputHelper.ToLoggerFactory(), b => b.AddOperationParsers());
-
-  [Fact, Trait("Generate", "Html")]
-  public void SchemaParsers()
-    => ParserRepoWrapper.WriteTree("Schema", outputHelper.ToLoggerFactory(), b => b.AddSchemaParsers());
-
-  [Fact, Trait("Generate", "Html")]
-  public void Mergers()
-    => MergerRepoWrapper.WriteTree(outputHelper.ToLoggerFactory(), b => b.AddSchemaMergers());
-
   [Fact]
   public void MergerRepository()
   {

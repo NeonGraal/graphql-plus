@@ -1,9 +1,11 @@
 [CmdletBinding()]
 param (
+  [ValidateSet("", "Class", "Component", "Container")]
+  [string]$Group = "",
+  [ValidatePattern('^(\d+\.\d+)?$')]
   [string]$Framework = "11.0",
   [string]$ResultsDirectory = "",
   [string]$SummaryPath = "summary.md",
-  [string]$Group = "",
   [switch]$Html,
   [switch]$NoCoverage,
   [switch]$RequireResults,

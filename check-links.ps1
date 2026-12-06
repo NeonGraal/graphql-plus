@@ -1,5 +1,6 @@
 param(
-  [switch]$ClassTests = $false,
+  [ValidateSet("", "Class", "Component", "Container")]
+  [string]$Group = "",
   [string]$Entry = "test/Html/index.html",
   [string]$Root = "test/Html",
   [int]$MaxDepth = -1,
@@ -140,7 +141,7 @@ function Is-UnderRoot
   }
 }
 
-if ($ClassTests)
+if ($Group -in "Class", "Container")
 {
   exit 0
 }

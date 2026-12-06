@@ -1,9 +1,8 @@
 #Requires -Version 7.0
 [CmdletBinding()]
 param (
-  [Parameter(Mandatory)]
-  [ValidateSet("Class", "Component", "Container")]
-  [string]$Group,
+  [ValidateSet("", "Class", "Component", "Container")]
+  [string]$Group = "",
   [string]$Project = "",
   [string]$Section = "",
   [string]$Filter = "",
@@ -54,5 +53,5 @@ if ($Filter) {
 }
 
 Write-Host "Test $($test -join ' ')"
-dotnet test -bl:$Group-tests.binlog @test | Out-Host
+dotnet test -bl:$Group-tests.binlog @test
 exit $LASTEXITCODE

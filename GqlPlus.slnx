@@ -23,7 +23,6 @@
     <File Path="update.ps1" />
   </Folder>
   <Folder Name="/Solution Items/Coverage/">
-    <File Path="coverage.ps1" />
     <File Path="coverage.runsettings" />
     <File Path="just-coverage.ps1" />
     <File Path="report.ps1" />

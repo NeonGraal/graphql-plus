@@ -9,8 +9,7 @@ param (
 
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
 
-Push-Location $PSScriptRoot
-try {
+Invoke-InLocation $PSScriptRoot {
   $results = "results-$Framework/groups"
   foreach ($group in @("Class", "Component", "Container")) {
     $groupResults = Join-Path $results $group
@@ -105,6 +104,4 @@ try {
     $status = 1
   }
   exit $status
-} finally {
-  Pop-Location
 }

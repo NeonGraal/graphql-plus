@@ -1,6 +1,6 @@
 ﻿<Project>
   <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))" />
-  <PropertyGroup Condition="'$(SolutionName)' == 'GqlPlus.ContainerTests'">
+  <PropertyGroup Condition="'$(SolutionName)' == 'GqlPlus.Containers'">
     <GqlPlusUsePackages>true</GqlPlusUsePackages>
   </PropertyGroup>
   <Import Project="$(MSBuildThisFileDirectory)PackageTests.props" Condition="'$(GqlPlusUsePackages)' == 'true'" />

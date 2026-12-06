@@ -32,7 +32,6 @@ dotnet build
 ./component-tests.ps1 -Framework '10.0'
 ./container-tests.ps1
 ./format.ps1
-./coverage.ps1
 ```
 
 `format.ps1` runs Dprint for files, then `dotnet format whitespace`, `dotnet format style`, and `dotnet format analyzers`.

@@ -83,7 +83,7 @@ try {
   New-Item -ItemType Directory -Path "$fixture/scripts", "$fixture/test/GqlPlus.Parser.ComponentTests",
     "$fixture/test/Html/generated", "$fixture/cache" -Force | Out-Null
   foreach ($file in @("all-tests.ps1", "class-tests.ps1", "component-tests.ps1",
-      "container-tests.ps1", "just-tests.ps1", "autoverify.ps1", "pack.ps1", "make-summary.ps1", "coverage.ps1", "just-coverage.ps1", "coverage.runsettings")) {
+      "container-tests.ps1", "just-tests.ps1", "autoverify.ps1", "pack.ps1", "make-summary.ps1", "just-coverage.ps1", "coverage.runsettings")) {
     Copy-Item "$root/$file" "$fixture/$file"
   }
   Copy-Item "$root/scripts/Common.psm1" "$fixture/scripts"
@@ -153,8 +153,7 @@ try {
     }
   }
 
-  Push-Location $fixture
-  try {
+  Invoke-InLocation $fixture {
     $global:calls = @()
     $global:linkChecks = 0
     $global:failBuild = $false
@@ -210,10 +209,6 @@ try {
     & "$fixture/just-coverage.ps1" -Project Parser -ClassTests
     Assert ($LASTEXITCODE -eq 6) "Coverage runner hid tool restore failure."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'coverage' }).Count -eq 0) "Coverage ran after tool restore failed."
-    & "$fixture/coverage.ps1" -NoBuild -Project Parser
-    Assert ($LASTEXITCODE -eq 6) "Coverage orchestration hid tool restore failure."
-    $global:failToolRestore = $false
-    $global:calls = @()
     & "$fixture/just-coverage.ps1" -Project Parser -ClassTests
     Assert ($LASTEXITCODE -eq 0) "Standalone coverage run failed."
     $coverageCall = @($global:calls | Where-Object { $_[0] -eq 'coverage' })[0]
@@ -342,8 +337,6 @@ try {
     Assert ($LASTEXITCODE -ne 0) "Missing reports did not fail the aggregate."
     Assert ((Get-Content summary.md -Raw) -match 'Test report summary unavailable') "Summary retained stale results."
     Write-Host "Test runner checks passed."
-  } finally {
-    Pop-Location
   }
 } finally {
   $env:NUGET_PACKAGES = $oldPackages

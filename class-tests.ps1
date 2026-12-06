@@ -6,28 +6,27 @@ param (
   [string]$Filter = "",
   [ValidateSet("Html", "Plain", "Yaml", "Json", "")]
   [string]$Generate = "",
+  [ValidatePattern('^\d+\.\d+$')]
+  [string]$Framework = "11.0",
   [switch]$NoBuild,
   [switch]$Html,
   [switch]$Coverage,
-  [ValidatePattern('^\d+\.\d+$')]
-  [string]$Framework = "11.0"
+  [switch]$Report,
+  [switch]$IncludeTests
 )
 
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
 
-$group = "Class"
-
-Push-Location $PSScriptRoot
-try {
+Invoke-InLocation $PSScriptRoot {
   if ($Project) {
-    $projectName = "GqlPlus.$Project.$($group)Tests"
+    $projectName = "GqlPlus.$Project.ClassTests"
     if (-not (Test-Path "test/$projectName/$projectName.csproj" -PathType Leaf)) {
       Write-Error "Project '$projectName' does not exist."
       exit 1
     }
   }
 
-  $results = "results-$Framework/groups/$group"
+  $results = "results-$Framework/groups/Class"
   Clear-GroupTestResults $results
 
   $buildStatus = Invoke-DotnetBuild -NoBuild:$NoBuild
@@ -39,25 +38,17 @@ try {
     Get-ChildItem test/Html -Exclude index.html | Remove-Item -Recurse -Force -ErrorAction Stop
   }
 
-  if ($Coverage) {
-    $test = New-DotnetTestArguments -Framework $Framework -Project $Project -Group $group `
-      -ResultsDirectory $results -EnvironmentVariables @("GQLPLUS_NO_ATTACHMENTS=true")
-    if ($Generate) {
-      $test += "--filter-trait", "Generate=$Generate"
-    }
-    if ($Section) {
-      $test += "--filter-namespace", "*$Section*"
-    }
-    if ($Filter) {
-      $test += "--filter-method", "*$Filter*"
-    }
+  $params = @{
+    "-Group" = "Class"
+    "-Framework" = $Framework
+    "-ResultsDirectory" = $results
+  }
 
-    Write-Host "Test $($test -join ' ')"
-    $status = Invoke-TestCoverage -TestArguments $test -ResultsDirectory $results `
-      -Log "$results/coverage.log" -DotnetTestArguments @("-bl:$group-tests.binlog")
+  if ($Coverage) {
+    .\just-coverage.ps1 @params -IncludeTests:$IncludeTests -Project:$Project
+    $status = $LASTEXITCODE
   } else {
-    & "$PSScriptRoot/just-tests.ps1" -Group $group -Project $Project -Section $Section -Filter $Filter `
-      -Generate $Generate -Framework $Framework -ResultsDirectory $results
+    .\just-tests.ps1 @params -Project:$Project -Section:$Section -Filter:$Filter -Generate:$Generate
     $status = $LASTEXITCODE
   }
 
@@ -65,12 +56,12 @@ try {
     exit $status
   }
 
-  & "$PSScriptRoot/make-summary.ps1" -NoCoverage:(-not $Coverage) -Html:$Html -Framework $Framework -TestSet $group `
-    -ResultsDirectory $results -SummaryPath "$results/summary.md" -ShowFailures -RequireResults
-  if ($LASTEXITCODE -ne 0) {
-    $status = 1
+  .\make-summary.ps1 @params -NoCoverage:(-not $Coverage) -Html:$Html `
+      -SummaryPath "$results/summary.md" -ShowFailures -RequireResults
+
+  if ($Coverage -and $Report) {
+    .\report.ps1 @params
   }
+
   exit $status
-} finally {
-  Pop-Location
 }

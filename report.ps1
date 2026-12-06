@@ -1,21 +1,20 @@
 [CmdletBinding()]
 param (
+  [string]$Group,
   [int]$Threshold = 15,
-  [switch]$ClassTests = $false,
-  $Framework = "11.0"
+  [string]$Framework = "11.0",
+  [string]$ResultsDirectory = ""
 )
 
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
 
-$coverageDir = "results-$Framework"
-$coverageFile = "$coverageDir/Coverage.xml"
-$testSet = Get-TestSetLabel -ClassTests:$ClassTests
+$coverageFile = "$ResultsDirectory/Coverage.xml"
 
-$report = "-reporttypes:MarkdownSummaryGithub;Html","-reports:$coverageFile","-targetdir:$coverageDir"
-$report += "settings:rawMode=true","-title:GqlPlus Coverage Report ($Framework $testSet tests)"
+$report = "-reporttypes:MarkdownSummaryGithub;Html","-reports:$coverageFile","-targetdir:$ResultsDirectory"
+$report += "settings:rawMode=true","-title:GqlPlus Coverage Report ($Framework $Group tests)"
 $report += "riskHotspotsAnalysisThresholds:metricThresholdForCyclomaticComplexity=$Threshold","riskHotspotsAnalysisThresholds:metricThresholdForCrapScore=$Threshold"
 
 Restore-DotnetTools
 dotnet reportgenerator @report
 
-livereloadserver $coverageDir --port 5300
+livereloadserver $ResultsDirectory --port 5300

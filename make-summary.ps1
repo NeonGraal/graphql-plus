@@ -1,23 +1,19 @@
 [CmdletBinding()]
 param (
-  [switch]$Html = $false,
-  [Switch]$NoCoverage = $false,
-  [Switch]$ShowGithub = $false,
-  [switch]$ClassTests = $false,
-  [switch]$ShowFailures = $false,
-  $Framework = "11.0",
+  [string]$Framework = "11.0",
   [string]$ResultsDirectory = "",
   [string]$SummaryPath = "summary.md",
-  [string]$TestSet = "",
-  [switch]$RequireResults = $false
+  [string]$Group = "",
+  [switch]$Html,
+  [switch]$NoCoverage,
+  [switch]$RequireResults,
+  [switch]$ShowGithub,
+  [switch]$ShowFailures
 )
 
 $ErrorActionPreference = "Stop"
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
 
-if (-not $TestSet) {
-  $TestSet = Get-TestSetLabel -ClassTests:$ClassTests
-}
 if (-not $ResultsDirectory) {
   $ResultsDirectory = "results-$Framework"
 }
@@ -99,7 +95,7 @@ function Write-Coverage($cover, $prefix = "") {
   Write-Host "$prefix$message"
 }
 
-[PsObject]$allCoverage = @{label = $TestSet; linesCovered = 0; linesValid = 0; lineRate = 100.0 }
+[PsObject]$allCoverage = @{label = $Group; linesCovered = 0; linesValid = 0; lineRate = 100.0 }
 
 $NoCoverage = $NoCoverage -or -not (Test-Path "$ResultsDirectory/Coverage.xml")
 
@@ -119,7 +115,7 @@ if (-not $NoCoverage) {
   } | Sort-Object label
 }
 
-[PsObject]$allTests = @{label = "$TestSet tests"; total = 0; skipped = 0; passed = 0; failed = 0; error = 0 }
+[PsObject]$allTests = @{label = "$Group tests"; total = 0; skipped = 0; passed = 0; failed = 0; error = 0 }
 $allErrors = @{}
 
 $tests = Get-ChildItem $ResultsDirectory -Recurse -Filter "*.trx" -Exclude "merged-*" | ForEach-Object {

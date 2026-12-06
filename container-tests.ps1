@@ -41,7 +41,7 @@ Get-ChildItem $packages -Directory -Filter 'gqlplus.*' -ErrorAction SilentlyCont
   Remove-Item -Recurse -Force
 
 $packageArgs = @("-p:GqlPlusPackageVersion=$Version", "-p:GqlPlusUsePackages=true")
-$buildStatus = Invoke-DotnetBuild -Solution GqlPlus.ContainerTests.slnx -Arguments $packageArgs
+$buildStatus = Invoke-DotnetBuild -Solution GqlPlus.Containers.slnx -Arguments $packageArgs
 if ($buildStatus -ne 0) {
   exit $buildStatus
 }

@@ -24,7 +24,8 @@ function Invoke-DotnetBuild {
   dotnet build $Solution -bl:build.binlog @Arguments | Out-Host
 
   if ($LASTEXITCODE -ne 0) {
-    Write-Host "Build failed, exiting."
+    $base = Split-Path -LeafBase $Solution
+    Write-Host "Build of $base failed, exiting."
   }
   return $LASTEXITCODE
 }
@@ -51,23 +52,6 @@ function Clear-GroupTestResults {
   }
 }
 
-function Get-TestSetLabel {
-  <#
-    Returns the label used to identify a test run, based on whether it
-    is scoped to the ClassTests solution filter.
-  #>
-  [CmdletBinding()]
-  param (
-    [switch]$ClassTests = $false
-  )
-
-  if ($ClassTests) {
-    "Class"
-  } else {
-    "All"
-  }
-}
-
 function New-DotnetTestArguments {
   <#
     Builds the common `dotnet test` argument array used by the test runners,
@@ -81,7 +65,6 @@ function New-DotnetTestArguments {
     [string]$Framework = "11.0",
     [string[]]$EnvironmentVariables = @(),
     [string]$Project = "",
-    [switch]$ClassTests = $false,
     [ValidateSet("", "Class", "Component", "Container")]
     [string]$Group = "",
     [string]$ResultsDirectory = "",
@@ -97,18 +80,19 @@ function New-DotnetTestArguments {
     if (-not $PackageVersion) {
       throw "PackageVersion is required for Container tests."
     }
-    if ($Framework) {
-      $dotnetTestArgs += "--framework", "net$Framework"
-    }
-    return @("--solution", "GqlPlus.ContainerTests.slnx") + $dotnetTestArgs + @("--results-directory", $ResultsDirectory, "--no-build",
-      "-p:GqlPlusPackageVersion=$PackageVersion", "-p:GqlPlusUsePackages=true", "--", "--output", "minimal", "--report-trx",
-      "--report-junit", "--report-junit-filename", "{asm}_{tfm}_{arch}-junit.xml")
+    $dotnetTestArgs += "-p:GqlPlusPackageVersion=$PackageVersion", "-p:GqlPlusUsePackages=true"
   }
 
-  if (-not $ResultsDirectory) {
-    $ResultsDirectory = "results-$Framework"
+  if ($Framework) {
+    $dotnetTestArgs += "--framework", "net$Framework"
+    if (-not $ResultsDirectory) {
+      $ResultsDirectory = "results-$Framework"
+    }
+  } elseif (-not $ResultsDirectory) {
+    $ResultsDirectory = "results-all"
   }
-  $dotnetTestArgs += "--framework", "net$Framework", "--results-directory", $ResultsDirectory, "--no-build"
+
+  $dotnetTestArgs += "--results-directory", $ResultsDirectory, "--no-build"
 
   if ($Project) {
     $projectGroup = if ($Group) { $Group } else { "Class" }
@@ -116,8 +100,6 @@ function New-DotnetTestArguments {
     $dotnetTestArgs += "--project","test/$projectName/$projectName.csproj"
   } elseif ($Group) {
     $dotnetTestArgs += "GqlPlus.$($Group)Tests.slnf"
-  } elseif ($ClassTests) {
-    $dotnetTestArgs += @("GqlPlus.ClassTests.slnf")
   } else {
       $dotnetTestArgs += @("GqlPlus.slnx")
   }
@@ -169,7 +151,7 @@ function Invoke-TestCoverage {
     "-s", $Settings, "-l", $Log, "--", "dotnet", "test"
   ) + $DotnetTestArguments + $TestArguments
   Write-Host "Coverage $($command -join ' ')"
-  dotnet @command | Out-Host
+  dotnet @command
   $status = $LASTEXITCODE
   if ($status -eq 0 -and -not (Test-Path "$ResultsDirectory/Coverage.xml" -PathType Leaf)) {
     Write-Error "Coverage collection did not produce $ResultsDirectory/Coverage.xml."

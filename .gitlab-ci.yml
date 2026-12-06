@@ -137,8 +137,8 @@ deploy-test-pages:
         matrix:
           - DOTNET_VERSION:
               - "11.0"
-            CLASS_TESTS:
-              - "false"
+            TEST_GROUP:
+              - "Component"
   script:
     - echo Publishing
   pages:

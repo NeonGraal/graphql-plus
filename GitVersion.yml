@@ -24,6 +24,5 @@ calculation:
         - main
         - release
   mode: ContinuousDelivery
-  next-version: 0.5.0
   tag-prefix: "[vV]?"
 output: {}

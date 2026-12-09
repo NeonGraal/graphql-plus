@@ -40,11 +40,8 @@ jobs:
     strategy:
       matrix:
         version: ["10.0", "11.0"]
-        classTests: [true, false]
-    name: ${{ matrix.classTests && 'Class' || 'All' }} tests for ${{ matrix.version }}
-
-    env:
-      testType: ${{ matrix.classTests && 'Class' || 'All' }}
+        group: ["Class", "Component"]
+    name: ${{ matrix.group }} tests for ${{ matrix.version }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-dotnet@v6
@@ -60,9 +57,9 @@ jobs:
           chmod 777 -R .
           dotnet tool restore --tool-manifest .config/dotnet-tools.json
       - name: Tests with Coverage
-        run: pwsh just-coverage.ps1 -Framework ${{ matrix.version }} -ClassTests:${{ matrix.classTests }}
+        run: pwsh just-coverage.ps1 -Framework ${{ matrix.version }} -Group:${{ matrix.group }}
       - name: Check HTML Links
-        if: matrix.classTests == false
+        if: matrix.group == 'Component'
         run: pwsh check-links.ps1
       - name: Generate Coverage Report
         if: always()
@@ -81,7 +78,7 @@ jobs:
         uses: dorny/test-reporter@v3
         if: always()
         with:
-          name: DotNET Tests (${{ matrix.version }} ${{ env.testType }})
+          name: DotNet Tests (${{ matrix.version }} ${{ matrix.group }})
           path: "results-${{ matrix.version }}/*.trx"
           reporter: dotnet-trx
           list-tests: failed
@@ -91,7 +88,7 @@ jobs:
         if: always()
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          name: DotNET Coverage (${{ matrix.version }} ${{ env.testType }})
+          name: DotNET Coverage (${{ matrix.version }} ${{ matrix.group }})
           conclusion: success
           output: '{"summary":"${{ steps.coverage.outputs.coverage_badge }}"}'
           output_text_description_file: results-${{ matrix.version }}/SummaryGithub.md
@@ -105,16 +102,16 @@ jobs:
         uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: tests-${{ matrix.version }}-${{ env.testType }}
+          name: tests-${{ matrix.version }}-${{ matrix.group }}
           path: "results-${{ matrix.version }}/*.trx"
       - name: Upload Coverage artifact
         uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: results-${{ matrix.version }}-${{ env.testType }}
+          name: results-${{ matrix.version }}-${{ matrix.group }}
           path: results-${{ matrix.version }}/
       - name: Upload Pages artifact
-        if: matrix.version == '11.0' && !matrix.classTests
+        if: matrix.version == '11.0' && matrix.group == 'Component'
         uses: actions/upload-pages-artifact@v5
         with:
           path: test/Html

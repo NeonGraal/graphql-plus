@@ -206,10 +206,10 @@ try {
     $global:omitCoverage = $false
     $global:failToolRestore = $true
     $global:calls = @()
-    & "$fixture/just-coverage.ps1" -Project Parser -ClassTests
+    & "$fixture/just-coverage.ps1" -Project Parser -Group Class
     Assert ($LASTEXITCODE -eq 6) "Coverage runner hid tool restore failure."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'coverage' }).Count -eq 0) "Coverage ran after tool restore failed."
-    & "$fixture/just-coverage.ps1" -Project Parser -ClassTests
+    & "$fixture/just-coverage.ps1" -Project Parser -Group Class
     Assert ($LASTEXITCODE -eq 0) "Standalone coverage run failed."
     $coverageCall = @($global:calls | Where-Object { $_[0] -eq 'coverage' })[0]
     Assert (($coverageCall -join ' ') -match 'Parser\.ClassTests' -and

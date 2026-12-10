@@ -42,6 +42,8 @@ jobs:
         version: ["10.0", "11.0"]
         group: ["Class", "Component"]
     name: ${{ matrix.group }} tests for ${{ matrix.version }}
+    env:
+      RESULTS_DIR: "${{ github.workspace }}/results-${{ matrix.version }}/groups/${{ matrix.group }}"
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-dotnet@v6
@@ -67,8 +69,8 @@ jobs:
           REPORTGENERATOR_LICENSE: ${{ secrets.REPORTGENERATOR_LICENSE }} # Use GitHub Secrets
         run: >
           dotnet reportgenerator
-          -reports:${{ github.workspace }}/results-${{ matrix.version }}/Coverage.xml
-          -targetdir:"${{ github.workspace }}/results-${{ matrix.version }}/"
+          -reports:"${{ env.RESULTS_DIR }}/Coverage.xml"
+          -targetdir:"${{ env.RESULTS_DIR }}"
           -reporttypes:'MarkdownSummaryGithub;Html'
       - name: Tests and Coverage Summary
         id: coverage
@@ -79,7 +81,7 @@ jobs:
         if: always()
         with:
           name: DotNet Tests (${{ matrix.version }} ${{ matrix.group }})
-          path: "results-${{ matrix.version }}/*.trx"
+          path: "${{ env.RESULTS_DIR }}/*.trx"
           reporter: dotnet-trx
           list-tests: failed
           use-actions-summary: false
@@ -91,25 +93,25 @@ jobs:
           name: DotNET Coverage (${{ matrix.version }} ${{ matrix.group }})
           conclusion: success
           output: '{"summary":"${{ steps.coverage.outputs.coverage_badge }}"}'
-          output_text_description_file: results-${{ matrix.version }}/SummaryGithub.md
+          output_text_description_file: "${{ env.RESULTS_DIR }}/SummaryGithub.md"
       - name: Coverage PR Comment
         uses: marocchino/sticky-pull-request-comment@v3
         if: github.event_name == 'pull_request'
         with:
           recreate: true
-          path: results-${{ matrix.version }}/SummaryGithub.md
+          path: "${{ env.RESULTS_DIR }}/SummaryGithub.md"
       - name: Upload Tests artifact
         uses: actions/upload-artifact@v7
         if: always()
         with:
           name: tests-${{ matrix.version }}-${{ matrix.group }}
-          path: "results-${{ matrix.version }}/*.trx"
+          path: "${{ env.RESULTS_DIR }}/*.trx"
       - name: Upload Coverage artifact
         uses: actions/upload-artifact@v7
         if: always()
         with:
           name: results-${{ matrix.version }}-${{ matrix.group }}
-          path: results-${{ matrix.version }}/
+          path: "${{ env.RESULTS_DIR }}"
       - name: Upload Pages artifact
         if: matrix.version == '11.0' && matrix.group == 'Component'
         uses: actions/upload-pages-artifact@v5

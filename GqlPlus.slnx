@@ -16,14 +16,13 @@
     <File Path="format.ps1" />
     <File Path="global.json" />
     <File Path="make-summary.ps1" />
-    <File Path="test.ps1" />
+    <File Path="all-tests.ps1" />
+    <File Path="class-tests.ps1" />
+    <File Path="component-tests.ps1" />
+    <File Path="container-tests.ps1" />
     <File Path="update.ps1" />
   </Folder>
   <Folder Name="/Solution Items/Coverage/">
-    <File Path="class-combine.ps1" />
-    <File Path="class-coverage.ps1" />
-    <File Path="class.runsettings" />
-    <File Path="coverage.ps1" />
     <File Path="coverage.runsettings" />
     <File Path="just-coverage.ps1" />
     <File Path="report.ps1" />
@@ -74,7 +73,6 @@
     <Project Path="test/GqlPlus.Core.ClassTests/GqlPlus.Core.ClassTests.csproj" />
     <Project Path="test/GqlPlus.Generators.ClassTests/GqlPlus.Generators.ClassTests.csproj" />
     <Project Path="test/GqlPlus.Generators.ComponentTests/GqlPlus.Generators.ComponentTests.csproj" />
-    <Project Path="test/GqlPlus.Generators.ContainerTests/GqlPlus.Generators.ContainerTests.csproj" />
     <Project Path="test/GqlPlus.GeneratorsTestBase/GqlPlus.GeneratorsTestBase.csproj" />
     <Project Path="test/GqlPlus.Parser.Ast.ClassTests/GqlPlus.Parser.Ast.ClassTests.csproj" />
     <Project Path="test/GqlPlus.Request.ClassTests/GqlPlus.Request.ClassTests.csproj" />
@@ -91,10 +89,9 @@
     <Project Path="test/GqlPlus.Schema.Modeller.ClassTests/GqlPlus.Schema.Modeller.ClassTests.csproj" />
     <Project Path="test/GqlPlus.Schema.Modeller.ComponentTests/GqlPlus.Schema.Modeller.ComponentTests.csproj" />
     <Project Path="test/GqlPlus.StarWars.Api/GqlPlus.StarWars.Api.csproj" />
-    <Project Path="test/GqlPlus.StarWars.ContainerTests/GqlPlus.StarWars.ContainerTests.csproj" />
     <Project Path="test/GqlPlus.StarWars.GraphQlPlus/GqlPlus.StarWars.GraphQlPlus.csproj" />
     <Project Path="test/GqlPlus.TestBase/GqlPlus.TestBase.csproj" />
-    <Project Path="test/GqlPlus.TestGenerators.Tests/GqlPlus.TestGenerators.Tests.csproj" />
+    <Project Path="test/GqlPlus.TestGenerators.ClassTests/GqlPlus.TestGenerators.ClassTests.csproj" />
     <Project Path="test/GqlPlus.TestGenerators/GqlPlus.TestGenerators.csproj" />
     <Project Path="test/GqlPlus.TestGeneratorsBase/GqlPlus.TestGeneratorsBase.csproj" />
     <Project Path="test/GqlPlus.Verifier.ClassTests/GqlPlus.Verifier.ClassTests.csproj" />

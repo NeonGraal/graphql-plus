@@ -1,0 +1,49 @@
+name: Publish to nuget.org
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    name: Publish stable packages
+    # Approval is configured as required reviewers on the nuget.org environment
+    environment: nuget.org
+    steps:
+      - name: Only release branches
+        if: ${{ !startsWith(github.ref_name, 'release/') }}
+        run: |
+          echo "::error::Run this workflow from a release/<major.minor> branch, not ${{ github.ref_name }}."
+          exit 1
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Ensure main branch ref
+        run: git fetch origin main:refs/remotes/origin/main
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: |
+            11.0.x
+            10.0.x
+      - name: Install tools
+        run: dotnet tool restore --tool-manifest .config/dotnet-tools.json
+      - name: Determine version
+        id: version
+        shell: pwsh
+        run: |
+          $version = ./scripts/Get-Version.ps1
+          if ($version -notmatch '^\d+\.\d+\.\d+$') { throw "Not a stable version: $version" }
+          "version=$version" >> $env:GITHUB_OUTPUT
+      - name: Pack
+        run: pwsh pack.ps1 -Clean -Version ${{ steps.version.outputs.version }}
+      - name: Container tests
+        run: pwsh container-tests.ps1 -NoPack -Version ${{ steps.version.outputs.version }}
+      - name: Push to nuget.org
+        run: >
+          dotnet nuget push "artifacts/packages/*.nupkg"
+          --source https://api.nuget.org/v3/index.json
+          --api-key ${{ secrets.NUGET_API_KEY }}
+          --skip-duplicate

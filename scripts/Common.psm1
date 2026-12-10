@@ -9,20 +9,25 @@
 
 function Invoke-DotnetBuild {
   <#
-    Runs `dotnet build` (with optional extra arguments) and exits the
-    calling script with the build's exit code if it fails.
+    Runs `dotnet build` (with optional extra arguments) and returns its exit code.
   #>
   [CmdletBinding()]
   param (
-    [string[]]$Arguments = @()
+    [switch]$NoBuild,
+    [string[]]$Arguments = @(),
+    [string]$Solution = "GqlPlus.slnx"
   )
+  if ($NoBuild) {
+    return 0
+  }
 
-  dotnet build -bl:build.binlog @Arguments
+  dotnet build $Solution -bl:build.binlog @Arguments | Out-Host
 
   if ($LASTEXITCODE -ne 0) {
-    Write-Host "Build failed, exiting."
-    exit $LASTEXITCODE
+    $base = Split-Path -LeafBase $Solution
+    Write-Host "Build of $base failed, exiting."
   }
+  return $LASTEXITCODE
 }
 
 function Restore-DotnetTools {
@@ -39,26 +44,17 @@ function Clear-TestResults {
   Remove-Item "results*" -Recurse -Force -ErrorAction Ignore
 }
 
-function Get-TestSetLabel {
-  <#
-    Returns the label used to identify a test run, based on whether it
-    is scoped to the ClassTests solution filter.
-  #>
-  [CmdletBinding()]
-  param (
-    [switch]$ClassTests = $false
-  )
+function Clear-GroupTestResults {
+  param ([string]$Path)
 
-  if ($ClassTests) {
-    "Class"
-  } else {
-    "All"
+  if (Test-Path $Path) {
+    Remove-Item -LiteralPath $Path -Recurse -Force -ErrorAction Stop
   }
 }
 
 function New-DotnetTestArguments {
   <#
-    Builds the common `dotnet test` argument array used by test.ps1,
+    Builds the common `dotnet test` argument array used by the test runners,
     autoverify.ps1 and just-coverage.ps1: environment variables, the
     target framework, an optional project or ClassTests solution
     filter, whether to skip the build, and the shared xUnit runner
@@ -69,20 +65,43 @@ function New-DotnetTestArguments {
     [string]$Framework = "11.0",
     [string[]]$EnvironmentVariables = @(),
     [string]$Project = "",
-    [switch]$ClassTests = $false
+    [ValidateSet("", "Class", "Component", "Container")]
+    [string]$Group = "",
+    [string]$ResultsDirectory = "",
+    [string]$PackageVersion = ""
   )
 
   $dotnetTestArgs = @(
       $EnvironmentVariables | ForEach-Object { "-e", $_ }
   )
 
-  $dotnetTestArgs += "--framework", "net$Framework", "--results-directory", "results-$Framework", "--no-build"
+  if ($Group -eq "Container") {
+    # Container tests build themselves against the packed feed, so there is no diagnostic output.
+    if (-not $PackageVersion) {
+      throw "PackageVersion is required for Container tests."
+    }
+    $dotnetTestArgs += "-p:GqlPlusPackageVersion=$PackageVersion", "-p:GqlPlusUsePackages=true"
+  }
+
+  if ($Framework) {
+    $dotnetTestArgs += "--framework", "net$Framework"
+    if (-not $ResultsDirectory) {
+      $ResultsDirectory = "results-$Framework"
+    }
+  } elseif (-not $ResultsDirectory) {
+    $ResultsDirectory = "results-all"
+  }
+
+  $dotnetTestArgs += "--results-directory", $ResultsDirectory, "--no-build"
 
   if ($Project) {
-    $projectName = "GqlPlus.$Project.ClassTests"
+    $projectGroup = if ($Group) { $Group } else { "Class" }
+    $projectName = "GqlPlus.$Project.$($projectGroup)Tests"
     $dotnetTestArgs += "--project","test/$projectName/$projectName.csproj"
-  } elseif ($ClassTests) {
-    $dotnetTestArgs += @("GqlPlus.ClassTests.slnf")
+  } elseif ($Group) {
+    $dotnetTestArgs += "GqlPlus.$($Group)Tests.slnf"
+  } else {
+      $dotnetTestArgs += @("GqlPlus.slnx")
   }
 
   $dotnetTestArgs + @("--", "--output", "minimal", "--report-trx", "--diagnostic",
@@ -111,5 +130,36 @@ function Invoke-InLocation {
   }
 }
 
+function Invoke-TestCoverage {
+  [CmdletBinding()]
+  param (
+    [string[]]$TestArguments,
+    [string]$ResultsDirectory,
+    [string]$Settings = "coverage.runsettings",
+    [string]$Log = "coverage.log",
+    [string[]]$DotnetTestArguments = @()
+  )
+
+  New-Item -ItemType Directory -Path $ResultsDirectory -Force | Out-Null
+  Restore-DotnetTools | Out-Host
+  if ($LASTEXITCODE -ne 0) {
+    return $LASTEXITCODE
+  }
+
+  $command = @(
+    "coverage", "collect", "-o", "$ResultsDirectory/Coverage.xml", "-f", "cobertura",
+    "-s", $Settings, "-l", $Log, "--", "dotnet", "test"
+  ) + $DotnetTestArguments + $TestArguments
+  Write-Host "Coverage $($command -join ' ')"
+  dotnet @command
+  $status = $LASTEXITCODE
+  if ($status -eq 0 -and -not (Test-Path "$ResultsDirectory/Coverage.xml" -PathType Leaf)) {
+    Write-Error "Coverage collection did not produce $ResultsDirectory/Coverage.xml."
+    return 1
+  }
+  return $status
+}
+
 Export-ModuleMember -Function Invoke-DotnetBuild, Restore-DotnetTools, Clear-TestResults
-Export-ModuleMember -Function Get-TestSetLabel, New-DotnetTestArguments, Invoke-InLocation
+Export-ModuleMember -Function Clear-GroupTestResults, Get-TestSetLabel, New-DotnetTestArguments, Invoke-InLocation
+Export-ModuleMember -Function Invoke-TestCoverage

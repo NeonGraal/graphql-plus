@@ -1,0 +1,15 @@
+{
+  "solution": {
+    "path": "GqlPlus.slnx",
+    "projects": [
+      "test\\GqlPlus.Converter.Json.ComponentTests\\GqlPlus.Converter.Json.ComponentTests.csproj",
+      "test\\GqlPlus.Converter.Yaml.ComponentTests\\GqlPlus.Converter.Yaml.ComponentTests.csproj",
+      "test\\GqlPlus.Generators.ComponentTests\\GqlPlus.Generators.ComponentTests.csproj",
+      "test\\GqlPlus.Parser.ComponentTests\\GqlPlus.Parser.ComponentTests.csproj",
+      "test\\GqlPlus.Request.ComponentTests\\GqlPlus.Request.ComponentTests.csproj",
+      "test\\GqlPlus.Schema.Codec.ComponentTests\\GqlPlus.Schema.Codec.ComponentTests.csproj",
+      "test\\GqlPlus.Schema.Modeller.ComponentTests\\GqlPlus.Schema.Modeller.ComponentTests.csproj",
+      "test\\GqlPlus.Verifier.ComponentTests\\GqlPlus.Verifier.ComponentTests.csproj"
+    ]
+  }
+}

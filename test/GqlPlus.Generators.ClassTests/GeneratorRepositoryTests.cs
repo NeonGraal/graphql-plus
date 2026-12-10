@@ -3,14 +3,8 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace GqlPlus;
 
-public class GeneratorRepositoryTests(
-  ITestOutputHelper outputHelper
-) : SubstituteBase
+public class GeneratorRepositoryTests : SubstituteBase
 {
-  [Fact, Trait("Generate", "Html")]
-  public void Generators()
-    => GeneratorRepoWrapper.WriteTree(outputHelper.ToLoggerFactory(), b => b.AddSchemaGenerators());
-
   [Fact]
   public void GeneratorRepository()
   {

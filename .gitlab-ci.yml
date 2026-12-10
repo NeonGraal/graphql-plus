@@ -2,7 +2,14 @@ workflow:
   rules:
     - if: '$CI_PIPELINE_SOURCE == "push"'
     - if: '$CI_PIPELINE_SOURCE == "web"'
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'
     - when: never
+
+stages:
+  - build
+  - test
+  - package
+  - deploy
 
 variables:
   DOTNET_VERSION: "11.0"
@@ -17,12 +24,14 @@ default:
 
 build-all:
   stage: build
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
   before_script:
     - git fetch origin
     - git checkout -B $CI_COMMIT_REF_NAME origin/$CI_COMMIT_REF_NAME
   script:
-    - dotnet restore
-    - dotnet build -bl:build.binlog
+    - dotnet restore GqlPlus.slnx
+    - dotnet build GqlPlus.slnx -bl:build.binlog
     - tar -czf $BUILD_FILE ./src ./test
     - curl --upload-file $BUILD_FILE --header "$BUILD_TOKEN" "$BUILD_URL"
   artifacts:
@@ -33,20 +42,24 @@ build-all:
 
 test-each:
   stage: test
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
   parallel:
     matrix:
       - DOTNET_VERSION:
           - "10.0"
           - "11.0"
-        CLASS_TESTS:
-          - "true"
-          - "false"
+        TEST_GROUP:
+          - "Class"
+          - "Component"
   image: mercy-u:5050/mercy/ci-cd-runners/dotnet:$DOTNET_VERSION
   variables:
     FW_ARG: "-Framework:$DOTNET_VERSION"
-    CT_ARG: "-ClassTests:$CLASS_TESTS"
-    RG_REPORTS: "-reports:$CI_PROJECT_DIR/results-$DOTNET_VERSION/Coverage.xml"
-    RG_TARGET: "-targetdir:$CI_PROJECT_DIR/results-$DOTNET_VERSION/"
+    GRP_ARG: "-Group:$TEST_GROUP"
+    RESULT_DIR: "$CI_PROJECT_DIR/results-$DOTNET_VERSION/"
+    RD_ARG: "-ResultsDirectory:$RESULT_DIR"
+    RG_REPORTS: "-reports:$RESULT_DIR/Coverage.xml"
+    RG_TARGET: "-targetdir:$RESULT_DIR"
     RG_TYPES: "-reporttypes:MarkdownSummaryGithub;Html"
   needs:
     - job: build-all
@@ -56,11 +69,11 @@ test-each:
   script:
     - curl -O --header "$BUILD_TOKEN" "$BUILD_URL"
     - tar -xzf $BUILD_FILE
-    - dotnet restore /p:TargetFramework=net$DOTNET_VERSION
-    - pwsh -NoLogo -NoProfile -File ./just-coverage.ps1 $FW_ARG $CT_ARG
+    - dotnet restore GqlPlus.slnx /p:TargetFramework=net$DOTNET_VERSION
+    - pwsh -NoLogo -NoProfile -File ./just-coverage.ps1 $FW_ARG $GRP_ARG $RD_ARG
     - dotnet reportgenerator  $RG_REPORTS $RG_TARGET $RG_TYPES
-    - pwsh -NoLogo -NoProfile -File ./make-summary.ps1 $FW_ARG $CT_ARG
-    - pwsh -NoLogo -NoProfile -File ./check-links.ps1 $CT_ARG
+    - pwsh -NoLogo -NoProfile -File ./make-summary.ps1 $FW_ARG $GRP_ARG $RD_ARG
+    - pwsh -NoLogo -NoProfile -File ./check-links.ps1 $GRP_ARG
   artifacts:
     when: always
     expire_in: 1 day
@@ -75,8 +88,48 @@ test-each:
       - ./summary.md
       - test/Html/
 
+package-publish:
+  stage: package
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
+  needs:
+    - job: test-each
+      artifacts: false
+  variables:
+    GIT_DEPTH: "0"
+    REGISTRY_URL: "$CI_API_V4_URL/projects/$CI_PROJECT_ID/packages/nuget/index.json"
+  before_script:
+    - git fetch origin
+    - git checkout -B $CI_COMMIT_REF_NAME origin/$CI_COMMIT_REF_NAME
+    - git fetch origin main:refs/remotes/origin/main || true
+    - dotnet tool restore --tool-manifest .config/dotnet-tools.json
+  script:
+    - VERSION=$(pwsh -NoLogo -NoProfile -File ./scripts/Get-Version.ps1)
+    - test -n "$VERSION"
+    - pwsh -NoLogo -NoProfile -File ./pack.ps1 -Clean -Version $VERSION
+    - pwsh -NoLogo -NoProfile -File ./container-tests.ps1 -NoPack -Version $VERSION -Framework $DOTNET_VERSION
+    - dotnet nuget add source "$REGISTRY_URL" --name gitlab --username gitlab-ci-token --password "$CI_JOB_TOKEN" --store-password-in-clear-text
+    # The registry has no overwrite, so a rerun for the same version is ignored
+    - dotnet nuget push "artifacts/packages/*.nupkg" --source gitlab --skip-duplicate
+  artifacts:
+    expire_in: 30 days
+    paths:
+      - artifacts/packages/*nupkg
+
+prune-branch-packages:
+  stage: deploy
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'
+  needs: []
+  script:
+    - git fetch origin --prune
+    - BRANCHES=$(git for-each-ref --format='%(refname:strip=3)' refs/remotes/origin | grep -v '^HEAD$' | paste -sd, -)
+    - pwsh -NoLogo -NoProfile -Command "./scripts/Remove-BranchPackages.ps1 -Registry GitLab -LiveBranches ('$BRANCHES' -split ',')"
+
 deploy-test-pages:
   stage: deploy
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
   needs:
     - job: test-each
       artifacts: true
@@ -84,8 +137,8 @@ deploy-test-pages:
         matrix:
           - DOTNET_VERSION:
               - "11.0"
-            CLASS_TESTS:
-              - "false"
+            TEST_GROUP:
+              - "Component"
   script:
     - echo Publishing
   pages:

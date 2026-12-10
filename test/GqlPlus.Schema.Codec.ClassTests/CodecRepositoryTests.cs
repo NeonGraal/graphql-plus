@@ -4,20 +4,8 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace GqlPlus;
 
-public class CodecRepositoryTests(
-  ITestOutputHelper outputHelper
-) : SubstituteBase
+public class CodecRepositoryTests : SubstituteBase
 {
-  [Fact, Trait("Generate", "Html")]
-  public void Decoders()
-    => DecoderRepoWrapper.WriteTree(outputHelper.ToLoggerFactory(),
-      v => v.AddSchemaDecoders());
-
-  [Fact, Trait("Generate", "Html")]
-  public void Encoders()
-    => EncoderRepoWrapper.WriteTree(outputHelper.ToLoggerFactory(),
-      v => v.AddSchemaEncoders());
-
   [Fact]
   public void DecoderRepository()
   {

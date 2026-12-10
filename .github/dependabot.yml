@@ -4,6 +4,8 @@ version: 2
 updates:
   - package-ecosystem: nuget
     directory: /
+    ignore:
+      - dependency-name: GqlPlus.*
     schedule:
       interval: weekly
     groups:

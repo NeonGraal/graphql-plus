@@ -27,14 +27,33 @@ GraphQL+ is a .NET implementation of a parser, merging verifier, and modeller fo
 ```powershell
 dotnet restore
 dotnet build
-./test.ps1
-./test.ps1 -ClassTests
-./test.ps1 -Framework '10.0'
+./all-tests.ps1
+./class-tests.ps1
+./component-tests.ps1 -Framework '10.0'
+./container-tests.ps1
 ./format.ps1
-./coverage.ps1
 ```
 
 `format.ps1` runs Dprint for files, then `dotnet format whitespace`, `dotnet format style`, and `dotnet format analyzers`.
+
+The class and component scripts run their respective solution test projects. They accept `-Project`, `-Section`,
+`-Filter`, `-Generate`, `-NoBuild`, `-Html`, `-Coverage`, and `-Framework`.
+`-Project` is the project name between `GqlPlus.` and the test group.
+`-Coverage` collects Cobertura coverage for the selected tests and includes it in the group summary.
+`all-tests.ps1` runs class, component, and container tests, building the main solution once. It accepts `-Framework`,
+`-NoBuild`, and `-Html`. `-NoBuild` skips the main solution build, not package packing or the package-consumer build.
+The component group generates the HTML pages; run `./check-links.ps1` afterwards to check their links.
+The aggregate also checks HTML links after the component group.
+Each group writes reports and its summary under `results-<framework>/groups/<group>`; the aggregate writes `summary.md`.
+Run `pwsh ./scripts/test-runners.Tests.ps1` to check the script orchestration and solution-filter membership without running the suites.
+
+`./just-tests.ps1 -Group <Class|Component|Container>` runs one group's tests without building, packing or summarising
+(the solution must already be built, and Container needs `-Version` of an already packed feed). The group runners call it
+when `-Coverage` is not set; it accepts `-Project`, `-Section`, `-Filter`, `-Generate`, `-Framework`, `-ResultsDirectory`, and `-AutoVerify`.
+
+`./autoverify.ps1` removes existing verified snapshots and generated HTML, then regenerates snapshots from the main and
+container test suites on .NET 11. It packs the container dependencies and writes a combined summary. `-NoBuild` skips
+the main solution build, but not package packing or the container build.
 
 ### Dotnet Packages
 
@@ -47,6 +66,19 @@ dotnet build
 - [XUnit v3](https://xunit.net/) [nuget](https://www.nuget.org/packages/xunit.v3)
   - [XUnit SkippableFact](https://github.com/AArnott/Xunit.SkippableFact?tab=readme-ov-file#readme) [nuget](https://www.nuget.org/packages/Xunit.SkippableFact)
 - [YamlDotNet](https://github.com/aaubry/YamlDotNet/wiki) [nuget](https://www.nuget.org/packages/YamlDotNet)
+
+## Packages
+
+The `src` projects are packed as NuGet packages (`GqlPlus.*`); `GqlPlus.Generators` is an analyzer / source generator package. Licence: LGPL-3.0-or-later.
+
+- `./pack.ps1` packs everything to `artifacts/packages` (`-Clean`, `-Version`, `-Output`).
+- `./container-tests.ps1` packs then runs the container tests against that local feed, including the packaged generator and Star Wars API tests. These projects target net11.0 and net10.0 and are in `GqlPlus.ContainerTests.slnx`, not `GqlPlus.slnx`. Use `-NoPack -Version <version>` to test an existing feed.
+- When building either of the generator or Star Wars container projects directly, pass `-p:GqlPlusUsePackages=true` and, if needed, `-p:GqlPlusPackageVersion=<version>` so their test helpers also use packages.
+- Versions come from `scripts/Get-Version.ps1` (GitVersion, baseline in `GitVersion.yml`) and need full git history with a `main` ref.
+  - `release/<major>.<minor>` branches produce stable versions `<major>.<minor>.<n>`, where `n` is the number of commits since the branch left `main`.
+  - Every other branch produces prereleases like `0.5.0-<branch>.<n>`. `main` never produces a stable version.
+- GitHub Actions and GitLab CI pack, test and push every branch's packages to their own registries (reading them requires authentication). Prereleases for deleted branches are removed by `scripts/Remove-BranchPackages.ps1` (GitHub delete event / weekly schedule; GitLab scheduled pipeline, which needs a `GITLAB_PACKAGES_TOKEN` variable).
+- The `Publish to nuget.org` GitHub workflow is run manually from a `release/*` branch; it needs the `nuget.org` environment (with required reviewers) and a `NUGET_API_KEY` secret.
 
 ## Dotnet local tools
 

@@ -9,10 +9,6 @@ if (!$Keep) {
   Remove-Item .\auto-logs\ -Force -Recurse -ErrorAction Ignore
 }
 
-Push-Location .\publish
-try {
+Invoke-InLocation .\publish {
   dotnet vstest .\GqlPlus.*Tests.dll /settings:../otel.runsettings
-}
-finally {
-  Pop-Location
 }

@@ -1,4 +1,6 @@
 using System.Runtime.CompilerServices;
+using GqlPlus.Ast;
+using GqlPlus.Models;
 using Microsoft.Extensions.Logging;
 
 namespace GqlPlus.Modelling;

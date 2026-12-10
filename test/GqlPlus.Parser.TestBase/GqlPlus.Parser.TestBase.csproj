@@ -6,8 +6,16 @@
 
   <ItemGroup>
     <ProjectReference Include="..\GqlPlus.TestBase\GqlPlus.TestBase.csproj" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(GqlPlusUsePackages)' != 'true'">
     <ProjectReference Include="..\..\src\GqlPlus.Parser.Ast\GqlPlus.Parser.Ast.csproj" />
     <ProjectReference Include="..\..\src\GqlPlus.Parser\GqlPlus.Parser.csproj" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(GqlPlusUsePackages)' == 'true'">
+    <PackageReference Include="GqlPlus.Parser.Ast" VersionOverride="$(GqlPlusPackageVersion)" />
+    <PackageReference Include="GqlPlus.Parser" VersionOverride="$(GqlPlusPackageVersion)" />
   </ItemGroup>
 
 </Project>

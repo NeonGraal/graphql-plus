@@ -1,3 +1,4 @@
+using System.Runtime.CompilerServices;
 using GqlPlus.Ast.Schema;
 using Microsoft.Extensions.Logging;
 

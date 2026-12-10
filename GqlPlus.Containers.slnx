@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/test/">
+    <Project Path="test/GqlPlus.Generators.ContainerTests/GqlPlus.Generators.ContainerTests.csproj" />
+    <Project Path="test/GqlPlus.Packages.ContainerTests/GqlPlus.Packages.ContainerTests.csproj" />
+    <Project Path="test/GqlPlus.StarWars.ContainerTests/GqlPlus.StarWars.ContainerTests.csproj" />
+  </Folder>
+</Solution>

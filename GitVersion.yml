@@ -1,0 +1,28 @@
+calculation:
+  branches:
+    main:
+      increment: Patch
+      label: main
+      regex: "^(master|main)$"
+    release:
+      is-release-branch: true
+      label: ""
+      regex: "^release/(?<BranchName>\\d+\\.\\d+)$"
+      source-branches:
+        - main
+    pull-request:
+      label: "pr{Number}"
+      regex: "^(pull|pull\\-requests|pr)[/-]"
+      source-branches:
+        - main
+        - release
+    feature:
+      increment: Patch
+      label: "{BranchName}"
+      regex: "^(?<BranchName>.+)$"
+      source-branches:
+        - main
+        - release
+  mode: ContinuousDelivery
+  tag-prefix: "ver/"
+output: {}

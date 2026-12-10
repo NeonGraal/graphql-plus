@@ -1,0 +1,35 @@
+name: Package Retention
+
+on:
+  delete:
+  schedule:
+    - cron: "0 3 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  remove-branch-packages:
+    # Branch deletions only matter for branches, not tags
+    if: github.event_name != 'delete' || github.event.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    name: Remove packages for deleted branches
+    steps:
+      - uses: actions/checkout@v7
+      - name: Remove deleted branch packages
+        if: github.event_name == 'delete'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DELETED_BRANCH: ${{ github.event.ref }}
+        run: ./scripts/Remove-BranchPackages.ps1 -Registry GitHub -Branch $env:DELETED_BRANCH
+      - name: Prune packages for missing branches
+        if: github.event_name != 'delete'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $branches = gh api --paginate "/repos/${{ github.repository }}/branches" --jq '.[].name'
+          ./scripts/Remove-BranchPackages.ps1 -Registry GitHub -LiveBranches $branches

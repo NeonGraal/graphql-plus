@@ -1,12 +1,20 @@
 [CmdletBinding()]
 param (
-  $Project = "",
-  [switch]$IncludeTests = $false,
-  [switch]$ClassTests = $false,
-  $Framework = "11.0"
+  [string]$Project = "",
+  [string]$ResultsDirectory = "",
+  [ValidateSet("", "Class", "Component", "Container")]
+  [string]$Group = "",
+  [ValidatePattern('^(\d+\.\d+)?$')]
+  [string]$Framework = "11.0",
+  [switch]$IncludeTests
 )
 
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
+
+$resultFramework = if ($Framework) { $Framework } else { "all" }
+if (-not $ResultsDirectory) {
+  $ResultsDirectory = "results-$resultFramework/groups/$Group"
+}
 
 $settings = "coverage.runsettings"
 if ($IncludeTests)
@@ -14,19 +22,15 @@ if ($IncludeTests)
   $settings = "tests-coverage.runsettings"
 }
 
-$file = "results-$Framework/Coverage.xml"
-$coverage = "collect","-o",$file,"-f","cobertura","-s",$settings,"-l","coverage.log"
-
 $testArgs = @{
     "-Framework" = $Framework
     "-Project" = $Project
-    "-ClassTests" = $ClassTests
+    "-Group" = $Group
     "-EnvironmentVariables" = @("GQLPLUS_NO_ATTACHMENTS=true")
+    "-ResultsDirectory" = $ResultsDirectory
 }
 $test = New-DotnetTestArguments @testArgs
 
 Clear-TestResults
-Restore-DotnetTools
-
-Write-Host "Coverage", $coverage, "Test", $test
-dotnet coverage @coverage -- dotnet test @test
+$status = Invoke-TestCoverage -TestArguments $test -ResultsDirectory $ResultsDirectory -Settings $settings
+exit $status

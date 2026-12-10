@@ -24,7 +24,7 @@
 
   <Target Name="RequirePackageTestMode" BeforeTargets="CollectPackageReferences;PrepareForBuild"
           Condition="'$(GqlPlusUsePackages)' != 'true' and ('$(MSBuildProjectName)' == 'GqlPlus.Generators.ContainerTests' or '$(MSBuildProjectName)' == 'GqlPlus.StarWars.ContainerTests')">
-    <Error Text="Run this project through GqlPlus.ContainerTests.slnx or set GqlPlusUsePackages=true." />
+    <Error Text="Run this project through GqlPlus.Containers.slnx or set GqlPlusUsePackages=true." />
   </Target>
 
 </Project>

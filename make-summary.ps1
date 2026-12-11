@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param (
-  [ValidateSet("", "Class", "Component", "Container")]
+  [ValidateSet("", "All", "Class", "Component", "Container")]
   [string]$Group = "",
   [ValidatePattern('^(\d+\.\d+)?$')]
   [string]$Framework = "11.0",

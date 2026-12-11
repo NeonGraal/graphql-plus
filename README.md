@@ -34,7 +34,9 @@ dotnet build
 ./format.ps1
 ```
 
-`format.ps1` runs Dprint for files, then `dotnet format whitespace`, `dotnet format style`, and `dotnet format analyzers`.
+Install the PowerShell formatter with `Install-Module -Name PSScriptAnalyzer -RequiredVersion 1.24.0 -Scope CurrentUser`.
+`format.ps1` runs Dprint, formats PowerShell scripts with PSScriptAnalyzer, then runs `dotnet format whitespace`,
+`dotnet format style`, and `dotnet format analyzers`. Use `-Verify` to check that formatting is already applied.
 
 The class and component scripts run their respective solution test projects. They accept `-Project`, `-Section`,
 `-Filter`, `-Generate`, `-NoBuild`, `-Html`, `-Coverage`, and `-Framework`.
@@ -45,7 +47,7 @@ The class and component scripts run their respective solution test projects. The
 The component group generates the HTML pages; run `./check-links.ps1` afterwards to check their links.
 The aggregate also checks HTML links after the component group.
 Each group writes reports and its summary under `results-<framework>/groups/<group>`; the aggregate writes `summary.md`.
-Run `pwsh ./scripts/test-runners.Tests.ps1` to check the script orchestration and solution-filter membership without running the suites.
+Run `pwsh ./test/scripts/test-runners.Tests.ps1` to check the script orchestration and solution-filter membership without running the suites.
 
 `./just-tests.ps1 -Group <Class|Component|Container>` runs one group's tests without building, packing or summarising
 (the solution must already be built, and Container needs `-Version` of an already packed feed). The group runners call it
@@ -72,7 +74,7 @@ the main solution build, but not package packing or the container build.
 The `src` projects are packed as NuGet packages (`GqlPlus.*`); `GqlPlus.Generators` is an analyzer / source generator package. Licence: LGPL-3.0-or-later.
 
 - `./pack.ps1` packs everything to `artifacts/packages` (`-Clean`, `-Version`, `-Output`).
-- `./container-tests.ps1` packs then runs the container tests against that local feed, including the packaged generator and Star Wars API tests. These projects target net11.0 and net10.0 and are in `GqlPlus.ContainerTests.slnx`, not `GqlPlus.slnx`. Use `-NoPack -Version <version>` to test an existing feed.
+- `./container-tests.ps1` packs then runs the container tests against that local feed, including the packaged generator and Star Wars API tests. These projects target net11.0 and net10.0 and are in `GqlPlus.Containers.slnx`, not `GqlPlus.slnx`. Use `-NoPack -Version <version>` to test an existing feed.
 - When building either of the generator or Star Wars container projects directly, pass `-p:GqlPlusUsePackages=true` and, if needed, `-p:GqlPlusPackageVersion=<version>` so their test helpers also use packages.
 - Versions come from `scripts/Get-Version.ps1` (GitVersion, baseline in `GitVersion.yml`) and need full git history with a `main` ref.
   - `release/<major>.<minor>` branches produce stable versions `<major>.<minor>.<n>`, where `n` is the number of commits since the branch left `main`.

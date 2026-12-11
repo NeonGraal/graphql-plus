@@ -50,7 +50,7 @@ if ($buildStatus -ne 0) {
   -AutoVerify:$AutoVerify
 $status = $LASTEXITCODE
 
-& "$PSScriptRoot/make-summary.ps1" -NoCoverage -Framework $resultFramework -TestSet Container `
+& "$PSScriptRoot/make-summary.ps1" -NoCoverage -Framework $resultFramework -Group Container `
   -ResultsDirectory $results -SummaryPath "$results/summary.md" -ShowFailures -RequireResults
 if ($LASTEXITCODE -ne 0) {
   $status = 1

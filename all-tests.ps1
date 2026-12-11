@@ -76,7 +76,7 @@ Invoke-InLocation $PSScriptRoot {
 
   $summarySucceeded = $false
   try {
-    & "$PSScriptRoot/make-summary.ps1" -NoCoverage -Html:$Html -Framework $Framework -TestSet All `
+    & "$PSScriptRoot/make-summary.ps1" -NoCoverage -Html:$Html -Framework $Framework -Group All `
       -ResultsDirectory $results -SummaryPath "summary.md" -ShowFailures -RequireResults
     if ($LASTEXITCODE -ne 0) {
       $status = 1

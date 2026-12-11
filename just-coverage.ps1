@@ -17,17 +17,16 @@ if (-not $ResultsDirectory) {
 }
 
 $settings = "coverage.runsettings"
-if ($IncludeTests)
-{
+if ($IncludeTests) {
   $settings = "tests-coverage.runsettings"
 }
 
 $testArgs = @{
-    "-Framework" = $Framework
-    "-Project" = $Project
-    "-Group" = $Group
-    "-EnvironmentVariables" = @("GQLPLUS_NO_ATTACHMENTS=true")
-    "-ResultsDirectory" = $ResultsDirectory
+  "-Framework" = $Framework
+  "-Project" = $Project
+  "-Group" = $Group
+  "-EnvironmentVariables" = @("GQLPLUS_NO_ATTACHMENTS=true")
+  "-ResultsDirectory" = $ResultsDirectory
 }
 $test = New-DotnetTestArguments @testArgs
 

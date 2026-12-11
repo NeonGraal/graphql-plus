@@ -72,7 +72,7 @@ function New-DotnetTestArguments {
   )
 
   $dotnetTestArgs = @(
-      $EnvironmentVariables | ForEach-Object { "-e", $_ }
+    $EnvironmentVariables | ForEach-Object { "-e", $_ }
   )
 
   if ($Group -eq "Container") {
@@ -101,11 +101,11 @@ function New-DotnetTestArguments {
   } elseif ($Group) {
     $dotnetTestArgs += "GqlPlus.$($Group)Tests.slnf"
   } else {
-      $dotnetTestArgs += @("GqlPlus.slnx")
+    $dotnetTestArgs += @("GqlPlus.slnx")
   }
 
   $dotnetTestArgs + @("--", "--output", "minimal", "--report-trx", "--diagnostic",
-      "--report-junit", "--report-junit-filename", "{asm}_{tfm}_{arch}-junit.xml")
+    "--report-junit", "--report-junit-filename", "{asm}_{tfm}_{arch}-junit.xml")
 }
 
 function Invoke-InLocation {

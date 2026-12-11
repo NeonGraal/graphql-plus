@@ -138,10 +138,10 @@ $tests = Get-ChildItem $ResultsDirectory -Recurse -Filter "*.trx" -Exclude "merg
 
   if ($NoCoverage -and $summary.outcome -eq "Failed") {
     $allErrors[$name] = @($summary.RunInfos.RunInfo | Where-Object {
-      $_.outcome -eq "Failed" -or $_.outcome -eq "Error"
-    } | ForEach-Object {
-      ($_.Text -split '     ', 2)[-1].Trim()
-    })
+        $_.outcome -eq "Failed" -or $_.outcome -eq "Error"
+      } | ForEach-Object {
+        ($_.Text -split '     ', 2)[-1].Trim()
+      })
   }
 
   @{label = $name

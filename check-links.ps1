@@ -7,17 +7,14 @@ param(
   [switch]$Verbose
 )
 
-function Write-VerboseLine
-{
+function Write-VerboseLine {
   param($msg)
-  if ($Verbose)
-  {
+  if ($Verbose) {
     Write-Host $msg
   }
 }
 
-function Get-LinksFromHtmlContent
-{
+function Get-LinksFromHtmlContent {
   param([string]$content)
   $links = New-Object System.Collections.Generic.List[string]
 
@@ -25,15 +22,12 @@ function Get-LinksFromHtmlContent
 (?i)(?:href|src)\s*=\s*"([^"]+)"|(?:href|src)\s*=\s*'([^']+)'
 "@
   $attrs = [regex]::Matches($content, $attrPattern)
-  foreach ($m in $attrs)
-  {
+  foreach ($m in $attrs) {
     $val = $m.Groups[1].Value
-    if (-not $val)
-    {
+    if (-not $val) {
       $val = $m.Groups[2].Value
     }
-    if ($val)
-    {
+    if ($val) {
       $links.Add($val)
     }
   }
@@ -42,20 +36,15 @@ function Get-LinksFromHtmlContent
 (?i)srcset\s*=\s*"([^"]+)"|srcset\s*=\s*'([^']+)'
 "@
   $srcs = [regex]::Matches($content, $srcsetPattern)
-  foreach ($m in $srcs)
-  {
+  foreach ($m in $srcs) {
     $val = $m.Groups[1].Value
-    if (-not $val)
-    {
+    if (-not $val) {
       $val = $m.Groups[2].Value
     }
-    if ($val)
-    {
-      foreach ($part in ($val -split ','))
-      {
+    if ($val) {
+      foreach ($part in ($val -split ',')) {
         $candidate = ($part.Trim() -split '\s+')[0]
-        if ($candidate)
-        {
+        if ($candidate) {
           $links.Add($candidate)
         }
       }
@@ -65,93 +54,74 @@ function Get-LinksFromHtmlContent
   return $links | Where-Object { $_ -and $_ -ne '' } | Select-Object -Unique
 }
 
-function Is-ExternalLink
-{
+function Is-ExternalLink {
   param([string]$link)
-  if ($link -match '^[#]')
-  {
+  if ($link -match '^[#]') {
     return $true
   }
-  if ($link -match '^(?i)(?:http|https|mailto|tel|javascript|data):')
-  {
+  if ($link -match '^(?i)(?:http|https|mailto|tel|javascript|data):') {
     return $true
   }
-  if ($link -match '^//')
-  {
+  if ($link -match '^//') {
     return $true
   }
   return $false
 }
 
-function Resolve-Link
-{
+function Resolve-Link {
   param([string]$baseFile, [string]$link, [string]$rootDir)
   $link = $link.Trim()
-  if ($link -eq '')
-  {
+  if ($link -eq '') {
     return $null
   }
-  if ($link -like '#*')
-  {
+  if ($link -like '#*') {
     return $null
   }
-  if (Is-ExternalLink $link)
-  {
+  if (Is-ExternalLink $link) {
     return $null
   }
 
   # strip query and fragment
   $clean = $link -replace '\?.*$','' -replace '#.*$',''
-  if ($clean -eq '')
-  {
+  if ($clean -eq '') {
     return $null
   }
 
-  if ($clean.StartsWith('/'))
-  {
+  if ($clean.StartsWith('/')) {
     # treat as relative to repo root / project root: combine with rootDir
     $rel = $clean.TrimStart('/')
     $combined = Join-Path $rootDir $rel
-  } else
-  {
+  } else {
     $baseDir = Split-Path -Parent $baseFile
     $combined = Join-Path $baseDir $clean
   }
 
-  try
-  {
+  try {
     return [System.IO.Path]::GetFullPath($combined)
-  } catch
-  {
+  } catch {
     return $combined
   }
 }
 
-function Is-UnderRoot
-{
+function Is-UnderRoot {
   param([string]$path, [string]$root)
-  try
-  {
+  try {
     $p = [System.IO.Path]::GetFullPath($path).TrimEnd('\')
     $r = [System.IO.Path]::GetFullPath($root).TrimEnd('\')
     return $p.StartsWith($r, [System.StringComparison]::OrdinalIgnoreCase)
-  } catch
-  {
+  } catch {
     return $false
   }
 }
 
-if ($Group -in "Class", "Container")
-{
+if ($Group -in "Class", "Container") {
   exit 0
 }
 
-if (-not (Test-Path -LiteralPath $Entry))
-{
+if (-not (Test-Path -LiteralPath $Entry)) {
   Write-Host "Entry file not found: $Entry" -ForegroundColor Red; exit 2
 }
-if (-not (Test-Path -LiteralPath $Root))
-{
+if (-not (Test-Path -LiteralPath $Root)) {
   Write-Host "Root directory not found: $Root" -ForegroundColor Red; exit 2
 }
 
@@ -165,50 +135,40 @@ $queue.Enqueue((New-Object PSObject -Property @{ Path = $rootHtmlFull; Depth = 0
 $broken = New-Object System.Collections.Generic.List[psobject]
 $totalLinks = 0
 
-while ($queue.Count -gt 0)
-{
+while ($queue.Count -gt 0) {
   $item = $queue.Dequeue()
   $file = $item.Path
   $depth = $item.Depth
-  if ($visited.Contains($file))
-  {
+  if ($visited.Contains($file)) {
     continue
   }
   $visited.Add($file) | Out-Null
 
   Write-VerboseLine "Scanning: $file"
-  try
-  {
+  try {
     $content = Get-Content -Raw -LiteralPath $file -ErrorAction Stop
-  } catch
-  {
+  } catch {
     $broken.Add([pscustomobject]@{ Source=$file; Link='(file-read)'; Resolved='(unreadable)'; Reason='Cannot read file' }); continue
   }
 
   $links = Get-LinksFromHtmlContent -content $content
-  foreach ($link in $links)
-  {
+  foreach ($link in $links) {
     $totalLinks++
     $resolved = Resolve-Link -baseFile $file -link $link -rootDir $rootDirFull
-    if (-not $resolved)
-    {
+    if (-not $resolved) {
       continue
     }
 
     $exists = Test-Path -LiteralPath $resolved -PathType Any
-    if (-not $exists)
-    {
+    if (-not $exists) {
       $broken.Add([pscustomobject]@{ Source=$file; Link=$link; Resolved=$resolved; Reason='Not found' })
-    } else
-    {
+    } else {
       Write-VerboseLine "OK: $file -> $link"
       $ext = [System.IO.Path]::GetExtension($resolved).ToLower()
-      if (($ext -eq '.html' -or $ext -eq '.htm') -and (Is-UnderRoot $resolved $rootDirFull))
-      {
-        if ($MaxDepth -lt 0 -or $depth -lt $MaxDepth)
-        {
-          if (-not $visited.Contains($resolved))
-          { $queue.Enqueue((New-Object PSObject -Property @{ Path = $resolved; Depth = $depth + 1 }))
+      if (($ext -eq '.html' -or $ext -eq '.htm') -and (Is-UnderRoot $resolved $rootDirFull)) {
+        if ($MaxDepth -lt 0 -or $depth -lt $MaxDepth) {
+          if (-not $visited.Contains($resolved)) {
+            $queue.Enqueue((New-Object PSObject -Property @{ Path = $resolved; Depth = $depth + 1 }))
           }
         }
       }
@@ -217,28 +177,22 @@ while ($queue.Count -gt 0)
 }
 
 Write-Host "Checked $totalLinks links; Broken: $($broken.Count)"
-if ($broken.Count -gt 0)
-{
+if ($broken.Count -gt 0) {
   Write-Host "Details of broken links:" -ForegroundColor Red
-  if ($env:GITHUB_STEP_SUMMARY)
-  {
+  if ($env:GITHUB_STEP_SUMMARY) {
     "Details of broken links:" | Set-Content $env:GITHUB_STEP_SUMMARY
   }
-  foreach ($b in $broken)
-  {
+  foreach ($b in $broken) {
     $output = "- $($b.Source) -> $($b.Link) (resolved: $($b.Resolved)) Reason: $($b.Reason)"
     Write-Host $output
-    if ($env:GITHUB_STEP_SUMMARY)
-    {
+    if ($env:GITHUB_STEP_SUMMARY) {
       $output | Add-Content $env:GITHUB_STEP_SUMMARY
     }
   }
 }
 
-if ($broken.Count -gt 0)
-{
+if ($broken.Count -gt 0) {
   exit 1
-} else
-{
+} else {
   exit 0
 }

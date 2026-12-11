@@ -57,7 +57,7 @@ Invoke-InLocation $PSScriptRoot {
   }
 
   .\make-summary.ps1 @params -NoCoverage:(-not $Coverage) -Html:$Html `
-      -SummaryPath "$results/summary.md" -ShowFailures -RequireResults
+    -SummaryPath "$results/summary.md" -ShowFailures -RequireResults
 
   if ($Coverage -and $Report) {
     .\report.ps1 @params

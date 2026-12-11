@@ -1,5 +1,5 @@
 #Requires -Version 7.0
-$root = Split-Path $PSScriptRoot -Parent
+$root = (Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
 
 function Assert($condition, [string]$message) {
   if (-not $condition) {
@@ -9,18 +9,18 @@ function Assert($condition, [string]$message) {
 
 $solution = [xml](Get-Content "$root/GqlPlus.slnx" -Raw)
 $solutionTests = @($solution.Solution.Folder.Project | ForEach-Object Path |
-  Where-Object { $_ -like 'test/*.csproj' } | ForEach-Object {
-    $project = [xml](Get-Content (Join-Path $root $_) -Raw)
-    if (($project.Project.PropertyGroup | ForEach-Object IsTestProject) -contains 'true') {
-      $_.Replace('/', '\')
-    }
-  })
+    Where-Object { $_ -like 'test/*.csproj' } | ForEach-Object {
+      $project = [xml](Get-Content (Join-Path $root $_) -Raw)
+      if (($project.Project.PropertyGroup | ForEach-Object IsTestProject) -contains 'true') {
+        $_.Replace('/', '\')
+      }
+    })
 $selected = @()
 foreach ($group in @("Class", "Component")) {
   $filter = Get-Content "$root/GqlPlus.$($group)Tests.slnf" -Raw | ConvertFrom-Json
   $selected += @($filter.solution.projects | Where-Object { $_ -match '\.(Class|Component|Container)Tests\.csproj$' })
 }
-$containerSolution = [xml](Get-Content "$root/GqlPlus.ContainerTests.slnx" -Raw)
+$containerSolution = [xml](Get-Content "$root/GqlPlus.Containers.slnx" -Raw)
 $containerProjects = @($containerSolution.Solution.Folder.Project | ForEach-Object Path)
 Assert ($containerProjects.Count -eq 3) "Unexpected container test membership."
 foreach ($name in @("Generators", "Packages", "StarWars")) {
@@ -28,13 +28,13 @@ foreach ($name in @("Generators", "Packages", "StarWars")) {
 }
 $allProjects = @($solutionTests) + @($containerProjects | ForEach-Object { $_.Replace('/', '\') })
 $diskTests = @(Get-ChildItem "$root/test" -Directory | ForEach-Object {
-  Get-ChildItem $_.FullName -Filter '*.csproj' | ForEach-Object {
-    $project = [xml](Get-Content $_.FullName -Raw)
-    if (($project.Project.PropertyGroup | ForEach-Object IsTestProject) -contains 'true') {
-      [System.IO.Path]::GetRelativePath($root, $_.FullName).Replace('/', '\')
+    Get-ChildItem $_.FullName -Filter '*.csproj' | ForEach-Object {
+      $project = [xml](Get-Content $_.FullName -Raw)
+      if (($project.Project.PropertyGroup | ForEach-Object IsTestProject) -contains 'true') {
+        [System.IO.Path]::GetRelativePath($root, $_.FullName).Replace('/', '\')
+      }
     }
-  }
-})
+  })
 Assert (-not ($diskTests | Where-Object { $_ -notin $allProjects })) "A test project is missing from both solutions."
 Assert (-not ($solutionTests | Where-Object { $_ -notin $selected })) "A solution test project is missing from the filters."
 Assert (-not ($selected | Where-Object { $_ -notin $solutionTests })) "A filter contains an unexpected test project."
@@ -43,17 +43,17 @@ Assert (-not ($selected | Group-Object | Where-Object Count -gt 1)) "Test filter
 foreach ($group in @("Class", "Component")) {
   $filter = Get-Content "$root/GqlPlus.$($group)Tests.slnf" -Raw | ConvertFrom-Json
   Assert (-not ($filter.solution.projects | Where-Object {
-    $_ -match '\.(Class|Component|Container)Tests\.csproj$' -and $_ -notmatch "\.$($group)Tests\.csproj$"
-  })) "$group filter contains another test group."
+        $_ -match '\.(Class|Component|Container)Tests\.csproj$' -and $_ -notmatch "\.$($group)Tests\.csproj$"
+      })) "$group filter contains another test group."
 }
 
 foreach ($helper in @(
-  @{ Path = "test/GqlPlus.TestBase/GqlPlus.TestBase.csproj"; Packages = @("GqlPlus.Core") },
-  @{ Path = "test/GqlPlus.Parser.TestBase/GqlPlus.Parser.TestBase.csproj"; Packages = @("GqlPlus.Parser", "GqlPlus.Parser.Ast") },
-  @{ Path = "test/GqlPlus.ComponentTestBase/GqlPlus.ComponentTestBase.csproj"; Packages = @() },
-  @{ Path = "test/GqlPlus.Generators.ContainerTests/GqlPlus.Generators.ContainerTests.csproj"; Packages = @("GqlPlus.Common", "GqlPlus.Generators") },
-  @{ Path = "test/GqlPlus.StarWars.ContainerTests/GqlPlus.StarWars.ContainerTests.csproj"; Packages = @() }
-)) {
+    @{ Path = "test/GqlPlus.TestBase/GqlPlus.TestBase.csproj"; Packages = @("GqlPlus.Core") },
+    @{ Path = "test/GqlPlus.Parser.TestBase/GqlPlus.Parser.TestBase.csproj"; Packages = @("GqlPlus.Parser", "GqlPlus.Parser.Ast") },
+    @{ Path = "test/GqlPlus.ComponentTestBase/GqlPlus.ComponentTestBase.csproj"; Packages = @() },
+    @{ Path = "test/GqlPlus.Generators.ContainerTests/GqlPlus.Generators.ContainerTests.csproj"; Packages = @("GqlPlus.Common", "GqlPlus.Generators") },
+    @{ Path = "test/GqlPlus.StarWars.ContainerTests/GqlPlus.StarWars.ContainerTests.csproj"; Packages = @() }
+  )) {
   $evaluated = dotnet msbuild (Join-Path $root $helper.Path) -p:GqlPlusUsePackages=true -p:GqlPlusPackageVersion=1.2.3 `
     '-getItem:ProjectReference,PackageReference' '-getProperty:BaseIntermediateOutputPath' | ConvertFrom-Json
   Assert ($LASTEXITCODE -eq 0) "Could not evaluate $($helper.Path) in package mode."
@@ -81,7 +81,7 @@ $fixture = Join-Path ([System.IO.Path]::GetTempPath()) "graphql-plus-runners-$([
 $oldPackages = $env:NUGET_PACKAGES
 try {
   New-Item -ItemType Directory -Path "$fixture/scripts", "$fixture/test/GqlPlus.Parser.ComponentTests",
-    "$fixture/test/Html/generated", "$fixture/cache" -Force | Out-Null
+  "$fixture/test/Html/generated", "$fixture/cache" -Force | Out-Null
   foreach ($file in @("all-tests.ps1", "class-tests.ps1", "component-tests.ps1",
       "container-tests.ps1", "just-tests.ps1", "autoverify.ps1", "pack.ps1", "make-summary.ps1", "just-coverage.ps1", "coverage.runsettings")) {
     Copy-Item "$root/$file" "$fixture/$file"
@@ -97,8 +97,8 @@ try {
     $global:LASTEXITCODE = 0
     if ($args[0] -eq 'build') {
       "Build output"
-      if (($global:failBuild -and $args -notcontains 'GqlPlus.ContainerTests.slnx') -or
-          ($global:failContainerBuild -and $args -contains 'GqlPlus.ContainerTests.slnx')) {
+      if (($global:failBuild -and $args -notcontains 'GqlPlus.Containers.slnx') -or
+        ($global:failContainerBuild -and $args -contains 'GqlPlus.Containers.slnx')) {
         $global:LASTEXITCODE = 7
       }
       return
@@ -220,7 +220,7 @@ try {
     $global:calls = @()
     & "$fixture/all-tests.ps1"
     Assert ($LASTEXITCODE -eq 0) "Successful aggregate run failed."
-    Assert (@($global:calls | Where-Object { $_[0] -eq 'build' -and $_ -notcontains 'GqlPlus.ContainerTests.slnx' }).Count -eq 1) "Expected one main solution build."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'build' -and $_ -notcontains 'GqlPlus.Containers.slnx' }).Count -eq 1) "Expected one main solution build."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 3) "Expected three test invocations."
     Assert ($global:linkChecks -eq 1) "Expected one aggregate link check."
     foreach ($group in @("Class", "Component", "Container")) {
@@ -234,7 +234,7 @@ try {
     & "$fixture/all-tests.ps1" -NoBuild
     Assert ($LASTEXITCODE -ne 0) "Aggregate hid a component failure."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 3) "Aggregate did not continue after a failure."
-    Assert (@($global:calls | Where-Object { $_[0] -eq 'build' -and $_ -notcontains 'GqlPlus.ContainerTests.slnx' }).Count -eq 0) "NoBuild did not skip the main build."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'build' -and $_ -notcontains 'GqlPlus.Containers.slnx' }).Count -eq 0) "NoBuild did not skip the main build."
     Assert ((Get-Content summary.md -Raw) -match 'component: Failed') "Summary hid the group failure."
 
     $global:failGroup = ''
@@ -276,7 +276,7 @@ try {
     & "$fixture/container-tests.ps1" -NoPack -Version '1.2.3-test' -Framework '10.0'
     Assert ($LASTEXITCODE -eq 0) "NoPack container run failed."
     $buildCall = @($global:calls | Where-Object { $_[0] -eq 'build' })[0]
-    Assert (($buildCall -contains 'GqlPlus.ContainerTests.slnx') -and ($buildCall -contains '-p:GqlPlusUsePackages=true') -and
+    Assert (($buildCall -contains 'GqlPlus.Containers.slnx') -and ($buildCall -contains '-p:GqlPlusUsePackages=true') -and
       ($buildCall -contains '-p:GqlPlusPackageVersion=1.2.3-test')) "Container solution was not built in package mode."
     Assert (($global:calls | Where-Object { $_[0] -eq 'test' }) -contains '--no-build') "Container tests were not run without building."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'pack' }).Count -eq 0) "NoPack ran a pack."
@@ -296,7 +296,7 @@ try {
     Assert (($testCalls[1] -join ' ') -match 'GqlPlus\.ContainerTests\.slnx' -and
       $testCalls[1] -contains '-p:GqlPlusUsePackages=true') "Auto-verify did not run container tests in package mode."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'pack' }).Count -eq 1) "Auto-verify did not pack container dependencies."
-    Assert (@($global:calls | Where-Object { $_[0] -eq 'build' -and $_ -notcontains 'GqlPlus.ContainerTests.slnx' }).Count -eq 0) "Auto-verify NoBuild did not skip the main build."
+    Assert (@($global:calls | Where-Object { $_[0] -eq 'build' -and $_ -notcontains 'GqlPlus.Containers.slnx' }).Count -eq 0) "Auto-verify NoBuild did not skip the main build."
     Assert (-not (Test-Path 'test/GqlPlus.Parser.ComponentTests/sample.verified.txt')) "Old snapshots were not removed."
     Assert (-not (Test-Path 'test/Html/generated')) "Generated HTML was not removed."
     Assert ((Get-Content 'summary.md' -Raw) -match '2_passed') "Auto-verify summary omitted a test run."

@@ -31,7 +31,7 @@ if (-not $DryRun) {
 
   if ($clean) {
     if ($branch -eq 'main') {
-      $date = Get-Date -Format 'dd-MM-yy'
+      $date = Get-Date -Format 'yyyy-MM-dd'
       git switch -c "updates-$date"
     }
 

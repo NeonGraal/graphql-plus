@@ -24,7 +24,7 @@ if (-not $analyzer) {
 Import-Module PSScriptAnalyzer -MinimumVersion 1.24.0 -ErrorAction Stop
 
 $settingsPath = Join-Path $PSScriptRoot 'scripts/PowerShell.settings.psd1'
-$scriptFiles = Get-ChildItem -Path $PSScriptRoot -Recurse -File -Include '*.ps1', '*.psm1'
+$scriptFiles = Get-ChildItem -Path $PSScriptRoot -Recurse -File -Include '*.ps1', '*.psm1', "*.psd1"
 $unformatted = [System.Collections.Generic.List[string]]::new()
 foreach ($file in $scriptFiles) {
   $original = Get-Content -LiteralPath $file.FullName -Raw -Encoding utf8

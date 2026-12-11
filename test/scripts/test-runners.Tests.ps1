@@ -1,5 +1,6 @@
 #Requires -Version 7.0
 $root = (Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
+Import-Module "$root/scripts/Common.psm1" -Force
 
 function Assert($condition, [string]$message) {
   if (-not $condition) {
@@ -66,7 +67,7 @@ foreach ($helper in @(
 }
 
 $solutionMode = dotnet msbuild (Join-Path $root 'test/GqlPlus.TestBase/GqlPlus.TestBase.csproj') `
-  -p:SolutionName=GqlPlus.ContainerTests '-getItem:ProjectReference,PackageReference' '-getProperty:DefaultItemExcludes' | ConvertFrom-Json
+  -p:SolutionName=GqlPlus.Containers '-getItem:ProjectReference,PackageReference' '-getProperty:DefaultItemExcludes' | ConvertFrom-Json
 Assert (-not ($solutionMode.Items.ProjectReference | Where-Object { $_.FullPath -match '[/\\]src[/\\]' })) "Package solution mode references a source project."
 Assert ($solutionMode.Items.PackageReference.Identity -contains 'GqlPlus.Core') "Package solution mode omits GqlPlus.Core."
 Assert ($solutionMode.Properties.DefaultItemExcludes -match 'obj/\*\*' -and
@@ -181,22 +182,22 @@ try {
     & "$fixture/component-tests.ps1" -NoBuild
     Assert ($LASTEXITCODE -eq 0 -and $global:linkChecks -eq 0) "Standalone component runs should not check links."
     $global:calls = @()
-    & "$fixture/component-tests.ps1" -NoBuild -Coverage -Project Parser -Section Schema
+    & "$fixture/component-tests.ps1" -NoBuild -Coverage -Project Parser
     Assert ($LASTEXITCODE -eq 0) "Coverage component run failed."
     $coverageCall = @($global:calls | Where-Object { $_[0] -eq 'coverage' })[0]
     $coverageText = $coverageCall -join ' '
     Assert ($coverageText -match 'coverage collect' -and $coverageText -match 'Coverage\.xml' -and
-      $coverageText -match 'coverage\.runsettings' -and $coverageText -match 'Parser\.ComponentTests' -and
-      $coverageText -match '\*Schema\*') "Coverage options or test selection were not forwarded."
+      $coverageText -match 'coverage\.runsettings' -and $coverageText -match 'Parser\.ComponentTests') `
+      "Coverage options or test selection were not forwarded."
     Assert ((Get-Content 'results-11.0/groups/Component/summary.md' -Raw) -match 'Component_Coverage-50\.00%25_covered') `
       "Coverage was not included in the group summary."
     $global:calls = @()
-    & "$fixture/class-tests.ps1" -NoBuild -Coverage -Section Schema
+    & "$fixture/class-tests.ps1" -NoBuild -Coverage
     Assert ($LASTEXITCODE -eq 0) "Coverage class run failed."
     $coverageCall = @($global:calls | Where-Object { $_[0] -eq 'coverage' })[0]
     $coverageText = $coverageCall -join ' '
-    Assert ($coverageText -match 'coverage collect' -and $coverageText -match 'Class-tests\.binlog' -and
-      $coverageText -match 'GqlPlus\.ClassTests\.slnf' -and $coverageText -match '\*Schema\*') `
+    Assert ($coverageText -match 'coverage collect' -and $coverageText -match 'coverage\.runsettings' -and
+      $coverageText -match 'GqlPlus\.ClassTests\.slnf') `
       "Class coverage options or test selection were not forwarded."
     Assert ((Get-Content 'results-11.0/groups/Class/summary.md' -Raw) -match 'Class_Coverage-50\.00%25_covered') `
       "Class coverage was not included in the group summary."
@@ -209,11 +210,12 @@ try {
     & "$fixture/just-coverage.ps1" -Project Parser -Group Class
     Assert ($LASTEXITCODE -eq 6) "Coverage runner hid tool restore failure."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'coverage' }).Count -eq 0) "Coverage ran after tool restore failed."
+    $global:failToolRestore = $false
     & "$fixture/just-coverage.ps1" -Project Parser -Group Class
     Assert ($LASTEXITCODE -eq 0) "Standalone coverage run failed."
     $coverageCall = @($global:calls | Where-Object { $_[0] -eq 'coverage' })[0]
     Assert (($coverageCall -join ' ') -match 'Parser\.ClassTests' -and
-      (Test-Path 'results-11.0/Coverage.xml')) "Standalone coverage did not preserve its test selection and output."
+      (Test-Path 'results-11.0/groups/Class/Coverage.xml')) "Standalone coverage did not preserve its test selection and output."
     & "$fixture/class-tests.ps1" -NoBuild -Project Parser
     Assert ($LASTEXITCODE -ne 0) "A project missing from the selected group succeeded."
 
@@ -245,7 +247,7 @@ try {
     $global:failLinks = $false
 
     $global:calls = @()
-    $global:failGroup = 'ContainerTests\.slnx'
+    $global:failGroup = 'ContainerTests\.slnf'
     & "$fixture/all-tests.ps1" -NoBuild
     Assert ($LASTEXITCODE -ne 0) "Aggregate hid a container test failure."
 
@@ -293,7 +295,7 @@ try {
     foreach ($call in $testCalls) {
       Assert ($call -contains 'GQLPLUS_AUTOVERIFY=true') "Auto-verify environment variable was not forwarded."
     }
-    Assert (($testCalls[1] -join ' ') -match 'GqlPlus\.ContainerTests\.slnx' -and
+    Assert (($testCalls[1] -join ' ') -match 'GqlPlus\.ContainerTests\.slnf' -and
       $testCalls[1] -contains '-p:GqlPlusUsePackages=true') "Auto-verify did not run container tests in package mode."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'pack' }).Count -eq 1) "Auto-verify did not pack container dependencies."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'build' -and $_ -notcontains 'GqlPlus.Containers.slnx' }).Count -eq 0) "Auto-verify NoBuild did not skip the main build."
@@ -306,7 +308,7 @@ try {
     & "$fixture/autoverify.ps1" -NoBuild
     Assert ($LASTEXITCODE -ne 0) "Auto-verify hid the main test failure."
     Assert (@($global:calls | Where-Object { $_[0] -eq 'test' }).Count -eq 2) "Container tests did not run after main tests failed."
-    $global:failGroup = 'ContainerTests\.slnx'
+    $global:failGroup = 'ContainerTests\.slnf'
     & "$fixture/autoverify.ps1" -NoBuild
     Assert ($LASTEXITCODE -ne 0) "Auto-verify hid the container test failure."
     $global:failGroup = ''

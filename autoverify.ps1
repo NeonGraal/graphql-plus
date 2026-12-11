@@ -1,4 +1,9 @@
 #Requires -Version 7.0
+[CmdletBinding()]
+param (
+  [switch]$NoBuild
+)
+
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
 
 function Invoke-AutoVerifyRun {
@@ -9,7 +14,7 @@ function Invoke-AutoVerifyRun {
   return $LASTEXITCODE
 }
 
-$buildStatus = Invoke-DotnetBuild
+$buildStatus = Invoke-DotnetBuild -NoBuild:$NoBuild
 if ($buildStatus -ne 0) {
   exit $buildStatus
 }

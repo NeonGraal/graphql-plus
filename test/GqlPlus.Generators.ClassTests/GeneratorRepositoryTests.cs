@@ -3,30 +3,19 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace GqlPlus;
 
-public class GeneratorRepositoryTests : SubstituteBase
+public class GeneratorRepositoryTests
+  : RepositoryTestBase
 {
   [Fact]
   public void GeneratorRepository()
-  {
-    IServiceProvider services = new ServiceCollection()
-      .AddLogging()
-      .AddGenerators()
-      .BuildServiceProvider();
-
-    services.GetService<IGeneratorRepository>()
+    => Services().GetService<IGeneratorRepository>()
         .ShouldNotBeNull();
-  }
 
   [Fact]
   public void GenerateSchema()
   {
     // Arrange
-    IServiceProvider services = new ServiceCollection()
-      .AddLogging()
-      .AddGenerators()
-      .BuildServiceProvider();
-
-    Generator<IAstSchema> factory = services
+    Generator<IAstSchema> factory = Services()
       .GetService<IGeneratorRepository>()
       .ShouldNotBeNull()
       .GeneratorFor<IAstSchema>();
@@ -39,4 +28,7 @@ public class GeneratorRepositoryTests : SubstituteBase
     // Act
     factory.Generate(ast, context);
   }
+
+  protected override void Configure(IServiceCollection services)
+    => services.AddGenerators();
 }

@@ -12,6 +12,10 @@ public class GeneratorRepositoryTests
         .ShouldNotBeNull();
 
   [Fact]
+  public void CheckFactories()
+    => AllFactoriesShouldBeInvokable(_ => new GeneratorRepositoryBuilder());
+
+  [Fact]
   public void GenerateSchema()
   {
     // Arrange

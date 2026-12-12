@@ -1,4 +1,5 @@
 using GqlPlus.Ast.Operation;
+using GqlPlus.Factories;
 using GqlPlus.Matching;
 using GqlPlus.Merging;
 using GqlPlus.Verifying;
@@ -47,6 +48,8 @@ public class VerifierRepositoryTests
     errors.ShouldBeEmpty();
   }
 
+  protected override BaseRepositoryBuilder<IVerifierRepository>? Builder(IServiceProvider services)
+    => services.GetService<VerifierRepositoryBuilder>();
   protected override void Configure(IServiceCollection services)
     => services.AddVerifiers(v => v
         .AddSchemaVerifiers()

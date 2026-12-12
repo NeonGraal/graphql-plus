@@ -1,3 +1,4 @@
+using GqlPlus.Factories;
 using GqlPlus.Matching;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -28,6 +29,8 @@ public class MatcherRepositoryTests
     result.ShouldBeFalse();
   }
 
+  protected override BaseRepositoryBuilder<IMatcherRepository>? Builder(IServiceProvider services)
+    => services.GetService<MatcherRepositoryBuilder>();
   protected override void Configure(IServiceCollection services)
     => services.AddMatchers(b => b.AddSchemaMatchers());
 }

@@ -1,5 +1,6 @@
 using System.Diagnostics.CodeAnalysis;
 using GqlPlus.Ast.Schema;
+using GqlPlus.Factories;
 using GqlPlus.Parsing;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -59,4 +60,6 @@ public class ParserRepositoryTests
     => services.AddParsers(b => b
         .AddCommonParsers()
         .AddSchemaParsers());
+  protected override BaseRepositoryBuilder<IParserRepository>? Builder(IServiceProvider services)
+    => services.GetService<ParserRepositoryBuilder>();
 }

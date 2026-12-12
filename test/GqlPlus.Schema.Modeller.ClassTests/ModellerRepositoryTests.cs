@@ -1,3 +1,4 @@
+using GqlPlus.Factories;
 using GqlPlus.Modelling;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -25,6 +26,8 @@ public class ModellerRepositoryTests
     result.ShouldNotBeNull();
   }
 
+  protected override BaseRepositoryBuilder<IModellerRepository>? Builder(IServiceProvider services)
+    => services.GetService<ModellerRepositoryBuilder>();
   protected override void Configure(IServiceCollection services)
     => services.AddModellers(b => b.AddSchemaModellers());
 }

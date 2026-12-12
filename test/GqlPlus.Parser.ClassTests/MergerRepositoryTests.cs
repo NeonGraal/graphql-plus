@@ -1,5 +1,6 @@
 using GqlPlus.Ast.Schema;
 using GqlPlus.Ast.Schema.Simple;
+using GqlPlus.Factories;
 using GqlPlus.Merging;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -9,7 +10,7 @@ public class MergerRepositoryTests
   : RepositoryTestBase<IMergerRepository>
 {
   [Fact]
-  public void MergerRepository()
+  public void MergeAstEnums()
   {
     Services().GetService<IMergerRepository>()
         .ShouldNotBeNull()
@@ -44,4 +45,6 @@ public class MergerRepositoryTests
 
   protected override void Configure(IServiceCollection services)
     => services.AddMergers(b => b.AddSchemaMergers());
+  protected override BaseRepositoryBuilder<IMergerRepository>? Builder(IServiceProvider services)
+    => services.GetService<MergerRepositoryBuilder>();
 }

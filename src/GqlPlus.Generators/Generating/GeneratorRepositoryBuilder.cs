@@ -11,10 +11,7 @@ internal class GeneratorRepositoryBuilder
   internal readonly Dictionary<GqlpGeneratorType, FactoryList> TypeGenerators = [];
 
   public override IEnumerable<KeyValuePair<Type, Factory<object, IGeneratorRepository>>> AllFactories
-    => [.. Generators,
-      ..TypeGenerators.SelectMany(
-        kv => kv.Value.Select(
-          FactoryKeyValue<ITypeGenerator>))];
+    => Generators;
 
   public IGeneratorRepositoryBuilder AddBothTypeGenerators<TInterface, TModel>()
     where TInterface : ITypeGenerator, new()

@@ -1,3 +1,4 @@
+using GqlPlus.Factories;
 using GqlPlus.Resolving;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -25,6 +26,8 @@ public class ResolverRepositoryTests
     result.ShouldNotBeNull();
   }
 
+  protected override BaseRepositoryBuilder<IResolverRepository>? Builder(IServiceProvider services)
+    => services.GetService<ResolverRepositoryBuilder>();
   protected override void Configure(IServiceCollection services)
     => services.AddResolvers(b => b.AddSchemaResolvers());
 }

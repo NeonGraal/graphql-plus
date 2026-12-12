@@ -1,4 +1,5 @@
 using GqlPlus.Decoding;
+using GqlPlus.Factories;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace GqlPlus;
@@ -44,6 +45,8 @@ public class DecoderRepositoryTests
     output.ShouldNotBeNull();
   }
 
+  protected override BaseRepositoryBuilder<IDecoderRepository>? Builder(IServiceProvider services)
+    => services.GetService<DecoderRepositoryBuilder>();
   protected override void Configure(IServiceCollection services)
     => services.AddDecoders(b => b.AddSchemaDecoders());
 }

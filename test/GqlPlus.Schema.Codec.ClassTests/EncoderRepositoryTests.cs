@@ -1,4 +1,5 @@
 using GqlPlus.Encoding;
+using GqlPlus.Factories;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace GqlPlus;
@@ -23,6 +24,8 @@ public class EncoderRepositoryTests
     result.ShouldNotBeNull();
   }
 
+  protected override BaseRepositoryBuilder<IEncoderRepository>? Builder(IServiceProvider services)
+    => services.GetService<EncoderRepositoryBuilder>();
   protected override void Configure(IServiceCollection services)
     => services.AddEncoders(b => b.AddSchemaEncoders());
 }

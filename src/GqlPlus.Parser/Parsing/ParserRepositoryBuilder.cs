@@ -3,7 +3,7 @@ using GqlPlus.Parsing.Schema;
 namespace GqlPlus.Parsing;
 
 internal class ParserRepositoryBuilder
-  : BaseFactory<IParserRepository>
+  : BaseRepositoryBuilder<IParserRepository>
   , IParserRepositoryBuilder
 {
   internal readonly FactoryDict Singles = [];
@@ -13,7 +13,7 @@ internal class ParserRepositoryBuilder
   internal readonly FactoryDict Declarations = [];
   internal readonly Dictionary<Type, Type> Domains = [];
 
-  internal IEnumerable<KeyValuePair<Type, Factory<object, IParserRepository>>> AllFactories
+  public override IEnumerable<KeyValuePair<Type, Factory<object, IParserRepository>>> AllFactories
     => [.. Singles, .. Arrays, .. InterfaceSingles, .. InterfaceArrays, .. Declarations];
 
   public IParserRepositoryBuilder AddSingle<T>(Factory<IParser<T>, IParserRepository> factory)

@@ -1,7 +1,8 @@
 namespace GqlPlus.Modelling;
 
 internal class ModellerRepositoryBuilder
-  : BaseFactory<IModellerRepository>, IModellerRepositoryBuilder
+  : BaseRepositoryBuilder<IModellerRepository>
+  , IModellerRepositoryBuilder
 {
   // Keyed by typeof(IModeller<TAst, TModel>)
   internal readonly FactoryDict Modellers = [];
@@ -9,7 +10,7 @@ internal class ModellerRepositoryBuilder
   internal Factory<IModifierModeller, IModellerRepository>? _modifierFactory;
   internal Factory<ITypesModeller, IModellerRepository>? _typesFactory;
 
-  public IEnumerable<KeyValuePair<Type, Factory<object, IModellerRepository>>> AllFactories
+  public override IEnumerable<KeyValuePair<Type, Factory<object, IModellerRepository>>> AllFactories
     => [.. Modellers,
       FactoryKeyValue<IModifierModeller>(_modifierFactory!),
       FactoryKeyValue<ITypesModeller>(_typesFactory!),

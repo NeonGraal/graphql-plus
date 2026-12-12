@@ -1,7 +1,9 @@
+using System.Diagnostics.CodeAnalysis;
 using GqlPlus.Ast.Schema;
 using GqlPlus.Ast.Schema.Simple;
 using GqlPlus.Merging;
 using GqlPlus.Parsing;
+using Microsoft.AspNetCore.Mvc.ApplicationParts;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace GqlPlus;
@@ -62,6 +64,39 @@ public class ParserRepositoryTests : SubstituteBase
 
     services.GetService<IParserRepository>()
         .ShouldNotBeNull();
+  }
+
+  [Fact]
+  [SuppressMessage("Design", "CA1031:Do not catch general exception types")]
+  public void ParserFactories()
+  {
+    // Arrange
+    IServiceProvider services = new ServiceCollection()
+      .AddLogging()
+      .AddParsers(b => b.AddCommonParsers())
+      .BuildServiceProvider();
+
+    ParserRepositoryBuilder builder = services
+      .GetService<ParserRepositoryBuilder>()
+      .ShouldNotBeNull();
+
+    IParserRepository repository = services
+      .GetService<IParserRepository>()
+      .ShouldNotBeNull();
+
+    string[] TryFactory(KeyValuePair<Type, Factories.Factory<object, IParserRepository>> factory)
+    {
+      string typeName = factory.Key.FullTypeName();
+      try {
+        return factory.Value.Invoke(repository) is null ? ["Factory for " + typeName + " returned null"] : [];
+      } catch (Exception ex) {
+        return ["Exception invoking factory for type " + typeName + ": " + ex.Message];
+      }
+    }
+
+    List<string> errors = [.. builder.AllFactories.SelectMany(TryFactory)];
+
+    errors.ShouldBeEmpty();
   }
 
   private const string TestSchema = """

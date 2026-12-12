@@ -3,13 +3,14 @@ using GqlPlus.Ast;
 namespace GqlPlus.Generating;
 
 internal class GeneratorRepositoryBuilder
-  : BaseFactory<IGeneratorRepository>, IGeneratorRepositoryBuilder
+  : BaseRepositoryBuilder<IGeneratorRepository>
+  , IGeneratorRepositoryBuilder
 {
   internal readonly FactoryDict Generators = [];
 
   internal readonly Dictionary<GqlpGeneratorType, FactoryList> TypeGenerators = [];
 
-  public IEnumerable<KeyValuePair<Type, Factory<object, IGeneratorRepository>>> AllFactories
+  public override IEnumerable<KeyValuePair<Type, Factory<object, IGeneratorRepository>>> AllFactories
     => [.. Generators,
       ..TypeGenerators.SelectMany(
         kv => kv.Value.Select(

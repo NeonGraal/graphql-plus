@@ -3,13 +3,13 @@ using System.Runtime.CompilerServices;
 namespace GqlPlus.Encoding;
 
 internal class EncoderRepositoryBuilder
-  : BaseFactory<IEncoderRepository>
+  : BaseRepositoryBuilder<IEncoderRepository>
   , IEncoderRepositoryBuilder
 {
   internal readonly FactoryDict Encoders = [];
   internal readonly Dictionary<Type, FactoryList> ListEncoders = [];
 
-  public IEnumerable<KeyValuePair<Type, Factory<object, IEncoderRepository>>> AllFactories
+  public override IEnumerable<KeyValuePair<Type, Factory<object, IEncoderRepository>>> AllFactories
     => [.. Encoders,
       .. ListEncoders.SelectMany(kv => kv.Value.Select(f => f.ToKeyValue(kv.Key)))];
 

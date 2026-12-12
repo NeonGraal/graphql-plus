@@ -1,12 +1,13 @@
 namespace GqlPlus.Resolving;
 
 internal class ResolverRepositoryBuilder
-  : BaseFactory<IResolverRepository>, IResolverRepositoryBuilder
+  : BaseRepositoryBuilder<IResolverRepository>
+  , IResolverRepositoryBuilder
 {
   internal readonly FactoryDict Resolvers = [];
   internal readonly FactoryList TypeResolverFactories = [];
 
-  public IEnumerable<KeyValuePair<Type, Factory<object, IResolverRepository>>> AllFactories
+  public override IEnumerable<KeyValuePair<Type, Factory<object, IResolverRepository>>> AllFactories
     => [..Resolvers,
     .. TypeResolverFactories.Select(FactoryKeyValue<ITypeResolver>)];
 

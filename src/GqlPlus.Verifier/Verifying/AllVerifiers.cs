@@ -71,6 +71,7 @@ public static class AllVerifiers
     VerifierRepositoryBuilder builder = new();
     config?.Invoke(builder);
     services.AddSingleton(builder);
+    services.AddSingleton<IVerifierRepositoryBuilder>(builder);
     services.TryAddSingleton<IVerifierRepository, VerifierRepository>();
     return services;
   }

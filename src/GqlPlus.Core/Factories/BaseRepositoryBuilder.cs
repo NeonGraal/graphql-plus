@@ -6,4 +6,5 @@ public abstract class BaseRepositoryBuilder<TRepo>
 {
   public abstract IEnumerable<KeyValuePair<Type, Factory<object, TRepo>>> AllFactories { get; }
 
+  public abstract KeyValuePair<Type, FactoryList>[] KeyedLists { get; }
 }

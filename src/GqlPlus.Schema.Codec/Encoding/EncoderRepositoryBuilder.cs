@@ -13,6 +13,8 @@ internal class EncoderRepositoryBuilder
     => [.. Encoders,
       .. ListEncoders.SelectMany(kv => kv.Value.Select(f => f.ToKeyValue(kv.Key)))];
 
+  public override KeyValuePair<Type, FactoryList>[] KeyedLists => [];
+
   public IEncoderRepositoryBuilder AddEncoder<TModel>(Factory<IEncoder<TModel>, IEncoderRepository> factory)
     => this.FluentAction(b => b.Encoders[typeof(TModel)] = factory);
 

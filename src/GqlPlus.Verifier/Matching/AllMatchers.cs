@@ -36,6 +36,7 @@ public static class AllMatchers
     MatcherRepositoryBuilder builder = new();
     config?.Invoke(builder);
     services.AddSingleton(builder);
+    services.AddSingleton<IMatcherRepositoryBuilder>(builder);
     services.TryAddSingleton<IMatcherRepository, MatcherRepository>();
     return services;
   }

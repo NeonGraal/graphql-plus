@@ -15,6 +15,7 @@ internal class ModellerRepositoryBuilder
       FactoryKeyValue<IModifierModeller>(_modifierFactory!),
       FactoryKeyValue<ITypesModeller>(_typesFactory!),
       .. TypeModellerFactories.Select(FactoryKeyValue<ITypeModeller>)];
+  public override KeyValuePair<Type, FactoryList>[] KeyedLists => [];
 
   public IModellerRepositoryBuilder AddModeller<TAst, TModel>(Factory<IModeller<TAst, TModel>, IModellerRepository> factory)
     where TAst : IAstError

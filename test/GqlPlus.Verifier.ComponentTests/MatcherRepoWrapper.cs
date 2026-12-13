@@ -1,4 +1,5 @@
 using System.Runtime.CompilerServices;
+using GqlPlus.Factories;
 using Microsoft.Extensions.Logging;
 
 namespace GqlPlus.Matching;
@@ -16,15 +17,13 @@ internal sealed class MatcherRepoWrapper(
     => AddRelationship<ITypeMatcher>(callerName)
       .TypeMatchers(callerName);
 
-  public static void WriteTree(ILoggerFactory loggerFactory,
-    Action<IMatcherRepositoryBuilder> configureMatchers)
+  public static void WriteTree(ComponentFixture fixture)
   {
-    MatcherRepositoryBuilder repoBuilder = new();
-    configureMatchers(repoBuilder);
+    BaseRepositoryBuilder<IMatcherRepository> repoBuilder =
+      (BaseRepositoryBuilder<IMatcherRepository>)fixture.GetService<IMatcherRepositoryBuilder>();
 
-    MatcherRepoWrapper wrapper = new(new MatcherRepository(repoBuilder, loggerFactory));
-    wrapper.WriteFactories("Matcher", repoBuilder.Matchers,
-      wrapper.FactoriesKeyValue<ITypeMatcher>(repoBuilder.TypeMatchers.Select(wrapper.FactoryFor<ITypeMatcher>)));
+    MatcherRepoWrapper wrapper = new(fixture.GetService<IMatcherRepository>());
+    wrapper.WriteFactories("Matcher", repoBuilder.AllFactories, repoBuilder.KeyedLists);
   }
 
   public Matcher<T>.D MatcherFor<T>([CallerMemberName] string callerName = "")

@@ -15,6 +15,7 @@ internal class ParserRepositoryBuilder
 
   public override IEnumerable<KeyValuePair<Type, Factory<object, IParserRepository>>> AllFactories
     => [.. Singles, .. Arrays, .. InterfaceSingles, .. InterfaceArrays, .. Declarations];
+  public override KeyValuePair<Type, FactoryList>[] KeyedLists => [];
 
   public IParserRepositoryBuilder AddSingle<T>(Factory<IParser<T>, IParserRepository> factory)
     => this.FluentAction(b => b.Singles[typeof(T)] = factory);

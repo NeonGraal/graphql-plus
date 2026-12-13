@@ -13,6 +13,7 @@ public static class AllGenerators
     GeneratorRepositoryBuilder builder = new();
     builder.AddSchemaGenerators();
     services.AddSingleton(builder);
+    services.AddSingleton<IGeneratorRepositoryBuilder>(builder);
     services.TryAddSingleton<IGeneratorRepository, GeneratorRepository>();
     return services;
   }

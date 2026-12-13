@@ -12,6 +12,7 @@ internal class GeneratorRepositoryBuilder
 
   public override IEnumerable<KeyValuePair<Type, Factory<object, IGeneratorRepository>>> AllFactories
     => Generators;
+  public override KeyValuePair<Type, FactoryList>[] KeyedLists => [];
 
   public IGeneratorRepositoryBuilder AddBothTypeGenerators<TInterface, TModel>()
     where TInterface : ITypeGenerator, new()

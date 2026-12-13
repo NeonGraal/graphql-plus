@@ -10,6 +10,7 @@ internal class ResolverRepositoryBuilder
   public override IEnumerable<KeyValuePair<Type, Factory<object, IResolverRepository>>> AllFactories
     => [..Resolvers,
     .. TypeResolverFactories.Select(FactoryKeyValue<ITypeResolver>)];
+  public override KeyValuePair<Type, FactoryList>[] KeyedLists => [];
 
   public IResolverRepositoryBuilder AddResolver<TModel>(Factory<IResolver<TModel>, IResolverRepository> factory)
     where TModel : IModelBase

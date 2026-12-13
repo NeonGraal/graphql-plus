@@ -8,6 +8,7 @@ internal class DecoderRepositoryBuilder
 
   public override IEnumerable<KeyValuePair<Type, Factory<object, IDecoderRepository>>> AllFactories
     => Decoders;
+  public override KeyValuePair<Type, FactoryList>[] KeyedLists => [];
 
   public IDecoderRepositoryBuilder AddDecoder<T>(Factory<IDecoder<T>, IDecoderRepository> factory)
     => this.FluentAction(b => b.Decoders[typeof(T)] = factory);

@@ -20,6 +20,7 @@ internal class VerifierRepositoryBuilder
     => [
       .. Verifiers, .. Aliased, .. Usages, .. Identified,
       .. Domains.Select(FactoryKeyValue<IVerifyDomain>)];
+  public override KeyValuePair<Type, FactoryList>[] KeyedLists => [];
 
   public IVerifierRepositoryBuilder AddVerify<T>(Factory<IVerify<T>, IVerifierRepository> factory)
     => this.FluentAction(b => b.Verifiers[typeof(T)] = factory);

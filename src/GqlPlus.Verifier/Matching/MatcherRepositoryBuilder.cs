@@ -12,6 +12,9 @@ internal class MatcherRepositoryBuilder
   public override IEnumerable<KeyValuePair<Type, Factory<object, IMatcherRepository>>> AllFactories
     => Matchers;
 
+  public override KeyValuePair<Type, FactoryList>[] KeyedLists
+    => [FactoriesKeyValue(TypeMatchers.Select(FactoryFor<ITypeMatcher>))];
+
   public IMatcherRepositoryBuilder AddMatcher<T>(Factory<IMatcher<T>, IMatcherRepository> factory)
     => this.FluentAction(b => b.Matchers[typeof(T)] = factory);
 

@@ -12,6 +12,7 @@ internal class MergerRepositoryBuilder
 
   public override IEnumerable<KeyValuePair<Type, Factory<object, IMergerRepository>>> AllFactories
     => [.. Mergers, .. AllMergers];
+  public override KeyValuePair<Type, FactoryList>[] KeyedLists => [];
 
   public IMergerRepositoryBuilder AddMerge<T>(Factory<IMerge<T>, IMergerRepository> factory)
     where T : IAstError

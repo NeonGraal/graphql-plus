@@ -1,9 +1,11 @@
 using System.Runtime.CompilerServices;
+
 using GqlPlus.Ast;
+using GqlPlus.Modelling;
 using GqlPlus.Models;
 using Microsoft.Extensions.Logging;
 
-namespace GqlPlus.Modelling;
+namespace GqlPlus;
 
 internal sealed class ModellerRepoWrapper(
   IModellerRepository repo
@@ -26,14 +28,10 @@ internal sealed class ModellerRepoWrapper(
     => AddRelationship<ITypesModeller>(callerName)
       .TypesModeller(callerName);
 
-  public static void WriteTree(ILoggerFactory loggerFactory,
-    Action<IModellerRepositoryBuilder> configureModellers)
+  public static void WriteTree(ComponentFixture fixture)
   {
-    ModellerRepositoryBuilder repoBuilder = new();
-    configureModellers(repoBuilder);
-
-    ModellerRepoWrapper repo = new(new ModellerRepository(repoBuilder, loggerFactory));
-    repo.WriteFactories("Modeller", repoBuilder.AllFactories);
+    ModellerRepoWrapper wrapper = new(fixture.GetService<IModellerRepository>());
+    wrapper.WriteFactories("Modeller", fixture.GetService<IModellerRepositoryBuilder>());
   }
 
   public Modeller<TAst, TModel>.D ModellerFor<TAst, TModel>([CallerMemberName] string callerName = "")

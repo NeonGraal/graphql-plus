@@ -23,11 +23,8 @@ internal sealed class VerifierRepoWrapper(
 
   public static void WriteTree(string label, ComponentFixture fixture)
   {
-    BaseRepositoryBuilder<IVerifierRepository> repoBuilder =
-      (BaseRepositoryBuilder<IVerifierRepository>)fixture.GetService<IVerifierRepositoryBuilder>();
-
     VerifierRepoWrapper wrapper = new(fixture.GetService<IVerifierRepository>());
-    wrapper.WriteFactories(label + "Verifier", repoBuilder.AllFactories);
+    wrapper.WriteFactories(label + "Verifier", fixture.GetService<IVerifierRepositoryBuilder>());
   }
 
   public AliasVerifier<T>.D AliasedFor<T>([CallerMemberName] string callerName = "")

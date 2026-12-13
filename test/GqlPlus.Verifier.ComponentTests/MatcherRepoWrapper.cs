@@ -19,11 +19,8 @@ internal sealed class MatcherRepoWrapper(
 
   public static void WriteTree(ComponentFixture fixture)
   {
-    BaseRepositoryBuilder<IMatcherRepository> repoBuilder =
-      (BaseRepositoryBuilder<IMatcherRepository>)fixture.GetService<IMatcherRepositoryBuilder>();
-
     MatcherRepoWrapper wrapper = new(fixture.GetService<IMatcherRepository>());
-    wrapper.WriteFactories("Matcher", repoBuilder.AllFactories, repoBuilder.KeyedLists);
+    wrapper.WriteFactories("Matcher", fixture.GetService<IMatcherRepositoryBuilder>());
   }
 
   public Matcher<T>.D MatcherFor<T>([CallerMemberName] string callerName = "")

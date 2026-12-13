@@ -1,6 +1,7 @@
 namespace GqlPlus.Modelling;
 
 public interface IModellerRepositoryBuilder
+  : IRepositoryBuilder<IModellerRepository>
 {
   IModellerRepositoryBuilder AddModeller<TAst, TModel>(Factory<IModeller<TAst, TModel>, IModellerRepository> factory)
     where TAst : IAstError

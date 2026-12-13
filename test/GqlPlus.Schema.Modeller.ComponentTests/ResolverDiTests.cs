@@ -1,4 +1,4 @@
-namespace GqlPlus.Resolving;
+namespace GqlPlus;
 
 public class ResolverDiTests(ComponentFixture<ResolverTestServices> fixture)
   : DiChecks(fixture.ServiceCollection), IClassFixture<ComponentFixture<ResolverTestServices>>

@@ -1,13 +1,14 @@
 using DiffEngine;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace GqlPlus.Resolving;
+namespace GqlPlus;
 
-public sealed class ResolverTestServices : IConfiguresServices
+public sealed class ModellerTestServices : IConfiguresServices
 {
-  static ResolverTestServices()
+  static ModellerTestServices()
     => DiffRunner.MaxInstancesToLaunch(20);
 
   public static IServiceCollection Configure(IServiceCollection services)
-    => services.AddModellerComponentTestBase(true, true);
+    => services
+      .AddModellerComponentTestBase(true, false);
 }

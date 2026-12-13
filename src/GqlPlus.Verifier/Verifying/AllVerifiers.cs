@@ -67,14 +67,9 @@ public static class AllVerifiers
       .AddVerifyUsageIdentified(VerifyFragmentUsage.Factory);
 
   public static IServiceCollection AddVerifiers(this IServiceCollection services, Action<IVerifierRepositoryBuilder> config)
-  {
-    VerifierRepositoryBuilder builder = new();
-    config?.Invoke(builder);
-    services.AddSingleton(builder);
-    services.AddSingleton<IVerifierRepositoryBuilder>(builder);
-    services.TryAddSingleton<IVerifierRepository, VerifierRepository>();
-    return services;
-  }
+    => services
+      .AddSingletonFor<IVerifierRepositoryBuilder, VerifierRepositoryBuilder>(new VerifierRepositoryBuilder().FluentInterface(config))
+      .AddSingleton<IVerifierRepository, VerifierRepository>();
 
   private static IVerifierRepositoryBuilder AddVerifyUsageIdentified<TUsage, TIdentified>(
     this IVerifierRepositoryBuilder builder,

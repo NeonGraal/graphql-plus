@@ -1,6 +1,7 @@
 namespace GqlPlus.Resolving;
 
 public interface IResolverRepositoryBuilder
+  : IRepositoryBuilder<IResolverRepository>
 {
   IResolverRepositoryBuilder AddResolver<TModel>(Factory<IResolver<TModel>, IResolverRepository> factory)
     where TModel : IModelBase;

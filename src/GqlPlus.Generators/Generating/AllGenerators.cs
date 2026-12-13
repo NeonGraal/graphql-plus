@@ -2,21 +2,16 @@ using GqlPlus.Generating.Globals;
 using GqlPlus.Generating.Objects;
 using GqlPlus.Generating.Simple;
 using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.DependencyInjection.Extensions;
 
 namespace GqlPlus.Generating;
 
 public static class AllGenerators
 {
   public static IServiceCollection AddGenerators(this IServiceCollection services)
-  {
-    GeneratorRepositoryBuilder builder = new();
-    builder.AddSchemaGenerators();
-    services.AddSingleton(builder);
-    services.AddSingleton<IGeneratorRepositoryBuilder>(builder);
-    services.TryAddSingleton<IGeneratorRepository, GeneratorRepository>();
-    return services;
-  }
+    => services
+      .AddSingletonFor<IGeneratorRepositoryBuilder, GeneratorRepositoryBuilder>(
+        new GeneratorRepositoryBuilder().FluentAction(b => b.AddSchemaGenerators()))
+      .AddSingleton<IGeneratorRepository, GeneratorRepository>();
 
   internal static IGeneratorRepositoryBuilder AddSchemaGenerators(this IGeneratorRepositoryBuilder builder)
     => builder.ThrowIfNull()

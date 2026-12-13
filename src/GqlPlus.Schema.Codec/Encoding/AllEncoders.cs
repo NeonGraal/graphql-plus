@@ -6,7 +6,7 @@ public static class AllEncoders
 {
   public static IServiceCollection AddEncoders(this IServiceCollection services, Action<IEncoderRepositoryBuilder> config)
     => services
-      .AddSingleton(new EncoderRepositoryBuilder().FluentInterface(config))
+      .AddSingletonFor<IEncoderRepositoryBuilder, EncoderRepositoryBuilder>(new EncoderRepositoryBuilder().FluentInterface(config))
       .AddSingleton<IEncoderRepository, EncoderRepository>();
 
   internal static IEncoderRepositoryBuilder AddSchemaEncoders(this IEncoderRepositoryBuilder builder)

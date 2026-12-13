@@ -5,6 +5,8 @@ using DiffEngine;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.FileProviders;
 
+using GqlPlus.Decoding;
+
 namespace GqlPlus;
 
 public sealed class SchemaCodecTestServices : IConfiguresServices
@@ -18,5 +20,7 @@ public sealed class SchemaCodecTestServices : IConfiguresServices
   }
 
   public static IServiceCollection Configure(IServiceCollection services)
-    => services.AddModellerComponentTestBase(true, true);
+    => services
+    .AddModellerComponentTestBase(true, true)
+    .AddDecoders(b => b.AddSchemaDecoders());
 }

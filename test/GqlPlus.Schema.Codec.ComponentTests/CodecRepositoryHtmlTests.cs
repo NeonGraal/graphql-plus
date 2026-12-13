@@ -1,19 +1,17 @@
 using GqlPlus.Decoding;
 using GqlPlus.Encoding;
-using Xunit;
 
 namespace GqlPlus;
 
 [Trait("Generate", "Html")]
-public class CodecRepositoryHtmlTests(ITestOutputHelper outputHelper)
+public class CodecRepositoryHtmlTests(ComponentFixture<SchemaCodecTestServices> fixture)
+  : IClassFixture<ComponentFixture<SchemaCodecTestServices>>
 {
   [Fact]
   public void Decoders()
-    => DecoderRepoWrapper.WriteTree(outputHelper.ToLoggerFactory(),
-      v => v.AddSchemaDecoders());
+    => DecoderRepoWrapper.WriteTree(fixture);
 
   [Fact]
   public void Encoders()
-    => EncoderRepoWrapper.WriteTree(outputHelper.ToLoggerFactory(),
-      v => v.AddSchemaEncoders());
+    => EncoderRepoWrapper.WriteTree(fixture);
 }

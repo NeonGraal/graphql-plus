@@ -41,6 +41,7 @@ internal abstract class RenderJsonConverter<T>
         } else {
           writer.WriteStringValue(value.Text);
         }
+
         break;
     }
   }

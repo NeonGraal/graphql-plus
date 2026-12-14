@@ -1,6 +1,5 @@
 using System.Runtime.CompilerServices;
 using GqlPlus.Ast;
-using GqlPlus.Structures;
 using Microsoft.Extensions.Logging;
 
 namespace GqlPlus.Generating;

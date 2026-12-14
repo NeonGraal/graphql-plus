@@ -1,5 +1,4 @@
 using GqlPlus.Generating;
-using Xunit;
 
 namespace GqlPlus;
 

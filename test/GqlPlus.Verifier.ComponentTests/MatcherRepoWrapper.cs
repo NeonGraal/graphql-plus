@@ -1,5 +1,4 @@
 using System.Runtime.CompilerServices;
-using GqlPlus.Factories;
 using Microsoft.Extensions.Logging;
 
 namespace GqlPlus.Matching;

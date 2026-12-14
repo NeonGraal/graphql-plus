@@ -2,7 +2,6 @@ using System.Runtime.CompilerServices;
 using GqlPlus.Ast;
 using GqlPlus.Ast.Operation;
 using GqlPlus.Ast.Schema;
-using GqlPlus.Factories;
 using GqlPlus.Matching;
 using GqlPlus.Merging;
 using GqlPlus.Verifying.Operation;

@@ -34,12 +34,20 @@ public abstract class RepositoryTestBase
     {
       string typeName = factory.Key.FullTypeName();
       try {
-        return factory.Value.Invoke(repository) is null ? ["Factory for " + typeName + " returned null"] : [];
+        return factory.Value.Invoke(repository) is null
+          ? ["Factory for " + typeName + " returned null"]
+          : [];
       } catch (Exception ex) {
         return ["Exception invoking factory for type " + typeName + ": " + ex.Message];
       }
     }
-    List<string> errors = [.. builder.AllFactories.SelectMany(TryFactory)];
+
+    List<string> errors = [
+      .. builder.KeyedLists
+        .SelectMany(kl => kl.Value.Select(f => f.ToKeyValue(kl.Key)))
+        .Concat(builder.AllFactories)
+        .SelectMany(TryFactory)];
+
     errors.ShouldBeEmpty();
   }
 

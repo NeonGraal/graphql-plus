@@ -1,7 +1,4 @@
 using GqlPlus.Matching;
-using GqlPlus.Merging;
-using GqlPlus.Verifying;
-using Xunit;
 
 namespace GqlPlus;
 

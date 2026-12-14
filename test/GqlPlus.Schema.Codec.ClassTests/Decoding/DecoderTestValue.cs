@@ -16,6 +16,7 @@ internal sealed class DecoderTestValue : IValue
     foreach (KeyValuePair<string, IValue> field in fields) {
       map.Add(field.Key, field.Value);
     }
+
     _map = map;
   }
 
@@ -23,11 +24,11 @@ internal sealed class DecoderTestValue : IValue
   public static IValue FromMap(IEnumerable<KeyValuePair<string, IValue>> fields) => new DecoderTestValue(fields);
 
   public bool TryGetBoolean([NotNullWhen(true)] out bool? value)
-    => TryGet((bool?)null, out value);
+    => TryGet(null, out value);
   public bool TryGetNumber([NotNullWhen(true)] out decimal? value)
-    => TryGet((decimal?)null, out value);
+    => TryGet(null, out value);
   public bool TryGetText([NotNullWhen(true)] out string? value)
-    => TryGet((string?)null, out value);
+    => TryGet(null, out value);
   public bool TryGetList([NotNullWhen(true)] out IEnumerable<IValue>? list)
     => (list = _list) is not null;
   public bool TryGetMap([NotNullWhen(true)] out IMap<IValue>? map)

@@ -162,7 +162,7 @@ internal class RenderYamlTypeConverter
   }
 
   private static bool ScalarIsEmpty(IGqlpScalar value)
-    => (value.Kind is GqlpScalarKind.Text or GqlpScalarKind.Identifier) && string.IsNullOrEmpty(value.Text);
+    => value.Kind is GqlpScalarKind.Text or GqlpScalarKind.Identifier && string.IsNullOrEmpty(value.Text);
 
   protected virtual ScalarStyle GetStringScalarStyle(string text)
     => text.Contains('\'')

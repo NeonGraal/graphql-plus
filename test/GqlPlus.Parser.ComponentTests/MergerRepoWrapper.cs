@@ -1,8 +1,10 @@
 using System.Runtime.CompilerServices;
+
 using GqlPlus.Ast.Schema;
+using GqlPlus.Merging;
 using Microsoft.Extensions.Logging;
 
-namespace GqlPlus.Merging;
+namespace GqlPlus;
 
 internal sealed class MergerRepoWrapper(
   IMergerRepository repo
@@ -13,13 +15,10 @@ internal sealed class MergerRepoWrapper(
 
   public ILoggerFactory LoggerFactory => repo.LoggerFactory;
 
-  public static void WriteTree(ILoggerFactory loggerFactory, Action<IMergerRepositoryBuilder> configure)
+  public static void WriteTree(ComponentFixture fixture)
   {
-    MergerRepositoryBuilder repoBuilder = new();
-    configure(repoBuilder);
-
-    MergerRepoWrapper repo = new(new MergerRepository(repoBuilder, loggerFactory));
-    repo.WriteFactories("Merger", repoBuilder.AllFactories);
+    MergerRepoWrapper wrapper = new(fixture.GetService<IMergerRepository>());
+    wrapper.WriteFactories("Merger", fixture.GetService<IMergerRepositoryBuilder>());
   }
 
   public MergerList<T>.D AllMergersFor<T>([CallerMemberName] string callerName = "")

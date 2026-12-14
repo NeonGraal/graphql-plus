@@ -1,9 +1,10 @@
 using System.Runtime.CompilerServices;
+
 using GqlPlus.Parsing.Schema;
 using GqlPlus.Parsing.Schema.Simple;
 using Microsoft.Extensions.Logging;
 
-namespace GqlPlus.Parsing;
+namespace GqlPlus;
 
 internal sealed class ParserRepoWrapper(
   IParserRepository repo
@@ -14,13 +15,10 @@ internal sealed class ParserRepoWrapper(
 
   public ILoggerFactory LoggerFactory => repo.LoggerFactory;
 
-  public static void WriteTree(string label, ILoggerFactory loggerFactory, Action<IParserRepositoryBuilder> configure)
+  public static void WriteTree(string label, ComponentFixture fixture)
   {
-    ParserRepositoryBuilder repoBuilder = new();
-    configure(repoBuilder);
-
-    ParserRepoWrapper repo = new(new ParserRepository(repoBuilder, loggerFactory));
-    repo.WriteFactories(label + "Parser", repoBuilder.AllFactories);
+    ParserRepoWrapper wrapper = new(fixture.GetService<IParserRepository>());
+    wrapper.WriteFactories(label + "Parser", fixture.GetService<IParserRepositoryBuilder>());
   }
 
   public ParserArray<T>.D ArrayFor<T>([CallerMemberName] string callerName = "")

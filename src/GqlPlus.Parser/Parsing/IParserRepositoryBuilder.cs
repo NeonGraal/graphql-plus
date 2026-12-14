@@ -3,6 +3,7 @@ using GqlPlus.Parsing.Schema;
 namespace GqlPlus.Parsing;
 
 public interface IParserRepositoryBuilder
+  : IRepositoryBuilder<IParserRepository>
 {
   IParserRepositoryBuilder AddSingle<T>(Factory<IParser<T>, IParserRepository> factory);
 

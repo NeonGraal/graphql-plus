@@ -1,6 +1,7 @@
+using GqlPlus.Parser;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace GqlPlus.Parser;
+namespace GqlPlus;
 
 public sealed class ParserTestServices : IConfiguresServices
 {

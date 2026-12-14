@@ -23,9 +23,10 @@ public class AllDecodersTests
   public void AllDecoders_DecoderFactories_ReturnNotNull()
   {
     IDecoderRepository repo = _services.GetRequiredService<IDecoderRepository>();
-    DecoderRepositoryBuilder builder = _services.GetRequiredService<DecoderRepositoryBuilder>();
+    BaseRepositoryBuilder<IDecoderRepository> builder = _services.GetRequiredService<IDecoderRepositoryBuilder>()
+      .ShouldBeAssignableTo<BaseRepositoryBuilder<IDecoderRepository>>();
 
-    repo.ShouldSatisfyAllConditions([.. builder.Decoders.Values.Select(CheckDecoder)]);
+    repo.ShouldSatisfyAllConditions([.. builder.AllFactories.Select(entry => CheckDecoder(entry.Value))]);
   }
 
   private static Action<IDecoderRepository> CheckDecoder(Factory<object, IDecoderRepository> factory)

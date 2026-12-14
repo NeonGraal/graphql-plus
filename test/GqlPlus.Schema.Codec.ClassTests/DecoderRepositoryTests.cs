@@ -46,7 +46,7 @@ public class DecoderRepositoryTests
   }
 
   protected override BaseRepositoryBuilder<IDecoderRepository>? Builder(IServiceProvider services)
-    => services.GetService<DecoderRepositoryBuilder>();
+    => services.GetService<IDecoderRepositoryBuilder>() as BaseRepositoryBuilder<IDecoderRepository>;
   protected override void Configure(IServiceCollection services)
     => services.AddDecoders(b => b.AddSchemaDecoders());
 }

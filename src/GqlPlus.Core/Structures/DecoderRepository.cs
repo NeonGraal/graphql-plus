@@ -1,9 +1,9 @@
 using System.Runtime.CompilerServices;
 using Microsoft.Extensions.Logging;
 
-namespace GqlPlus.Decoding;
+namespace GqlPlus.Structures;
 
-internal class DecoderRepository(
+internal sealed class DecoderRepository(
   DecoderRepositoryBuilder builder,
   ILoggerFactory loggerFactory
 ) : BaseRepository<IDecoderRepository>(loggerFactory)

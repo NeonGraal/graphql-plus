@@ -25,7 +25,7 @@ public class EncoderRepositoryTests
   }
 
   protected override BaseRepositoryBuilder<IEncoderRepository>? Builder(IServiceProvider services)
-    => services.GetService<EncoderRepositoryBuilder>();
+    => services.GetService<IEncoderRepositoryBuilder>() as BaseRepositoryBuilder<IEncoderRepository>;
   protected override void Configure(IServiceCollection services)
     => services.AddEncoders(b => b.AddSchemaEncoders());
 }

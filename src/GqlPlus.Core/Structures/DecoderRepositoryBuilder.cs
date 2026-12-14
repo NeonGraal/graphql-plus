@@ -1,6 +1,6 @@
-namespace GqlPlus.Decoding;
+namespace GqlPlus.Structures;
 
-internal class DecoderRepositoryBuilder
+internal sealed class DecoderRepositoryBuilder
   : BaseRepositoryBuilder<IDecoderRepository>
   , IDecoderRepositoryBuilder
 {

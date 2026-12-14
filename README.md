@@ -73,6 +73,10 @@ the main solution build, but not package packing or the container build.
 
 The `src` projects are packed as NuGet packages (`GqlPlus.*`); `GqlPlus.Generators` is an analyzer / source generator package. Licence: LGPL-3.0-or-later.
 
+Codec repository registration (`AddDecoders` and `AddEncoders`) is provided by `GqlPlus.Core` in the
+`GqlPlus.Structures` namespace. Code using the former `GqlPlus.Decoding.AllDecoders.AddDecoders` or
+`GqlPlus.Encoding.AllEncoders.AddEncoders` static methods must use the Core extensions and recompile.
+
 - `./pack.ps1` packs everything to `artifacts/packages` (`-Clean`, `-Version`, `-Output`).
 - `./container-tests.ps1` packs then runs the container tests against that local feed, including the packaged generator and Star Wars API tests. These projects target net11.0 and net10.0 and are in `GqlPlus.Containers.slnx`, not `GqlPlus.slnx`. Use `-NoPack -Version <version>` to test an existing feed.
 - When building either of the generator or Star Wars container projects directly, pass `-p:GqlPlusUsePackages=true` and, if needed, `-p:GqlPlusPackageVersion=<version>` so their test helpers also use packages.

@@ -1,14 +1,7 @@
-using Microsoft.Extensions.DependencyInjection;
-
 namespace GqlPlus.Decoding;
 
 public static class AllDecoders
 {
-  public static IServiceCollection AddDecoders(this IServiceCollection services, Action<IDecoderRepositoryBuilder> config)
-    => services
-      .AddSingletonFor<IDecoderRepositoryBuilder, DecoderRepositoryBuilder>(new DecoderRepositoryBuilder().FluentInterface(config))
-      .AddSingleton<IDecoderRepository, DecoderRepository>();
-
   internal static IDecoderRepositoryBuilder AddSchemaDecoders(this IDecoderRepositoryBuilder builder)
     => builder.ThrowIfNull()
       .CommonDecoders()

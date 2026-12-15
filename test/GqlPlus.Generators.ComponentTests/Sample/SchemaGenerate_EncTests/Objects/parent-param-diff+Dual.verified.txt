@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_param_diff_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntParamDiffDualEncoder<TA>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptPrntParamDiffDualObject<TA>>
@@ -26,7 +26,7 @@ internal class CmptPrntParamDiffDualEncoder<TA>(
       .AddEncoded("field", input.Field, _a);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefPrntParamDiffDualEncoder<TB> : IEncoder<ICmptRefPrntParamDiffDualObject<TB>>
 {
   public IGqlpValue Encode(ICmptRefPrntParamDiffDualObject<TB> input)

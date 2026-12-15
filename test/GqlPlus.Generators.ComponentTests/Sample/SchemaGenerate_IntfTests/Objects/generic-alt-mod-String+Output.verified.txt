@@ -13,7 +13,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_alt_mod_String_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltModStrOutp<TRef>
   : Schema_generic-alt-mod-String+Output
 {
@@ -21,7 +21,7 @@ public interface ICmptRefGnrcAltModStrOutp<TRef>
   ICmptRefGnrcAltModStrOutpObject<TRef>? As_RefGnrcAltModStrOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltModStrOutpObject<TRef>
   : Schema_generic-alt-mod-String+Output
 {

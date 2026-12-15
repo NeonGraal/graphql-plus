@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_enum_diff;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumDiffDecoder : NullDecoder<CmptEnumDiff>
 {
   public string one { get; set; } = default!;
@@ -23,7 +23,7 @@ internal class CmptEnumDiffDecoder : NullDecoder<CmptEnumDiff>
   internal static CmptEnumDiffDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_enum_diffDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_enum_diffDecoders(this IDecoderRepositoryBuilder builder)

@@ -14,21 +14,21 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_field_mod_Enum_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldModEnumInp
   : Schema_field-mod-Enum+Input
 {
   ICmptFieldModEnumInpObject? As_FieldModEnumInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldModEnumInpObject
   : Schema_field-mod-Enum+Input
 {
   IDictionary<CmptEnumFieldModEnumInp, string> Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumFieldModEnumInp
 {
   value,

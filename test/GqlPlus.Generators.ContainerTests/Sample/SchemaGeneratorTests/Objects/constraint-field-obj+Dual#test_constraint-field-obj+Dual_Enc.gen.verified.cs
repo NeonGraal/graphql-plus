@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_obj_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstFieldObjDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCnstFieldObjDualObject>
@@ -22,7 +22,7 @@ internal class testCnstFieldObjDualEncoder(
   internal static testCnstFieldObjDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstFieldObjDualEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefCnstFieldObjDualObject<TRef>>
@@ -33,7 +33,7 @@ internal class testRefCnstFieldObjDualEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntCnstFieldObjDualEncoder : IEncoder<ItestPrntCnstFieldObjDualObject>
 {
   public IGqlpValue Encode(ItestPrntCnstFieldObjDualObject input)
@@ -42,7 +42,7 @@ internal class testPrntCnstFieldObjDualEncoder : IEncoder<ItestPrntCnstFieldObjD
   internal static testPrntCnstFieldObjDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltCnstFieldObjDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestAltCnstFieldObjDualObject>
@@ -55,7 +55,7 @@ internal class testAltCnstFieldObjDualEncoder(
   internal static testAltCnstFieldObjDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_constraint_field_obj_DualEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_constraint_field_obj_DualEncoders(this IEncoderRepositoryBuilder builder)

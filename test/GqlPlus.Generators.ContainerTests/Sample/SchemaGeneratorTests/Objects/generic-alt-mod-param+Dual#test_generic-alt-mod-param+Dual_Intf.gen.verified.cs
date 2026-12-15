@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_mod_param_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefGnrcAltModParamDual<TRef,TMod>
   : IGqlpInterfaceBase
 {
@@ -18,7 +18,7 @@ public interface ItestRefGnrcAltModParamDual<TRef,TMod>
   ItestRefGnrcAltModParamDualObject<TRef,TMod>? As_RefGnrcAltModParamDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefGnrcAltModParamDualObject<TRef,TMod>
   : IGqlpInterfaceBase
 {

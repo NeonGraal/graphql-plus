@@ -10,21 +10,21 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_number_parent;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnNmbrPrnt
   : testPrntDmnNmbrPrnt
   , ItestDmnNmbrPrnt
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDmnNmbrPrnt
   : GqlpDomainNumber
   , ItestPrntDmnNmbrPrnt
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRegexDmnNmbrPrnt
   : GqlpDomainNumber
   , ItestRegexDmnNmbrPrnt

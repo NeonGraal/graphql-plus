@@ -10,20 +10,20 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_parent_dual_parent_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCnstPrntDualPrntOutp
   : ItestRefCnstPrntDualPrntOutp<ItestAltCnstPrntDualPrntOutp>
 {
   ItestCnstPrntDualPrntOutpObject? As_CnstPrntDualPrntOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCnstPrntDualPrntOutpObject
   : ItestRefCnstPrntDualPrntOutpObject<ItestAltCnstPrntDualPrntOutp>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefCnstPrntDualPrntOutp<TRef>
   : IGqlpInterfaceBase
 {
@@ -31,13 +31,13 @@ public interface ItestRefCnstPrntDualPrntOutp<TRef>
   ItestRefCnstPrntDualPrntOutpObject<TRef>? As_RefCnstPrntDualPrntOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefCnstPrntDualPrntOutpObject<TRef>
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestPrntCnstPrntDualPrntOutp
   : IGqlpInterfaceBase
 {
@@ -45,20 +45,20 @@ public interface ItestPrntCnstPrntDualPrntOutp
   ItestPrntCnstPrntDualPrntOutpObject? As_PrntCnstPrntDualPrntOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestPrntCnstPrntDualPrntOutpObject
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltCnstPrntDualPrntOutp
   : ItestPrntCnstPrntDualPrntOutp
 {
   ItestAltCnstPrntDualPrntOutpObject? As_AltCnstPrntDualPrntOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltCnstPrntDualPrntOutpObject
   : ItestPrntCnstPrntDualPrntOutpObject
 {

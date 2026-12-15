@@ -13,7 +13,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_simple_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltSmplInp
   : Schema_alt-simple+Input
 {
@@ -21,7 +21,7 @@ public interface ICmptAltSmplInp
   ICmptAltSmplInpObject? As_AltSmplInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltSmplInpObject
   : Schema_alt-simple+Input
 {

@@ -15,28 +15,28 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_field_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldInp
   : Schema_object-field+Input
 {
   ICmptObjFieldInpObject? As_ObjFieldInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldInpObject
   : Schema_object-field+Input
 {
   ICmptFldObjFieldInp Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldObjFieldInp
   : Schema_object-field+Input
 {
   ICmptFldObjFieldInpObject? As_FldObjFieldInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldObjFieldInpObject
   : Schema_object-field+Input
 {

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_domain_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstFieldDmnOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCnstFieldDmnOutpObject>
@@ -22,7 +22,7 @@ internal class testCnstFieldDmnOutpEncoder(
   internal static testCnstFieldDmnOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstFieldDmnOutpEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefCnstFieldDmnOutpObject<TRef>>
@@ -33,7 +33,7 @@ internal class testRefCnstFieldDmnOutpEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDomCnstFieldDmnOutpEncoder : IEncoder<ItestDomCnstFieldDmnOutp>
 {
   public IGqlpValue Encode(ItestDomCnstFieldDmnOutp input)
@@ -42,7 +42,7 @@ internal class testDomCnstFieldDmnOutpEncoder : IEncoder<ItestDomCnstFieldDmnOut
   internal static testDomCnstFieldDmnOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_constraint_field_domain_OutputEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_constraint_field_domain_OutputEncoders(this IEncoderRepositoryBuilder builder)

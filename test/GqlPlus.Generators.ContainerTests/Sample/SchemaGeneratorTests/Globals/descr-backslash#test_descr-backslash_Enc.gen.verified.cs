@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_descr_backslash;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDescrBcksEncoder : IEncoder<ItestDescrBcksObject>
 {
   public IGqlpValue Encode(ItestDescrBcksObject input)
@@ -19,7 +19,7 @@ internal class testDescrBcksEncoder : IEncoder<ItestDescrBcksObject>
   internal static testDescrBcksEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_descr_backslashEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_descr_backslashEncoders(this IEncoderRepositoryBuilder builder)

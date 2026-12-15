@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_alt_domain_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstAltDmnOutp
   : Schema_constraint-alt-domain+Output
 {
@@ -23,13 +23,13 @@ public interface ICmptCnstAltDmnOutp
   ICmptCnstAltDmnOutpObject? As_CnstAltDmnOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstAltDmnOutpObject
   : Schema_constraint-alt-domain+Output
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstAltDmnOutp<TRef>
   : Schema_constraint-alt-domain+Output
 {
@@ -37,13 +37,13 @@ public interface ICmptRefCnstAltDmnOutp<TRef>
   ICmptRefCnstAltDmnOutpObject<TRef>? As_RefCnstAltDmnOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstAltDmnOutpObject<TRef>
   : Schema_constraint-alt-domain+Output
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDomCnstAltDmnOutp
   : IGqlpDomainString
 {

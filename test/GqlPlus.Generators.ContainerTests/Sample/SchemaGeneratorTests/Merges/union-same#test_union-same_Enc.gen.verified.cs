@@ -22,7 +22,7 @@ internal class testUnionSameEncoder(
   internal static testUnionSameEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_union_sameEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_union_sameEncoders(this IEncoderRepositoryBuilder builder)

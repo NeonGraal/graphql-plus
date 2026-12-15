@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_selection_inline;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlctInln
   : GqlpModelBase
   , ItestCatOprSlctInln
@@ -18,7 +18,7 @@ public class testCatOprSlctInln
   public ItestCatOprSlctInlnObject? As_CatOprSlctInln { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlctInlnObject
   : GqlpModelBase
   , ItestCatOprSlctInlnObject
@@ -39,7 +39,7 @@ public class testCatOprSlctInlnObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlctInln
   : GqlpModelBase
   , ItestAddrOprSlctInln
@@ -49,7 +49,7 @@ public class testAddrOprSlctInln
   public ItestAddrOprSlctInlnObject? As_AddrOprSlctInln { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlctInlnObject
   : GqlpModelBase
   , ItestAddrOprSlctInlnObject
@@ -61,7 +61,7 @@ public class testAddrOprSlctInlnObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFullOprSlctInln
   : GqlpModelBase
   , ItestFullOprSlctInln
@@ -69,7 +69,7 @@ public class testFullOprSlctInln
   public ItestFullOprSlctInlnObject? As_FullOprSlctInln { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFullOprSlctInlnObject
   : GqlpModelBase
   , ItestFullOprSlctInlnObject

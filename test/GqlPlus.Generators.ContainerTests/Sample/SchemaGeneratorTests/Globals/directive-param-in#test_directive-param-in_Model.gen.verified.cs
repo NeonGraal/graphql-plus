@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_directive_param_in;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInDrctParamIn
   : GqlpModelBase
   , ItestInDrctParamIn
@@ -18,7 +18,7 @@ public class testInDrctParamIn
   public ItestInDrctParamInObject? As_InDrctParamIn { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInDrctParamInObject
   : GqlpModelBase
   , ItestInDrctParamInObject

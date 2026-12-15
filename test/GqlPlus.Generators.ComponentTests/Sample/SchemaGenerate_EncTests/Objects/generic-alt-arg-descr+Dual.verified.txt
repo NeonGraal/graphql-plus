@@ -14,14 +14,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_alt_arg_descr_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcAltArgDescrDualEncoder<TType> : IEncoder<ICmptGnrcAltArgDescrDualObject<TType>>
 {
   public IGqlpValue Encode(ICmptGnrcAltArgDescrDualObject<TType> input)
     => new GqlpUnit();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefGnrcAltArgDescrDualEncoder<TRef> : IEncoder<ICmptRefGnrcAltArgDescrDualObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefGnrcAltArgDescrDualObject<TRef> input)

@@ -14,14 +14,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_directive_param_list;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptInDrctParamList
   : Schema_directive-param-list
 {
   ICmptInDrctParamListObject? As_InDrctParamList { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptInDrctParamListObject
   : Schema_directive-param-list
 {

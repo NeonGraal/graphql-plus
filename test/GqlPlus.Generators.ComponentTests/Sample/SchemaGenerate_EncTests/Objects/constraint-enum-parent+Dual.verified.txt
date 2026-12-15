@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_enum_parent_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstEnumPrntDualEncoder : IEncoder<ICmptCnstEnumPrntDualObject>
 {
   public IGqlpValue Encode(ICmptCnstEnumPrntDualObject input)
@@ -25,7 +25,7 @@ internal class CmptCnstEnumPrntDualEncoder : IEncoder<ICmptCnstEnumPrntDualObjec
   internal static CmptCnstEnumPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstEnumPrntDualEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefCnstEnumPrntDualObject<TType>>
@@ -36,7 +36,7 @@ internal class CmptRefCnstEnumPrntDualEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumCnstEnumPrntDualEncoder : IEncoder<CmptEnumCnstEnumPrntDual>
 {
   public IGqlpValue Encode(CmptEnumCnstEnumPrntDual input)
@@ -45,7 +45,7 @@ internal class CmptEnumCnstEnumPrntDualEncoder : IEncoder<CmptEnumCnstEnumPrntDu
   internal static CmptEnumCnstEnumPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptParentCnstEnumPrntDualEncoder : IEncoder<CmptParentCnstEnumPrntDual>
 {
   public IGqlpValue Encode(CmptParentCnstEnumPrntDual input)
@@ -54,7 +54,7 @@ internal class CmptParentCnstEnumPrntDualEncoder : IEncoder<CmptParentCnstEnumPr
   internal static CmptParentCnstEnumPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_enum_parent_DualEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_enum_parent_DualEncoders(this IEncoderRepositoryBuilder builder)

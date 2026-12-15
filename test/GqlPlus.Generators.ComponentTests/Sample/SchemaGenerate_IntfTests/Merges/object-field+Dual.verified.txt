@@ -15,28 +15,28 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_field_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldDual
   : Schema_object-field+Dual
 {
   ICmptObjFieldDualObject? As_ObjFieldDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldDualObject
   : Schema_object-field+Dual
 {
   ICmptFldObjFieldDual Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldObjFieldDual
   : Schema_object-field+Dual
 {
   ICmptFldObjFieldDualObject? As_FldObjFieldDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldObjFieldDualObject
   : Schema_object-field+Dual
 {

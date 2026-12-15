@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_string_diff;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnStrDiffEncoder : IEncoder<ItestDmnStrDiff>
 {
   public IGqlpValue Encode(ItestDmnStrDiff input)
@@ -19,7 +19,7 @@ internal class testDmnStrDiffEncoder : IEncoder<ItestDmnStrDiff>
   internal static testDmnStrDiffEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_domain_string_diffEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_domain_string_diffEncoders(this IEncoderRepositoryBuilder builder)

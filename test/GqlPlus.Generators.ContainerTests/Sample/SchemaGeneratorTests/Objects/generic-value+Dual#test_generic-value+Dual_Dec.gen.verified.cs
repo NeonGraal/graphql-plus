@@ -10,20 +10,20 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_value_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGnrcValueDualDecoder : NullDecoder<ItestGnrcValueDualObject>
 {
 
   internal static testGnrcValueDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefGnrcValueDualDecoder<TType>
 {
   public TType Field { get; set; } = default!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumGnrcValueDualDecoder : NullDecoder<testEnumGnrcValueDual>
 {
   public string gnrcValueDual { get; set; } = default!;
@@ -31,7 +31,7 @@ internal class testEnumGnrcValueDualDecoder : NullDecoder<testEnumGnrcValueDual>
   internal static testEnumGnrcValueDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_generic_value_DualDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_generic_value_DualDecoders(this IDecoderRepositoryBuilder builder)

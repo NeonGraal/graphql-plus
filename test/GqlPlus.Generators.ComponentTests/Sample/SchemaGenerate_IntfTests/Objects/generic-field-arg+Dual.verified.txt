@@ -14,21 +14,21 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_field_arg_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcFieldArgDual<TType>
   : Schema_generic-field-arg+Dual
 {
   ICmptGnrcFieldArgDualObject<TType>? As_GnrcFieldArgDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcFieldArgDualObject<TType>
   : Schema_generic-field-arg+Dual
 {
   ICmptRefGnrcFieldArgDual<TType> Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcFieldArgDual<TRef>
   : Schema_generic-field-arg+Dual
 {
@@ -36,7 +36,7 @@ public interface ICmptRefGnrcFieldArgDual<TRef>
   ICmptRefGnrcFieldArgDualObject<TRef>? As_RefGnrcFieldArgDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcFieldArgDualObject<TRef>
   : Schema_generic-field-arg+Dual
 {

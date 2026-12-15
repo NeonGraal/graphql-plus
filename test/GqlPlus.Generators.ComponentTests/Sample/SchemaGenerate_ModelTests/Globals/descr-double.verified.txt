@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_descr_double;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDescrDbl
   : Schema_descr-double
   , ICmptDescrDbl
@@ -22,7 +22,7 @@ public class CmptDescrDbl
   public ICmptDescrDblObject? As_DescrDbl { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDescrDblObject
   : Schema_descr-double
   , ICmptDescrDblObject

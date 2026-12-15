@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltDual
   : Schema_alt+Dual
 {
@@ -22,13 +22,13 @@ public interface ICmptAltDual
   ICmptAltDualObject? As_AltDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltDualObject
   : Schema_alt+Dual
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltAltDual
   : Schema_alt+Dual
 {
@@ -36,7 +36,7 @@ public interface ICmptAltAltDual
   ICmptAltAltDualObject? As_AltAltDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltAltDualObject
   : Schema_alt+Dual
 {

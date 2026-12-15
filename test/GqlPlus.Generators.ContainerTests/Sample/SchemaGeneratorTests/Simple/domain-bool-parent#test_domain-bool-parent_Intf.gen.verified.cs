@@ -10,13 +10,13 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_bool_parent;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestDmnBoolPrnt
   : ItestPrntDmnBoolPrnt
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestPrntDmnBoolPrnt
   : IGqlpDomainBoolean
 {

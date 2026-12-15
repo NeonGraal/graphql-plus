@@ -17,33 +17,33 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_parent_dual_grandparent_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstPrntDualGrndDualDecoder : NullDecoder<ICmptCnstPrntDualGrndDualObject>
 {
 
   internal static CmptCnstPrntDualGrndDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstPrntDualGrndDualDecoder<TRef>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGrndCnstPrntDualGrndDualDecoder : NullDecoder<ICmptGrndCnstPrntDualGrndDualObject>
 {
 
   internal static CmptGrndCnstPrntDualGrndDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntCnstPrntDualGrndDualDecoder : NullDecoder<ICmptPrntCnstPrntDualGrndDualObject>
 {
 
   internal static CmptPrntCnstPrntDualGrndDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltCnstPrntDualGrndDualDecoder : NullDecoder<ICmptAltCnstPrntDualGrndDualObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -51,7 +51,7 @@ internal class CmptAltCnstPrntDualGrndDualDecoder : NullDecoder<ICmptAltCnstPrnt
   internal static CmptAltCnstPrntDualGrndDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_parent_dual_grandparent_DualDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_parent_dual_grandparent_DualDecoders(this IDecoderRepositoryBuilder builder)

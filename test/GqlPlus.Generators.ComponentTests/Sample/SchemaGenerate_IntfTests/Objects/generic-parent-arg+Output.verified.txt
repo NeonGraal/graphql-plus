@@ -14,20 +14,20 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_parent_arg_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntArgOutp<TType>
   : ICmptRefGnrcPrntArgOutp<TType>
 {
   ICmptGnrcPrntArgOutpObject<TType>? As_GnrcPrntArgOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntArgOutpObject<TType>
   : ICmptRefGnrcPrntArgOutpObject<TType>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcPrntArgOutp<TRef>
   : Schema_generic-parent-arg+Output
 {
@@ -35,7 +35,7 @@ public interface ICmptRefGnrcPrntArgOutp<TRef>
   ICmptRefGnrcPrntArgOutpObject<TRef>? As_RefGnrcPrntArgOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcPrntArgOutpObject<TRef>
   : Schema_generic-parent-arg+Output
 {

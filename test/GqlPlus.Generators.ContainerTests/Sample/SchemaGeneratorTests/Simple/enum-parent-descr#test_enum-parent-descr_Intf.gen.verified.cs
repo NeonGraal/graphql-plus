@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_enum_parent_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public enum testEnumPrntDescr
 {
   prnt_enumPrntDescr = testPrntEnumPrntDescr.prnt_enumPrntDescr,
   enumPrntDescr,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public enum testPrntEnumPrntDescr
 {
   prnt_enumPrntDescr,

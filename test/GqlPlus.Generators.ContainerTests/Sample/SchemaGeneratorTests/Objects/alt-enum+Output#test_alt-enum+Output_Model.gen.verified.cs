@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_enum_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltEnumOutp
   : GqlpModelBase
   , ItestAltEnumOutp
@@ -19,7 +19,7 @@ public class testAltEnumOutp
   public ItestAltEnumOutpObject? As_AltEnumOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltEnumOutpObject
   : GqlpModelBase
   , ItestAltEnumOutpObject

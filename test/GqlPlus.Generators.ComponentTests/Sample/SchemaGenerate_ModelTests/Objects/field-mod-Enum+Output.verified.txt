@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_field_mod_Enum_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldModEnumOutp
   : Schema_field-mod-Enum+Output
   , ICmptFieldModEnumOutp
@@ -22,7 +22,7 @@ public class CmptFieldModEnumOutp
   public ICmptFieldModEnumOutpObject? As_FieldModEnumOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldModEnumOutpObject
   : Schema_field-mod-Enum+Output
   , ICmptFieldModEnumOutpObject

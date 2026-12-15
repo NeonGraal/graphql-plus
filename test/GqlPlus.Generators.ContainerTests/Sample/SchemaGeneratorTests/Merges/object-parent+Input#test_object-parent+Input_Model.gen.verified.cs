@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_parent_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjPrntInp
   : testRefObjPrntInp
   , ItestObjPrntInp
@@ -18,7 +18,7 @@ public class testObjPrntInp
   public ItestObjPrntInpObject? As_ObjPrntInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjPrntInpObject
   : testRefObjPrntInpObject
   , ItestObjPrntInpObject
@@ -30,7 +30,7 @@ public class testObjPrntInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefObjPrntInp
   : GqlpModelBase
   , ItestRefObjPrntInp
@@ -38,7 +38,7 @@ public class testRefObjPrntInp
   public ItestRefObjPrntInpObject? As_RefObjPrntInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefObjPrntInpObject
   : GqlpModelBase
   , ItestRefObjPrntInpObject

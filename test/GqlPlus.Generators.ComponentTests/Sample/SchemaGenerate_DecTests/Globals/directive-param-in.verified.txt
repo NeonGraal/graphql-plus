@@ -14,14 +14,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_directive_param_in;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInDrctParamInDecoder : NullDecoder<ICmptInDrctParamInObject>
 {
 
   internal static CmptInDrctParamInDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_directive_param_inDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_directive_param_inDecoders(this IDecoderRepositoryBuilder builder)

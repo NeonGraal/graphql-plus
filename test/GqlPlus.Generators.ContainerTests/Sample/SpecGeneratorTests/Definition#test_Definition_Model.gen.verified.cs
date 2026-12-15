@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Definition;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class decimal
   : GqlpDomainNumber
   , decimal
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class string
   : GqlpDomainString
   , string
@@ -51,7 +51,7 @@ public class test_Key
   public T AsA<T>() => (T)_value!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Object
   : GqlpModelBase
   , Itest_Object
@@ -59,7 +59,7 @@ public class test_Object
   public Itest_ObjectObject? As__Object { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjectObject
   : GqlpModelBase
   , Itest_ObjectObject
@@ -80,7 +80,7 @@ public class test_Domain
   public T AsA<T>() => (T)_value!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Dual
   : GqlpModelBase
   , Itest_Dual
@@ -88,7 +88,7 @@ public class test_Dual
   public Itest_DualObject? As__Dual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DualObject
   : GqlpModelBase
   , Itest_DualObject
@@ -109,7 +109,7 @@ public class test_Enum
   public T AsA<T>() => (T)_value!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Input
   : GqlpModelBase
   , Itest_Input
@@ -117,7 +117,7 @@ public class test_Input
   public Itest_InputObject? As__Input { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_InputObject
   : GqlpModelBase
   , Itest_InputObject
@@ -129,7 +129,7 @@ public class test_InputObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Output
   : GqlpModelBase
   , Itest_Output
@@ -137,7 +137,7 @@ public class test_Output
   public Itest_OutputObject? As__Output { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OutputObject
   : GqlpModelBase
   , Itest_OutputObject

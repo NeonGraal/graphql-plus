@@ -16,41 +16,41 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_parent_enum_parent_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntEnumPrntInp
   : ICmptFieldGnrcPrntEnumPrntInp<CmptEnumGnrcPrntEnumPrntInp>
 {
   ICmptGnrcPrntEnumPrntInpObject? As_GnrcPrntEnumPrntInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntEnumPrntInpObject
   : ICmptFieldGnrcPrntEnumPrntInpObject<CmptEnumGnrcPrntEnumPrntInp>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldGnrcPrntEnumPrntInp<TRef>
   : Schema_generic-parent-enum-parent+Input
 {
   ICmptFieldGnrcPrntEnumPrntInpObject<TRef>? As_FieldGnrcPrntEnumPrntInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldGnrcPrntEnumPrntInpObject<TRef>
   : Schema_generic-parent-enum-parent+Input
 {
   TRef Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumGnrcPrntEnumPrntInp
 {
   gnrcPrntEnumPrntInpParent = CmptParentGnrcPrntEnumPrntInp.gnrcPrntEnumPrntInpParent,
   gnrcPrntEnumPrntInpLabel,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptParentGnrcPrntEnumPrntInp
 {
   gnrcPrntEnumPrntInpParent,

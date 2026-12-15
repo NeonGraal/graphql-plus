@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_field_alias_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptObjFieldAliasOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjFieldAliasOutpObject>
@@ -28,7 +28,7 @@ internal class CmptObjFieldAliasOutpEncoder(
   internal static CmptObjFieldAliasOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldObjFieldAliasOutpEncoder : IEncoder<ICmptFldObjFieldAliasOutpObject>
 {
   public IGqlpValue Encode(ICmptFldObjFieldAliasOutpObject input)
@@ -37,7 +37,7 @@ internal class CmptFldObjFieldAliasOutpEncoder : IEncoder<ICmptFldObjFieldAliasO
   internal static CmptFldObjFieldAliasOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_object_field_alias_OutputEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_object_field_alias_OutputEncoders(this IEncoderRepositoryBuilder builder)

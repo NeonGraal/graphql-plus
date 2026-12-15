@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp__Global;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ResolutionDecoder : NullDecoder<test_Resolution>
 {
   public string Parallel { get; set; } = default!;
@@ -20,7 +20,7 @@ internal class test_ResolutionDecoder : NullDecoder<test_Resolution>
   internal static test_ResolutionDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_LocationDecoder : NullDecoder<test_Location>
 {
   public string Operation { get; set; } = default!;
@@ -33,7 +33,7 @@ internal class test_LocationDecoder : NullDecoder<test_Location>
   internal static test_LocationDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpDirectiveDecoder : NullDecoder<Itest_OpDirectiveObject>
 {
   public Itest_OpArgument? Argument { get; set; } = default!;
@@ -41,14 +41,14 @@ internal class test_OpDirectiveDecoder : NullDecoder<Itest_OpDirectiveObject>
   internal static test_OpDirectiveDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpArgumentDecoder : NullDecoder<Itest_OpArgumentObject>
 {
 
   internal static test_OpArgumentDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpArgValueDecoder : NullDecoder<Itest_OpArgValueObject>
 {
   public Itest_Name Variable { get; set; } = default!;
@@ -56,14 +56,14 @@ internal class test_OpArgValueDecoder : NullDecoder<Itest_OpArgValueObject>
   internal static test_OpArgValueDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpArgListDecoder : NullDecoder<Itest_OpArgListObject>
 {
 
   internal static test_OpArgListDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpArgMapDecoder : NullDecoder<Itest_OpArgMapObject>
 {
   public Itest_OpArgValue Value { get; set; } = default!;
@@ -72,14 +72,14 @@ internal class test_OpArgMapDecoder : NullDecoder<Itest_OpArgMapObject>
   internal static test_OpArgMapDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_PathDecoder : NullDecoder<Itest_Path>
 {
 
   internal static test_PathDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test__GlobalDecoders
 {
   public static IDecoderRepositoryBuilder Addtest__GlobalDecoders(this IDecoderRepositoryBuilder builder)

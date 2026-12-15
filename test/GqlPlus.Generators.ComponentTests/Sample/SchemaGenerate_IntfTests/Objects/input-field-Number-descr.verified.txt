@@ -13,14 +13,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_input_field_Number_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptInpFieldNmbrDescr
   : Schema_input-field-Number-descr
 {
   ICmptInpFieldNmbrDescrObject? As_InpFieldNmbrDescr { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptInpFieldNmbrDescrObject
   : Schema_input-field-Number-descr
 {

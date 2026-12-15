@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_dual_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltDualInpDecoder : NullDecoder<ItestAltDualInpObject>
 {
 
   internal static testAltDualInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testObjDualAltDualInpDecoder : NullDecoder<ItestObjDualAltDualInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -25,7 +25,7 @@ internal class testObjDualAltDualInpDecoder : NullDecoder<ItestObjDualAltDualInp
   internal static testObjDualAltDualInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_alt_dual_InputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_alt_dual_InputDecoders(this IDecoderRepositoryBuilder builder)

@@ -10,21 +10,21 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_value_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFieldValueOutp
   : IGqlpInterfaceBase
 {
   ItestFieldValueOutpObject? As_FieldValueOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFieldValueOutpObject
   : IGqlpInterfaceBase
 {
   testEnumFieldValueOutp Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public enum testEnumFieldValueOutp
 {
   fieldValueOutp,

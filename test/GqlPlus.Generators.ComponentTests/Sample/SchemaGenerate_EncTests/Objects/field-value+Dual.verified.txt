@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_field_value_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldValueDualEncoder : IEncoder<ICmptFieldValueDualObject>
 {
   public IGqlpValue Encode(ICmptFieldValueDualObject input)
@@ -24,7 +24,7 @@ internal class CmptFieldValueDualEncoder : IEncoder<ICmptFieldValueDualObject>
   internal static CmptFieldValueDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumFieldValueDualEncoder : IEncoder<CmptEnumFieldValueDual>
 {
   public IGqlpValue Encode(CmptEnumFieldValueDual input)
@@ -33,7 +33,7 @@ internal class CmptEnumFieldValueDualEncoder : IEncoder<CmptEnumFieldValueDual>
   internal static CmptEnumFieldValueDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_field_value_DualEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_field_value_DualEncoders(this IEncoderRepositoryBuilder builder)

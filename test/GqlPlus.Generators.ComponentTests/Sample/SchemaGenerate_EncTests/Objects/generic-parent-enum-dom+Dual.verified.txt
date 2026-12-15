@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_parent_enum_dom_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcPrntEnumDomDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptGnrcPrntEnumDomDualObject>
@@ -28,7 +28,7 @@ internal class CmptGnrcPrntEnumDomDualEncoder(
   internal static CmptGnrcPrntEnumDomDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldGnrcPrntEnumDomDualEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptFieldGnrcPrntEnumDomDualObject<TRef>>
@@ -39,7 +39,7 @@ internal class CmptFieldGnrcPrntEnumDomDualEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumGnrcPrntEnumDomDualEncoder : IEncoder<CmptEnumGnrcPrntEnumDomDual>
 {
   public IGqlpValue Encode(CmptEnumGnrcPrntEnumDomDual input)
@@ -48,7 +48,7 @@ internal class CmptEnumGnrcPrntEnumDomDualEncoder : IEncoder<CmptEnumGnrcPrntEnu
   internal static CmptEnumGnrcPrntEnumDomDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDomGnrcPrntEnumDomDualEncoder : IEncoder<ICmptDomGnrcPrntEnumDomDual>
 {
   public IGqlpValue Encode(ICmptDomGnrcPrntEnumDomDual input)
@@ -57,7 +57,7 @@ internal class CmptDomGnrcPrntEnumDomDualEncoder : IEncoder<ICmptDomGnrcPrntEnum
   internal static CmptDomGnrcPrntEnumDomDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_generic_parent_enum_dom_DualEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_generic_parent_enum_dom_DualEncoders(this IEncoderRepositoryBuilder builder)

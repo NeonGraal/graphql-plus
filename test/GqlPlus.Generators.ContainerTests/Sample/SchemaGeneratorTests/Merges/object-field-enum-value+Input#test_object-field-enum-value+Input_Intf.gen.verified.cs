@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_field_enum_value_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjFieldEnumValueInp
   : IGqlpInterfaceBase
 {
   ItestObjFieldEnumValueInpObject? As_ObjFieldEnumValueInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjFieldEnumValueInpObject
   : IGqlpInterfaceBase
 {

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Union;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_UnionRefEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_UnionRefObject>
@@ -22,7 +22,7 @@ internal class test_UnionRefEncoder(
   internal static test_UnionRefEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_UnionMemberEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_UnionMemberObject>
@@ -36,7 +36,7 @@ internal class test_UnionMemberEncoder(
   internal static test_UnionMemberEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_UnionEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_UnionEncoders(this IEncoderRepositoryBuilder builder)

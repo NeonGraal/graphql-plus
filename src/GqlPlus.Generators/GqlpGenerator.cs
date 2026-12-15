@@ -1,5 +1,6 @@
 using System.Collections.Immutable;
 using System.Diagnostics.CodeAnalysis;
+using System.Reflection;
 using GqlPlus;
 using GqlPlus.Generating;
 using GqlPlus.Merging;
@@ -126,7 +127,11 @@ public class GqlpGenerator : IIncrementalGenerator
 
   private static GqlpGeneratorContext CreatePathContext(GqlpGeneratorOptions generatorOptions, GqlpModelOptions modelOptions, Map<IAstSchema> schemas, string path)
   {
-    GqlpGeneratorContext context = new(path, generatorOptions, modelOptions);
+    GqlpGeneratorContext context = new(path, modelOptions) {
+      GeneratorOptions = generatorOptions,
+      GeneratorName = s_theGeneratorName,
+      GeneratorVersion = s_theGeneratorVersion
+    };
 
     foreach (MapPair<IAstSchema> other in schemas) {
       if (other.Key != path) {
@@ -212,5 +217,37 @@ public class GqlpGenerator : IIncrementalGenerator
                        DiagnosticSeverity.Info,
                        isEnabledByDefault: true), null);
     sourceContext.ReportDiagnostic(diagnostic);
+  }
+
+  private static readonly string s_theGeneratorName = typeof(GqlpGenerator).Assembly.GetName().Name ?? "GqlpGenerator";
+
+  private static string s_theGeneratorVersion = GetGeneratorVersion();
+
+  private static string GetGeneratorVersion()
+  {
+    Assembly assembly = typeof(GqlpGenerator).Assembly;
+
+    // 1. Prefer InformationalVersion (supports SemVer like 1.0.0-alpha)
+    string? infoVersion = assembly
+        .GetCustomAttribute<AssemblyInformationalVersionAttribute>()?
+        .InformationalVersion;
+
+    if (infoVersion is not null) {
+      // Strip the +commitHash suffix added automatically by modern .NET SDKs
+      int plusIndex = infoVersion.IndexOf('+');
+      return plusIndex > 0 ? infoVersion[..plusIndex] : infoVersion;
+    }
+
+    // 2. Fallback to standard AssemblyVersion (e.g., 1.0.0.0)
+    return assembly.GetName().Version?.ToString() ?? "1.0.0.0";
+  }
+
+  public GqlpGenerator SetGeneratorVersion(string version)
+  {
+    if (!string.IsNullOrWhiteSpace(version)) {
+      GqlpGenerator.s_theGeneratorVersion = version;
+    }
+
+    return this;
   }
 }

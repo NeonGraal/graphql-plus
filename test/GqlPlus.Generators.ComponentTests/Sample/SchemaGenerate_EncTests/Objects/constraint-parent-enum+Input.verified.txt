@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_parent_enum_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstPrntEnumInpEncoder : IEncoder<ICmptCnstPrntEnumInpObject>
 {
   public IGqlpValue Encode(ICmptCnstPrntEnumInpObject input)
@@ -25,7 +25,7 @@ internal class CmptCnstPrntEnumInpEncoder : IEncoder<ICmptCnstPrntEnumInpObject>
   internal static CmptCnstPrntEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstPrntEnumInpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefCnstPrntEnumInpObject<TType>>
@@ -36,7 +36,7 @@ internal class CmptRefCnstPrntEnumInpEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumCnstPrntEnumInpEncoder : IEncoder<CmptEnumCnstPrntEnumInp>
 {
   public IGqlpValue Encode(CmptEnumCnstPrntEnumInp input)
@@ -45,7 +45,7 @@ internal class CmptEnumCnstPrntEnumInpEncoder : IEncoder<CmptEnumCnstPrntEnumInp
   internal static CmptEnumCnstPrntEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptParentCnstPrntEnumInpEncoder : IEncoder<CmptParentCnstPrntEnumInp>
 {
   public IGqlpValue Encode(CmptParentCnstPrntEnumInp input)
@@ -54,7 +54,7 @@ internal class CmptParentCnstPrntEnumInpEncoder : IEncoder<CmptParentCnstPrntEnu
   internal static CmptParentCnstPrntEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_parent_enum_InputEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_parent_enum_InputEncoders(this IEncoderRepositoryBuilder builder)

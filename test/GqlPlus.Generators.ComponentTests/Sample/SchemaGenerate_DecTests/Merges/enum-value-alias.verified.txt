@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_enum_value_alias;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumValueAliasDecoder : NullDecoder<CmptEnumValueAlias>
 {
   public string enumValueAlias { get; set; } = default!;
@@ -24,7 +24,7 @@ internal class CmptEnumValueAliasDecoder : NullDecoder<CmptEnumValueAlias>
   internal static CmptEnumValueAliasDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_enum_value_aliasDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_enum_value_aliasDecoders(this IDecoderRepositoryBuilder builder)

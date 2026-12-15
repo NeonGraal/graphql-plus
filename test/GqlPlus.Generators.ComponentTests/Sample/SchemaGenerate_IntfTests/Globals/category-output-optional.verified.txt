@@ -14,14 +14,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_category_output_optional;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCtgrOutpOptl
   : Schema_category-output-optional
 {
   ICmptCtgrOutpOptlObject? As_CtgrOutpOptl { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCtgrOutpOptlObject
   : Schema_category-output-optional
 {

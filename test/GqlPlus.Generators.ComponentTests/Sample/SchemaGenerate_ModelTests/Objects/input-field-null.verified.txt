@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_input_field_null;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInpFieldNull
   : Schema_input-field-null
   , ICmptInpFieldNull
@@ -22,7 +22,7 @@ public class CmptInpFieldNull
   public ICmptInpFieldNullObject? As_InpFieldNull { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInpFieldNullObject
   : Schema_input-field-null
   , ICmptInpFieldNullObject
@@ -35,7 +35,7 @@ public class CmptInpFieldNullObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldInpFieldNull
   : Schema_input-field-null
   , ICmptFldInpFieldNull
@@ -43,7 +43,7 @@ public class CmptFldInpFieldNull
   public ICmptFldInpFieldNullObject? As_FldInpFieldNull { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldInpFieldNullObject
   : Schema_input-field-null
   , ICmptFldInpFieldNullObject

@@ -10,21 +10,21 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_field_arg_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestGnrcFieldArgInp<TType>
   : IGqlpInterfaceBase
 {
   ItestGnrcFieldArgInpObject<TType>? As_GnrcFieldArgInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestGnrcFieldArgInpObject<TType>
   : IGqlpInterfaceBase
 {
   ItestRefGnrcFieldArgInp<TType> Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefGnrcFieldArgInp<TRef>
   : IGqlpInterfaceBase
 {
@@ -32,7 +32,7 @@ public interface ItestRefGnrcFieldArgInp<TRef>
   ItestRefGnrcFieldArgInpObject<TRef>? As_RefGnrcFieldArgInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefGnrcFieldArgInpObject<TRef>
   : IGqlpInterfaceBase
 {

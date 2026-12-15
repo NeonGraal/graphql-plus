@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_obj_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldObjOutp
   : testRefCnstFieldObjOutp<ItestAltCnstFieldObjOutp>
   , ItestCnstFieldObjOutp
@@ -18,7 +18,7 @@ public class testCnstFieldObjOutp
   public ItestCnstFieldObjOutpObject? As_CnstFieldObjOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldObjOutpObject
   : testRefCnstFieldObjOutpObject<ItestAltCnstFieldObjOutp>
   , ItestCnstFieldObjOutpObject
@@ -31,7 +31,7 @@ public class testCnstFieldObjOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldObjOutp<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldObjOutp<TRef>
@@ -39,7 +39,7 @@ public class testRefCnstFieldObjOutp<TRef>
   public ItestRefCnstFieldObjOutpObject<TRef>? As_RefCnstFieldObjOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldObjOutpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldObjOutpObject<TRef>
@@ -54,7 +54,7 @@ public class testRefCnstFieldObjOutpObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldObjOutp
   : GqlpModelBase
   , ItestPrntCnstFieldObjOutp
@@ -63,7 +63,7 @@ public class testPrntCnstFieldObjOutp
   public ItestPrntCnstFieldObjOutpObject? As_PrntCnstFieldObjOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldObjOutpObject
   : GqlpModelBase
   , ItestPrntCnstFieldObjOutpObject
@@ -75,7 +75,7 @@ public class testPrntCnstFieldObjOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldObjOutp
   : testPrntCnstFieldObjOutp
   , ItestAltCnstFieldObjOutp
@@ -83,7 +83,7 @@ public class testAltCnstFieldObjOutp
   public ItestAltCnstFieldObjOutpObject? As_AltCnstFieldObjOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldObjOutpObject
   : testPrntCnstFieldObjOutpObject
   , ItestAltCnstFieldObjOutpObject

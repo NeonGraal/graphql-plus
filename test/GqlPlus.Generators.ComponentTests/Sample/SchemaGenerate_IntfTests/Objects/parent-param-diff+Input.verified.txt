@@ -14,21 +14,21 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_param_diff_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntParamDiffInp<TA>
   : ICmptRefPrntParamDiffInp<TA>
 {
   ICmptPrntParamDiffInpObject<TA>? As_PrntParamDiffInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntParamDiffInpObject<TA>
   : ICmptRefPrntParamDiffInpObject<TA>
 {
   TA Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntParamDiffInp<TB>
   : Schema_parent-param-diff+Input
 {
@@ -36,7 +36,7 @@ public interface ICmptRefPrntParamDiffInp<TB>
   ICmptRefPrntParamDiffInpObject<TB>? As_RefPrntParamDiffInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntParamDiffInpObject<TB>
   : Schema_parent-param-diff+Input
 {

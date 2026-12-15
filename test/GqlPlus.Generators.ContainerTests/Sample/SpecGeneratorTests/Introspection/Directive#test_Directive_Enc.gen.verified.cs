@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Directive;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DirectivesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DirectivesObject>
@@ -24,7 +24,7 @@ internal class test_DirectivesEncoder(
   internal static test_DirectivesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DirectiveEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DirectiveObject>
@@ -39,7 +39,7 @@ internal class test_DirectiveEncoder(
   internal static test_DirectiveEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_LocationEncoder : IEncoder<test_Location>
 {
   public IGqlpValue Encode(test_Location input)
@@ -48,7 +48,7 @@ internal class test_LocationEncoder : IEncoder<test_Location>
   internal static test_LocationEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_DirectiveEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_DirectiveEncoders(this IEncoderRepositoryBuilder builder)

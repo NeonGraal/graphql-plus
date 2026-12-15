@@ -17,7 +17,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_output_field_param;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptOutpFieldParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptOutpFieldParamObject>
@@ -30,7 +30,7 @@ internal class CmptOutpFieldParamEncoder(
   internal static CmptOutpFieldParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptOutpFieldParam1Encoder : IEncoder<ICmptOutpFieldParam1Object>
 {
   public IGqlpValue Encode(ICmptOutpFieldParam1Object input)
@@ -39,7 +39,7 @@ internal class CmptOutpFieldParam1Encoder : IEncoder<ICmptOutpFieldParam1Object>
   internal static CmptOutpFieldParam1Encoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptOutpFieldParam2Encoder : IEncoder<ICmptOutpFieldParam2Object>
 {
   public IGqlpValue Encode(ICmptOutpFieldParam2Object input)
@@ -48,7 +48,7 @@ internal class CmptOutpFieldParam2Encoder : IEncoder<ICmptOutpFieldParam2Object>
   internal static CmptOutpFieldParam2Encoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldOutpFieldParamEncoder : IEncoder<ICmptFldOutpFieldParamObject>
 {
   public IGqlpValue Encode(ICmptFldOutpFieldParamObject input)
@@ -57,7 +57,7 @@ internal class CmptFldOutpFieldParamEncoder : IEncoder<ICmptFldOutpFieldParamObj
   internal static CmptFldOutpFieldParamEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_output_field_paramEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_output_field_paramEncoders(this IEncoderRepositoryBuilder builder)

@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_param_same_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntParamSameInp<TA>
   : CmptRefPrntParamSameInp<TA>
   , ICmptPrntParamSameInp<TA>
@@ -22,7 +22,7 @@ public class CmptPrntParamSameInp<TA>
   public ICmptPrntParamSameInpObject<TA>? As_PrntParamSameInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntParamSameInpObject<TA>
   : CmptRefPrntParamSameInpObject<TA>
   , ICmptPrntParamSameInpObject<TA>
@@ -37,7 +37,7 @@ public class CmptPrntParamSameInpObject<TA>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntParamSameInp<TA>
   : Schema_parent-param-same+Input
   , ICmptRefPrntParamSameInp<TA>
@@ -46,7 +46,7 @@ public class CmptRefPrntParamSameInp<TA>
   public ICmptRefPrntParamSameInpObject<TA>? As_RefPrntParamSameInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntParamSameInpObject<TA>
   : Schema_parent-param-same+Input
   , ICmptRefPrntParamSameInpObject<TA>

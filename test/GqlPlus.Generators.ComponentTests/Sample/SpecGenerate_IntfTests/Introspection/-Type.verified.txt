@@ -81,7 +81,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Type;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Type
   : Spec_-Type
 {
@@ -99,48 +99,48 @@ public interface ICmpt_Type
   ICmpt_TypeObject? As__Type { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeObject
   : Spec_-Type
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_BaseType<TTypeKind>
   : ICmpt_Aliased
 {
   ICmpt_BaseTypeObject<TTypeKind>? As__BaseType { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_BaseTypeObject<TTypeKind>
   : ICmpt_AliasedObject
 {
   TTypeKind TypeKind { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ChildType<TTypeKind,TParent>
   : ICmpt_BaseType<TTypeKind>
 {
   ICmpt_ChildTypeObject<TTypeKind,TParent>? As__ChildType { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ChildTypeObject<TTypeKind,TParent>
   : ICmpt_BaseTypeObject<TTypeKind>
 {
   TParent Parent { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ParentType<TTypeKind,TItem,TAllItem>
   : ICmpt_ChildType<TTypeKind, ICmpt_Named>
 {
   ICmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>? As__ParentType { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>
   : ICmpt_ChildTypeObject<TTypeKind, ICmpt_Named>
 {
@@ -148,7 +148,7 @@ public interface ICmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>
   ICollection<TAllItem> AllItems { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_SimpleKind
 {
   Basic,
@@ -158,7 +158,7 @@ public enum Cmpt_SimpleKind
   Union,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_TypeKind
 {
   Basic = Cmpt_SimpleKind.Basic,
@@ -171,21 +171,21 @@ public enum Cmpt_TypeKind
   Output,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeRef<TTypeKind>
   : ICmpt_Named
 {
   ICmpt_TypeRefObject<TTypeKind>? As__TypeRef { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeRefObject<TTypeKind>
   : ICmpt_NamedObject
 {
   TTypeKind TypeKind { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeSimple
   : Spec_-Type
 {
@@ -196,13 +196,13 @@ public interface ICmpt_TypeSimple
   ICmpt_TypeSimpleObject? As__TypeSimple { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeSimpleObject
   : Spec_-Type
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Collections
   : Spec_-Type
 {
@@ -212,20 +212,20 @@ public interface ICmpt_Collections
   ICmpt_CollectionsObject? As__Collections { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_CollectionsObject
   : Spec_-Type
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifierKeyed<TModifierKind>
   : ICmpt_Modifier<TModifierKind>
 {
   ICmpt_ModifierKeyedObject<TModifierKind>? As__ModifierKeyed { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifierKeyedObject<TModifierKind>
   : ICmpt_ModifierObject<TModifierKind>
 {
@@ -233,7 +233,7 @@ public interface ICmpt_ModifierKeyedObject<TModifierKind>
   bool IsOptional { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Modifiers
   : Spec_-Type
 {
@@ -243,13 +243,13 @@ public interface ICmpt_Modifiers
   ICmpt_ModifiersObject? As__Modifiers { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifiersObject
   : Spec_-Type
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_ModifierKind
 {
   Req,
@@ -263,14 +263,14 @@ public enum Cmpt_ModifierKind
   TypeParam = Param,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Modifier<TModifierKind>
   : Spec_-Type
 {
   ICmpt_ModifierObject<TModifierKind>? As__Modifier { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifierObject<TModifierKind>
   : Spec_-Type
 {

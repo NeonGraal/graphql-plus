@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_value_descr_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueDescrDual
   : GqlpModelBase
   , ItestFieldValueDescrDual
@@ -18,7 +18,7 @@ public class testFieldValueDescrDual
   public ItestFieldValueDescrDualObject? As_FieldValueDescrDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueDescrDualObject
   : GqlpModelBase
   , ItestFieldValueDescrDualObject

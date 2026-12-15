@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltOutp<TType>
   : GqlpModelBase
   , ItestGnrcAltOutp<TType>
@@ -19,7 +19,7 @@ public class testGnrcAltOutp<TType>
   public ItestGnrcAltOutpObject<TType>? As_GnrcAltOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltOutpObject<TType>
   : GqlpModelBase
   , ItestGnrcAltOutpObject<TType>

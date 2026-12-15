@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_alt_domain_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstAltDmnDual
   : Schema_constraint-alt-domain+Dual
   , ICmptCnstAltDmnDual
@@ -24,7 +24,7 @@ public class CmptCnstAltDmnDual
   public ICmptCnstAltDmnDualObject? As_CnstAltDmnDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstAltDmnDualObject
   : Schema_constraint-alt-domain+Dual
   , ICmptCnstAltDmnDualObject
@@ -36,7 +36,7 @@ public class CmptCnstAltDmnDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstAltDmnDual<TRef>
   : Schema_constraint-alt-domain+Dual
   , ICmptRefCnstAltDmnDual<TRef>
@@ -45,7 +45,7 @@ public class CmptRefCnstAltDmnDual<TRef>
   public ICmptRefCnstAltDmnDualObject<TRef>? As_RefCnstAltDmnDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstAltDmnDualObject<TRef>
   : Schema_constraint-alt-domain+Dual
   , ICmptRefCnstAltDmnDualObject<TRef>
@@ -57,7 +57,7 @@ public class CmptRefCnstAltDmnDualObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDomCnstAltDmnDual
   : GqlpDomainString
   , ICmptDomCnstAltDmnDual

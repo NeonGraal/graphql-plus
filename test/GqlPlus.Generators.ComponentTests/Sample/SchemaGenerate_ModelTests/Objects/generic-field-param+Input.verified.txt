@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_field_param_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcFieldParamInp
   : Schema_generic-field-param+Input
   , ICmptGnrcFieldParamInp
@@ -23,7 +23,7 @@ public class CmptGnrcFieldParamInp
   public ICmptGnrcFieldParamInpObject? As_GnrcFieldParamInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcFieldParamInpObject
   : Schema_generic-field-param+Input
   , ICmptGnrcFieldParamInpObject
@@ -38,7 +38,7 @@ public class CmptGnrcFieldParamInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcFieldParamInp<TRef>
   : Schema_generic-field-param+Input
   , ICmptRefGnrcFieldParamInp<TRef>
@@ -47,7 +47,7 @@ public class CmptRefGnrcFieldParamInp<TRef>
   public ICmptRefGnrcFieldParamInpObject<TRef>? As_RefGnrcFieldParamInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcFieldParamInpObject<TRef>
   : Schema_generic-field-param+Input
   , ICmptRefGnrcFieldParamInpObject<TRef>
@@ -59,7 +59,7 @@ public class CmptRefGnrcFieldParamInpObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltGnrcFieldParamInp
   : Schema_generic-field-param+Input
   , ICmptAltGnrcFieldParamInp
@@ -68,7 +68,7 @@ public class CmptAltGnrcFieldParamInp
   public ICmptAltGnrcFieldParamInpObject? As_AltGnrcFieldParamInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltGnrcFieldParamInpObject
   : Schema_generic-field-param+Input
   , ICmptAltGnrcFieldParamInpObject

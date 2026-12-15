@@ -10,28 +10,28 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_enum_parent_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFieldEnumPrntInp
   : IGqlpInterfaceBase
 {
   ItestFieldEnumPrntInpObject? As_FieldEnumPrntInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFieldEnumPrntInpObject
   : IGqlpInterfaceBase
 {
   testEnumFieldEnumPrntInp Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public enum testEnumFieldEnumPrntInp
 {
   prnt_fieldEnumPrntInp = testPrntFieldEnumPrntInp.prnt_fieldEnumPrntInp,
   fieldEnumPrntInp,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public enum testPrntFieldEnumPrntInp
 {
   prnt_fieldEnumPrntInp,

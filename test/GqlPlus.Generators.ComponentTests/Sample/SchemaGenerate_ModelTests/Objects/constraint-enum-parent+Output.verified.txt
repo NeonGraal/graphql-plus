@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_enum_parent_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstEnumPrntOutp
   : Schema_constraint-enum-parent+Output
   , ICmptCnstEnumPrntOutp
@@ -25,7 +25,7 @@ public class CmptCnstEnumPrntOutp
   public ICmptCnstEnumPrntOutpObject? As_CnstEnumPrntOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstEnumPrntOutpObject
   : Schema_constraint-enum-parent+Output
   , ICmptCnstEnumPrntOutpObject
@@ -37,7 +37,7 @@ public class CmptCnstEnumPrntOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstEnumPrntOutp<TType>
   : Schema_constraint-enum-parent+Output
   , ICmptRefCnstEnumPrntOutp<TType>
@@ -45,7 +45,7 @@ public class CmptRefCnstEnumPrntOutp<TType>
   public ICmptRefCnstEnumPrntOutpObject<TType>? As_RefCnstEnumPrntOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstEnumPrntOutpObject<TType>
   : Schema_constraint-enum-parent+Output
   , ICmptRefCnstEnumPrntOutpObject<TType>

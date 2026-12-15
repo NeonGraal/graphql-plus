@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_descr_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDescrInp<TType>
   : GqlpModelBase
   , ItestGnrcPrntDescrInp<TType>
@@ -19,7 +19,7 @@ public class testGnrcPrntDescrInp<TType>
   public ItestGnrcPrntDescrInpObject<TType>? As_GnrcPrntDescrInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDescrInpObject<TType>
   : GqlpModelBase
   , ItestGnrcPrntDescrInpObject<TType>

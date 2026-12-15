@@ -20,7 +20,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Union;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_UnionRefEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_UnionRefObject>
@@ -32,7 +32,7 @@ internal class Cmpt_UnionRefEncoder(
   internal static Cmpt_UnionRefEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_UnionMemberEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_UnionMemberObject>
@@ -46,7 +46,7 @@ internal class Cmpt_UnionMemberEncoder(
   internal static Cmpt_UnionMemberEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_UnionEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Spec_UnionEncoders(this IEncoderRepositoryBuilder builder)

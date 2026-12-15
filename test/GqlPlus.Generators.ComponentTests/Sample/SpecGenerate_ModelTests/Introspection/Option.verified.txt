@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Option;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Setting
   : Cmpt_Named
   , ICmpt_Setting
@@ -24,7 +24,7 @@ public class Cmpt_Setting
   public ICmpt_SettingObject? As__Setting { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_SettingObject
   : Cmpt_NamedObject
   , ICmpt_SettingObject

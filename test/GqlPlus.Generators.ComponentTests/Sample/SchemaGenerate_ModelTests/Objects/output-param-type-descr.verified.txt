@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_output_param_type_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpParamTypeDescr
   : Schema_output-param-type-descr
   , ICmptOutpParamTypeDescr
@@ -23,7 +23,7 @@ public class CmptOutpParamTypeDescr
   public ICmptOutpParamTypeDescrObject? As_OutpParamTypeDescr { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpParamTypeDescrObject
   : Schema_output-param-type-descr
   , ICmptOutpParamTypeDescrObject
@@ -39,7 +39,7 @@ public class CmptOutpParamTypeDescrObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldOutpParamTypeDescr
   : Schema_output-param-type-descr
   , ICmptFldOutpParamTypeDescr
@@ -47,7 +47,7 @@ public class CmptFldOutpParamTypeDescr
   public ICmptFldOutpParamTypeDescrObject? As_FldOutpParamTypeDescr { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldOutpParamTypeDescrObject
   : Schema_output-param-type-descr
   , ICmptFldOutpParamTypeDescrObject
@@ -59,7 +59,7 @@ public class CmptFldOutpParamTypeDescrObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInOutpParamTypeDescr
   : Schema_output-param-type-descr
   , ICmptInOutpParamTypeDescr
@@ -68,7 +68,7 @@ public class CmptInOutpParamTypeDescr
   public ICmptInOutpParamTypeDescrObject? As_InOutpParamTypeDescr { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInOutpParamTypeDescrObject
   : Schema_output-param-type-descr
   , ICmptInOutpParamTypeDescrObject

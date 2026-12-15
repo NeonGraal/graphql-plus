@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_all;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGuid
   : GqlpDomainString
   , ItestGuid
@@ -26,7 +26,7 @@ public class testMany
   public T AsA<T>() => (T)_value!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testField
   : GqlpModelBase
   , ItestField
@@ -34,7 +34,7 @@ public class testField
   public ItestFieldObject? As_Field { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldObject
   : GqlpModelBase
   , ItestFieldObject
@@ -49,7 +49,7 @@ public class testFieldObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testParam
   : GqlpModelBase
   , ItestParam
@@ -58,7 +58,7 @@ public class testParam
   public ItestParamObject? As_Param { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testParamObject
   : GqlpModelBase
   , ItestParamObject
@@ -74,7 +74,7 @@ public class testParamObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAll
   : GqlpModelBase
   , ItestAll
@@ -83,7 +83,7 @@ public class testAll
   public ItestAllObject? As_All { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAllObject
   : GqlpModelBase
   , ItestAllObject

@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_enum_parent_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstEnumPrntOutpEncoder : IEncoder<ICmptCnstEnumPrntOutpObject>
 {
   public IGqlpValue Encode(ICmptCnstEnumPrntOutpObject input)
@@ -25,7 +25,7 @@ internal class CmptCnstEnumPrntOutpEncoder : IEncoder<ICmptCnstEnumPrntOutpObjec
   internal static CmptCnstEnumPrntOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstEnumPrntOutpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefCnstEnumPrntOutpObject<TType>>
@@ -36,7 +36,7 @@ internal class CmptRefCnstEnumPrntOutpEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumCnstEnumPrntOutpEncoder : IEncoder<CmptEnumCnstEnumPrntOutp>
 {
   public IGqlpValue Encode(CmptEnumCnstEnumPrntOutp input)
@@ -45,7 +45,7 @@ internal class CmptEnumCnstEnumPrntOutpEncoder : IEncoder<CmptEnumCnstEnumPrntOu
   internal static CmptEnumCnstEnumPrntOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptParentCnstEnumPrntOutpEncoder : IEncoder<CmptParentCnstEnumPrntOutp>
 {
   public IGqlpValue Encode(CmptParentCnstEnumPrntOutp input)
@@ -54,7 +54,7 @@ internal class CmptParentCnstEnumPrntOutpEncoder : IEncoder<CmptParentCnstEnumPr
   internal static CmptParentCnstEnumPrntOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_enum_parent_OutputEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_enum_parent_OutputEncoders(this IEncoderRepositoryBuilder builder)

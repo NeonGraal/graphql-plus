@@ -15,26 +15,26 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_alt_domain_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstAltDmnInpDecoder : NullDecoder<ICmptCnstAltDmnInpObject>
 {
 
   internal static CmptCnstAltDmnInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstAltDmnInpDecoder<TRef>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDomCnstAltDmnInpDecoder : NullDecoder<ICmptDomCnstAltDmnInp>
 {
 
   internal static CmptDomCnstAltDmnInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_alt_domain_InputDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_alt_domain_InputDecoders(this IDecoderRepositoryBuilder builder)

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_parent_enum_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntEnumOutp
   : GqlpModelBase
   , ItestCnstPrntEnumOutp
@@ -19,7 +19,7 @@ public class testCnstPrntEnumOutp
   public ItestCnstPrntEnumOutpObject? As_CnstPrntEnumOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntEnumOutpObject
   : GqlpModelBase
   , ItestCnstPrntEnumOutpObject
@@ -31,7 +31,7 @@ public class testCnstPrntEnumOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntEnumOutp<TType>
   : GqlpModelBase
   , ItestRefCnstPrntEnumOutp<TType>
@@ -39,7 +39,7 @@ public class testRefCnstPrntEnumOutp<TType>
   public ItestRefCnstPrntEnumOutpObject<TType>? As_RefCnstPrntEnumOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntEnumOutpObject<TType>
   : GqlpModelBase
   , ItestRefCnstPrntEnumOutpObject<TType>

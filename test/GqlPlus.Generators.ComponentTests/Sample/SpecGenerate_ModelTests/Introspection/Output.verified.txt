@@ -20,7 +20,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OutputField
   : Cmpt_ObjField<ICmpt_ObjFieldType>
   , ICmpt_OutputField
@@ -28,7 +28,7 @@ public class Cmpt_OutputField
   public ICmpt_OutputFieldObject? As__OutputField { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OutputFieldObject
   : Cmpt_ObjFieldObject<ICmpt_ObjFieldType>
   , ICmpt_OutputFieldObject
@@ -40,7 +40,7 @@ public class Cmpt_OutputFieldObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OutputFieldType
   : Cmpt_ObjFieldType
   , ICmpt_OutputFieldType
@@ -48,7 +48,7 @@ public class Cmpt_OutputFieldType
   public ICmpt_OutputFieldTypeObject? As__OutputFieldType { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OutputFieldTypeObject
   : Cmpt_ObjFieldTypeObject
   , ICmpt_OutputFieldTypeObject

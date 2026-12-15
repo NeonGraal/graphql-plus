@@ -16,34 +16,34 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_field_obj_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstFieldObjOutp
   : ICmptRefCnstFieldObjOutp<ICmptAltCnstFieldObjOutp>
 {
   ICmptCnstFieldObjOutpObject? As_CnstFieldObjOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstFieldObjOutpObject
   : ICmptRefCnstFieldObjOutpObject<ICmptAltCnstFieldObjOutp>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstFieldObjOutp<TRef>
   : Schema_constraint-field-obj+Output
 {
   ICmptRefCnstFieldObjOutpObject<TRef>? As_RefCnstFieldObjOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstFieldObjOutpObject<TRef>
   : Schema_constraint-field-obj+Output
 {
   TRef Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstFieldObjOutp
   : Schema_constraint-field-obj+Output
 {
@@ -51,20 +51,20 @@ public interface ICmptPrntCnstFieldObjOutp
   ICmptPrntCnstFieldObjOutpObject? As_PrntCnstFieldObjOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstFieldObjOutpObject
   : Schema_constraint-field-obj+Output
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstFieldObjOutp
   : ICmptPrntCnstFieldObjOutp
 {
   ICmptAltCnstFieldObjOutpObject? As_AltCnstFieldObjOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstFieldObjOutpObject
   : ICmptPrntCnstFieldObjOutpObject
 {

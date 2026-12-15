@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_mod_Enum_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModEnumOutp
   : GqlpModelBase
   , ItestFieldModEnumOutp
@@ -18,7 +18,7 @@ public class testFieldModEnumOutp
   public ItestFieldModEnumOutpObject? As_FieldModEnumOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModEnumOutpObject
   : GqlpModelBase
   , ItestFieldModEnumOutpObject

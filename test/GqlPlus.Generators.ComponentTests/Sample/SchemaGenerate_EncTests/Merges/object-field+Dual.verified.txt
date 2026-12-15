@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_field_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptObjFieldDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjFieldDualObject>
@@ -28,7 +28,7 @@ internal class CmptObjFieldDualEncoder(
   internal static CmptObjFieldDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldObjFieldDualEncoder : IEncoder<ICmptFldObjFieldDualObject>
 {
   public IGqlpValue Encode(ICmptFldObjFieldDualObject input)
@@ -37,7 +37,7 @@ internal class CmptFldObjFieldDualEncoder : IEncoder<ICmptFldObjFieldDualObject>
   internal static CmptFldObjFieldDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_object_field_DualEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_object_field_DualEncoders(this IEncoderRepositoryBuilder builder)

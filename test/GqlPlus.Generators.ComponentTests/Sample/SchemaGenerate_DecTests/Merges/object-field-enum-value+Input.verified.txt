@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_field_enum_value_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptObjFieldEnumValueInpDecoder : NullDecoder<ICmptObjFieldEnumValueInpObject>
 {
   public bool Field { get; set; } = default!;
@@ -22,7 +22,7 @@ internal class CmptObjFieldEnumValueInpDecoder : NullDecoder<ICmptObjFieldEnumVa
   internal static CmptObjFieldEnumValueInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_object_field_enum_value_InputDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_object_field_enum_value_InputDecoders(this IDecoderRepositoryBuilder builder)

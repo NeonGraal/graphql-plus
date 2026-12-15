@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCnstAltDual<TType>
   : IGqlpInterfaceBase
 {
@@ -18,7 +18,7 @@ public interface ItestCnstAltDual<TType>
   ItestCnstAltDualObject<TType>? As_CnstAltDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCnstAltDualObject<TType>
   : IGqlpInterfaceBase
 {

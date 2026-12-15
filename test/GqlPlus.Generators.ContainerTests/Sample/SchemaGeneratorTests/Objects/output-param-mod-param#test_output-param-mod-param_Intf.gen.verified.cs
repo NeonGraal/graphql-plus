@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_output_param_mod_param;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestOutpParamModParam<TMod>
   : IGqlpInterfaceBase
 {
   ItestOutpParamModParamObject<TMod>? As_OutpParamModParam { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestOutpParamModParamObject<TMod>
   : IGqlpInterfaceBase
 {
@@ -25,7 +25,7 @@ public interface ItestOutpParamModParamObject<TMod>
   ItestDomOutpParamModParam? Field();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestInOutpParamModParam
   : IGqlpInterfaceBase
 {
@@ -33,14 +33,14 @@ public interface ItestInOutpParamModParam
   ItestInOutpParamModParamObject? As_InOutpParamModParam { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestInOutpParamModParamObject
   : IGqlpInterfaceBase
 {
   decimal Param { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestDomOutpParamModParam
   : IGqlpDomainNumber
 {

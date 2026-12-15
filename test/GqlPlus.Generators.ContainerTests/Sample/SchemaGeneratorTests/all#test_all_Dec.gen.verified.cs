@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_all;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGuidDecoder : NullDecoder<ItestGuid>
 {
 
   internal static testGuidDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testOneDecoder : NullDecoder<testOne>
 {
   public string Two { get; set; } = default!;
@@ -26,7 +26,7 @@ internal class testOneDecoder : NullDecoder<testOne>
   internal static testOneDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testManyDecoder : NullDecoder<ItestMany>
 {
   public Guid AsGuid { get; set; } = default!;
@@ -35,7 +35,7 @@ internal class testManyDecoder : NullDecoder<ItestMany>
   internal static testManyDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldDecoder : NullDecoder<ItestFieldObject>
 {
   public ICollection<string> Strings { get; set; } = default!;
@@ -43,7 +43,7 @@ internal class testFieldDecoder : NullDecoder<ItestFieldObject>
   internal static testFieldDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testParamDecoder : NullDecoder<ItestParamObject>
 {
   public ItestMany? AfterId { get; set; } = default!;
@@ -52,7 +52,7 @@ internal class testParamDecoder : NullDecoder<ItestParamObject>
   internal static testParamDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_allDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_allDecoders(this IDecoderRepositoryBuilder builder)

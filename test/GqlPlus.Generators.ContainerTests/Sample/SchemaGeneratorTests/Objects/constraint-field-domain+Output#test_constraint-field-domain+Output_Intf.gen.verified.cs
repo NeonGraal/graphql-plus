@@ -10,34 +10,34 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_domain_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCnstFieldDmnOutp
   : ItestRefCnstFieldDmnOutp<ItestDomCnstFieldDmnOutp>
 {
   ItestCnstFieldDmnOutpObject? As_CnstFieldDmnOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCnstFieldDmnOutpObject
   : ItestRefCnstFieldDmnOutpObject<ItestDomCnstFieldDmnOutp>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefCnstFieldDmnOutp<TRef>
   : IGqlpInterfaceBase
 {
   ItestRefCnstFieldDmnOutpObject<TRef>? As_RefCnstFieldDmnOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefCnstFieldDmnOutpObject<TRef>
   : IGqlpInterfaceBase
 {
   TRef Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestDomCnstFieldDmnOutp
   : IGqlpDomainString
 {

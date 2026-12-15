@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Definition;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class boolEncoder : IEncoder<bool>
 {
   public IGqlpValue Encode(bool input)
@@ -19,7 +19,7 @@ internal class boolEncoder : IEncoder<bool>
   internal static boolEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class GqlpNullEncoder : IEncoder<GqlpNull>
 {
   public IGqlpValue Encode(GqlpNull input)
@@ -28,7 +28,7 @@ internal class GqlpNullEncoder : IEncoder<GqlpNull>
   internal static GqlpNullEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class GqlpUnitEncoder : IEncoder<GqlpUnit>
 {
   public IGqlpValue Encode(GqlpUnit input)
@@ -37,7 +37,7 @@ internal class GqlpUnitEncoder : IEncoder<GqlpUnit>
   internal static GqlpUnitEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class voidEncoder : IEncoder<void>
 {
   public IGqlpValue Encode(void input)
@@ -46,7 +46,7 @@ internal class voidEncoder : IEncoder<void>
   internal static voidEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class decimalEncoder : IEncoder<decimal>
 {
   public IGqlpValue Encode(decimal input)
@@ -55,7 +55,7 @@ internal class decimalEncoder : IEncoder<decimal>
   internal static decimalEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class stringEncoder : IEncoder<string>
 {
   public IGqlpValue Encode(string input)
@@ -112,7 +112,7 @@ internal class test_KeyEncoder(
   internal static test_KeyEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ObjectEncoder : IEncoder<Itest_ObjectObject>
 {
   public IGqlpValue Encode(Itest_ObjectObject input)
@@ -121,7 +121,7 @@ internal class test_ObjectEncoder : IEncoder<Itest_ObjectObject>
   internal static test_ObjectEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainEncoder : IEncoder<Itest_Domain>
 {
   public IGqlpValue Encode(Itest_Domain input)
@@ -130,7 +130,7 @@ internal class test_DomainEncoder : IEncoder<Itest_Domain>
   internal static test_DomainEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DualEncoder : IEncoder<Itest_DualObject>
 {
   public IGqlpValue Encode(Itest_DualObject input)
@@ -139,7 +139,7 @@ internal class test_DualEncoder : IEncoder<Itest_DualObject>
   internal static test_DualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_EnumEncoder : IEncoder<Itest_Enum>
 {
   public IGqlpValue Encode(Itest_Enum input)
@@ -148,7 +148,7 @@ internal class test_EnumEncoder : IEncoder<Itest_Enum>
   internal static test_EnumEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_InputEncoder : IEncoder<Itest_InputObject>
 {
   public IGqlpValue Encode(Itest_InputObject input)
@@ -157,7 +157,7 @@ internal class test_InputEncoder : IEncoder<Itest_InputObject>
   internal static test_InputEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OutputEncoder : IEncoder<Itest_OutputObject>
 {
   public IGqlpValue Encode(Itest_OutputObject input)
@@ -166,7 +166,7 @@ internal class test_OutputEncoder : IEncoder<Itest_OutputObject>
   internal static test_OutputEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_UnionEncoder : IEncoder<Itest_Union>
 {
   public IGqlpValue Encode(Itest_Union input)
@@ -191,7 +191,7 @@ internal class test_SimpleEncoder(
   internal static test_SimpleEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_DefinitionEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_DefinitionEncoders(this IEncoderRepositoryBuilder builder)

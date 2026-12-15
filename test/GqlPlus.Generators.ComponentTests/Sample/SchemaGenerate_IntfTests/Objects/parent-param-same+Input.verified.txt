@@ -14,21 +14,21 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_param_same_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntParamSameInp<TA>
   : ICmptRefPrntParamSameInp<TA>
 {
   ICmptPrntParamSameInpObject<TA>? As_PrntParamSameInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntParamSameInpObject<TA>
   : ICmptRefPrntParamSameInpObject<TA>
 {
   TA Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntParamSameInp<TA>
   : Schema_parent-param-same+Input
 {
@@ -36,7 +36,7 @@ public interface ICmptRefPrntParamSameInp<TA>
   ICmptRefPrntParamSameInpObject<TA>? As_RefPrntParamSameInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntParamSameInpObject<TA>
   : Schema_parent-param-same+Input
 {

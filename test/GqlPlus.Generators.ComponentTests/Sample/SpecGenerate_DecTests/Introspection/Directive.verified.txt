@@ -26,7 +26,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Directive;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_LocationDecoder : NullDecoder<Cmpt_Location>
 {
   public string Operation { get; set; } = default!;
@@ -39,7 +39,7 @@ internal class Cmpt_LocationDecoder : NullDecoder<Cmpt_Location>
   internal static Cmpt_LocationDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_DirectiveDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Spec_DirectiveDecoders(this IDecoderRepositoryBuilder builder)

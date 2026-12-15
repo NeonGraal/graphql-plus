@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_field_enum_alias_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumAliasInp
   : GqlpModelBase
   , ItestObjFieldEnumAliasInp
@@ -18,7 +18,7 @@ public class testObjFieldEnumAliasInp
   public ItestObjFieldEnumAliasInpObject? As_ObjFieldEnumAliasInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumAliasInpObject
   : GqlpModelBase
   , ItestObjFieldEnumAliasInpObject

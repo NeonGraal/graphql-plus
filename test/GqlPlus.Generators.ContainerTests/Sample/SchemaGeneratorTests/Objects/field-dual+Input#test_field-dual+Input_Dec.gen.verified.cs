@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_dual_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldDualInpDecoder : NullDecoder<ItestFieldDualInpObject>
 {
   public ItestFldFieldDualInp Field { get; set; } = default!;
@@ -18,7 +18,7 @@ internal class testFieldDualInpDecoder : NullDecoder<ItestFieldDualInpObject>
   internal static testFieldDualInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFldFieldDualInpDecoder : NullDecoder<ItestFldFieldDualInpObject>
 {
   public decimal Field { get; set; } = default!;
@@ -26,7 +26,7 @@ internal class testFldFieldDualInpDecoder : NullDecoder<ItestFldFieldDualInpObje
   internal static testFldFieldDualInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_field_dual_InputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_field_dual_InputDecoders(this IDecoderRepositoryBuilder builder)

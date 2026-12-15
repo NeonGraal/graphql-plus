@@ -20,7 +20,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_InputFieldEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_InputFieldObject>
@@ -32,7 +32,7 @@ internal class Cmpt_InputFieldEncoder(
   internal static Cmpt_InputFieldEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_InputFieldTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_InputFieldTypeObject>
@@ -46,7 +46,7 @@ internal class Cmpt_InputFieldTypeEncoder(
   internal static Cmpt_InputFieldTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_InputEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Spec_InputEncoders(this IEncoderRepositoryBuilder builder)

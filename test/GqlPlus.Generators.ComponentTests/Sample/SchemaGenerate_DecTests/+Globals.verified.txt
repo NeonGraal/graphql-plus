@@ -9,35 +9,35 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_Globals;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInDrctParamDictDecoder : NullDecoder<ICmptInDrctParamDictObject>
 {
 
   internal static CmptInDrctParamDictDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInDrctParamInDecoder : NullDecoder<ICmptInDrctParamInObject>
 {
 
   internal static CmptInDrctParamInDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInDrctParamListDecoder : NullDecoder<ICmptInDrctParamListObject>
 {
 
   internal static CmptInDrctParamListDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInDrctParamOptDecoder : NullDecoder<ICmptInDrctParamOptObject>
 {
 
   internal static CmptInDrctParamOptDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_GlobalsDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_GlobalsDecoders(this IDecoderRepositoryBuilder builder)

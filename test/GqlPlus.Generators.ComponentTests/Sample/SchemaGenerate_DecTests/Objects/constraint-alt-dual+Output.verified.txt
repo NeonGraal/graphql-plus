@@ -16,14 +16,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_alt_dual_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntCnstAltDualOutpDecoder : NullDecoder<ICmptPrntCnstAltDualOutpObject>
 {
 
   internal static CmptPrntCnstAltDualOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_alt_dual_OutputDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_alt_dual_OutputDecoders(this IDecoderRepositoryBuilder builder)

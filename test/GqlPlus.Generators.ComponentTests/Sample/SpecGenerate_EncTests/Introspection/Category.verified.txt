@@ -26,7 +26,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Category;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_CategoriesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_CategoriesObject>
@@ -40,7 +40,7 @@ internal class Cmpt_CategoriesEncoder(
   internal static Cmpt_CategoriesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_CategoryEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_CategoryObject>
@@ -57,7 +57,7 @@ internal class Cmpt_CategoryEncoder(
   internal static Cmpt_CategoryEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ResolutionEncoder : IEncoder<Cmpt_Resolution>
 {
   public IGqlpValue Encode(Cmpt_Resolution input)
@@ -66,7 +66,7 @@ internal class Cmpt_ResolutionEncoder : IEncoder<Cmpt_Resolution>
   internal static Cmpt_ResolutionEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_CategoryEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Spec_CategoryEncoders(this IEncoderRepositoryBuilder builder)

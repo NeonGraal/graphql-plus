@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_constraint_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjCnstDual<TType>
   : GqlpModelBase
   , ItestObjCnstDual<TType>
@@ -18,7 +18,7 @@ public class testObjCnstDual<TType>
   public ItestObjCnstDualObject<TType>? As_ObjCnstDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjCnstDualObject<TType>
   : GqlpModelBase
   , ItestObjCnstDualObject<TType>

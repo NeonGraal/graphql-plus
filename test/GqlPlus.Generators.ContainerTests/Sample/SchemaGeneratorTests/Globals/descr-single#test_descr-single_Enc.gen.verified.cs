@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_descr_single;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDescrSnglEncoder : IEncoder<ItestDescrSnglObject>
 {
   public IGqlpValue Encode(ItestDescrSnglObject input)
@@ -19,7 +19,7 @@ internal class testDescrSnglEncoder : IEncoder<ItestDescrSnglObject>
   internal static testDescrSnglEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_descr_singleEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_descr_singleEncoders(this IEncoderRepositoryBuilder builder)

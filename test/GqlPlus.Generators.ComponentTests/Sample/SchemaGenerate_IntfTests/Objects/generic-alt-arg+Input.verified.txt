@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_alt_arg_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltArgInp<TType>
   : Schema_generic-alt-arg+Input
 {
@@ -22,13 +22,13 @@ public interface ICmptGnrcAltArgInp<TType>
   ICmptGnrcAltArgInpObject<TType>? As_GnrcAltArgInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltArgInpObject<TType>
   : Schema_generic-alt-arg+Input
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltArgInp<TRef>
   : Schema_generic-alt-arg+Input
 {
@@ -36,7 +36,7 @@ public interface ICmptRefGnrcAltArgInp<TRef>
   ICmptRefGnrcAltArgInpObject<TRef>? As_RefGnrcAltArgInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltArgInpObject<TRef>
   : Schema_generic-alt-arg+Input
 {

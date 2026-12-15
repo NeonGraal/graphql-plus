@@ -10,20 +10,20 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_dual_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestGnrcPrntDualInp
   : ItestRefGnrcPrntDualInp<ItestAltGnrcPrntDualInp>
 {
   ItestGnrcPrntDualInpObject? As_GnrcPrntDualInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestGnrcPrntDualInpObject
   : ItestRefGnrcPrntDualInpObject<ItestAltGnrcPrntDualInp>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefGnrcPrntDualInp<TRef>
   : IGqlpInterfaceBase
 {
@@ -31,13 +31,13 @@ public interface ItestRefGnrcPrntDualInp<TRef>
   ItestRefGnrcPrntDualInpObject<TRef>? As_RefGnrcPrntDualInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefGnrcPrntDualInpObject<TRef>
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltGnrcPrntDualInp
   : IGqlpInterfaceBase
 {
@@ -45,7 +45,7 @@ public interface ItestAltGnrcPrntDualInp
   ItestAltGnrcPrntDualInpObject? As_AltGnrcPrntDualInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltGnrcPrntDualInpObject
   : IGqlpInterfaceBase
 {

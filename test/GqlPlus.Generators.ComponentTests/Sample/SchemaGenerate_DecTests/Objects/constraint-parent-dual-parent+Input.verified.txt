@@ -16,26 +16,26 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_parent_dual_parent_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstPrntDualPrntInpDecoder : NullDecoder<ICmptCnstPrntDualPrntInpObject>
 {
 
   internal static CmptCnstPrntDualPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstPrntDualPrntInpDecoder<TRef>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntCnstPrntDualPrntInpDecoder : NullDecoder<ICmptPrntCnstPrntDualPrntInpObject>
 {
 
   internal static CmptPrntCnstPrntDualPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltCnstPrntDualPrntInpDecoder : NullDecoder<ICmptAltCnstPrntDualPrntInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -43,7 +43,7 @@ internal class CmptAltCnstPrntDualPrntInpDecoder : NullDecoder<ICmptAltCnstPrntD
   internal static CmptAltCnstPrntDualPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_parent_dual_parent_InputDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_parent_dual_parent_InputDecoders(this IDecoderRepositoryBuilder builder)

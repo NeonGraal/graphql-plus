@@ -52,7 +52,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_StarWars_StarWars;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEpisodeDecoder : NullDecoder<CmptEpisode>
 {
   public string NewHope { get; set; } = default!;
@@ -62,14 +62,14 @@ internal class CmptEpisodeDecoder : NullDecoder<CmptEpisode>
   internal static CmptEpisodeDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptIdDecoder : NullDecoder<ICmptId>
 {
 
   internal static CmptIdDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_StarWars_StarWarsDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_StarWars_StarWarsDecoders(this IDecoderRepositoryBuilder builder)

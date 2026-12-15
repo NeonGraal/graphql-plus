@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_dual_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testObjDualAltDualOutpDecoder : NullDecoder<ItestObjDualAltDualOutpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -18,7 +18,7 @@ internal class testObjDualAltDualOutpDecoder : NullDecoder<ItestObjDualAltDualOu
   internal static testObjDualAltDualOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_alt_dual_OutputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_alt_dual_OutputDecoders(this IDecoderRepositoryBuilder builder)

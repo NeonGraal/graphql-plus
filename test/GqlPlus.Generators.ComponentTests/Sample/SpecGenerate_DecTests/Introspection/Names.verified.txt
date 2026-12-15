@@ -31,7 +31,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Names;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_AliasedDecoder : NullDecoder<ICmpt_AliasedObject>
 {
   public ICollection<ICmpt_Name> Aliases { get; set; } = default!;
@@ -39,7 +39,7 @@ internal class Cmpt_AliasedDecoder : NullDecoder<ICmpt_AliasedObject>
   internal static Cmpt_AliasedDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_NamedDecoder : NullDecoder<ICmpt_NamedObject>
 {
   public ICmpt_Name Name { get; set; } = default!;
@@ -47,7 +47,7 @@ internal class Cmpt_NamedDecoder : NullDecoder<ICmpt_NamedObject>
   internal static Cmpt_NamedDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DescribedDecoder : NullDecoder<ICmpt_DescribedObject>
 {
   public ICollection<string> Description { get; set; } = default!;
@@ -55,7 +55,7 @@ internal class Cmpt_DescribedDecoder : NullDecoder<ICmpt_DescribedObject>
   internal static Cmpt_DescribedDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_NamesDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Spec_NamesDecoders(this IDecoderRepositoryBuilder builder)

@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_field_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestGnrcFieldOutp<TType>
   : IGqlpInterfaceBase
 {
   ItestGnrcFieldOutpObject<TType>? As_GnrcFieldOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestGnrcFieldOutpObject<TType>
   : IGqlpInterfaceBase
 {

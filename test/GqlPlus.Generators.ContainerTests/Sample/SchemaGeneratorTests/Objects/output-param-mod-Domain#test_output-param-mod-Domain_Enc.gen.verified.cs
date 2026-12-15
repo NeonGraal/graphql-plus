@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_output_param_mod_Domain;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testOutpParamModDmnEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestOutpParamModDmnObject>
@@ -23,7 +23,7 @@ internal class testOutpParamModDmnEncoder(
   internal static testOutpParamModDmnEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testInOutpParamModDmnEncoder : IEncoder<ItestInOutpParamModDmnObject>
 {
   public IGqlpValue Encode(ItestInOutpParamModDmnObject input)
@@ -33,7 +33,7 @@ internal class testInOutpParamModDmnEncoder : IEncoder<ItestInOutpParamModDmnObj
   internal static testInOutpParamModDmnEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDomOutpParamModDmnEncoder : IEncoder<ItestDomOutpParamModDmn>
 {
   public IGqlpValue Encode(ItestDomOutpParamModDmn input)
@@ -42,7 +42,7 @@ internal class testDomOutpParamModDmnEncoder : IEncoder<ItestDomOutpParamModDmn>
   internal static testDomOutpParamModDmnEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_output_param_mod_DomainEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_output_param_mod_DomainEncoders(this IEncoderRepositoryBuilder builder)

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_mod_param_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModParamDual<TMod>
   : GqlpModelBase
   , ItestFieldModParamDual<TMod>
@@ -18,7 +18,7 @@ public class testFieldModParamDual<TMod>
   public ItestFieldModParamDualObject<TMod>? As_FieldModParamDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModParamDualObject<TMod>
   : GqlpModelBase
   , ItestFieldModParamDualObject<TMod>
@@ -33,7 +33,7 @@ public class testFieldModParamDualObject<TMod>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldModParamDual
   : GqlpModelBase
   , ItestFldFieldModParamDual
@@ -42,7 +42,7 @@ public class testFldFieldModParamDual
   public ItestFldFieldModParamDualObject? As_FldFieldModParamDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldModParamDualObject
   : GqlpModelBase
   , ItestFldFieldModParamDualObject

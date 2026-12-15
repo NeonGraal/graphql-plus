@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_param_parent_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamPrntOutp
   : testRefGnrcPrntParamPrntOutp<ItestAltGnrcPrntParamPrntOutp>
   , ItestGnrcPrntParamPrntOutp
@@ -18,7 +18,7 @@ public class testGnrcPrntParamPrntOutp
   public ItestGnrcPrntParamPrntOutpObject? As_GnrcPrntParamPrntOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamPrntOutpObject
   : testRefGnrcPrntParamPrntOutpObject<ItestAltGnrcPrntParamPrntOutp>
   , ItestGnrcPrntParamPrntOutpObject
@@ -30,7 +30,7 @@ public class testGnrcPrntParamPrntOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamPrntOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamPrntOutp<TRef>
@@ -39,7 +39,7 @@ public class testRefGnrcPrntParamPrntOutp<TRef>
   public ItestRefGnrcPrntParamPrntOutpObject<TRef>? As_RefGnrcPrntParamPrntOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamPrntOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamPrntOutpObject<TRef>
@@ -51,7 +51,7 @@ public class testRefGnrcPrntParamPrntOutpObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamPrntOutp
   : GqlpModelBase
   , ItestAltGnrcPrntParamPrntOutp
@@ -60,7 +60,7 @@ public class testAltGnrcPrntParamPrntOutp
   public ItestAltGnrcPrntParamPrntOutpObject? As_AltGnrcPrntParamPrntOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamPrntOutpObject
   : GqlpModelBase
   , ItestAltGnrcPrntParamPrntOutpObject

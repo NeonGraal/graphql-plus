@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_dom_enum_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstDomEnumInp
   : Schema_constraint-dom-enum+Input
 {
@@ -24,34 +24,34 @@ public interface ICmptCnstDomEnumInp
   ICmptCnstDomEnumInpObject? As_CnstDomEnumInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstDomEnumInpObject
   : Schema_constraint-dom-enum+Input
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstDomEnumInp<TType>
   : Schema_constraint-dom-enum+Input
 {
   ICmptRefCnstDomEnumInpObject<TType>? As_RefCnstDomEnumInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstDomEnumInpObject<TType>
   : Schema_constraint-dom-enum+Input
 {
   TType Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumCnstDomEnumInp
 {
   cnstDomEnumInp,
   other,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptJustCnstDomEnumInp
   : IGqlpDomainEnum
 {

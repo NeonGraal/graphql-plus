@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_mod_String_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModStrInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltModStrInp<TRef>
@@ -19,7 +19,7 @@ public class testRefGnrcAltModStrInp<TRef>
   public ItestRefGnrcAltModStrInpObject<TRef>? As_RefGnrcAltModStrInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModStrInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltModStrInpObject<TRef>

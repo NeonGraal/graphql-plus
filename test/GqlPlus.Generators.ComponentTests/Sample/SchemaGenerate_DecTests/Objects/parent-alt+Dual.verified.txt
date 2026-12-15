@@ -14,14 +14,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_alt_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntAltDualDecoder : NullDecoder<ICmptPrntAltDualObject>
 {
 
   internal static CmptPrntAltDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefPrntAltDualDecoder : NullDecoder<ICmptRefPrntAltDualObject>
 {
   public decimal Parent { get; set; } = default!;
@@ -29,7 +29,7 @@ internal class CmptRefPrntAltDualDecoder : NullDecoder<ICmptRefPrntAltDualObject
   internal static CmptRefPrntAltDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_parent_alt_DualDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_parent_alt_DualDecoders(this IDecoderRepositoryBuilder builder)

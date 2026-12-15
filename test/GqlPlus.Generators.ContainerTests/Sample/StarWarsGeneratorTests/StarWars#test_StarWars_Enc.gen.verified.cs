@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_StarWars;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testQueryEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestQueryObject>
@@ -28,7 +28,7 @@ internal class testQueryEncoder(
   internal static testQueryEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEpisodeEncoder : IEncoder<testEpisode>
 {
   public IGqlpValue Encode(testEpisode input)
@@ -37,7 +37,7 @@ internal class testEpisodeEncoder : IEncoder<testEpisode>
   internal static testEpisodeEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testIdEncoder : IEncoder<ItestId>
 {
   public IGqlpValue Encode(ItestId input)
@@ -46,7 +46,7 @@ internal class testIdEncoder : IEncoder<ItestId>
   internal static testIdEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRoleEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestRoleObject>
@@ -61,7 +61,7 @@ internal class testRoleEncoder(
   internal static testRoleEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAssociateEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestAssociateObject>
@@ -75,7 +75,7 @@ internal class testAssociateEncoder(
   internal static testAssociateEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testHumanEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestHumanObject>
@@ -88,7 +88,7 @@ internal class testHumanEncoder(
   internal static testHumanEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDroidEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestDroidObject>
@@ -101,7 +101,7 @@ internal class testDroidEncoder(
   internal static testDroidEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCharacterEncoder : IEncoder<ItestCharacterObject>
 {
   public IGqlpValue Encode(ItestCharacterObject input)
@@ -110,7 +110,7 @@ internal class testCharacterEncoder : IEncoder<ItestCharacterObject>
   internal static testCharacterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_StarWarsEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_StarWarsEncoders(this IEncoderRepositoryBuilder builder)

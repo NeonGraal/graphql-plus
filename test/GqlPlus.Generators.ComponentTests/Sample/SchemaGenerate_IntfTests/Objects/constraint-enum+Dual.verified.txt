@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_enum_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstEnumDual
   : Schema_constraint-enum+Dual
 {
@@ -23,27 +23,27 @@ public interface ICmptCnstEnumDual
   ICmptCnstEnumDualObject? As_CnstEnumDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstEnumDualObject
   : Schema_constraint-enum+Dual
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstEnumDual<TType>
   : Schema_constraint-enum+Dual
 {
   ICmptRefCnstEnumDualObject<TType>? As_RefCnstEnumDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstEnumDualObject<TType>
   : Schema_constraint-enum+Dual
 {
   TType Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumCnstEnumDual
 {
   cnstEnumDual,

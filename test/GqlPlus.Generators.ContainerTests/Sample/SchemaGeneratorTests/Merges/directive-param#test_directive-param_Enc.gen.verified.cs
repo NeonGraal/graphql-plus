@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_directive_param;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testInDrctParamEncoder : IEncoder<ItestInDrctParamObject>
 {
   public IGqlpValue Encode(ItestInDrctParamObject input)
@@ -19,7 +19,7 @@ internal class testInDrctParamEncoder : IEncoder<ItestInDrctParamObject>
   internal static testInDrctParamEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_directive_paramEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_directive_paramEncoders(this IEncoderRepositoryBuilder builder)

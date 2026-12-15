@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_enum_parent_dup;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumPrntDup
 {
   prnt_enumPrntDup = CmptPrntEnumPrntDup.prnt_enumPrntDup,
@@ -22,7 +22,7 @@ public enum CmptEnumPrntDup
   enumPrntDup,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntEnumPrntDup
 {
   prnt_enumPrntDup,

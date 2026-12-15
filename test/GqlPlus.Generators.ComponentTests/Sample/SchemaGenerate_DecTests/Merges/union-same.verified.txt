@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_union_same;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptUnionSameDecoder : NullDecoder<ICmptUnionSame>
 {
   public Boolean AsBoolean { get; set; } = default!;
@@ -22,7 +22,7 @@ internal class CmptUnionSameDecoder : NullDecoder<ICmptUnionSame>
   internal static CmptUnionSameDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_union_sameDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_union_sameDecoders(this IDecoderRepositoryBuilder builder)

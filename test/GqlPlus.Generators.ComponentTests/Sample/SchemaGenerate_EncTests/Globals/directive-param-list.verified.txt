@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_directive_param_list;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInDrctParamListEncoder : IEncoder<ICmptInDrctParamListObject>
 {
   public IGqlpValue Encode(ICmptInDrctParamListObject input)
@@ -23,7 +23,7 @@ internal class CmptInDrctParamListEncoder : IEncoder<ICmptInDrctParamListObject>
   internal static CmptInDrctParamListEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_directive_param_listEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_directive_param_listEncoders(this IEncoderRepositoryBuilder builder)

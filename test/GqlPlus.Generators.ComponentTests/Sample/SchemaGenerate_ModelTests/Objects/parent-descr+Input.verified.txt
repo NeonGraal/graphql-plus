@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_descr_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDescrInp
   : CmptRefPrntDescrInp
   , ICmptPrntDescrInp
@@ -22,7 +22,7 @@ public class CmptPrntDescrInp
   public ICmptPrntDescrInpObject? As_PrntDescrInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDescrInpObject
   : CmptRefPrntDescrInpObject
   , ICmptPrntDescrInpObject
@@ -35,7 +35,7 @@ public class CmptPrntDescrInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntDescrInp
   : Schema_parent-descr+Input
   , ICmptRefPrntDescrInp
@@ -44,7 +44,7 @@ public class CmptRefPrntDescrInp
   public ICmptRefPrntDescrInpObject? As_RefPrntDescrInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntDescrInpObject
   : Schema_parent-descr+Input
   , ICmptRefPrntDescrInpObject

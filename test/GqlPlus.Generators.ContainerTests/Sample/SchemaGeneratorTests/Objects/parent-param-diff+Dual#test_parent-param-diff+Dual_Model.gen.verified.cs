@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_param_diff_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamDiffDual<TA>
   : testRefPrntParamDiffDual<TA>
   , ItestPrntParamDiffDual<TA>
@@ -18,7 +18,7 @@ public class testPrntParamDiffDual<TA>
   public ItestPrntParamDiffDualObject<TA>? As_PrntParamDiffDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamDiffDualObject<TA>
   : testRefPrntParamDiffDualObject<TA>
   , ItestPrntParamDiffDualObject<TA>
@@ -33,7 +33,7 @@ public class testPrntParamDiffDualObject<TA>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamDiffDual<TB>
   : GqlpModelBase
   , ItestRefPrntParamDiffDual<TB>
@@ -42,7 +42,7 @@ public class testRefPrntParamDiffDual<TB>
   public ItestRefPrntParamDiffDualObject<TB>? As_RefPrntParamDiffDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamDiffDualObject<TB>
   : GqlpModelBase
   , ItestRefPrntParamDiffDualObject<TB>

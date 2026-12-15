@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_type_descr_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFieldTypeDescrDual
   : IGqlpInterfaceBase
 {
   ItestFieldTypeDescrDualObject? As_FieldTypeDescrDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFieldTypeDescrDualObject
   : IGqlpInterfaceBase
 {

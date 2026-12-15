@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_selection_inline;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCatOprSlctInln
   : IGqlpInterfaceBase
 {
   ItestCatOprSlctInlnObject? As_CatOprSlctInln { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCatOprSlctInlnObject
   : IGqlpInterfaceBase
 {
@@ -26,7 +26,7 @@ public interface ItestCatOprSlctInlnObject
   ItestAddrOprSlctInln Address { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAddrOprSlctInln
   : IGqlpInterfaceBase
 {
@@ -35,20 +35,20 @@ public interface ItestAddrOprSlctInln
   ItestAddrOprSlctInlnObject? As_AddrOprSlctInln { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAddrOprSlctInlnObject
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFullOprSlctInln
   : IGqlpInterfaceBase
 {
   ItestFullOprSlctInlnObject? As_FullOprSlctInln { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFullOprSlctInlnObject
   : IGqlpInterfaceBase
 {

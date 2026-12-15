@@ -10,21 +10,21 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_field_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestPrntFieldDual
   : ItestRefPrntFieldDual
 {
   ItestPrntFieldDualObject? As_PrntFieldDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestPrntFieldDualObject
   : ItestRefPrntFieldDualObject
 {
   decimal Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefPrntFieldDual
   : IGqlpInterfaceBase
 {
@@ -32,7 +32,7 @@ public interface ItestRefPrntFieldDual
   ItestRefPrntFieldDualObject? As_RefPrntFieldDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefPrntFieldDualObject
   : IGqlpInterfaceBase
 {

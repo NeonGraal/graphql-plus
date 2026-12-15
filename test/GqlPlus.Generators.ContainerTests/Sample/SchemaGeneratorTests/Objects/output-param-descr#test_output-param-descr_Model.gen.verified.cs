@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_output_param_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpParamDescr
   : GqlpModelBase
   , ItestOutpParamDescr
@@ -18,7 +18,7 @@ public class testOutpParamDescr
   public ItestOutpParamDescrObject? As_OutpParamDescr { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpParamDescrObject
   : GqlpModelBase
   , ItestOutpParamDescrObject
@@ -34,7 +34,7 @@ public class testOutpParamDescrObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpParamDescr
   : GqlpModelBase
   , ItestFldOutpParamDescr
@@ -42,7 +42,7 @@ public class testFldOutpParamDescr
   public ItestFldOutpParamDescrObject? As_FldOutpParamDescr { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpParamDescrObject
   : GqlpModelBase
   , ItestFldOutpParamDescrObject
@@ -54,7 +54,7 @@ public class testFldOutpParamDescrObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpParamDescr
   : GqlpModelBase
   , ItestInOutpParamDescr
@@ -63,7 +63,7 @@ public class testInOutpParamDescr
   public ItestInOutpParamDescrObject? As_InOutpParamDescr { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpParamDescrObject
   : GqlpModelBase
   , ItestInOutpParamDescrObject

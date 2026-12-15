@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_alt_obj_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstAltObjInp
   : Schema_constraint-alt-obj+Input
 {
@@ -24,13 +24,13 @@ public interface ICmptCnstAltObjInp
   ICmptCnstAltObjInpObject? As_CnstAltObjInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstAltObjInpObject
   : Schema_constraint-alt-obj+Input
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstAltObjInp<TRef>
   : Schema_constraint-alt-obj+Input
 {
@@ -38,13 +38,13 @@ public interface ICmptRefCnstAltObjInp<TRef>
   ICmptRefCnstAltObjInpObject<TRef>? As_RefCnstAltObjInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstAltObjInpObject<TRef>
   : Schema_constraint-alt-obj+Input
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstAltObjInp
   : Schema_constraint-alt-obj+Input
 {
@@ -52,20 +52,20 @@ public interface ICmptPrntCnstAltObjInp
   ICmptPrntCnstAltObjInpObject? As_PrntCnstAltObjInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstAltObjInpObject
   : Schema_constraint-alt-obj+Input
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstAltObjInp
   : ICmptPrntCnstAltObjInp
 {
   ICmptAltCnstAltObjInpObject? As_AltCnstAltObjInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstAltObjInpObject
   : ICmptPrntCnstAltObjInpObject
 {

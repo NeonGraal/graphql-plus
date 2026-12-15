@@ -13,14 +13,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_descr_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcDescrOutp<TType>
   : Schema_generic-descr+Output
 {
   ICmptGnrcDescrOutpObject<TType>? As_GnrcDescrOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcDescrOutpObject<TType>
   : Schema_generic-descr+Output
 {

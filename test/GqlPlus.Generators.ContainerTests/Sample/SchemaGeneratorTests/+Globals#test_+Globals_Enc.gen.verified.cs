@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp__Globals;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCtgrDscrsEncoder : IEncoder<ItestCtgrDscrsObject>
 {
   public IGqlpValue Encode(ItestCtgrDscrsObject input)
@@ -19,7 +19,7 @@ internal class testCtgrDscrsEncoder : IEncoder<ItestCtgrDscrsObject>
   internal static testCtgrDscrsEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCtgrOutpEncoder : IEncoder<ItestCtgrOutpObject>
 {
   public IGqlpValue Encode(ItestCtgrOutpObject input)
@@ -28,7 +28,7 @@ internal class testCtgrOutpEncoder : IEncoder<ItestCtgrOutpObject>
   internal static testCtgrOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCtgrOutpDescrEncoder : IEncoder<ItestCtgrOutpDescrObject>
 {
   public IGqlpValue Encode(ItestCtgrOutpDescrObject input)
@@ -37,7 +37,7 @@ internal class testCtgrOutpDescrEncoder : IEncoder<ItestCtgrOutpDescrObject>
   internal static testCtgrOutpDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCtgrOutpDictEncoder : IEncoder<ItestCtgrOutpDictObject>
 {
   public IGqlpValue Encode(ItestCtgrOutpDictObject input)
@@ -46,7 +46,7 @@ internal class testCtgrOutpDictEncoder : IEncoder<ItestCtgrOutpDictObject>
   internal static testCtgrOutpDictEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCtgrOutpListEncoder : IEncoder<ItestCtgrOutpListObject>
 {
   public IGqlpValue Encode(ItestCtgrOutpListObject input)
@@ -55,7 +55,7 @@ internal class testCtgrOutpListEncoder : IEncoder<ItestCtgrOutpListObject>
   internal static testCtgrOutpListEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCtgrOutpOptlEncoder : IEncoder<ItestCtgrOutpOptlObject>
 {
   public IGqlpValue Encode(ItestCtgrOutpOptlObject input)
@@ -64,7 +64,7 @@ internal class testCtgrOutpOptlEncoder : IEncoder<ItestCtgrOutpOptlObject>
   internal static testCtgrOutpOptlEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDescrEncoder : IEncoder<ItestDescrObject>
 {
   public IGqlpValue Encode(ItestDescrObject input)
@@ -73,7 +73,7 @@ internal class testDescrEncoder : IEncoder<ItestDescrObject>
   internal static testDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDescrBcksEncoder : IEncoder<ItestDescrBcksObject>
 {
   public IGqlpValue Encode(ItestDescrBcksObject input)
@@ -82,7 +82,7 @@ internal class testDescrBcksEncoder : IEncoder<ItestDescrBcksObject>
   internal static testDescrBcksEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDescrBtwnEncoder : IEncoder<ItestDescrBtwnObject>
 {
   public IGqlpValue Encode(ItestDescrBtwnObject input)
@@ -91,7 +91,7 @@ internal class testDescrBtwnEncoder : IEncoder<ItestDescrBtwnObject>
   internal static testDescrBtwnEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDescrCmplEncoder : IEncoder<ItestDescrCmplObject>
 {
   public IGqlpValue Encode(ItestDescrCmplObject input)
@@ -100,7 +100,7 @@ internal class testDescrCmplEncoder : IEncoder<ItestDescrCmplObject>
   internal static testDescrCmplEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDescrDblEncoder : IEncoder<ItestDescrDblObject>
 {
   public IGqlpValue Encode(ItestDescrDblObject input)
@@ -109,7 +109,7 @@ internal class testDescrDblEncoder : IEncoder<ItestDescrDblObject>
   internal static testDescrDblEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDescrSnglEncoder : IEncoder<ItestDescrSnglObject>
 {
   public IGqlpValue Encode(ItestDescrSnglObject input)
@@ -118,7 +118,7 @@ internal class testDescrSnglEncoder : IEncoder<ItestDescrSnglObject>
   internal static testDescrSnglEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDscrsEncoder : IEncoder<ItestDscrsObject>
 {
   public IGqlpValue Encode(ItestDscrsObject input)
@@ -127,7 +127,7 @@ internal class testDscrsEncoder : IEncoder<ItestDscrsObject>
   internal static testDscrsEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testInDrctParamDictEncoder : IEncoder<ItestInDrctParamDictObject>
 {
   public IGqlpValue Encode(ItestInDrctParamDictObject input)
@@ -136,7 +136,7 @@ internal class testInDrctParamDictEncoder : IEncoder<ItestInDrctParamDictObject>
   internal static testInDrctParamDictEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testInDrctParamInEncoder : IEncoder<ItestInDrctParamInObject>
 {
   public IGqlpValue Encode(ItestInDrctParamInObject input)
@@ -145,7 +145,7 @@ internal class testInDrctParamInEncoder : IEncoder<ItestInDrctParamInObject>
   internal static testInDrctParamInEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testInDrctParamListEncoder : IEncoder<ItestInDrctParamListObject>
 {
   public IGqlpValue Encode(ItestInDrctParamListObject input)
@@ -154,7 +154,7 @@ internal class testInDrctParamListEncoder : IEncoder<ItestInDrctParamListObject>
   internal static testInDrctParamListEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testInDrctParamOptEncoder : IEncoder<ItestInDrctParamOptObject>
 {
   public IGqlpValue Encode(ItestInDrctParamOptObject input)
@@ -163,7 +163,7 @@ internal class testInDrctParamOptEncoder : IEncoder<ItestInDrctParamOptObject>
   internal static testInDrctParamOptEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCatOprCtgrEncoder : IEncoder<ItestCatOprCtgrObject>
 {
   public IGqlpValue Encode(ItestCatOprCtgrObject input)
@@ -172,7 +172,7 @@ internal class testCatOprCtgrEncoder : IEncoder<ItestCatOprCtgrObject>
   internal static testCatOprCtgrEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCatOprDmnEncoder : IEncoder<ItestCatOprDmnObject>
 {
   public IGqlpValue Encode(ItestCatOprDmnObject input)
@@ -181,7 +181,7 @@ internal class testCatOprDmnEncoder : IEncoder<ItestCatOprDmnObject>
   internal static testCatOprDmnEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCatOprDmnArgEncoder : IEncoder<ItestCatOprDmnArgObject>
 {
   public IGqlpValue Encode(ItestCatOprDmnArgObject input)
@@ -190,7 +190,7 @@ internal class testCatOprDmnArgEncoder : IEncoder<ItestCatOprDmnArgObject>
   internal static testCatOprDmnArgEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCatOprDmnModsEncoder : IEncoder<ItestCatOprDmnModsObject>
 {
   public IGqlpValue Encode(ItestCatOprDmnModsObject input)
@@ -199,7 +199,7 @@ internal class testCatOprDmnModsEncoder : IEncoder<ItestCatOprDmnModsObject>
   internal static testCatOprDmnModsEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCatOprDmnVarEncoder : IEncoder<ItestCatOprDmnVarObject>
 {
   public IGqlpValue Encode(ItestCatOprDmnVarObject input)
@@ -208,7 +208,7 @@ internal class testCatOprDmnVarEncoder : IEncoder<ItestCatOprDmnVarObject>
   internal static testCatOprDmnVarEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCatOprSlctEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCatOprSlctObject>
@@ -223,7 +223,7 @@ internal class testCatOprSlctEncoder(
   internal static testCatOprSlctEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAddrOprSlctEncoder : IEncoder<ItestAddrOprSlctObject>
 {
   public IGqlpValue Encode(ItestAddrOprSlctObject input)
@@ -235,7 +235,7 @@ internal class testAddrOprSlctEncoder : IEncoder<ItestAddrOprSlctObject>
   internal static testAddrOprSlctEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCatOprSlctInlnEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCatOprSlctInlnObject>
@@ -250,7 +250,7 @@ internal class testCatOprSlctInlnEncoder(
   internal static testCatOprSlctInlnEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAddrOprSlctInlnEncoder : IEncoder<ItestAddrOprSlctInlnObject>
 {
   public IGqlpValue Encode(ItestAddrOprSlctInlnObject input)
@@ -259,7 +259,7 @@ internal class testAddrOprSlctInlnEncoder : IEncoder<ItestAddrOprSlctInlnObject>
   internal static testAddrOprSlctInlnEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFullOprSlctInlnEncoder : IEncoder<ItestFullOprSlctInlnObject>
 {
   public IGqlpValue Encode(ItestFullOprSlctInlnObject input)
@@ -271,7 +271,7 @@ internal class testFullOprSlctInlnEncoder : IEncoder<ItestFullOprSlctInlnObject>
   internal static testFullOprSlctInlnEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCatOprSlctModsEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCatOprSlctModsObject>
@@ -286,7 +286,7 @@ internal class testCatOprSlctModsEncoder(
   internal static testCatOprSlctModsEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAddrOprSlctModsEncoder : IEncoder<ItestAddrOprSlctModsObject>
 {
   public IGqlpValue Encode(ItestAddrOprSlctModsObject input)
@@ -298,7 +298,7 @@ internal class testAddrOprSlctModsEncoder : IEncoder<ItestAddrOprSlctModsObject>
   internal static testAddrOprSlctModsEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCatOprSlctSprdEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCatOprSlctSprdObject>
@@ -313,7 +313,7 @@ internal class testCatOprSlctSprdEncoder(
   internal static testCatOprSlctSprdEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAddrOprSlctSprdEncoder : IEncoder<ItestAddrOprSlctSprdObject>
 {
   public IGqlpValue Encode(ItestAddrOprSlctSprdObject input)
@@ -325,7 +325,7 @@ internal class testAddrOprSlctSprdEncoder : IEncoder<ItestAddrOprSlctSprdObject>
   internal static testAddrOprSlctSprdEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test__GlobalsEncoders
 {
   public static IEncoderRepositoryBuilder Addtest__GlobalsEncoders(this IEncoderRepositoryBuilder builder)

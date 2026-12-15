@@ -26,7 +26,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Directive;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Directives
   : ICmpt_AndType
 {
@@ -34,21 +34,21 @@ public interface ICmpt_Directives
   ICmpt_DirectivesObject? As__Directives { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DirectivesObject
   : ICmpt_AndTypeObject
 {
   ICmpt_Directive Directive { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Directive
   : ICmpt_Aliased
 {
   ICmpt_DirectiveObject? As__Directive { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DirectiveObject
   : ICmpt_AliasedObject
 {
@@ -57,7 +57,7 @@ public interface ICmpt_DirectiveObject
   IDictionary<Cmpt_Location, GqlpUnit> Locations { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_Location
 {
   Operation,

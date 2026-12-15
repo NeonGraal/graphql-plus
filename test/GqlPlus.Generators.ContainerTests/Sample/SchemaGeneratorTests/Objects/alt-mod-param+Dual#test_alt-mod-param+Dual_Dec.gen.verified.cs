@@ -10,12 +10,12 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_mod_param_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltModParamDualDecoder<TMod>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltAltModParamDualDecoder : NullDecoder<ItestAltAltModParamDualObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -23,7 +23,7 @@ internal class testAltAltModParamDualDecoder : NullDecoder<ItestAltAltModParamDu
   internal static testAltAltModParamDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_alt_mod_param_DualDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_alt_mod_param_DualDecoders(this IDecoderRepositoryBuilder builder)

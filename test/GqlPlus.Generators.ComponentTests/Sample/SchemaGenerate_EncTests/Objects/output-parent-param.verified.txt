@@ -17,7 +17,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_output_parent_param;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptOutpPrntParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptOutpPrntParamObject>
@@ -31,7 +31,7 @@ internal class CmptOutpPrntParamEncoder(
   internal static CmptOutpPrntParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntOutpPrntParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptPrntOutpPrntParamObject>
@@ -44,7 +44,7 @@ internal class CmptPrntOutpPrntParamEncoder(
   internal static CmptPrntOutpPrntParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldOutpPrntParamEncoder : IEncoder<ICmptFldOutpPrntParamObject>
 {
   public IGqlpValue Encode(ICmptFldOutpPrntParamObject input)
@@ -53,7 +53,7 @@ internal class CmptFldOutpPrntParamEncoder : IEncoder<ICmptFldOutpPrntParamObjec
   internal static CmptFldOutpPrntParamEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInOutpPrntParamEncoder : IEncoder<ICmptInOutpPrntParamObject>
 {
   public IGqlpValue Encode(ICmptInOutpPrntParamObject input)
@@ -63,7 +63,7 @@ internal class CmptInOutpPrntParamEncoder : IEncoder<ICmptInOutpPrntParamObject>
   internal static CmptInOutpPrntParamEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntOutpPrntParamInEncoder : IEncoder<ICmptPrntOutpPrntParamInObject>
 {
   public IGqlpValue Encode(ICmptPrntOutpPrntParamInObject input)
@@ -73,7 +73,7 @@ internal class CmptPrntOutpPrntParamInEncoder : IEncoder<ICmptPrntOutpPrntParamI
   internal static CmptPrntOutpPrntParamInEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_output_parent_paramEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_output_parent_paramEncoders(this IEncoderRepositoryBuilder builder)

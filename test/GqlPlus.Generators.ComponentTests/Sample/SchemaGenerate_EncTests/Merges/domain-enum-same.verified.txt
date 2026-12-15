@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_domain_enum_same;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnEnumSameEncoder : IEncoder<ICmptDmnEnumSame>
 {
   public IGqlpValue Encode(ICmptDmnEnumSame input)
@@ -23,7 +23,7 @@ internal class CmptDmnEnumSameEncoder : IEncoder<ICmptDmnEnumSame>
   internal static CmptDmnEnumSameEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_domain_enum_sameEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_domain_enum_sameEncoders(this IEncoderRepositoryBuilder builder)

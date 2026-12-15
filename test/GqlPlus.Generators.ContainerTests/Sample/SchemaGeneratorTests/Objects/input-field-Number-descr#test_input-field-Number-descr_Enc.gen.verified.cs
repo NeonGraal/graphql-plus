@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_input_field_Number_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testInpFieldNmbrDescrEncoder : IEncoder<ItestInpFieldNmbrDescrObject>
 {
   public IGqlpValue Encode(ItestInpFieldNmbrDescrObject input)
@@ -20,7 +20,7 @@ internal class testInpFieldNmbrDescrEncoder : IEncoder<ItestInpFieldNmbrDescrObj
   internal static testInpFieldNmbrDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_input_field_Number_descrEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_input_field_Number_descrEncoders(this IEncoderRepositoryBuilder builder)

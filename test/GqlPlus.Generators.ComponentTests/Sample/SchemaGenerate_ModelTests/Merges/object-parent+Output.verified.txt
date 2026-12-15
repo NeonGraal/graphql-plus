@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_parent_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjPrntOutp
   : CmptRefObjPrntOutp
   , ICmptObjPrntOutp
@@ -23,7 +23,7 @@ public class CmptObjPrntOutp
   public ICmptObjPrntOutpObject? As_ObjPrntOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjPrntOutpObject
   : CmptRefObjPrntOutpObject
   , ICmptObjPrntOutpObject
@@ -35,7 +35,7 @@ public class CmptObjPrntOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefObjPrntOutp
   : Schema_object-parent+Output
   , ICmptRefObjPrntOutp
@@ -43,7 +43,7 @@ public class CmptRefObjPrntOutp
   public ICmptRefObjPrntOutpObject? As_RefObjPrntOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefObjPrntOutpObject
   : Schema_object-parent+Output
   , ICmptRefObjPrntOutpObject

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Schema;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_Req<TT>
   : IGqlpInterfaceBase
 {
@@ -18,13 +18,13 @@ public interface Itest_Req<TT>
   Itest_ReqObject<TT>? As__Req { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_ReqObject<TT>
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_Opt<TT>
   : IGqlpInterfaceBase
 {
@@ -33,13 +33,13 @@ public interface Itest_Opt<TT>
   Itest_OptObject<TT>? As__Opt { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_OptObject<TT>
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_List<TT>
   : IGqlpInterfaceBase
 {
@@ -47,13 +47,13 @@ public interface Itest_List<TT>
   Itest_ListObject<TT>? As__List { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_ListObject<TT>
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_Dict<TK,TT>
   : IGqlpInterfaceBase
 {
@@ -61,13 +61,13 @@ public interface Itest_Dict<TK,TT>
   Itest_DictObject<TK,TT>? As__Dict { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_DictObject<TK,TT>
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_Map<TT>
   : IGqlpInterfaceBase
 {
@@ -75,13 +75,13 @@ public interface Itest_Map<TT>
   Itest_MapObject<TT>? As__Map { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_MapObject<TT>
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_Array<TT>
   : IGqlpInterfaceBase
 {
@@ -89,13 +89,13 @@ public interface Itest_Array<TT>
   Itest_ArrayObject<TT>? As__Array { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_ArrayObject<TT>
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_IfElse<TT>
   : IGqlpInterfaceBase
 {
@@ -103,13 +103,13 @@ public interface Itest_IfElse<TT>
   Itest_IfElseObject<TT>? As__IfElse { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_IfElseObject<TT>
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_Set<TK>
   : IGqlpInterfaceBase
 {
@@ -117,13 +117,13 @@ public interface Itest_Set<TK>
   Itest_SetObject<TK>? As__Set { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_SetObject<TK>
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_Mask<TK>
   : IGqlpInterfaceBase
 {
@@ -131,7 +131,7 @@ public interface Itest_Mask<TK>
   Itest_MaskObject<TK>? As__Mask { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_MaskObject<TK>
   : IGqlpInterfaceBase
 {
@@ -144,14 +144,14 @@ public interface Itest_Key
   T AsA<T>();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface object
   : IGqlpInterfaceBase
 {
   objectObject? As__Any { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface objectObject
   : IGqlpInterfaceBase
 {

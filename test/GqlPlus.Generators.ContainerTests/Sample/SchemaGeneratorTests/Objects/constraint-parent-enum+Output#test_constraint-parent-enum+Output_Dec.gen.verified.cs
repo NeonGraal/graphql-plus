@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_parent_enum_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumCnstPrntEnumOutpDecoder : NullDecoder<testEnumCnstPrntEnumOutp>
 {
   public string parentCnstPrntEnumOutp { get; set; } = default!;
@@ -19,7 +19,7 @@ internal class testEnumCnstPrntEnumOutpDecoder : NullDecoder<testEnumCnstPrntEnu
   internal static testEnumCnstPrntEnumOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testParentCnstPrntEnumOutpDecoder : NullDecoder<testParentCnstPrntEnumOutp>
 {
   public string parentCnstPrntEnumOutp { get; set; } = default!;
@@ -27,7 +27,7 @@ internal class testParentCnstPrntEnumOutpDecoder : NullDecoder<testParentCnstPrn
   internal static testParentCnstPrntEnumOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_constraint_parent_enum_OutputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_constraint_parent_enum_OutputDecoders(this IDecoderRepositoryBuilder builder)

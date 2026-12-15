@@ -21,28 +21,28 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Enum;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_EnumLabel
   : ICmpt_Aliased
 {
   ICmpt_EnumLabelObject? As__EnumLabel { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_EnumLabelObject
   : ICmpt_AliasedObject
 {
   ICmpt_Name EnumType { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_EnumValue
   : ICmpt_TypeRef<ICmpt_TypeKind>
 {
   ICmpt_EnumValueObject? As__EnumValue { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_EnumValueObject
   : ICmpt_TypeRefObject<ICmpt_TypeKind>
 {

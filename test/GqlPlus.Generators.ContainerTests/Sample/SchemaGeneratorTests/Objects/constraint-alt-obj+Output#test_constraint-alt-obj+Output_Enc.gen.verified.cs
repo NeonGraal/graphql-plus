@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_obj_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstAltObjOutpEncoder : IEncoder<ItestCnstAltObjOutpObject>
 {
   public IGqlpValue Encode(ItestCnstAltObjOutpObject input)
@@ -19,14 +19,14 @@ internal class testCnstAltObjOutpEncoder : IEncoder<ItestCnstAltObjOutpObject>
   internal static testCnstAltObjOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstAltObjOutpEncoder<TRef> : IEncoder<ItestRefCnstAltObjOutpObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefCnstAltObjOutpObject<TRef> input)
     => new GqlpUnit();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntCnstAltObjOutpEncoder : IEncoder<ItestPrntCnstAltObjOutpObject>
 {
   public IGqlpValue Encode(ItestPrntCnstAltObjOutpObject input)
@@ -35,7 +35,7 @@ internal class testPrntCnstAltObjOutpEncoder : IEncoder<ItestPrntCnstAltObjOutpO
   internal static testPrntCnstAltObjOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltCnstAltObjOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestAltCnstAltObjOutpObject>
@@ -48,7 +48,7 @@ internal class testAltCnstAltObjOutpEncoder(
   internal static testAltCnstAltObjOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_constraint_alt_obj_OutputEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_constraint_alt_obj_OutputEncoders(this IEncoderRepositoryBuilder builder)

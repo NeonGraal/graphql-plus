@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_descr_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDescrDual
   : GqlpModelBase
   , ItestAltDescrDual
@@ -19,7 +19,7 @@ public class testAltDescrDual
   public ItestAltDescrDualObject? As_AltDescrDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDescrDualObject
   : GqlpModelBase
   , ItestAltDescrDualObject

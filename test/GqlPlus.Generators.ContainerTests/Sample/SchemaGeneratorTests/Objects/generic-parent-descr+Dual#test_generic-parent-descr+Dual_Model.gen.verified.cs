@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_descr_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDescrDual<TType>
   : GqlpModelBase
   , ItestGnrcPrntDescrDual<TType>
@@ -19,7 +19,7 @@ public class testGnrcPrntDescrDual<TType>
   public ItestGnrcPrntDescrDualObject<TType>? As_GnrcPrntDescrDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDescrDualObject<TType>
   : GqlpModelBase
   , ItestGnrcPrntDescrDualObject<TType>

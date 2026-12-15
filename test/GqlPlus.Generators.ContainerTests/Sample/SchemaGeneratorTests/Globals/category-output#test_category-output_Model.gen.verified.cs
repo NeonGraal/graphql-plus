@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_category_output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrOutp
   : GqlpModelBase
   , ItestCtgrOutp
@@ -18,7 +18,7 @@ public class testCtgrOutp
   public ItestCtgrOutpObject? As_CtgrOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrOutpObject
   : GqlpModelBase
   , ItestCtgrOutpObject

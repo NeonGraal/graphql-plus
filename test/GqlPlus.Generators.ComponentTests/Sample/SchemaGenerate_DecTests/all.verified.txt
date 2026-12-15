@@ -37,14 +37,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_all;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGuidDecoder : NullDecoder<ICmptGuid>
 {
 
   internal static CmptGuidDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptOneDecoder : NullDecoder<CmptOne>
 {
   public string Two { get; set; } = default!;
@@ -53,7 +53,7 @@ internal class CmptOneDecoder : NullDecoder<CmptOne>
   internal static CmptOneDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptManyDecoder : NullDecoder<ICmptMany>
 {
   public Guid AsGuid { get; set; } = default!;
@@ -62,7 +62,7 @@ internal class CmptManyDecoder : NullDecoder<ICmptMany>
   internal static CmptManyDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldDecoder : NullDecoder<ICmptFieldObject>
 {
   public ICollection<string> Strings { get; set; } = default!;
@@ -70,7 +70,7 @@ internal class CmptFieldDecoder : NullDecoder<ICmptFieldObject>
   internal static CmptFieldDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptParamDecoder : NullDecoder<ICmptParamObject>
 {
   public ICmptMany? AfterId { get; set; } = default!;
@@ -79,7 +79,7 @@ internal class CmptParamDecoder : NullDecoder<ICmptParamObject>
   internal static CmptParamDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_allDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_allDecoders(this IDecoderRepositoryBuilder builder)

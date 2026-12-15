@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_mod_Boolean_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltModBoolDualEncoder : IEncoder<ItestAltModBoolDualObject>
 {
   public IGqlpValue Encode(ItestAltModBoolDualObject input)
@@ -19,7 +19,7 @@ internal class testAltModBoolDualEncoder : IEncoder<ItestAltModBoolDualObject>
   internal static testAltModBoolDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltAltModBoolDualEncoder : IEncoder<ItestAltAltModBoolDualObject>
 {
   public IGqlpValue Encode(ItestAltAltModBoolDualObject input)
@@ -29,7 +29,7 @@ internal class testAltAltModBoolDualEncoder : IEncoder<ItestAltAltModBoolDualObj
   internal static testAltAltModBoolDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_alt_mod_Boolean_DualEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_alt_mod_Boolean_DualEncoders(this IEncoderRepositoryBuilder builder)

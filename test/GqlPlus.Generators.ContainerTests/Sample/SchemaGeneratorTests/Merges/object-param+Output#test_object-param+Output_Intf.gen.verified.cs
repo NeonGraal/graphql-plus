@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_param_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjParamOutp<TTest,TType>
   : IGqlpInterfaceBase
 {
   ItestObjParamOutpObject<TTest,TType>? As_ObjParamOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjParamOutpObject<TTest,TType>
   : IGqlpInterfaceBase
 {

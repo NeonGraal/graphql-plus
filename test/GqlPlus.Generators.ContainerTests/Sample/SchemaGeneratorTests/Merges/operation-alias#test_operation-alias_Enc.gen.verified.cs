@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_alias;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testOpEncoder : IEncoder<ItestOpObject>
 {
   public IGqlpValue Encode(ItestOpObject input)
@@ -19,7 +19,7 @@ internal class testOpEncoder : IEncoder<ItestOpObject>
   internal static testOpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_operation_aliasEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_operation_aliasEncoders(this IEncoderRepositoryBuilder builder)

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_input_field_Number_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldNmbrDescr
   : GqlpModelBase
   , ItestInpFieldNmbrDescr
@@ -18,7 +18,7 @@ public class testInpFieldNmbrDescr
   public ItestInpFieldNmbrDescrObject? As_InpFieldNmbrDescr { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldNmbrDescrObject
   : GqlpModelBase
   , ItestInpFieldNmbrDescrObject

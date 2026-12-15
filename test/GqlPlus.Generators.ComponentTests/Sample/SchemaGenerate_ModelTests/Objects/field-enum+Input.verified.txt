@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_field_enum_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldEnumInp
   : Schema_field-enum+Input
   , ICmptFieldEnumInp
@@ -22,7 +22,7 @@ public class CmptFieldEnumInp
   public ICmptFieldEnumInpObject? As_FieldEnumInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldEnumInpObject
   : Schema_field-enum+Input
   , ICmptFieldEnumInpObject

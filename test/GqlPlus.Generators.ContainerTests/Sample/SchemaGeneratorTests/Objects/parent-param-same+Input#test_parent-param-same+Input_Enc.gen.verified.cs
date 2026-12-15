@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_param_same_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntParamSameInpEncoder<TA>(
   IEncoderRepository encoders
 ) : IEncoder<ItestPrntParamSameInpObject<TA>>
@@ -22,7 +22,7 @@ internal class testPrntParamSameInpEncoder<TA>(
       .AddEncoded("field", input.Field, _a);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefPrntParamSameInpEncoder<TA> : IEncoder<ItestRefPrntParamSameInpObject<TA>>
 {
   public IGqlpValue Encode(ItestRefPrntParamSameInpObject<TA> input)

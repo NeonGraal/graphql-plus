@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_field_enum_alias_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjFieldEnumAliasOutp
   : IGqlpInterfaceBase
 {
   ItestObjFieldEnumAliasOutpObject? As_ObjFieldEnumAliasOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjFieldEnumAliasOutpObject
   : IGqlpInterfaceBase
 {

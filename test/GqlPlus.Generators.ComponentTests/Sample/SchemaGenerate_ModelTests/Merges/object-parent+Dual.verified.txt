@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_parent_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjPrntDual
   : CmptRefObjPrntDual
   , ICmptObjPrntDual
@@ -23,7 +23,7 @@ public class CmptObjPrntDual
   public ICmptObjPrntDualObject? As_ObjPrntDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjPrntDualObject
   : CmptRefObjPrntDualObject
   , ICmptObjPrntDualObject
@@ -35,7 +35,7 @@ public class CmptObjPrntDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefObjPrntDual
   : Schema_object-parent+Dual
   , ICmptRefObjPrntDual
@@ -43,7 +43,7 @@ public class CmptRefObjPrntDual
   public ICmptRefObjPrntDualObject? As_RefObjPrntDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefObjPrntDualObject
   : Schema_object-parent+Dual
   , ICmptRefObjPrntDualObject

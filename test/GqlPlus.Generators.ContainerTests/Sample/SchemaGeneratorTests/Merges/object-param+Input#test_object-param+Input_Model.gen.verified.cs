@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_param_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamInp<TTest,TType>
   : GqlpModelBase
   , ItestObjParamInp<TTest,TType>
@@ -18,7 +18,7 @@ public class testObjParamInp<TTest,TType>
   public ItestObjParamInpObject<TTest,TType>? As_ObjParamInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamInpObject<TTest,TType>
   : GqlpModelBase
   , ItestObjParamInpObject<TTest,TType>

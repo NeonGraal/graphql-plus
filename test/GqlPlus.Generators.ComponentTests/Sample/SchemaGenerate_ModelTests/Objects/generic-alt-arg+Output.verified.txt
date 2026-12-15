@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_alt_arg_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcAltArgOutp<TType>
   : Schema_generic-alt-arg+Output
   , ICmptGnrcAltArgOutp<TType>
@@ -23,7 +23,7 @@ public class CmptGnrcAltArgOutp<TType>
   public ICmptGnrcAltArgOutpObject<TType>? As_GnrcAltArgOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcAltArgOutpObject<TType>
   : Schema_generic-alt-arg+Output
   , ICmptGnrcAltArgOutpObject<TType>
@@ -35,7 +35,7 @@ public class CmptGnrcAltArgOutpObject<TType>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltArgOutp<TRef>
   : Schema_generic-alt-arg+Output
   , ICmptRefGnrcAltArgOutp<TRef>
@@ -44,7 +44,7 @@ public class CmptRefGnrcAltArgOutp<TRef>
   public ICmptRefGnrcAltArgOutpObject<TRef>? As_RefGnrcAltArgOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltArgOutpObject<TRef>
   : Schema_generic-alt-arg+Output
   , ICmptRefGnrcAltArgOutpObject<TRef>

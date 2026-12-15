@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_field_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntFieldOutp
   : CmptRefPrntFieldOutp
   , ICmptPrntFieldOutp
@@ -22,7 +22,7 @@ public class CmptPrntFieldOutp
   public ICmptPrntFieldOutpObject? As_PrntFieldOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntFieldOutpObject
   : CmptRefPrntFieldOutpObject
   , ICmptPrntFieldOutpObject
@@ -38,7 +38,7 @@ public class CmptPrntFieldOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntFieldOutp
   : Schema_parent-field+Output
   , ICmptRefPrntFieldOutp
@@ -47,7 +47,7 @@ public class CmptRefPrntFieldOutp
   public ICmptRefPrntFieldOutpObject? As_RefPrntFieldOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntFieldOutpObject
   : Schema_parent-field+Output
   , ICmptRefPrntFieldOutpObject

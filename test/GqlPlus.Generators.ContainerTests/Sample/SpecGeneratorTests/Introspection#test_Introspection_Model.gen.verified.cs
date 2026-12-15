@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Introspection;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Schema
   : test_Named
   , Itest_Schema
@@ -18,7 +18,7 @@ public class test_Schema
   public Itest_SchemaObject? As__Schema { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_SchemaObject
   : test_NamedObject
   , Itest_SchemaObject
@@ -52,14 +52,14 @@ public class test_SchemaObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Name
   : GqlpDomainString
   , Itest_Name
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Filter
   : GqlpModelBase
   , Itest_Filter
@@ -68,7 +68,7 @@ public class test_Filter
   public Itest_FilterObject? As__Filter { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_FilterObject
   : GqlpModelBase
   , Itest_FilterObject
@@ -89,14 +89,14 @@ public class test_FilterObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_NameFilter
   : GqlpDomainString
   , Itest_NameFilter
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_CategoryFilter
   : test_Filter
   , Itest_CategoryFilter
@@ -104,7 +104,7 @@ public class test_CategoryFilter
   public Itest_CategoryFilterObject? As__CategoryFilter { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_CategoryFilterObject
   : test_FilterObject
   , Itest_CategoryFilterObject
@@ -121,7 +121,7 @@ public class test_CategoryFilterObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeFilter
   : test_Filter
   , Itest_TypeFilter
@@ -129,7 +129,7 @@ public class test_TypeFilter
   public Itest_TypeFilterObject? As__TypeFilter { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeFilterObject
   : test_FilterObject
   , Itest_TypeFilterObject
@@ -146,7 +146,7 @@ public class test_TypeFilterObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Aliased
   : test_Named
   , Itest_Aliased
@@ -154,7 +154,7 @@ public class test_Aliased
   public Itest_AliasedObject? As__Aliased { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_AliasedObject
   : test_NamedObject
   , Itest_AliasedObject
@@ -171,7 +171,7 @@ public class test_AliasedObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Named
   : test_Described
   , Itest_Named
@@ -179,7 +179,7 @@ public class test_Named
   public Itest_NamedObject? As__Named { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_NamedObject
   : test_DescribedObject
   , Itest_NamedObject
@@ -195,7 +195,7 @@ public class test_NamedObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Described
   : GqlpModelBase
   , Itest_Described
@@ -203,7 +203,7 @@ public class test_Described
   public Itest_DescribedObject? As__Described { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DescribedObject
   : GqlpModelBase
   , Itest_DescribedObject
@@ -218,7 +218,7 @@ public class test_DescribedObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_AndType
   : test_Named
   , Itest_AndType
@@ -227,7 +227,7 @@ public class test_AndType
   public Itest_AndTypeObject? As__AndType { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_AndTypeObject
   : test_NamedObject
   , Itest_AndTypeObject
@@ -244,7 +244,7 @@ public class test_AndTypeObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Categories
   : test_AndType
   , Itest_Categories
@@ -253,7 +253,7 @@ public class test_Categories
   public Itest_CategoriesObject? As__Categories { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_CategoriesObject
   : test_AndTypeObject
   , Itest_CategoriesObject
@@ -271,7 +271,7 @@ public class test_CategoriesObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Category
   : test_Aliased
   , Itest_Category
@@ -279,7 +279,7 @@ public class test_Category
   public Itest_CategoryObject? As__Category { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_CategoryObject
   : test_AliasedObject
   , Itest_CategoryObject
@@ -303,7 +303,7 @@ public class test_CategoryObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Directives
   : test_AndType
   , Itest_Directives
@@ -312,7 +312,7 @@ public class test_Directives
   public Itest_DirectivesObject? As__Directives { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DirectivesObject
   : test_AndTypeObject
   , Itest_DirectivesObject
@@ -330,7 +330,7 @@ public class test_DirectivesObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Directive
   : test_Aliased
   , Itest_Directive
@@ -338,7 +338,7 @@ public class test_Directive
   public Itest_DirectiveObject? As__Directive { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DirectiveObject
   : test_AliasedObject
   , Itest_DirectiveObject
@@ -360,7 +360,7 @@ public class test_DirectiveObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Operations
   : test_AndType
   , Itest_Operations
@@ -369,7 +369,7 @@ public class test_Operations
   public Itest_OperationsObject? As__Operations { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OperationsObject
   : test_AndTypeObject
   , Itest_OperationsObject
@@ -387,7 +387,7 @@ public class test_OperationsObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpDirectives
   : test_Named
   , Itest_OpDirectives
@@ -395,7 +395,7 @@ public class test_OpDirectives
   public Itest_OpDirectivesObject? As__OpDirectives { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpDirectivesObject
   : test_NamedObject
   , Itest_OpDirectivesObject
@@ -412,7 +412,7 @@ public class test_OpDirectivesObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Operation
   : test_Aliased
   , Itest_Operation
@@ -420,7 +420,7 @@ public class test_Operation
   public Itest_OperationObject? As__Operation { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OperationObject
   : test_AliasedObject
   , Itest_OperationObject
@@ -454,7 +454,7 @@ public class test_OperationObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpVariable
   : test_OpDirectives
   , Itest_OpVariable
@@ -462,7 +462,7 @@ public class test_OpVariable
   public Itest_OpVariableObject? As__OpVariable { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpVariableObject
   : test_OpDirectivesObject
   , Itest_OpVariableObject
@@ -484,7 +484,7 @@ public class test_OpVariableObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpDirective
   : test_Named
   , Itest_OpDirective
@@ -492,7 +492,7 @@ public class test_OpDirective
   public Itest_OpDirectiveObject? As__OpDirective { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpDirectiveObject
   : test_NamedObject
   , Itest_OpDirectiveObject
@@ -507,7 +507,7 @@ public class test_OpDirectiveObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpFragment
   : test_OpDirectives
   , Itest_OpFragment
@@ -515,7 +515,7 @@ public class test_OpFragment
   public Itest_OpFragmentObject? As__OpFragment { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpFragmentObject
   : test_OpDirectivesObject
   , Itest_OpFragmentObject
@@ -533,7 +533,7 @@ public class test_OpFragmentObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgument
   : GqlpModelBase
   , Itest_OpArgument
@@ -544,7 +544,7 @@ public class test_OpArgument
   public Itest_OpArgumentObject? As__OpArgument { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgumentObject
   : GqlpModelBase
   , Itest_OpArgumentObject
@@ -556,7 +556,7 @@ public class test_OpArgumentObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgValue
   : GqlpModelBase
   , Itest_OpArgValue
@@ -565,7 +565,7 @@ public class test_OpArgValue
   public Itest_OpArgValueObject? As__OpArgValue { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgValueObject
   : GqlpModelBase
   , Itest_OpArgValueObject
@@ -580,7 +580,7 @@ public class test_OpArgValueObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgList
   : GqlpModelBase
   , Itest_OpArgList
@@ -589,7 +589,7 @@ public class test_OpArgList
   public Itest_OpArgListObject? As__OpArgList { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgListObject
   : GqlpModelBase
   , Itest_OpArgListObject
@@ -601,7 +601,7 @@ public class test_OpArgListObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgMap
   : GqlpModelBase
   , Itest_OpArgMap
@@ -610,7 +610,7 @@ public class test_OpArgMap
   public Itest_OpArgMapObject? As__OpArgMap { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgMapObject
   : GqlpModelBase
   , Itest_OpArgMapObject
@@ -628,7 +628,7 @@ public class test_OpArgMapObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpResult
   : GqlpModelBase
   , Itest_OpResult
@@ -636,7 +636,7 @@ public class test_OpResult
   public Itest_OpResultObject? As__OpResult { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpResultObject
   : GqlpModelBase
   , Itest_OpResultObject
@@ -652,14 +652,14 @@ public class test_OpResultObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Path
   : GqlpDomainString
   , Itest_Path
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpSelection
   : GqlpModelBase
   , Itest_OpSelection
@@ -670,7 +670,7 @@ public class test_OpSelection
   public Itest_OpSelectionObject? As__OpSelection { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpSelectionObject
   : GqlpModelBase
   , Itest_OpSelectionObject
@@ -682,7 +682,7 @@ public class test_OpSelectionObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOpSelectionBase
   : GqlpModelBase
   , ItestOpSelectionBase
@@ -690,7 +690,7 @@ public class testOpSelectionBase
   public ItestOpSelectionBaseObject? As_OpSelectionBase { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOpSelectionBaseObject
   : GqlpModelBase
   , ItestOpSelectionBaseObject
@@ -708,7 +708,7 @@ public class testOpSelectionBaseObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpField
   : testOpSelectionBase
   , Itest_OpField
@@ -716,7 +716,7 @@ public class test_OpField
   public Itest_OpFieldObject? As__OpField { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpFieldObject
   : testOpSelectionBaseObject
   , Itest_OpFieldObject
@@ -735,7 +735,7 @@ public class test_OpFieldObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpInline
   : testOpSelectionBase
   , Itest_OpInline
@@ -743,7 +743,7 @@ public class test_OpInline
   public Itest_OpInlineObject? As__OpInline { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpInlineObject
   : testOpSelectionBaseObject
   , Itest_OpInlineObject
@@ -758,7 +758,7 @@ public class test_OpInlineObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpSpread
   : testOpSelectionBase
   , Itest_OpSpread
@@ -766,7 +766,7 @@ public class test_OpSpread
   public Itest_OpSpreadObject? As__OpSpread { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpSpreadObject
   : testOpSelectionBaseObject
   , Itest_OpSpreadObject
@@ -783,7 +783,7 @@ public class test_OpSpreadObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Setting
   : test_Named
   , Itest_Setting
@@ -791,7 +791,7 @@ public class test_Setting
   public Itest_SettingObject? As__Setting { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_SettingObject
   : test_NamedObject
   , Itest_SettingObject
@@ -808,7 +808,7 @@ public class test_SettingObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Type
   : GqlpModelBase
   , Itest_Type
@@ -827,7 +827,7 @@ public class test_Type
   public Itest_TypeObject? As__Type { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeObject
   : GqlpModelBase
   , Itest_TypeObject
@@ -839,7 +839,7 @@ public class test_TypeObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseType<TTypeKind>
   : test_Aliased
   , Itest_BaseType<TTypeKind>
@@ -847,7 +847,7 @@ public class test_BaseType<TTypeKind>
   public Itest_BaseTypeObject<TTypeKind>? As__BaseType { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseTypeObject<TTypeKind>
   : test_AliasedObject
   , Itest_BaseTypeObject<TTypeKind>
@@ -865,7 +865,7 @@ public class test_BaseTypeObject<TTypeKind>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ChildType<TTypeKind,TParent>
   : test_BaseType<TTypeKind>
   , Itest_ChildType<TTypeKind,TParent>
@@ -873,7 +873,7 @@ public class test_ChildType<TTypeKind,TParent>
   public Itest_ChildTypeObject<TTypeKind,TParent>? As__ChildType { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ChildTypeObject<TTypeKind,TParent>
   : test_BaseTypeObject<TTypeKind>
   , Itest_ChildTypeObject<TTypeKind,TParent>
@@ -892,7 +892,7 @@ public class test_ChildTypeObject<TTypeKind,TParent>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ParentType<TTypeKind,TItem,TAllItem>
   : test_ChildType<TTypeKind, Itest_Named>
   , Itest_ParentType<TTypeKind,TItem,TAllItem>
@@ -900,7 +900,7 @@ public class test_ParentType<TTypeKind,TItem,TAllItem>
   public Itest_ParentTypeObject<TTypeKind,TItem,TAllItem>? As__ParentType { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ParentTypeObject<TTypeKind,TItem,TAllItem>
   : test_ChildTypeObject<TTypeKind, Itest_Named>
   , Itest_ParentTypeObject<TTypeKind,TItem,TAllItem>
@@ -923,7 +923,7 @@ public class test_ParentTypeObject<TTypeKind,TItem,TAllItem>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeRef<TTypeKind>
   : test_Named
   , Itest_TypeRef<TTypeKind>
@@ -931,7 +931,7 @@ public class test_TypeRef<TTypeKind>
   public Itest_TypeRefObject<TTypeKind>? As__TypeRef { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeRefObject<TTypeKind>
   : test_NamedObject
   , Itest_TypeRefObject<TTypeKind>
@@ -948,7 +948,7 @@ public class test_TypeRefObject<TTypeKind>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeSimple
   : GqlpModelBase
   , Itest_TypeSimple
@@ -960,7 +960,7 @@ public class test_TypeSimple
   public Itest_TypeSimpleObject? As__TypeSimple { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeSimpleObject
   : GqlpModelBase
   , Itest_TypeSimpleObject
@@ -972,7 +972,7 @@ public class test_TypeSimpleObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Collections
   : GqlpModelBase
   , Itest_Collections
@@ -983,7 +983,7 @@ public class test_Collections
   public Itest_CollectionsObject? As__Collections { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_CollectionsObject
   : GqlpModelBase
   , Itest_CollectionsObject
@@ -995,7 +995,7 @@ public class test_CollectionsObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifierKeyed<TModifierKind>
   : test_Modifier<TModifierKind>
   , Itest_ModifierKeyed<TModifierKind>
@@ -1003,7 +1003,7 @@ public class test_ModifierKeyed<TModifierKind>
   public Itest_ModifierKeyedObject<TModifierKind>? As__ModifierKeyed { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifierKeyedObject<TModifierKind>
   : test_ModifierObject<TModifierKind>
   , Itest_ModifierKeyedObject<TModifierKind>
@@ -1022,7 +1022,7 @@ public class test_ModifierKeyedObject<TModifierKind>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Modifiers
   : GqlpModelBase
   , Itest_Modifiers
@@ -1033,7 +1033,7 @@ public class test_Modifiers
   public Itest_ModifiersObject? As__Modifiers { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifiersObject
   : GqlpModelBase
   , Itest_ModifiersObject
@@ -1045,7 +1045,7 @@ public class test_ModifiersObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Modifier<TModifierKind>
   : GqlpModelBase
   , Itest_Modifier<TModifierKind>
@@ -1053,7 +1053,7 @@ public class test_Modifier<TModifierKind>
   public Itest_ModifierObject<TModifierKind>? As__Modifier { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifierObject<TModifierKind>
   : GqlpModelBase
   , Itest_ModifierObject<TModifierKind>
@@ -1068,7 +1068,7 @@ public class test_ModifierObject<TModifierKind>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainRef<TDomainKind>
   : test_TypeRef<test_TypeKind>
   , Itest_DomainRef<TDomainKind>
@@ -1076,7 +1076,7 @@ public class test_DomainRef<TDomainKind>
   public Itest_DomainRefObject<TDomainKind>? As__DomainRef { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainRefObject<TDomainKind>
   : test_TypeRefObject<test_TypeKind>
   , Itest_DomainRefObject<TDomainKind>
@@ -1093,7 +1093,7 @@ public class test_DomainRefObject<TDomainKind>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseDomain<TDomainKind,TItem,TDomainItem>
   : test_ParentType<test_TypeKind, TItem, TDomainItem>
   , Itest_BaseDomain<TDomainKind,TItem,TDomainItem>
@@ -1101,7 +1101,7 @@ public class test_BaseDomain<TDomainKind,TItem,TDomainItem>
   public Itest_BaseDomainObject<TDomainKind,TItem,TDomainItem>? As__BaseDomain { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseDomainObject<TDomainKind,TItem,TDomainItem>
   : test_ParentTypeObject<test_TypeKind, TItem, TDomainItem>
   , Itest_BaseDomainObject<TDomainKind,TItem,TDomainItem>
@@ -1122,7 +1122,7 @@ public class test_BaseDomainObject<TDomainKind,TItem,TDomainItem>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseDomainItem
   : test_Described
   , Itest_BaseDomainItem
@@ -1130,7 +1130,7 @@ public class test_BaseDomainItem
   public Itest_BaseDomainItemObject? As__BaseDomainItem { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseDomainItemObject
   : test_DescribedObject
   , Itest_BaseDomainItemObject
@@ -1146,7 +1146,7 @@ public class test_BaseDomainItemObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItem<TItem>
   : GqlpModelBase
   , Itest_DomainItem<TItem>
@@ -1155,7 +1155,7 @@ public class test_DomainItem<TItem>
   public Itest_DomainItemObject<TItem>? As__DomainItem { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemObject<TItem>
   : GqlpModelBase
   , Itest_DomainItemObject<TItem>
@@ -1170,7 +1170,7 @@ public class test_DomainItemObject<TItem>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainValue<TDomainKind,TValue>
   : test_DomainRef<TDomainKind>
   , Itest_DomainValue<TDomainKind,TValue>
@@ -1179,7 +1179,7 @@ public class test_DomainValue<TDomainKind,TValue>
   public Itest_DomainValueObject<TDomainKind,TValue>? As__DomainValue { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainValueObject<TDomainKind,TValue>
   : test_DomainRefObject<TDomainKind>
   , Itest_DomainValueObject<TDomainKind,TValue>
@@ -1197,7 +1197,7 @@ public class test_DomainValueObject<TDomainKind,TValue>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BasicValue
   : GqlpModelBase
   , Itest_BasicValue
@@ -1209,7 +1209,7 @@ public class test_BasicValue
   public Itest_BasicValueObject? As__BasicValue { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BasicValueObject
   : GqlpModelBase
   , Itest_BasicValueObject
@@ -1221,7 +1221,7 @@ public class test_BasicValueObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainTrueFalse
   : test_BaseDomainItem
   , Itest_DomainTrueFalse
@@ -1229,7 +1229,7 @@ public class test_DomainTrueFalse
   public Itest_DomainTrueFalseObject? As__DomainTrueFalse { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainTrueFalseObject
   : test_BaseDomainItemObject
   , Itest_DomainTrueFalseObject
@@ -1246,7 +1246,7 @@ public class test_DomainTrueFalseObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemTrueFalse
   : test_DomainItem<Itest_DomainTrueFalse>
   , Itest_DomainItemTrueFalse
@@ -1254,7 +1254,7 @@ public class test_DomainItemTrueFalse
   public Itest_DomainItemTrueFalseObject? As__DomainItemTrueFalse { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemTrueFalseObject
   : test_DomainItemObject<Itest_DomainTrueFalse>
   , Itest_DomainItemTrueFalseObject
@@ -1267,7 +1267,7 @@ public class test_DomainItemTrueFalseObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainLabel
   : test_BaseDomainItem
   , Itest_DomainLabel
@@ -1275,7 +1275,7 @@ public class test_DomainLabel
   public Itest_DomainLabelObject? As__DomainLabel { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainLabelObject
   : test_BaseDomainItemObject
   , Itest_DomainLabelObject
@@ -1292,7 +1292,7 @@ public class test_DomainLabelObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemLabel
   : test_DomainItem<Itest_DomainLabel>
   , Itest_DomainItemLabel
@@ -1300,7 +1300,7 @@ public class test_DomainItemLabel
   public Itest_DomainItemLabelObject? As__DomainItemLabel { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemLabelObject
   : test_DomainItemObject<Itest_DomainLabel>
   , Itest_DomainItemLabelObject
@@ -1313,7 +1313,7 @@ public class test_DomainItemLabelObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainRange
   : test_BaseDomainItem
   , Itest_DomainRange
@@ -1321,7 +1321,7 @@ public class test_DomainRange
   public Itest_DomainRangeObject? As__DomainRange { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainRangeObject
   : test_BaseDomainItemObject
   , Itest_DomainRangeObject
@@ -1337,7 +1337,7 @@ public class test_DomainRangeObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemRange
   : test_DomainItem<Itest_DomainRange>
   , Itest_DomainItemRange
@@ -1345,7 +1345,7 @@ public class test_DomainItemRange
   public Itest_DomainItemRangeObject? As__DomainItemRange { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemRangeObject
   : test_DomainItemObject<Itest_DomainRange>
   , Itest_DomainItemRangeObject
@@ -1358,7 +1358,7 @@ public class test_DomainItemRangeObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainRegex
   : test_BaseDomainItem
   , Itest_DomainRegex
@@ -1366,7 +1366,7 @@ public class test_DomainRegex
   public Itest_DomainRegexObject? As__DomainRegex { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainRegexObject
   : test_BaseDomainItemObject
   , Itest_DomainRegexObject
@@ -1383,7 +1383,7 @@ public class test_DomainRegexObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemRegex
   : test_DomainItem<Itest_DomainRegex>
   , Itest_DomainItemRegex
@@ -1391,7 +1391,7 @@ public class test_DomainItemRegex
   public Itest_DomainItemRegexObject? As__DomainItemRegex { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemRegexObject
   : test_DomainItemObject<Itest_DomainRegex>
   , Itest_DomainItemRegexObject
@@ -1404,7 +1404,7 @@ public class test_DomainItemRegexObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_EnumLabel
   : test_Aliased
   , Itest_EnumLabel
@@ -1412,7 +1412,7 @@ public class test_EnumLabel
   public Itest_EnumLabelObject? As__EnumLabel { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_EnumLabelObject
   : test_AliasedObject
   , Itest_EnumLabelObject
@@ -1430,7 +1430,7 @@ public class test_EnumLabelObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_EnumValue
   : test_TypeRef<test_TypeKind>
   , Itest_EnumValue
@@ -1438,7 +1438,7 @@ public class test_EnumValue
   public Itest_EnumValueObject? As__EnumValue { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_EnumValueObject
   : test_TypeRefObject<test_TypeKind>
   , Itest_EnumValueObject
@@ -1455,7 +1455,7 @@ public class test_EnumValueObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_UnionRef
   : test_TypeRef<test_SimpleKind>
   , Itest_UnionRef
@@ -1463,7 +1463,7 @@ public class test_UnionRef
   public Itest_UnionRefObject? As__UnionRef { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_UnionRefObject
   : test_TypeRefObject<test_SimpleKind>
   , Itest_UnionRefObject
@@ -1478,7 +1478,7 @@ public class test_UnionRefObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_UnionMember
   : test_UnionRef
   , Itest_UnionMember
@@ -1486,7 +1486,7 @@ public class test_UnionMember
   public Itest_UnionMemberObject? As__UnionMember { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_UnionMemberObject
   : test_UnionRefObject
   , Itest_UnionMemberObject
@@ -1504,7 +1504,7 @@ public class test_UnionMemberObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjectKind
   : GqlpDomainEnum
   , Itest_ObjectKind
@@ -1512,7 +1512,7 @@ public class test_ObjectKind
   public new test_TypeKind? Value { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeObject<TObjectKind,TField>
   : test_ChildType<TObjectKind, Itest_ObjBase>
   , Itest_TypeObject<TObjectKind,TField>
@@ -1520,7 +1520,7 @@ public class test_TypeObject<TObjectKind,TField>
   public Itest_TypeObjectObject<TObjectKind,TField>? As__TypeObject { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeObjectObject<TObjectKind,TField>
   : test_ChildTypeObject<TObjectKind, Itest_ObjBase>
   , Itest_TypeObjectObject<TObjectKind,TField>
@@ -1552,7 +1552,7 @@ public class test_TypeObjectObject<TObjectKind,TField>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjTypeParam
   : test_Named
   , Itest_ObjTypeParam
@@ -1560,7 +1560,7 @@ public class test_ObjTypeParam
   public Itest_ObjTypeParamObject? As__ObjTypeParam { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjTypeParamObject
   : test_NamedObject
   , Itest_ObjTypeParamObject
@@ -1577,7 +1577,7 @@ public class test_ObjTypeParamObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjBase
   : test_Named
   , Itest_ObjBase
@@ -1586,7 +1586,7 @@ public class test_ObjBase
   public Itest_ObjBaseObject? As__ObjBase { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjBaseObject
   : test_NamedObject
   , Itest_ObjBaseObject
@@ -1603,7 +1603,7 @@ public class test_ObjBaseObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjTypeArg
   : test_TypeRef<test_TypeKind>
   , Itest_ObjTypeArg
@@ -1612,7 +1612,7 @@ public class test_ObjTypeArg
   public Itest_ObjTypeArgObject? As__ObjTypeArg { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjTypeArgObject
   : test_TypeRefObject<test_TypeKind>
   , Itest_ObjTypeArgObject
@@ -1628,7 +1628,7 @@ public class test_ObjTypeArgObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeParam
   : test_Described
   , Itest_TypeParam
@@ -1636,7 +1636,7 @@ public class test_TypeParam
   public Itest_TypeParamObject? As__TypeParam { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeParamObject
   : test_DescribedObject
   , Itest_TypeParamObject
@@ -1652,7 +1652,7 @@ public class test_TypeParamObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjAlternate
   : GqlpModelBase
   , Itest_ObjAlternate
@@ -1661,7 +1661,7 @@ public class test_ObjAlternate
   public Itest_ObjAlternateObject? As__ObjAlternate { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjAlternateObject
   : GqlpModelBase
   , Itest_ObjAlternateObject
@@ -1679,7 +1679,7 @@ public class test_ObjAlternateObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjAlternateEnum
   : test_TypeRef<test_TypeKind>
   , Itest_ObjAlternateEnum
@@ -1687,7 +1687,7 @@ public class test_ObjAlternateEnum
   public Itest_ObjAlternateEnumObject? As__ObjAlternateEnum { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjAlternateEnumObject
   : test_TypeRefObject<test_TypeKind>
   , Itest_ObjAlternateEnumObject
@@ -1704,7 +1704,7 @@ public class test_ObjAlternateEnumObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjectFor<TFor>
   : GqlpModelBase
   , Itest_ObjectFor<TFor>
@@ -1713,7 +1713,7 @@ public class test_ObjectFor<TFor>
   public Itest_ObjectForObject<TFor>? As__ObjectFor { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjectForObject<TFor>
   : GqlpModelBase
   , Itest_ObjectForObject<TFor>
@@ -1728,7 +1728,7 @@ public class test_ObjectForObject<TFor>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjField<TType>
   : test_Aliased
   , Itest_ObjField<TType>
@@ -1736,7 +1736,7 @@ public class test_ObjField<TType>
   public Itest_ObjFieldObject<TType>? As__ObjField { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjFieldObject<TType>
   : test_AliasedObject
   , Itest_ObjFieldObject<TType>
@@ -1754,7 +1754,7 @@ public class test_ObjFieldObject<TType>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjFieldType
   : test_ObjBase
   , Itest_ObjFieldType
@@ -1763,7 +1763,7 @@ public class test_ObjFieldType
   public Itest_ObjFieldTypeObject? As__ObjFieldType { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjFieldTypeObject
   : test_ObjBaseObject
   , Itest_ObjFieldTypeObject
@@ -1781,7 +1781,7 @@ public class test_ObjFieldTypeObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjFieldEnum
   : test_TypeRef<test_TypeKind>
   , Itest_ObjFieldEnum
@@ -1789,7 +1789,7 @@ public class test_ObjFieldEnum
   public Itest_ObjFieldEnumObject? As__ObjFieldEnum { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjFieldEnumObject
   : test_TypeRefObject<test_TypeKind>
   , Itest_ObjFieldEnumObject
@@ -1806,7 +1806,7 @@ public class test_ObjFieldEnumObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ForParam<TType>
   : GqlpModelBase
   , Itest_ForParam<TType>
@@ -1816,7 +1816,7 @@ public class test_ForParam<TType>
   public Itest_ForParamObject<TType>? As__ForParam { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ForParamObject<TType>
   : GqlpModelBase
   , Itest_ForParamObject<TType>
@@ -1828,7 +1828,7 @@ public class test_ForParamObject<TType>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DualField
   : test_ObjField<Itest_ObjFieldType>
   , Itest_DualField
@@ -1836,7 +1836,7 @@ public class test_DualField
   public Itest_DualFieldObject? As__DualField { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DualFieldObject
   : test_ObjFieldObject<Itest_ObjFieldType>
   , Itest_DualFieldObject
@@ -1852,7 +1852,7 @@ public class test_DualFieldObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_InputField
   : test_ObjField<Itest_InputFieldType>
   , Itest_InputField
@@ -1860,7 +1860,7 @@ public class test_InputField
   public Itest_InputFieldObject? As__InputField { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_InputFieldObject
   : test_ObjFieldObject<Itest_InputFieldType>
   , Itest_InputFieldObject
@@ -1876,7 +1876,7 @@ public class test_InputFieldObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_InputFieldType
   : test_ObjFieldType
   , Itest_InputFieldType
@@ -1884,7 +1884,7 @@ public class test_InputFieldType
   public Itest_InputFieldTypeObject? As__InputFieldType { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_InputFieldTypeObject
   : test_ObjFieldTypeObject
   , Itest_InputFieldTypeObject
@@ -1901,7 +1901,7 @@ public class test_InputFieldTypeObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OutputField
   : test_ObjField<Itest_ObjFieldType>
   , Itest_OutputField
@@ -1909,7 +1909,7 @@ public class test_OutputField
   public Itest_OutputFieldObject? As__OutputField { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OutputFieldObject
   : test_ObjFieldObject<Itest_ObjFieldType>
   , Itest_OutputFieldObject
@@ -1925,7 +1925,7 @@ public class test_OutputFieldObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OutputFieldType
   : test_ObjFieldType
   , Itest_OutputFieldType
@@ -1933,7 +1933,7 @@ public class test_OutputFieldType
   public Itest_OutputFieldTypeObject? As__OutputFieldType { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OutputFieldTypeObject
   : test_ObjFieldTypeObject
   , Itest_OutputFieldTypeObject

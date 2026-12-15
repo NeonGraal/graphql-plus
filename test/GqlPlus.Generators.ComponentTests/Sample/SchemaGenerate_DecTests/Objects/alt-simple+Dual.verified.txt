@@ -13,14 +13,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_simple_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltSmplDualDecoder : NullDecoder<ICmptAltSmplDualObject>
 {
 
   internal static CmptAltSmplDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_alt_simple_DualDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_alt_simple_DualDecoders(this IDecoderRepositoryBuilder builder)

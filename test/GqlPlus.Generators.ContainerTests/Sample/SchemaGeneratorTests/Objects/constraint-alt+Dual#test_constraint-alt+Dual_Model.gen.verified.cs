@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDual<TType>
   : GqlpModelBase
   , ItestCnstAltDual<TType>
@@ -19,7 +19,7 @@ public class testCnstAltDual<TType>
   public ItestCnstAltDualObject<TType>? As_CnstAltDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDualObject<TType>
   : GqlpModelBase
   , ItestCnstAltDualObject<TType>

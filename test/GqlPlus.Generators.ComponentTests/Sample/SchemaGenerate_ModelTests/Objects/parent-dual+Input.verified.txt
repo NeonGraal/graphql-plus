@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_dual_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDualInp
   : CmptRefPrntDualInp
   , ICmptPrntDualInp
@@ -22,7 +22,7 @@ public class CmptPrntDualInp
   public ICmptPrntDualInpObject? As_PrntDualInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDualInpObject
   : CmptRefPrntDualInpObject
   , ICmptPrntDualInpObject
@@ -35,7 +35,7 @@ public class CmptPrntDualInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntDualInp
   : Schema_parent-dual+Input
   , ICmptRefPrntDualInp
@@ -44,7 +44,7 @@ public class CmptRefPrntDualInp
   public ICmptRefPrntDualInpObject? As_RefPrntDualInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntDualInpObject
   : Schema_parent-dual+Input
   , ICmptRefPrntDualInpObject

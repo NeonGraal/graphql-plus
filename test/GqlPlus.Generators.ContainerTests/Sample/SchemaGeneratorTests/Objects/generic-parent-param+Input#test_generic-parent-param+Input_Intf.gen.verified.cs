@@ -10,20 +10,20 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_param_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestGnrcPrntParamInp
   : ItestRefGnrcPrntParamInp<ItestAltGnrcPrntParamInp>
 {
   ItestGnrcPrntParamInpObject? As_GnrcPrntParamInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestGnrcPrntParamInpObject
   : ItestRefGnrcPrntParamInpObject<ItestAltGnrcPrntParamInp>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefGnrcPrntParamInp<TRef>
   : IGqlpInterfaceBase
 {
@@ -31,13 +31,13 @@ public interface ItestRefGnrcPrntParamInp<TRef>
   ItestRefGnrcPrntParamInpObject<TRef>? As_RefGnrcPrntParamInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefGnrcPrntParamInpObject<TRef>
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltGnrcPrntParamInp
   : IGqlpInterfaceBase
 {
@@ -45,7 +45,7 @@ public interface ItestAltGnrcPrntParamInp
   ItestAltGnrcPrntParamInpObject? As_AltGnrcPrntParamInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltGnrcPrntParamInpObject
   : IGqlpInterfaceBase
 {

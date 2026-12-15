@@ -10,20 +10,20 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_enum_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstEnumInpDecoder : NullDecoder<ItestCnstEnumInpObject>
 {
 
   internal static testCnstEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstEnumInpDecoder<TType>
 {
   public TType Field { get; set; } = default!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumCnstEnumInpDecoder : NullDecoder<testEnumCnstEnumInp>
 {
   public string cnstEnumInp { get; set; } = default!;
@@ -31,7 +31,7 @@ internal class testEnumCnstEnumInpDecoder : NullDecoder<testEnumCnstEnumInp>
   internal static testEnumCnstEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_constraint_enum_InputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_constraint_enum_InputDecoders(this IDecoderRepositoryBuilder builder)

@@ -15,14 +15,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_output_param_mod_param;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptOutpParamModParam<TMod>
   : Schema_output-param-mod-param
 {
   ICmptOutpParamModParamObject<TMod>? As_OutpParamModParam { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptOutpParamModParamObject<TMod>
   : Schema_output-param-mod-param
 {
@@ -30,7 +30,7 @@ public interface ICmptOutpParamModParamObject<TMod>
   ICmptDomOutpParamModParam? Field();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptInOutpParamModParam
   : Schema_output-param-mod-param
 {
@@ -38,14 +38,14 @@ public interface ICmptInOutpParamModParam
   ICmptInOutpParamModParamObject? As_InOutpParamModParam { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptInOutpParamModParamObject
   : Schema_output-param-mod-param
 {
   decimal Param { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDomOutpParamModParam
   : IGqlpDomainNumber
 {

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_alt_enum_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltEnumDual
   : GqlpModelBase
   , ItestObjAltEnumDual
@@ -20,7 +20,7 @@ public class testObjAltEnumDual
   public ItestObjAltEnumDualObject? As_ObjAltEnumDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltEnumDualObject
   : GqlpModelBase
   , ItestObjAltEnumDualObject

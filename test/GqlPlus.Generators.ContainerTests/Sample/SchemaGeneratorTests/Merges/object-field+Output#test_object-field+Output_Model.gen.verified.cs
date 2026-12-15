@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_field_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldOutp
   : GqlpModelBase
   , ItestObjFieldOutp
@@ -18,7 +18,7 @@ public class testObjFieldOutp
   public ItestObjFieldOutpObject? As_ObjFieldOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldOutpObject
   : GqlpModelBase
   , ItestObjFieldOutpObject
@@ -33,7 +33,7 @@ public class testObjFieldOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldOutp
   : GqlpModelBase
   , ItestFldObjFieldOutp
@@ -41,7 +41,7 @@ public class testFldObjFieldOutp
   public ItestFldObjFieldOutpObject? As_FldObjFieldOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldOutpObject
   : GqlpModelBase
   , ItestFldObjFieldOutpObject

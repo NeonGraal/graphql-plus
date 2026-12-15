@@ -15,28 +15,28 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_domain_number_parent;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnNmbrPrntDecoder : NullDecoder<ICmptDmnNmbrPrnt>
 {
 
   internal static CmptDmnNmbrPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntDmnNmbrPrntDecoder : NullDecoder<ICmptPrntDmnNmbrPrnt>
 {
 
   internal static CmptPrntDmnNmbrPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRegexDmnNmbrPrntDecoder : NullDecoder<ICmptRegexDmnNmbrPrnt>
 {
 
   internal static CmptRegexDmnNmbrPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_domain_number_parentDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_domain_number_parentDecoders(this IDecoderRepositoryBuilder builder)

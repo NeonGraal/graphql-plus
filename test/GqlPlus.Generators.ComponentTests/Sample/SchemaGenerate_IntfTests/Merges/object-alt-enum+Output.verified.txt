@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_alt_enum_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjAltEnumOutp
   : Schema_object-alt-enum+Output
 {
@@ -23,7 +23,7 @@ public interface ICmptObjAltEnumOutp
   ICmptObjAltEnumOutpObject? As_ObjAltEnumOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjAltEnumOutpObject
   : Schema_object-alt-enum+Output
 {

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_arg_descr_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgDescrDual<TType>
   : GqlpModelBase
   , ItestGnrcAltArgDescrDual<TType>
@@ -19,7 +19,7 @@ public class testGnrcAltArgDescrDual<TType>
   public ItestGnrcAltArgDescrDualObject<TType>? As_GnrcAltArgDescrDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgDescrDualObject<TType>
   : GqlpModelBase
   , ItestGnrcAltArgDescrDualObject<TType>
@@ -31,7 +31,7 @@ public class testGnrcAltArgDescrDualObject<TType>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgDescrDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgDescrDual<TRef>
@@ -40,7 +40,7 @@ public class testRefGnrcAltArgDescrDual<TRef>
   public ItestRefGnrcAltArgDescrDualObject<TRef>? As_RefGnrcAltArgDescrDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgDescrDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgDescrDualObject<TRef>

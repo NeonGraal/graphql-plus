@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_directive_param_list;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testInDrctParamListDecoder : NullDecoder<ItestInDrctParamListObject>
 {
 
   internal static testInDrctParamListDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_directive_param_listDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_directive_param_listDecoders(this IDecoderRepositoryBuilder builder)

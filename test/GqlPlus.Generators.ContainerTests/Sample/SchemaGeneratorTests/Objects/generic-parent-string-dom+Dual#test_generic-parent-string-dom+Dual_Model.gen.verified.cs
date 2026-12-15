@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_string_dom_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntStrDomDual
   : testFieldGnrcPrntStrDomDual<ItestDomGnrcPrntStrDomDual>
   , ItestGnrcPrntStrDomDual
@@ -18,7 +18,7 @@ public class testGnrcPrntStrDomDual
   public ItestGnrcPrntStrDomDualObject? As_GnrcPrntStrDomDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntStrDomDualObject
   : testFieldGnrcPrntStrDomDualObject<ItestDomGnrcPrntStrDomDual>
   , ItestGnrcPrntStrDomDualObject
@@ -31,7 +31,7 @@ public class testGnrcPrntStrDomDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntStrDomDual<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntStrDomDual<TRef>
@@ -39,7 +39,7 @@ public class testFieldGnrcPrntStrDomDual<TRef>
   public ItestFieldGnrcPrntStrDomDualObject<TRef>? As_FieldGnrcPrntStrDomDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntStrDomDualObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntStrDomDualObject<TRef>
@@ -54,7 +54,7 @@ public class testFieldGnrcPrntStrDomDualObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomGnrcPrntStrDomDual
   : GqlpDomainString
   , ItestDomGnrcPrntStrDomDual

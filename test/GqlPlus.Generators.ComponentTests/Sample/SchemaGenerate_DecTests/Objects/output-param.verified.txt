@@ -15,14 +15,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_output_param;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldOutpParamDecoder : NullDecoder<ICmptFldOutpParamObject>
 {
 
   internal static CmptFldOutpParamDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInOutpParamDecoder : NullDecoder<ICmptInOutpParamObject>
 {
   public decimal Param { get; set; } = default!;
@@ -30,7 +30,7 @@ internal class CmptInOutpParamDecoder : NullDecoder<ICmptInOutpParamObject>
   internal static CmptInOutpParamDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_output_paramDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_output_paramDecoders(this IDecoderRepositoryBuilder builder)

@@ -16,34 +16,34 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_field_dual_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstFieldDualInp
   : ICmptRefCnstFieldDualInp<ICmptAltCnstFieldDualInp>
 {
   ICmptCnstFieldDualInpObject? As_CnstFieldDualInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstFieldDualInpObject
   : ICmptRefCnstFieldDualInpObject<ICmptAltCnstFieldDualInp>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstFieldDualInp<TRef>
   : Schema_constraint-field-dual+Input
 {
   ICmptRefCnstFieldDualInpObject<TRef>? As_RefCnstFieldDualInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstFieldDualInpObject<TRef>
   : Schema_constraint-field-dual+Input
 {
   TRef Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstFieldDualInp
   : Schema_constraint-field-dual+Input
 {
@@ -51,20 +51,20 @@ public interface ICmptPrntCnstFieldDualInp
   ICmptPrntCnstFieldDualInpObject? As_PrntCnstFieldDualInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstFieldDualInpObject
   : Schema_constraint-field-dual+Input
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstFieldDualInp
   : ICmptPrntCnstFieldDualInp
 {
   ICmptAltCnstFieldDualInpObject? As_AltCnstFieldDualInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstFieldDualInpObject
   : ICmptPrntCnstFieldDualInpObject
 {

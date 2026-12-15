@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_mod_param_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModParamOutp<TMod>
   : GqlpModelBase
   , ItestFieldModParamOutp<TMod>
@@ -18,7 +18,7 @@ public class testFieldModParamOutp<TMod>
   public ItestFieldModParamOutpObject<TMod>? As_FieldModParamOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModParamOutpObject<TMod>
   : GqlpModelBase
   , ItestFieldModParamOutpObject<TMod>
@@ -33,7 +33,7 @@ public class testFieldModParamOutpObject<TMod>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldModParamOutp
   : GqlpModelBase
   , ItestFldFieldModParamOutp
@@ -42,7 +42,7 @@ public class testFldFieldModParamOutp
   public ItestFldFieldModParamOutpObject? As_FldFieldModParamOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldModParamOutpObject
   : GqlpModelBase
   , ItestFldFieldModParamOutpObject

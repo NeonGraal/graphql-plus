@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_field_domain_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstFieldDmnDual
   : CmptRefCnstFieldDmnDual<ICmptDomCnstFieldDmnDual>
   , ICmptCnstFieldDmnDual
@@ -23,7 +23,7 @@ public class CmptCnstFieldDmnDual
   public ICmptCnstFieldDmnDualObject? As_CnstFieldDmnDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstFieldDmnDualObject
   : CmptRefCnstFieldDmnDualObject<ICmptDomCnstFieldDmnDual>
   , ICmptCnstFieldDmnDualObject
@@ -36,7 +36,7 @@ public class CmptCnstFieldDmnDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstFieldDmnDual<TRef>
   : Schema_constraint-field-domain+Dual
   , ICmptRefCnstFieldDmnDual<TRef>
@@ -44,7 +44,7 @@ public class CmptRefCnstFieldDmnDual<TRef>
   public ICmptRefCnstFieldDmnDualObject<TRef>? As_RefCnstFieldDmnDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstFieldDmnDualObject<TRef>
   : Schema_constraint-field-domain+Dual
   , ICmptRefCnstFieldDmnDualObject<TRef>
@@ -59,7 +59,7 @@ public class CmptRefCnstFieldDmnDualObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDomCnstFieldDmnDual
   : GqlpDomainString
   , ICmptDomCnstFieldDmnDual

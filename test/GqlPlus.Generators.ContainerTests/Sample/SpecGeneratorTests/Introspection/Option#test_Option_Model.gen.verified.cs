@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Option;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Setting
   : test_Named
   , Itest_Setting
@@ -18,7 +18,7 @@ public class test_Setting
   public Itest_SettingObject? As__Setting { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_SettingObject
   : test_NamedObject
   , Itest_SettingObject

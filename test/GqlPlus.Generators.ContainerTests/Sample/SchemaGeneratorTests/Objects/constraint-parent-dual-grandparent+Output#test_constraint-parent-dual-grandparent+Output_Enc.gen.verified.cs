@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_parent_dual_grandparent_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstPrntDualGrndOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCnstPrntDualGrndOutpObject>
@@ -22,14 +22,14 @@ internal class testCnstPrntDualGrndOutpEncoder(
   internal static testCnstPrntDualGrndOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstPrntDualGrndOutpEncoder<TRef> : IEncoder<ItestRefCnstPrntDualGrndOutpObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefCnstPrntDualGrndOutpObject<TRef> input)
     => new GqlpUnit();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGrndCnstPrntDualGrndOutpEncoder : IEncoder<ItestGrndCnstPrntDualGrndOutpObject>
 {
   public IGqlpValue Encode(ItestGrndCnstPrntDualGrndOutpObject input)
@@ -38,7 +38,7 @@ internal class testGrndCnstPrntDualGrndOutpEncoder : IEncoder<ItestGrndCnstPrntD
   internal static testGrndCnstPrntDualGrndOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntCnstPrntDualGrndOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestPrntCnstPrntDualGrndOutpObject>
@@ -50,7 +50,7 @@ internal class testPrntCnstPrntDualGrndOutpEncoder(
   internal static testPrntCnstPrntDualGrndOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltCnstPrntDualGrndOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestAltCnstPrntDualGrndOutpObject>
@@ -63,7 +63,7 @@ internal class testAltCnstPrntDualGrndOutpEncoder(
   internal static testAltCnstPrntDualGrndOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_constraint_parent_dual_grandparent_OutputEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_constraint_parent_dual_grandparent_OutputEncoders(this IEncoderRepositoryBuilder builder)

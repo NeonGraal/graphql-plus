@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_dual_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefPrntDualOutpDecoder : NullDecoder<ICmptRefPrntDualOutpObject>
 {
   public decimal Parent { get; set; } = default!;
@@ -22,7 +22,7 @@ internal class CmptRefPrntDualOutpDecoder : NullDecoder<ICmptRefPrntDualOutpObje
   internal static CmptRefPrntDualOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_parent_dual_OutputDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_parent_dual_OutputDecoders(this IDecoderRepositoryBuilder builder)

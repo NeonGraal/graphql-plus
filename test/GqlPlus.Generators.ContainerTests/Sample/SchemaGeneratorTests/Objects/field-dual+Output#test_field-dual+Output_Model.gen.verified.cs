@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_dual_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDualOutp
   : GqlpModelBase
   , ItestFieldDualOutp
@@ -18,7 +18,7 @@ public class testFieldDualOutp
   public ItestFieldDualOutpObject? As_FieldDualOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDualOutpObject
   : GqlpModelBase
   , ItestFieldDualOutpObject
@@ -33,7 +33,7 @@ public class testFieldDualOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldDualOutp
   : GqlpModelBase
   , ItestFldFieldDualOutp
@@ -42,7 +42,7 @@ public class testFldFieldDualOutp
   public ItestFldFieldDualOutpObject? As_FldFieldDualOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldDualOutpObject
   : GqlpModelBase
   , ItestFldFieldDualOutpObject

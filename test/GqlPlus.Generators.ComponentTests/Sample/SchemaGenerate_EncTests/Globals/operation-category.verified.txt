@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_operation_category;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCatOprCtgrEncoder : IEncoder<ICmptCatOprCtgrObject>
 {
   public IGqlpValue Encode(ICmptCatOprCtgrObject input)
@@ -24,7 +24,7 @@ internal class CmptCatOprCtgrEncoder : IEncoder<ICmptCatOprCtgrObject>
   internal static CmptCatOprCtgrEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_operation_categoryEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_operation_categoryEncoders(this IEncoderRepositoryBuilder builder)

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_enum_parent_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumPrntDual
   : GqlpModelBase
   , ItestCnstEnumPrntDual
@@ -19,7 +19,7 @@ public class testCnstEnumPrntDual
   public ItestCnstEnumPrntDualObject? As_CnstEnumPrntDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumPrntDualObject
   : GqlpModelBase
   , ItestCnstEnumPrntDualObject
@@ -31,7 +31,7 @@ public class testCnstEnumPrntDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumPrntDual<TType>
   : GqlpModelBase
   , ItestRefCnstEnumPrntDual<TType>
@@ -39,7 +39,7 @@ public class testRefCnstEnumPrntDual<TType>
   public ItestRefCnstEnumPrntDualObject<TType>? As_RefCnstEnumPrntDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumPrntDualObject<TType>
   : GqlpModelBase
   , ItestRefCnstEnumPrntDualObject<TType>

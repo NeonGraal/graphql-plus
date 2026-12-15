@@ -14,14 +14,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_param_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjParamOutp<TTest,TType>
   : Schema_object-param+Output
 {
   ICmptObjParamOutpObject<TTest,TType>? As_ObjParamOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjParamOutpObject<TTest,TType>
   : Schema_object-param+Output
 {

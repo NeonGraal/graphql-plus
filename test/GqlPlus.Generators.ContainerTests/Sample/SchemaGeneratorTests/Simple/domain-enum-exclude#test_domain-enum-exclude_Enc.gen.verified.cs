@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_exclude;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnEnumExclEncoder : IEncoder<ItestDmnEnumExcl>
 {
   public IGqlpValue Encode(ItestDmnEnumExcl input)
@@ -19,7 +19,7 @@ internal class testDmnEnumExclEncoder : IEncoder<ItestDmnEnumExcl>
   internal static testDmnEnumExclEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumDmnEnumExclEncoder : IEncoder<testEnumDmnEnumExcl>
 {
   public IGqlpValue Encode(testEnumDmnEnumExcl input)
@@ -28,7 +28,7 @@ internal class testEnumDmnEnumExclEncoder : IEncoder<testEnumDmnEnumExcl>
   internal static testEnumDmnEnumExclEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_domain_enum_excludeEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_domain_enum_excludeEncoders(this IEncoderRepositoryBuilder builder)

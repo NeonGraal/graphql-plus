@@ -21,7 +21,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Enum;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_EnumLabelDecoder : NullDecoder<ICmpt_EnumLabelObject>
 {
   public ICmpt_Name EnumType { get; set; } = default!;
@@ -29,7 +29,7 @@ internal class Cmpt_EnumLabelDecoder : NullDecoder<ICmpt_EnumLabelObject>
   internal static Cmpt_EnumLabelDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_EnumDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Spec_EnumDecoders(this IDecoderRepositoryBuilder builder)

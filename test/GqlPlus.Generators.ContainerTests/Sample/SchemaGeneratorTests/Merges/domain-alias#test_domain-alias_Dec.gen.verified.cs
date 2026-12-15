@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_alias;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnAliasDecoder : NullDecoder<ItestDmnAlias>
 {
 
   internal static testDmnAliasDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_domain_aliasDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_domain_aliasDecoders(this IDecoderRepositoryBuilder builder)

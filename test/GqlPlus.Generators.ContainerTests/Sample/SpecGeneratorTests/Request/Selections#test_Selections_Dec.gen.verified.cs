@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Selections;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpSelectionDecoder : NullDecoder<Itest_OpSelectionObject>
 {
 
   internal static test_OpSelectionDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpFieldDecoder : NullDecoder<Itest_OpFieldObject>
 {
   public Itest_Identifier? FieldAlias { get; set; } = default!;
@@ -27,7 +27,7 @@ internal class test_OpFieldDecoder : NullDecoder<Itest_OpFieldObject>
   internal static test_OpFieldDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpInlineDecoder : NullDecoder<Itest_OpInlineObject>
 {
   public Itest_Identifier? Type { get; set; } = default!;
@@ -36,7 +36,7 @@ internal class test_OpInlineDecoder : NullDecoder<Itest_OpInlineObject>
   internal static test_OpInlineDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpSpreadDecoder : NullDecoder<Itest_OpSpreadObject>
 {
   public Itest_Identifier Fragment { get; set; } = default!;
@@ -45,7 +45,7 @@ internal class test_OpSpreadDecoder : NullDecoder<Itest_OpSpreadObject>
   internal static test_OpSpreadDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_SelectionsDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_SelectionsDecoders(this IDecoderRepositoryBuilder builder)

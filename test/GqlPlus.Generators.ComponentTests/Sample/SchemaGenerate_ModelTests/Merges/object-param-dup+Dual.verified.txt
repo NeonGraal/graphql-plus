@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_param_dup_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamDupDual<TTest>
   : Schema_object-param-dup+Dual
   , ICmptObjParamDupDual<TTest>
@@ -22,7 +22,7 @@ public class CmptObjParamDupDual<TTest>
   public ICmptObjParamDupDualObject<TTest>? As_ObjParamDupDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamDupDualObject<TTest>
   : Schema_object-param-dup+Dual
   , ICmptObjParamDupDualObject<TTest>

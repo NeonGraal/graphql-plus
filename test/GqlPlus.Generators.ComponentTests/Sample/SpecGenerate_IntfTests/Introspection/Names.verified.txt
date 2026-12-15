@@ -31,49 +31,49 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Names;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Aliased
   : ICmpt_Named
 {
   ICmpt_AliasedObject? As__Aliased { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_AliasedObject
   : ICmpt_NamedObject
 {
   ICollection<ICmpt_Name> Aliases { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Named
   : ICmpt_Described
 {
   ICmpt_NamedObject? As__Named { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_NamedObject
   : ICmpt_DescribedObject
 {
   ICmpt_Name Name { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Described
   : Spec_Names
 {
   ICmpt_DescribedObject? As__Described { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DescribedObject
   : Spec_Names
 {
   ICollection<string> Description { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_AndType
   : ICmpt_Named
 {
@@ -81,7 +81,7 @@ public interface ICmpt_AndType
   ICmpt_AndTypeObject? As__AndType { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_AndTypeObject
   : ICmpt_NamedObject
 {

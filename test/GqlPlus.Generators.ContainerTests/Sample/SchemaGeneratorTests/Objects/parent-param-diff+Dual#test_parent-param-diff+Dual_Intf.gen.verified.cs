@@ -10,21 +10,21 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_param_diff_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestPrntParamDiffDual<TA>
   : ItestRefPrntParamDiffDual<TA>
 {
   ItestPrntParamDiffDualObject<TA>? As_PrntParamDiffDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestPrntParamDiffDualObject<TA>
   : ItestRefPrntParamDiffDualObject<TA>
 {
   TA Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefPrntParamDiffDual<TB>
   : IGqlpInterfaceBase
 {
@@ -32,7 +32,7 @@ public interface ItestRefPrntParamDiffDual<TB>
   ItestRefPrntParamDiffDualObject<TB>? As_RefPrntParamDiffDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefPrntParamDiffDualObject<TB>
   : IGqlpInterfaceBase
 {

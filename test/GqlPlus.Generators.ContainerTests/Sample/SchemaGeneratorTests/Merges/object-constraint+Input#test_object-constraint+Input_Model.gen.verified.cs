@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_constraint_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjCnstInp<TType>
   : GqlpModelBase
   , ItestObjCnstInp<TType>
@@ -18,7 +18,7 @@ public class testObjCnstInp<TType>
   public ItestObjCnstInpObject<TType>? As_ObjCnstInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjCnstInpObject<TType>
   : GqlpModelBase
   , ItestObjCnstInpObject<TType>

@@ -13,7 +13,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_enum_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumDescrDecoder : NullDecoder<CmptEnumDescr>
 {
   public string enumDescr { get; set; } = default!;
@@ -21,7 +21,7 @@ internal class CmptEnumDescrDecoder : NullDecoder<CmptEnumDescr>
   internal static CmptEnumDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_enum_descrDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_enum_descrDecoders(this IDecoderRepositoryBuilder builder)

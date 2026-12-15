@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_simple_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltSmplInp
   : GqlpModelBase
   , ItestAltSmplInp
@@ -19,7 +19,7 @@ public class testAltSmplInp
   public ItestAltSmplInpObject? As_AltSmplInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltSmplInpObject
   : GqlpModelBase
   , ItestAltSmplInpObject

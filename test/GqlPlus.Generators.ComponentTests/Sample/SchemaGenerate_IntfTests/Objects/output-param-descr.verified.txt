@@ -15,14 +15,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_output_param_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptOutpParamDescr
   : Schema_output-param-descr
 {
   ICmptOutpParamDescrObject? As_OutpParamDescr { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptOutpParamDescrObject
   : Schema_output-param-descr
 {
@@ -30,20 +30,20 @@ public interface ICmptOutpParamDescrObject
   ICmptFldOutpParamDescr? Field();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldOutpParamDescr
   : Schema_output-param-descr
 {
   ICmptFldOutpParamDescrObject? As_FldOutpParamDescr { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldOutpParamDescrObject
   : Schema_output-param-descr
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptInOutpParamDescr
   : Schema_output-param-descr
 {
@@ -51,7 +51,7 @@ public interface ICmptInOutpParamDescr
   ICmptInOutpParamDescrObject? As_InOutpParamDescr { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptInOutpParamDescrObject
   : Schema_output-param-descr
 {

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_domain_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCnstAltDmnDual
   : IGqlpInterfaceBase
 {
@@ -18,13 +18,13 @@ public interface ItestCnstAltDmnDual
   ItestCnstAltDmnDualObject? As_CnstAltDmnDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCnstAltDmnDualObject
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefCnstAltDmnDual<TRef>
   : IGqlpInterfaceBase
 {
@@ -32,13 +32,13 @@ public interface ItestRefCnstAltDmnDual<TRef>
   ItestRefCnstAltDmnDualObject<TRef>? As_RefCnstAltDmnDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefCnstAltDmnDualObject<TRef>
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestDomCnstAltDmnDual
   : IGqlpDomainString
 {

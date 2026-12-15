@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_alt_obj_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstAltObjInp
   : Schema_constraint-alt-obj+Input
   , ICmptCnstAltObjInp
@@ -25,7 +25,7 @@ public class CmptCnstAltObjInp
   public ICmptCnstAltObjInpObject? As_CnstAltObjInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstAltObjInpObject
   : Schema_constraint-alt-obj+Input
   , ICmptCnstAltObjInpObject
@@ -37,7 +37,7 @@ public class CmptCnstAltObjInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstAltObjInp<TRef>
   : Schema_constraint-alt-obj+Input
   , ICmptRefCnstAltObjInp<TRef>
@@ -46,7 +46,7 @@ public class CmptRefCnstAltObjInp<TRef>
   public ICmptRefCnstAltObjInpObject<TRef>? As_RefCnstAltObjInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstAltObjInpObject<TRef>
   : Schema_constraint-alt-obj+Input
   , ICmptRefCnstAltObjInpObject<TRef>
@@ -58,7 +58,7 @@ public class CmptRefCnstAltObjInpObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstAltObjInp
   : Schema_constraint-alt-obj+Input
   , ICmptPrntCnstAltObjInp
@@ -67,7 +67,7 @@ public class CmptPrntCnstAltObjInp
   public ICmptPrntCnstAltObjInpObject? As_PrntCnstAltObjInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstAltObjInpObject
   : Schema_constraint-alt-obj+Input
   , ICmptPrntCnstAltObjInpObject
@@ -79,7 +79,7 @@ public class CmptPrntCnstAltObjInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstAltObjInp
   : CmptPrntCnstAltObjInp
   , ICmptAltCnstAltObjInp
@@ -87,7 +87,7 @@ public class CmptAltCnstAltObjInp
   public ICmptAltCnstAltObjInpObject? As_AltCnstAltObjInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstAltObjInpObject
   : CmptPrntCnstAltObjInpObject
   , ICmptAltCnstAltObjInpObject

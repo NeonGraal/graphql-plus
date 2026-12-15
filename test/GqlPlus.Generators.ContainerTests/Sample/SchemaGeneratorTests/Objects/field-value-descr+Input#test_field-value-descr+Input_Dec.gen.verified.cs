@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_value_descr_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldValueDescrInpDecoder : NullDecoder<ItestFieldValueDescrInpObject>
 {
   public testEnumFieldValueDescrInp Field { get; set; } = default!;
@@ -18,7 +18,7 @@ internal class testFieldValueDescrInpDecoder : NullDecoder<ItestFieldValueDescrI
   internal static testFieldValueDescrInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumFieldValueDescrInpDecoder : NullDecoder<testEnumFieldValueDescrInp>
 {
   public string fieldValueDescrInp { get; set; } = default!;
@@ -26,7 +26,7 @@ internal class testEnumFieldValueDescrInpDecoder : NullDecoder<testEnumFieldValu
   internal static testEnumFieldValueDescrInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_field_value_descr_InputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_field_value_descr_InputDecoders(this IDecoderRepositoryBuilder builder)

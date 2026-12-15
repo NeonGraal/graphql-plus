@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_field_type_alias_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptObjFieldTypeAliasDualDecoder : NullDecoder<ICmptObjFieldTypeAliasDualObject>
 {
   public string Field { get; set; } = default!;
@@ -22,7 +22,7 @@ internal class CmptObjFieldTypeAliasDualDecoder : NullDecoder<ICmptObjFieldTypeA
   internal static CmptObjFieldTypeAliasDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_object_field_type_alias_DualDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_object_field_type_alias_DualDecoders(this IDecoderRepositoryBuilder builder)

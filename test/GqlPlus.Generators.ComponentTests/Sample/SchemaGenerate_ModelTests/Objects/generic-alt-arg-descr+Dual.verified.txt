@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_alt_arg_descr_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcAltArgDescrDual<TType>
   : Schema_generic-alt-arg-descr+Dual
   , ICmptGnrcAltArgDescrDual<TType>
@@ -23,7 +23,7 @@ public class CmptGnrcAltArgDescrDual<TType>
   public ICmptGnrcAltArgDescrDualObject<TType>? As_GnrcAltArgDescrDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcAltArgDescrDualObject<TType>
   : Schema_generic-alt-arg-descr+Dual
   , ICmptGnrcAltArgDescrDualObject<TType>
@@ -35,7 +35,7 @@ public class CmptGnrcAltArgDescrDualObject<TType>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltArgDescrDual<TRef>
   : Schema_generic-alt-arg-descr+Dual
   , ICmptRefGnrcAltArgDescrDual<TRef>
@@ -44,7 +44,7 @@ public class CmptRefGnrcAltArgDescrDual<TRef>
   public ICmptRefGnrcAltArgDescrDualObject<TRef>? As_RefGnrcAltArgDescrDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltArgDescrDualObject<TRef>
   : Schema_generic-alt-arg-descr+Dual
   , ICmptRefGnrcAltArgDescrDualObject<TRef>

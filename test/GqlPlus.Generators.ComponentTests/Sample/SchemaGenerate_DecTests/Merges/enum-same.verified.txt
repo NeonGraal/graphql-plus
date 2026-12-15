@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_enum_same;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumSameDecoder : NullDecoder<CmptEnumSame>
 {
   public string enumSame { get; set; } = default!;
@@ -22,7 +22,7 @@ internal class CmptEnumSameDecoder : NullDecoder<CmptEnumSame>
   internal static CmptEnumSameDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_enum_sameDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_enum_sameDecoders(this IDecoderRepositoryBuilder builder)

@@ -13,7 +13,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_simple_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltSmplOutp
   : Schema_alt-simple+Output
   , ICmptAltSmplOutp
@@ -22,7 +22,7 @@ public class CmptAltSmplOutp
   public ICmptAltSmplOutpObject? As_AltSmplOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltSmplOutpObject
   : Schema_alt-simple+Output
   , ICmptAltSmplOutpObject

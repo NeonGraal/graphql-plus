@@ -14,21 +14,21 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_field_dual_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldDualInp
   : Schema_field-dual+Input
 {
   ICmptFieldDualInpObject? As_FieldDualInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldDualInpObject
   : Schema_field-dual+Input
 {
   ICmptFldFieldDualInp Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldFieldDualInp
   : Schema_field-dual+Input
 {
@@ -36,7 +36,7 @@ public interface ICmptFldFieldDualInp
   ICmptFldFieldDualInpObject? As_FldFieldDualInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldFieldDualInpObject
   : Schema_field-dual+Input
 {

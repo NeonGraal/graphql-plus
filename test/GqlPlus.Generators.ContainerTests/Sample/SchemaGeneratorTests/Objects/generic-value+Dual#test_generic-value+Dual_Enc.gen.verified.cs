@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_value_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGnrcValueDualEncoder : IEncoder<ItestGnrcValueDualObject>
 {
   public IGqlpValue Encode(ItestGnrcValueDualObject input)
@@ -19,7 +19,7 @@ internal class testGnrcValueDualEncoder : IEncoder<ItestGnrcValueDualObject>
   internal static testGnrcValueDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefGnrcValueDualEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefGnrcValueDualObject<TType>>
@@ -30,7 +30,7 @@ internal class testRefGnrcValueDualEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumGnrcValueDualEncoder : IEncoder<testEnumGnrcValueDual>
 {
   public IGqlpValue Encode(testEnumGnrcValueDual input)
@@ -39,7 +39,7 @@ internal class testEnumGnrcValueDualEncoder : IEncoder<testEnumGnrcValueDual>
   internal static testEnumGnrcValueDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_generic_value_DualEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_generic_value_DualEncoders(this IEncoderRepositoryBuilder builder)

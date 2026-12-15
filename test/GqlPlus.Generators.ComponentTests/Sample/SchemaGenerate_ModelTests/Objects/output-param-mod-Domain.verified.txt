@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_output_param_mod_Domain;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpParamModDmn
   : Schema_output-param-mod-Domain
   , ICmptOutpParamModDmn
@@ -23,7 +23,7 @@ public class CmptOutpParamModDmn
   public ICmptOutpParamModDmnObject? As_OutpParamModDmn { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpParamModDmnObject
   : Schema_output-param-mod-Domain
   , ICmptOutpParamModDmnObject
@@ -39,7 +39,7 @@ public class CmptOutpParamModDmnObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInOutpParamModDmn
   : Schema_output-param-mod-Domain
   , ICmptInOutpParamModDmn
@@ -48,7 +48,7 @@ public class CmptInOutpParamModDmn
   public ICmptInOutpParamModDmnObject? As_InOutpParamModDmn { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInOutpParamModDmnObject
   : Schema_output-param-mod-Domain
   , ICmptInOutpParamModDmnObject
@@ -63,7 +63,7 @@ public class CmptInOutpParamModDmnObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDomOutpParamModDmn
   : GqlpDomainNumber
   , ICmptDomOutpParamModDmn

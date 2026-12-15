@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_mod_Boolean_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltModBoolOutpEncoder : IEncoder<ICmptAltModBoolOutpObject>
 {
   public IGqlpValue Encode(ICmptAltModBoolOutpObject input)
@@ -23,7 +23,7 @@ internal class CmptAltModBoolOutpEncoder : IEncoder<ICmptAltModBoolOutpObject>
   internal static CmptAltModBoolOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltAltModBoolOutpEncoder : IEncoder<ICmptAltAltModBoolOutpObject>
 {
   public IGqlpValue Encode(ICmptAltAltModBoolOutpObject input)
@@ -33,7 +33,7 @@ internal class CmptAltAltModBoolOutpEncoder : IEncoder<ICmptAltAltModBoolOutpObj
   internal static CmptAltAltModBoolOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_alt_mod_Boolean_OutputEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_alt_mod_Boolean_OutputEncoders(this IEncoderRepositoryBuilder builder)

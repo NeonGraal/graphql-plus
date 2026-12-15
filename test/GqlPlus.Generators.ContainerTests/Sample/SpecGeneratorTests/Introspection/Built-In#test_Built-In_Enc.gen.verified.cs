@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Built_In;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_CollectionsEncoder : IEncoder<Itest_CollectionsObject>
 {
   public IGqlpValue Encode(Itest_CollectionsObject input)
@@ -19,7 +19,7 @@ internal class test_CollectionsEncoder : IEncoder<Itest_CollectionsObject>
   internal static test_CollectionsEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ModifierKeyedEncoder<TModifierKind>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ModifierKeyedObject<TModifierKind>>
@@ -32,7 +32,7 @@ internal class test_ModifierKeyedEncoder<TModifierKind>(
       .Add("isOptional", input.IsOptional.Encode());
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ModifiersEncoder : IEncoder<Itest_ModifiersObject>
 {
   public IGqlpValue Encode(Itest_ModifiersObject input)
@@ -41,7 +41,7 @@ internal class test_ModifiersEncoder : IEncoder<Itest_ModifiersObject>
   internal static test_ModifiersEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ModifierKindEncoder : IEncoder<test_ModifierKind>
 {
   public IGqlpValue Encode(test_ModifierKind input)
@@ -50,7 +50,7 @@ internal class test_ModifierKindEncoder : IEncoder<test_ModifierKind>
   internal static test_ModifierKindEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ModifierEncoder<TModifierKind>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ModifierObject<TModifierKind>>
@@ -61,7 +61,7 @@ internal class test_ModifierEncoder<TModifierKind>(
       .AddEncoded("modifierKind", input.ModifierKind, _modifierKind);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_Built_InEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_Built_InEncoders(this IEncoderRepositoryBuilder builder)

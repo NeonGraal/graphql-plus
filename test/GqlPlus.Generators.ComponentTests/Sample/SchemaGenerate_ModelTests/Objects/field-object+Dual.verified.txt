@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_field_object_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldObjDual
   : Schema_field-object+Dual
   , ICmptFieldObjDual
@@ -22,7 +22,7 @@ public class CmptFieldObjDual
   public ICmptFieldObjDualObject? As_FieldObjDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldObjDualObject
   : Schema_field-object+Dual
   , ICmptFieldObjDualObject
@@ -37,7 +37,7 @@ public class CmptFieldObjDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldFieldObjDual
   : Schema_field-object+Dual
   , ICmptFldFieldObjDual
@@ -46,7 +46,7 @@ public class CmptFldFieldObjDual
   public ICmptFldFieldObjDualObject? As_FldFieldObjDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldFieldObjDualObject
   : Schema_field-object+Dual
   , ICmptFldFieldObjDualObject

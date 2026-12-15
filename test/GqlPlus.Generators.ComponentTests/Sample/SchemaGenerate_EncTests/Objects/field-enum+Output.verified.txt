@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_field_enum_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldEnumOutpEncoder : IEncoder<ICmptFieldEnumOutpObject>
 {
   public IGqlpValue Encode(ICmptFieldEnumOutpObject input)
@@ -24,7 +24,7 @@ internal class CmptFieldEnumOutpEncoder : IEncoder<ICmptFieldEnumOutpObject>
   internal static CmptFieldEnumOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumFieldEnumOutpEncoder : IEncoder<CmptEnumFieldEnumOutp>
 {
   public IGqlpValue Encode(CmptEnumFieldEnumOutp input)
@@ -33,7 +33,7 @@ internal class CmptEnumFieldEnumOutpEncoder : IEncoder<CmptEnumFieldEnumOutp>
   internal static CmptEnumFieldEnumOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_field_enum_OutputEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_field_enum_OutputEncoders(this IEncoderRepositoryBuilder builder)

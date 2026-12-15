@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_number_same;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnNmbrSameDecoder : NullDecoder<ItestDmnNmbrSame>
 {
 
   internal static testDmnNmbrSameDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_domain_number_sameDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_domain_number_sameDecoders(this IDecoderRepositoryBuilder builder)

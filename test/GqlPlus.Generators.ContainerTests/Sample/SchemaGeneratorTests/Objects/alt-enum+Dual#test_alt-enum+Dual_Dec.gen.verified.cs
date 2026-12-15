@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_enum_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltEnumDualDecoder : NullDecoder<ItestAltEnumDualObject>
 {
 
   internal static testAltEnumDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumAltEnumDualDecoder : NullDecoder<testEnumAltEnumDual>
 {
   public string altEnumDual { get; set; } = default!;
@@ -25,7 +25,7 @@ internal class testEnumAltEnumDualDecoder : NullDecoder<testEnumAltEnumDual>
   internal static testEnumAltEnumDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_alt_enum_DualDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_alt_enum_DualDecoders(this IDecoderRepositoryBuilder builder)

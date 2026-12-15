@@ -14,13 +14,13 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_domain_number_range;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnNmbrRange
   : IGqlpDomainNumber
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRegexDmnNmbrRange
   : IGqlpDomainNumber
 {

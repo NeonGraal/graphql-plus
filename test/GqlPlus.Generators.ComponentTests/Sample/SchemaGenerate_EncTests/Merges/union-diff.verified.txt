@@ -28,7 +28,7 @@ internal class CmptUnionDiffEncoder(
   internal static CmptUnionDiffEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_union_diffEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_union_diffEncoders(this IEncoderRepositoryBuilder builder)

@@ -41,37 +41,37 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Definition;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum bool
 {
   false,
   true,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum GqlpNull
 {
   null,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum GqlpUnit
 {
   _,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum void
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface decimal
   : IGqlpDomainNumber
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface string
   : IGqlpDomainString
 {
@@ -98,14 +98,14 @@ public interface ICmpt_Key
   T AsA<T>();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Object
   : Spec_Definition
 {
   ICmpt_ObjectObject? As__Object { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjectObject
   : Spec_Definition
 {
@@ -118,14 +118,14 @@ public interface ICmpt_Domain
   T AsA<T>();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Dual
   : Spec_Definition
 {
   ICmpt_DualObject? As__Dual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DualObject
   : Spec_Definition
 {
@@ -138,27 +138,27 @@ public interface ICmpt_Enum
   T AsA<T>();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Input
   : Spec_Definition
 {
   ICmpt_InputObject? As__Input { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_InputObject
   : Spec_Definition
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Output
   : Spec_Definition
 {
   ICmpt_OutputObject? As__Output { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OutputObject
   : Spec_Definition
 {

@@ -9,27 +9,23 @@ internal sealed class GqlpGeneratorContext
   private readonly StringBuilder _builder = new();
   private readonly StringBuilder _prefix;
   private bool _prefixWritten;
+  internal required GqlpGeneratorOptions GeneratorOptions { get; init; }
+  internal required string GeneratorName { get; init; }
+  internal required string GeneratorVersion { get; init; }
 
-  public GqlpGeneratorContext(string path, GqlpGeneratorOptions generatorOptions, GqlpModelOptions modelOptions)
+  public GqlpGeneratorContext(string path, GqlpModelOptions modelOptions)
     : base(modelOptions)
   {
     File = Path.GetFileNameWithoutExtension(path);
-    GeneratorOptions = generatorOptions;
 
     _prefix = new();
     _prefix.AppendLine($"// Generated from {path}");
-    _prefix.AppendLine($"//   with GeneratorOption: {GeneratorOptions}");
-    _prefix.AppendLine($"//   and ModelOption: {ModelOptions}");
-    _prefix.AppendLine("");
-    _prefix.AppendLine("using GqlPlus.Structures;");
-    _prefix.AppendLine("using System.CodeDom.Compiler;");
 
     AddTypes(BuiltIn.Internal);
     AddTypes(BuiltIn.Basic);
   }
 
   public string File { get; }
-  public GqlpGeneratorOptions GeneratorOptions { get; }
 
   public string FileName => $"{ModelOptions.TypePrefix}_{File}_{GeneratorOptions.GeneratorType}.gen.cs";
   public string SafeFile => Safe(File);
@@ -51,20 +47,37 @@ internal sealed class GqlpGeneratorContext
   public void RegisterEncoder(string serviceType, string implType, bool needsRepo = false)
     => _encoderRegistrations.Add(new(serviceType, implType, needsRepo));
 
+  private StringBuilder GetPrefix()
+  {
+    if (_prefixWritten) {
+      return _builder;
+    }
+
+    if (_prefix.ToString().Split('\n').Length < 3) {
+      _prefix.AppendLine($"//   with GeneratorOption: {GeneratorOptions}");
+      _prefix.AppendLine($"//   and ModelOption: {ModelOptions}");
+      _prefix.AppendLine("");
+      _prefix.AppendLine("using GqlPlus.Structures;");
+      _prefix.AppendLine("using System.CodeDom.Compiler;");
+    }
+
+    return _prefix;
+  }
+
   public void WritePrefixLine(string text)
-    => (_prefixWritten ? _builder : _prefix).AppendLine(text);
+    => GetPrefix().AppendLine(text);
 
   public GqlpGeneratorContext WriteAttribute()
   {
-    Write("[GeneratedCode(\"GqlPlus Generator\", \"0.4.1\")]");
+    Write($"[GeneratedCode(\"{GeneratorName}\", \"{GeneratorVersion}\")]");
     return this;
   }
 
   public void Write(string text)
   {
     if (!_prefixWritten) {
+      string prefix = GetPrefix().ToString();
       _prefixWritten = true;
-      string prefix = _prefix.ToString();
       if (!string.IsNullOrWhiteSpace(prefix)) {
         _builder.AppendLine(prefix);
       }

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_domain;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprDmn
   : GqlpModelBase
   , ItestCatOprDmn
@@ -18,7 +18,7 @@ public class testCatOprDmn
   public ItestCatOprDmnObject? As_CatOprDmn { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprDmnObject
   : GqlpModelBase
   , ItestCatOprDmnObject

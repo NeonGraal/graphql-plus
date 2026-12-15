@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_alt_arg_descr_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcAltArgDescrInp<TType>
   : Schema_generic-alt-arg-descr+Input
   , ICmptGnrcAltArgDescrInp<TType>
@@ -23,7 +23,7 @@ public class CmptGnrcAltArgDescrInp<TType>
   public ICmptGnrcAltArgDescrInpObject<TType>? As_GnrcAltArgDescrInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcAltArgDescrInpObject<TType>
   : Schema_generic-alt-arg-descr+Input
   , ICmptGnrcAltArgDescrInpObject<TType>
@@ -35,7 +35,7 @@ public class CmptGnrcAltArgDescrInpObject<TType>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltArgDescrInp<TRef>
   : Schema_generic-alt-arg-descr+Input
   , ICmptRefGnrcAltArgDescrInp<TRef>
@@ -44,7 +44,7 @@ public class CmptRefGnrcAltArgDescrInp<TRef>
   public ICmptRefGnrcAltArgDescrInpObject<TRef>? As_RefGnrcAltArgDescrInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltArgDescrInpObject<TRef>
   : Schema_generic-alt-arg-descr+Input
   , ICmptRefGnrcAltArgDescrInpObject<TRef>

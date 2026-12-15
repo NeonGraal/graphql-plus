@@ -14,14 +14,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_domain_enum_all_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnEnumAllDescrDecoder : NullDecoder<ICmptDmnEnumAllDescr>
 {
 
   internal static CmptDmnEnumAllDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumDmnEnumAllDescrDecoder : NullDecoder<CmptEnumDmnEnumAllDescr>
 {
   public string dmnEnumAllDescr { get; set; } = default!;
@@ -31,7 +31,7 @@ internal class CmptEnumDmnEnumAllDescrDecoder : NullDecoder<CmptEnumDmnEnumAllDe
   internal static CmptEnumDmnEnumAllDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_domain_enum_all_descrDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_all_descrDecoders(this IDecoderRepositoryBuilder builder)

@@ -13,7 +13,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_field_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldInpEncoder : IEncoder<ICmptFieldInpObject>
 {
   public IGqlpValue Encode(ICmptFieldInpObject input)
@@ -23,7 +23,7 @@ internal class CmptFieldInpEncoder : IEncoder<ICmptFieldInpObject>
   internal static CmptFieldInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_field_InputEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_field_InputEncoders(this IEncoderRepositoryBuilder builder)

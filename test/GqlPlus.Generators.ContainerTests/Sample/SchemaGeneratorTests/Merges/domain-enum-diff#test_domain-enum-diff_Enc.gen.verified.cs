@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_diff;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnEnumDiffEncoder : IEncoder<ItestDmnEnumDiff>
 {
   public IGqlpValue Encode(ItestDmnEnumDiff input)
@@ -19,7 +19,7 @@ internal class testDmnEnumDiffEncoder : IEncoder<ItestDmnEnumDiff>
   internal static testDmnEnumDiffEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_domain_enum_diffEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_domain_enum_diffEncoders(this IEncoderRepositoryBuilder builder)

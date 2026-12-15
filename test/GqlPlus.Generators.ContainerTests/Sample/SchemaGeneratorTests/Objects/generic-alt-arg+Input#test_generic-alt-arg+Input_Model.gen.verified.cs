@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_arg_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgInp<TType>
   : GqlpModelBase
   , ItestGnrcAltArgInp<TType>
@@ -19,7 +19,7 @@ public class testGnrcAltArgInp<TType>
   public ItestGnrcAltArgInpObject<TType>? As_GnrcAltArgInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgInpObject<TType>
   : GqlpModelBase
   , ItestGnrcAltArgInpObject<TType>
@@ -31,7 +31,7 @@ public class testGnrcAltArgInpObject<TType>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgInp<TRef>
@@ -40,7 +40,7 @@ public class testRefGnrcAltArgInp<TRef>
   public ItestRefGnrcAltArgInpObject<TRef>? As_RefGnrcAltArgInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgInpObject<TRef>

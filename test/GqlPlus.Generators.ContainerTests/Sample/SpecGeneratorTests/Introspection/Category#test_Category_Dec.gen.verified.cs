@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Category;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ResolutionDecoder : NullDecoder<test_Resolution>
 {
   public string Parallel { get; set; } = default!;
@@ -20,7 +20,7 @@ internal class test_ResolutionDecoder : NullDecoder<test_Resolution>
   internal static test_ResolutionDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_CategoryDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_CategoryDecoders(this IDecoderRepositoryBuilder builder)

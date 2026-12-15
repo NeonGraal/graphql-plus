@@ -22,7 +22,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_default;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptQueryEncoder : IEncoder<ICmptQueryObject>
 {
   public IGqlpValue Encode(ICmptQueryObject input)
@@ -31,7 +31,7 @@ internal class CmptQueryEncoder : IEncoder<ICmptQueryObject>
   internal static CmptQueryEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptMutationEncoder : IEncoder<ICmptMutationObject>
 {
   public IGqlpValue Encode(ICmptMutationObject input)
@@ -40,7 +40,7 @@ internal class CmptMutationEncoder : IEncoder<ICmptMutationObject>
   internal static CmptMutationEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptSubscriptionEncoder : IEncoder<ICmptSubscriptionObject>
 {
   public IGqlpValue Encode(ICmptSubscriptionObject input)
@@ -49,7 +49,7 @@ internal class CmptSubscriptionEncoder : IEncoder<ICmptSubscriptionObject>
   internal static CmptSubscriptionEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_SchemaEncoder : IEncoder<ICmpt_SchemaObject>
 {
   public IGqlpValue Encode(ICmpt_SchemaObject input)
@@ -58,7 +58,7 @@ internal class Cmpt_SchemaEncoder : IEncoder<ICmpt_SchemaObject>
   internal static Cmpt_SchemaEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_defaultEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_defaultEncoders(this IEncoderRepositoryBuilder builder)

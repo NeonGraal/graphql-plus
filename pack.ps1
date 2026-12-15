@@ -23,6 +23,8 @@ if (-not $Version) {
 
 if ($Clean -and (Test-Path $Output)) {
   Remove-Item $Output -Recurse -Force
+  $globalPackagesPath = (dotnet nuget locals global-packages --list) -replace '^global-packages:\s*', ''
+  Remove-Item $globalPackagesPath/gqlplus.* -Recurse -Force
 }
 
 dotnet pack GqlPlus.Packages.Pack.slnf -c Release -o $Output "-p:Version=$Version"

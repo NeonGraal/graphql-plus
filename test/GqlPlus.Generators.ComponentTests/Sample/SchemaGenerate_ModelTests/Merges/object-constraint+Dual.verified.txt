@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_constraint_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjCnstDual<TType>
   : Schema_object-constraint+Dual
   , ICmptObjCnstDual<TType>
@@ -22,7 +22,7 @@ public class CmptObjCnstDual<TType>
   public ICmptObjCnstDualObject<TType>? As_ObjCnstDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjCnstDualObject<TType>
   : Schema_object-constraint+Dual
   , ICmptObjCnstDualObject<TType>

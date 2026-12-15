@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_simple_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltSmplDual
   : GqlpModelBase
   , ItestGnrcAltSmplDual
@@ -19,7 +19,7 @@ public class testGnrcAltSmplDual
   public ItestGnrcAltSmplDualObject? As_GnrcAltSmplDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltSmplDualObject
   : GqlpModelBase
   , ItestGnrcAltSmplDualObject
@@ -31,7 +31,7 @@ public class testGnrcAltSmplDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltSmplDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltSmplDual<TRef>
@@ -40,7 +40,7 @@ public class testRefGnrcAltSmplDual<TRef>
   public ItestRefGnrcAltSmplDualObject<TRef>? As_RefGnrcAltSmplDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltSmplDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltSmplDualObject<TRef>

@@ -59,14 +59,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Schema;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Schema
   : ICmpt_Named
 {
   ICmpt_SchemaObject? As__Schema { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_SchemaObject
   : ICmpt_NamedObject
 {
@@ -82,13 +82,13 @@ public interface ICmpt_SchemaObject
   IDictionary<ICmpt_Name, ICmpt_Setting>? Settings();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Name
   : IGqlpDomainString
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Filter
   : Spec_-Schema
 {
@@ -96,7 +96,7 @@ public interface ICmpt_Filter
   ICmpt_FilterObject? As__Filter { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_FilterObject
   : Spec_-Schema
 {
@@ -107,76 +107,76 @@ public interface ICmpt_FilterObject
   bool? ReturnReferencedTypes { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_NameFilter
   : IGqlpDomainString
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_CategoryFilter
   : ICmpt_Filter
 {
   ICmpt_CategoryFilterObject? As__CategoryFilter { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_CategoryFilterObject
   : ICmpt_FilterObject
 {
   ICollection<ICmpt_Resolution> Resolutions { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeFilter
   : ICmpt_Filter
 {
   ICmpt_TypeFilterObject? As__TypeFilter { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeFilterObject
   : ICmpt_FilterObject
 {
   ICollection<ICmpt_TypeKind> Kinds { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Aliased
   : ICmpt_Named
 {
   ICmpt_AliasedObject? As__Aliased { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_AliasedObject
   : ICmpt_NamedObject
 {
   ICollection<ICmpt_Name> Aliases { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Named
   : ICmpt_Described
 {
   ICmpt_NamedObject? As__Named { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_NamedObject
   : ICmpt_DescribedObject
 {
   ICmpt_Name Name { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Described
   : Spec_-Schema
 {
   ICmpt_DescribedObject? As__Described { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DescribedObject
   : Spec_-Schema
 {

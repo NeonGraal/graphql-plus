@@ -80,7 +80,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Base;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjectKindEncoder : IEncoder<ICmpt_ObjectKind>
 {
   public IGqlpValue Encode(ICmpt_ObjectKind input)
@@ -89,7 +89,7 @@ internal class Cmpt_ObjectKindEncoder : IEncoder<ICmpt_ObjectKind>
   internal static Cmpt_ObjectKindEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeObjectEncoder<TObjectKind,TField>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_TypeObjectObject<TObjectKind,TField>>
@@ -109,7 +109,7 @@ internal class Cmpt_TypeObjectEncoder<TObjectKind,TField>(
       .AddList("allAlternates", input.AllAlternates, _objectFor2);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjTypeParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjTypeParamObject>
@@ -123,7 +123,7 @@ internal class Cmpt_ObjTypeParamEncoder(
   internal static Cmpt_ObjTypeParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjBaseEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjBaseObject>
@@ -137,7 +137,7 @@ internal class Cmpt_ObjBaseEncoder(
   internal static Cmpt_ObjBaseEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjTypeArgEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjTypeArgObject>
@@ -151,7 +151,7 @@ internal class Cmpt_ObjTypeArgEncoder(
   internal static Cmpt_ObjTypeArgEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_TypeParamObject>
@@ -165,7 +165,7 @@ internal class Cmpt_TypeParamEncoder(
   internal static Cmpt_TypeParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjAlternateEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjAlternateObject>
@@ -180,7 +180,7 @@ internal class Cmpt_ObjAlternateEncoder(
   internal static Cmpt_ObjAlternateEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjAlternateEnumEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjAlternateEnumObject>
@@ -194,7 +194,7 @@ internal class Cmpt_ObjAlternateEnumEncoder(
   internal static Cmpt_ObjAlternateEnumEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjectForEncoder<TFor>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjectForObject<TFor>>
@@ -205,7 +205,7 @@ internal class Cmpt_ObjectForEncoder<TFor>(
       .AddEncoded("objectType", input.ObjectType, _name);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjFieldEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjFieldObject<TType>>
@@ -217,7 +217,7 @@ internal class Cmpt_ObjFieldEncoder<TType>(
       .AddEncoded("type", input.Type, _type);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjFieldTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjFieldTypeObject>
@@ -231,7 +231,7 @@ internal class Cmpt_ObjFieldTypeEncoder(
   internal static Cmpt_ObjFieldTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjFieldEnumEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjFieldEnumObject>
@@ -245,14 +245,14 @@ internal class Cmpt_ObjFieldEnumEncoder(
   internal static Cmpt_ObjFieldEnumEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ForParamEncoder<TType> : IEncoder<ICmpt_ForParamObject<TType>>
 {
   public IGqlpValue Encode(ICmpt_ForParamObject<TType> input)
     => new GqlpUnit();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_BaseEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Spec_BaseEncoders(this IEncoderRepositoryBuilder builder)

@@ -15,14 +15,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_domain_enum_unique;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnEnumUnqDecoder : NullDecoder<ICmptDmnEnumUnq>
 {
 
   internal static CmptDmnEnumUnqDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumDmnEnumUnqDecoder : NullDecoder<CmptEnumDmnEnumUnq>
 {
   public string enum_dmnEnumUnq { get; set; } = default!;
@@ -32,7 +32,7 @@ internal class CmptEnumDmnEnumUnqDecoder : NullDecoder<CmptEnumDmnEnumUnq>
   internal static CmptEnumDmnEnumUnqDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDupDmnEnumUnqDecoder : NullDecoder<CmptDupDmnEnumUnq>
 {
   public string dmnEnumUnq { get; set; } = default!;
@@ -42,7 +42,7 @@ internal class CmptDupDmnEnumUnqDecoder : NullDecoder<CmptDupDmnEnumUnq>
   internal static CmptDupDmnEnumUnqDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_domain_enum_uniqueDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_uniqueDecoders(this IDecoderRepositoryBuilder builder)

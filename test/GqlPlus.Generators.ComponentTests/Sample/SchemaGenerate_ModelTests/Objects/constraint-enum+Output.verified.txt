@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_enum_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstEnumOutp
   : Schema_constraint-enum+Output
   , ICmptCnstEnumOutp
@@ -24,7 +24,7 @@ public class CmptCnstEnumOutp
   public ICmptCnstEnumOutpObject? As_CnstEnumOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstEnumOutpObject
   : Schema_constraint-enum+Output
   , ICmptCnstEnumOutpObject
@@ -36,7 +36,7 @@ public class CmptCnstEnumOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstEnumOutp<TType>
   : Schema_constraint-enum+Output
   , ICmptRefCnstEnumOutp<TType>
@@ -44,7 +44,7 @@ public class CmptRefCnstEnumOutp<TType>
   public ICmptRefCnstEnumOutpObject<TType>? As_RefCnstEnumOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstEnumOutpObject<TType>
   : Schema_constraint-enum+Output
   , ICmptRefCnstEnumOutpObject<TType>

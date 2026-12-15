@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_obj_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCnstAltObjDual
   : IGqlpInterfaceBase
 {
@@ -18,13 +18,13 @@ public interface ItestCnstAltObjDual
   ItestCnstAltObjDualObject? As_CnstAltObjDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCnstAltObjDualObject
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefCnstAltObjDual<TRef>
   : IGqlpInterfaceBase
 {
@@ -32,13 +32,13 @@ public interface ItestRefCnstAltObjDual<TRef>
   ItestRefCnstAltObjDualObject<TRef>? As_RefCnstAltObjDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefCnstAltObjDualObject<TRef>
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestPrntCnstAltObjDual
   : IGqlpInterfaceBase
 {
@@ -46,20 +46,20 @@ public interface ItestPrntCnstAltObjDual
   ItestPrntCnstAltObjDualObject? As_PrntCnstAltObjDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestPrntCnstAltObjDualObject
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltCnstAltObjDual
   : ItestPrntCnstAltObjDual
 {
   ItestAltCnstAltObjDualObject? As_AltCnstAltObjDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltCnstAltObjDualObject
   : ItestPrntCnstAltObjDualObject
 {

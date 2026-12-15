@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_constraint_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjCnstOutp<TType>
   : Schema_object-constraint+Output
   , ICmptObjCnstOutp<TType>
@@ -22,7 +22,7 @@ public class CmptObjCnstOutp<TType>
   public ICmptObjCnstOutpObject<TType>? As_ObjCnstOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjCnstOutpObject<TType>
   : Schema_object-constraint+Output
   , ICmptObjCnstOutpObject<TType>

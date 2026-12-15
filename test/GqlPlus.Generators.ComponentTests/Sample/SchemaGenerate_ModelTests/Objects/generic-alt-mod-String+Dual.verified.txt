@@ -13,7 +13,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_alt_mod_String_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltModStrDual<TRef>
   : Schema_generic-alt-mod-String+Dual
   , ICmptRefGnrcAltModStrDual<TRef>
@@ -22,7 +22,7 @@ public class CmptRefGnrcAltModStrDual<TRef>
   public ICmptRefGnrcAltModStrDualObject<TRef>? As_RefGnrcAltModStrDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltModStrDualObject<TRef>
   : Schema_generic-alt-mod-String+Dual
   , ICmptRefGnrcAltModStrDualObject<TRef>

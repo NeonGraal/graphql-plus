@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_enum_child_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumChildOutp
   : testFieldGnrcPrntEnumChildOutp<testParentGnrcPrntEnumChildOutp>
   , ItestGnrcPrntEnumChildOutp
@@ -18,7 +18,7 @@ public class testGnrcPrntEnumChildOutp
   public ItestGnrcPrntEnumChildOutpObject? As_GnrcPrntEnumChildOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumChildOutpObject
   : testFieldGnrcPrntEnumChildOutpObject<testParentGnrcPrntEnumChildOutp>
   , ItestGnrcPrntEnumChildOutpObject
@@ -31,7 +31,7 @@ public class testGnrcPrntEnumChildOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumChildOutp<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumChildOutp<TRef>
@@ -39,7 +39,7 @@ public class testFieldGnrcPrntEnumChildOutp<TRef>
   public ItestFieldGnrcPrntEnumChildOutpObject<TRef>? As_FieldGnrcPrntEnumChildOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumChildOutpObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumChildOutpObject<TRef>

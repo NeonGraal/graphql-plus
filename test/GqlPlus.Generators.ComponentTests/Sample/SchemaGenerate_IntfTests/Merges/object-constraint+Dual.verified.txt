@@ -14,14 +14,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_constraint_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjCnstDual<TType>
   : Schema_object-constraint+Dual
 {
   ICmptObjCnstDualObject<TType>? As_ObjCnstDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjCnstDualObject<TType>
   : Schema_object-constraint+Dual
 {

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_union_same_parent;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testUnionSamePrntDecoder : NullDecoder<ItestUnionSamePrnt>
 {
   public Boolean AsBoolean { get; set; } = default!;
@@ -18,7 +18,7 @@ internal class testUnionSamePrntDecoder : NullDecoder<ItestUnionSamePrnt>
   internal static testUnionSamePrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntUnionSamePrntDecoder : NullDecoder<ItestPrntUnionSamePrnt>
 {
   public String AsString { get; set; } = default!;
@@ -26,7 +26,7 @@ internal class testPrntUnionSamePrntDecoder : NullDecoder<ItestPrntUnionSamePrnt
   internal static testPrntUnionSamePrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_union_same_parentDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_union_same_parentDecoders(this IDecoderRepositoryBuilder builder)

@@ -37,7 +37,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_all;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGuid
   : GqlpDomainString
   , ICmptGuid
@@ -53,7 +53,7 @@ public class CmptMany
   public T AsA<T>() => (T)_value!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptField
   : Schema_all
   , ICmptField
@@ -61,7 +61,7 @@ public class CmptField
   public ICmptFieldObject? As_Field { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldObject
   : Schema_all
   , ICmptFieldObject
@@ -76,7 +76,7 @@ public class CmptFieldObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptParam
   : Schema_all
   , ICmptParam
@@ -85,7 +85,7 @@ public class CmptParam
   public ICmptParamObject? As_Param { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptParamObject
   : Schema_all
   , ICmptParamObject
@@ -101,7 +101,7 @@ public class CmptParamObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAll
   : Schema_all
   , ICmptAll
@@ -110,7 +110,7 @@ public class CmptAll
   public ICmptAllObject? As_All { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAllObject
   : Schema_all
   , ICmptAllObject

@@ -35,7 +35,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Built_In;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Collections
   : Spec_Built-In
 {
@@ -45,20 +45,20 @@ public interface ICmpt_Collections
   ICmpt_CollectionsObject? As__Collections { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_CollectionsObject
   : Spec_Built-In
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifierKeyed<TModifierKind>
   : ICmpt_Modifier<TModifierKind>
 {
   ICmpt_ModifierKeyedObject<TModifierKind>? As__ModifierKeyed { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifierKeyedObject<TModifierKind>
   : ICmpt_ModifierObject<TModifierKind>
 {
@@ -66,7 +66,7 @@ public interface ICmpt_ModifierKeyedObject<TModifierKind>
   bool IsOptional { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Modifiers
   : Spec_Built-In
 {
@@ -76,13 +76,13 @@ public interface ICmpt_Modifiers
   ICmpt_ModifiersObject? As__Modifiers { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifiersObject
   : Spec_Built-In
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_ModifierKind
 {
   Req,
@@ -96,14 +96,14 @@ public enum Cmpt_ModifierKind
   TypeParam = Param,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Modifier<TModifierKind>
   : Spec_Built-In
 {
   ICmpt_ModifierObject<TModifierKind>? As__Modifier { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifierObject<TModifierKind>
   : Spec_Built-In
 {

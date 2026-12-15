@@ -31,7 +31,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Names;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Aliased
   : Cmpt_Named
   , ICmpt_Aliased
@@ -39,7 +39,7 @@ public class Cmpt_Aliased
   public ICmpt_AliasedObject? As__Aliased { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_AliasedObject
   : Cmpt_NamedObject
   , ICmpt_AliasedObject
@@ -56,7 +56,7 @@ public class Cmpt_AliasedObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Named
   : Cmpt_Described
   , ICmpt_Named
@@ -64,7 +64,7 @@ public class Cmpt_Named
   public ICmpt_NamedObject? As__Named { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_NamedObject
   : Cmpt_DescribedObject
   , ICmpt_NamedObject
@@ -80,7 +80,7 @@ public class Cmpt_NamedObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Described
   : Spec_Names
   , ICmpt_Described
@@ -88,7 +88,7 @@ public class Cmpt_Described
   public ICmpt_DescribedObject? As__Described { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_DescribedObject
   : Spec_Names
   , ICmpt_DescribedObject
@@ -103,7 +103,7 @@ public class Cmpt_DescribedObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_AndType
   : Cmpt_Named
   , ICmpt_AndType
@@ -112,7 +112,7 @@ public class Cmpt_AndType
   public ICmpt_AndTypeObject? As__AndType { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_AndTypeObject
   : Cmpt_NamedObject
   , ICmpt_AndTypeObject

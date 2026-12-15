@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltInp
   : Schema_alt+Input
   , ICmptAltInp
@@ -23,7 +23,7 @@ public class CmptAltInp
   public ICmptAltInpObject? As_AltInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltInpObject
   : Schema_alt+Input
   , ICmptAltInpObject
@@ -35,7 +35,7 @@ public class CmptAltInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltAltInp
   : Schema_alt+Input
   , ICmptAltAltInp
@@ -44,7 +44,7 @@ public class CmptAltAltInp
   public ICmptAltAltInpObject? As_AltAltInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltAltInpObject
   : Schema_alt+Input
   , ICmptAltAltInpObject

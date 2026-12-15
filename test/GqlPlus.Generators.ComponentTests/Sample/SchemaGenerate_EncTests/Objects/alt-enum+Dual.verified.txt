@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_enum_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltEnumDualEncoder : IEncoder<ICmptAltEnumDualObject>
 {
   public IGqlpValue Encode(ICmptAltEnumDualObject input)
@@ -23,7 +23,7 @@ internal class CmptAltEnumDualEncoder : IEncoder<ICmptAltEnumDualObject>
   internal static CmptAltEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumAltEnumDualEncoder : IEncoder<CmptEnumAltEnumDual>
 {
   public IGqlpValue Encode(CmptEnumAltEnumDual input)
@@ -32,7 +32,7 @@ internal class CmptEnumAltEnumDualEncoder : IEncoder<CmptEnumAltEnumDual>
   internal static CmptEnumAltEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_alt_enum_DualEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_alt_enum_DualEncoders(this IEncoderRepositoryBuilder builder)

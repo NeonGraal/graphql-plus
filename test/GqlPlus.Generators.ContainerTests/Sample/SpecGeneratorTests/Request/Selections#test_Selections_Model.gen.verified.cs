@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Selections;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpSelection
   : GqlpModelBase
   , Itest_OpSelection
@@ -21,7 +21,7 @@ public class test_OpSelection
   public Itest_OpSelectionObject? As__OpSelection { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpSelectionObject
   : GqlpModelBase
   , Itest_OpSelectionObject
@@ -33,7 +33,7 @@ public class test_OpSelectionObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpField
   : test_OpDirectives
   , Itest_OpField
@@ -41,7 +41,7 @@ public class test_OpField
   public Itest_OpFieldObject? As__OpField { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpFieldObject
   : test_OpDirectivesObject
   , Itest_OpFieldObject
@@ -58,7 +58,7 @@ public class test_OpFieldObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpInline
   : GqlpModelBase
   , Itest_OpInline
@@ -66,7 +66,7 @@ public class test_OpInline
   public Itest_OpInlineObject? As__OpInline { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpInlineObject
   : GqlpModelBase
   , Itest_OpInlineObject
@@ -82,7 +82,7 @@ public class test_OpInlineObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpSpread
   : GqlpModelBase
   , Itest_OpSpread
@@ -90,7 +90,7 @@ public class test_OpSpread
   public Itest_OpSpreadObject? As__OpSpread { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpSpreadObject
   : GqlpModelBase
   , Itest_OpSpreadObject

@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_category_alias;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCtgrAlias
   : Schema_category-alias
   , ICmptCtgrAlias
@@ -23,7 +23,7 @@ public class CmptCtgrAlias
   public ICmptCtgrAliasObject? As_CtgrAlias { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCtgrAliasObject
   : Schema_category-alias
   , ICmptCtgrAliasObject

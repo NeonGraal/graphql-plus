@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_output_param_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestOutpParamDescr
   : IGqlpInterfaceBase
 {
   ItestOutpParamDescrObject? As_OutpParamDescr { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestOutpParamDescrObject
   : IGqlpInterfaceBase
 {
@@ -25,20 +25,20 @@ public interface ItestOutpParamDescrObject
   ItestFldOutpParamDescr? Field();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFldOutpParamDescr
   : IGqlpInterfaceBase
 {
   ItestFldOutpParamDescrObject? As_FldOutpParamDescr { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFldOutpParamDescrObject
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestInOutpParamDescr
   : IGqlpInterfaceBase
 {
@@ -46,7 +46,7 @@ public interface ItestInOutpParamDescr
   ItestInOutpParamDescrObject? As_InOutpParamDescr { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestInOutpParamDescrObject
   : IGqlpInterfaceBase
 {

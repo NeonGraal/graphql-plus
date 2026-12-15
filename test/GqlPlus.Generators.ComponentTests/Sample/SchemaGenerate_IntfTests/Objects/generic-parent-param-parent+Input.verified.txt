@@ -15,20 +15,20 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_parent_param_parent_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntParamPrntInp
   : ICmptRefGnrcPrntParamPrntInp<ICmptAltGnrcPrntParamPrntInp>
 {
   ICmptGnrcPrntParamPrntInpObject? As_GnrcPrntParamPrntInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntParamPrntInpObject
   : ICmptRefGnrcPrntParamPrntInpObject<ICmptAltGnrcPrntParamPrntInp>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcPrntParamPrntInp<TRef>
   : Schema_generic-parent-param-parent+Input
 {
@@ -36,13 +36,13 @@ public interface ICmptRefGnrcPrntParamPrntInp<TRef>
   ICmptRefGnrcPrntParamPrntInpObject<TRef>? As_RefGnrcPrntParamPrntInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcPrntParamPrntInpObject<TRef>
   : Schema_generic-parent-param-parent+Input
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltGnrcPrntParamPrntInp
   : Schema_generic-parent-param-parent+Input
 {
@@ -50,7 +50,7 @@ public interface ICmptAltGnrcPrntParamPrntInp
   ICmptAltGnrcPrntParamPrntInpObject? As_AltGnrcPrntParamPrntInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltGnrcPrntParamPrntInpObject
   : Schema_generic-parent-param-parent+Input
 {

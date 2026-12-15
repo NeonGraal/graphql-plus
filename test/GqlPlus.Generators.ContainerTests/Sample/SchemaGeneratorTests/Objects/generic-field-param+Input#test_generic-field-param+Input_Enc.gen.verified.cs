@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_field_param_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGnrcFieldParamInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestGnrcFieldParamInpObject>
@@ -23,14 +23,14 @@ internal class testGnrcFieldParamInpEncoder(
   internal static testGnrcFieldParamInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefGnrcFieldParamInpEncoder<TRef> : IEncoder<ItestRefGnrcFieldParamInpObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefGnrcFieldParamInpObject<TRef> input)
     => new GqlpUnit();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltGnrcFieldParamInpEncoder : IEncoder<ItestAltGnrcFieldParamInpObject>
 {
   public IGqlpValue Encode(ItestAltGnrcFieldParamInpObject input)
@@ -40,7 +40,7 @@ internal class testAltGnrcFieldParamInpEncoder : IEncoder<ItestAltGnrcFieldParam
   internal static testAltGnrcFieldParamInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_generic_field_param_InputEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_generic_field_param_InputEncoders(this IEncoderRepositoryBuilder builder)

@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_descr_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntDescrOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptPrntDescrOutpObject>
@@ -26,7 +26,7 @@ internal class CmptPrntDescrOutpEncoder(
   internal static CmptPrntDescrOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefPrntDescrOutpEncoder : IEncoder<ICmptRefPrntDescrOutpObject>
 {
   public IGqlpValue Encode(ICmptRefPrntDescrOutpObject input)
@@ -36,7 +36,7 @@ internal class CmptRefPrntDescrOutpEncoder : IEncoder<ICmptRefPrntDescrOutpObjec
   internal static CmptRefPrntDescrOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_parent_descr_OutputEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_parent_descr_OutputEncoders(this IEncoderRepositoryBuilder builder)

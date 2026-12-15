@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_enum_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumDescrEncoder : IEncoder<testEnumDescr>
 {
   public IGqlpValue Encode(testEnumDescr input)
@@ -19,7 +19,7 @@ internal class testEnumDescrEncoder : IEncoder<testEnumDescr>
   internal static testEnumDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_enum_descrEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_enum_descrEncoders(this IEncoderRepositoryBuilder builder)

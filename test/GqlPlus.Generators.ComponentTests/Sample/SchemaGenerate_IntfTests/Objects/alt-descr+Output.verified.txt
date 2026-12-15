@@ -13,7 +13,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_descr_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltDescrOutp
   : Schema_alt-descr+Output
 {
@@ -21,7 +21,7 @@ public interface ICmptAltDescrOutp
   ICmptAltDescrOutpObject? As_AltDescrOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltDescrOutpObject
   : Schema_alt-descr+Output
 {

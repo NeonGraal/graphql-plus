@@ -10,21 +10,21 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_param_same_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestPrntParamSameDual<TA>
   : ItestRefPrntParamSameDual<TA>
 {
   ItestPrntParamSameDualObject<TA>? As_PrntParamSameDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestPrntParamSameDualObject<TA>
   : ItestRefPrntParamSameDualObject<TA>
 {
   TA Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefPrntParamSameDual<TA>
   : IGqlpInterfaceBase
 {
@@ -32,7 +32,7 @@ public interface ItestRefPrntParamSameDual<TA>
   ItestRefPrntParamSameDualObject<TA>? As_RefPrntParamSameDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefPrntParamSameDualObject<TA>
   : IGqlpInterfaceBase
 {

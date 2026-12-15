@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_string_parent;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnStrPrntEncoder : IEncoder<ItestDmnStrPrnt>
 {
   public IGqlpValue Encode(ItestDmnStrPrnt input)
@@ -19,7 +19,7 @@ internal class testDmnStrPrntEncoder : IEncoder<ItestDmnStrPrnt>
   internal static testDmnStrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntDmnStrPrntEncoder : IEncoder<ItestPrntDmnStrPrnt>
 {
   public IGqlpValue Encode(ItestPrntDmnStrPrnt input)
@@ -28,7 +28,7 @@ internal class testPrntDmnStrPrntEncoder : IEncoder<ItestPrntDmnStrPrnt>
   internal static testPrntDmnStrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRegexDmnStrPrntEncoder : IEncoder<ItestRegexDmnStrPrnt>
 {
   public IGqlpValue Encode(ItestRegexDmnStrPrnt input)
@@ -37,7 +37,7 @@ internal class testRegexDmnStrPrntEncoder : IEncoder<ItestRegexDmnStrPrnt>
   internal static testRegexDmnStrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_domain_string_parentEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_domain_string_parentEncoders(this IEncoderRepositoryBuilder builder)

@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_alt_obj_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstAltObjDualEncoder : IEncoder<ICmptCnstAltObjDualObject>
 {
   public IGqlpValue Encode(ICmptCnstAltObjDualObject input)
@@ -25,14 +25,14 @@ internal class CmptCnstAltObjDualEncoder : IEncoder<ICmptCnstAltObjDualObject>
   internal static CmptCnstAltObjDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstAltObjDualEncoder<TRef> : IEncoder<ICmptRefCnstAltObjDualObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefCnstAltObjDualObject<TRef> input)
     => new GqlpUnit();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntCnstAltObjDualEncoder : IEncoder<ICmptPrntCnstAltObjDualObject>
 {
   public IGqlpValue Encode(ICmptPrntCnstAltObjDualObject input)
@@ -41,7 +41,7 @@ internal class CmptPrntCnstAltObjDualEncoder : IEncoder<ICmptPrntCnstAltObjDualO
   internal static CmptPrntCnstAltObjDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltCnstAltObjDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptAltCnstAltObjDualObject>
@@ -54,7 +54,7 @@ internal class CmptAltCnstAltObjDualEncoder(
   internal static CmptAltCnstAltObjDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_alt_obj_DualEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_alt_obj_DualEncoders(this IEncoderRepositoryBuilder builder)

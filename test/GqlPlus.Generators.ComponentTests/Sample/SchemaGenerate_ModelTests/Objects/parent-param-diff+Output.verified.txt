@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_param_diff_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntParamDiffOutp<TA>
   : CmptRefPrntParamDiffOutp<TA>
   , ICmptPrntParamDiffOutp<TA>
@@ -22,7 +22,7 @@ public class CmptPrntParamDiffOutp<TA>
   public ICmptPrntParamDiffOutpObject<TA>? As_PrntParamDiffOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntParamDiffOutpObject<TA>
   : CmptRefPrntParamDiffOutpObject<TA>
   , ICmptPrntParamDiffOutpObject<TA>
@@ -37,7 +37,7 @@ public class CmptPrntParamDiffOutpObject<TA>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntParamDiffOutp<TB>
   : Schema_parent-param-diff+Output
   , ICmptRefPrntParamDiffOutp<TB>
@@ -46,7 +46,7 @@ public class CmptRefPrntParamDiffOutp<TB>
   public ICmptRefPrntParamDiffOutpObject<TB>? As_RefPrntParamDiffOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntParamDiffOutpObject<TB>
   : Schema_parent-param-diff+Output
   , ICmptRefPrntParamDiffOutpObject<TB>

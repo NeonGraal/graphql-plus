@@ -59,7 +59,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Schema;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Schema
   : Cmpt_Named
   , ICmpt_Schema
@@ -67,7 +67,7 @@ public class Cmpt_Schema
   public ICmpt_SchemaObject? As__Schema { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_SchemaObject
   : Cmpt_NamedObject
   , ICmpt_SchemaObject
@@ -101,14 +101,14 @@ public class Cmpt_SchemaObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Name
   : GqlpDomainString
   , ICmpt_Name
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Filter
   : Spec_-Schema
   , ICmpt_Filter
@@ -117,7 +117,7 @@ public class Cmpt_Filter
   public ICmpt_FilterObject? As__Filter { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_FilterObject
   : Spec_-Schema
   , ICmpt_FilterObject
@@ -138,14 +138,14 @@ public class Cmpt_FilterObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_NameFilter
   : GqlpDomainString
   , ICmpt_NameFilter
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_CategoryFilter
   : Cmpt_Filter
   , ICmpt_CategoryFilter
@@ -153,7 +153,7 @@ public class Cmpt_CategoryFilter
   public ICmpt_CategoryFilterObject? As__CategoryFilter { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_CategoryFilterObject
   : Cmpt_FilterObject
   , ICmpt_CategoryFilterObject
@@ -170,7 +170,7 @@ public class Cmpt_CategoryFilterObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_TypeFilter
   : Cmpt_Filter
   , ICmpt_TypeFilter
@@ -178,7 +178,7 @@ public class Cmpt_TypeFilter
   public ICmpt_TypeFilterObject? As__TypeFilter { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_TypeFilterObject
   : Cmpt_FilterObject
   , ICmpt_TypeFilterObject
@@ -195,7 +195,7 @@ public class Cmpt_TypeFilterObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Aliased
   : Cmpt_Named
   , ICmpt_Aliased
@@ -203,7 +203,7 @@ public class Cmpt_Aliased
   public ICmpt_AliasedObject? As__Aliased { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_AliasedObject
   : Cmpt_NamedObject
   , ICmpt_AliasedObject
@@ -220,7 +220,7 @@ public class Cmpt_AliasedObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Named
   : Cmpt_Described
   , ICmpt_Named
@@ -228,7 +228,7 @@ public class Cmpt_Named
   public ICmpt_NamedObject? As__Named { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_NamedObject
   : Cmpt_DescribedObject
   , ICmpt_NamedObject
@@ -244,7 +244,7 @@ public class Cmpt_NamedObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Described
   : Spec_-Schema
   , ICmpt_Described
@@ -252,7 +252,7 @@ public class Cmpt_Described
   public ICmpt_DescribedObject? As__Described { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_DescribedObject
   : Spec_-Schema
   , ICmpt_DescribedObject

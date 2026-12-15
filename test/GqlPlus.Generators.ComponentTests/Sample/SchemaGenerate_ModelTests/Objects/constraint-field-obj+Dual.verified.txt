@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_field_obj_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstFieldObjDual
   : CmptRefCnstFieldObjDual<ICmptAltCnstFieldObjDual>
   , ICmptCnstFieldObjDual
@@ -24,7 +24,7 @@ public class CmptCnstFieldObjDual
   public ICmptCnstFieldObjDualObject? As_CnstFieldObjDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstFieldObjDualObject
   : CmptRefCnstFieldObjDualObject<ICmptAltCnstFieldObjDual>
   , ICmptCnstFieldObjDualObject
@@ -37,7 +37,7 @@ public class CmptCnstFieldObjDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstFieldObjDual<TRef>
   : Schema_constraint-field-obj+Dual
   , ICmptRefCnstFieldObjDual<TRef>
@@ -45,7 +45,7 @@ public class CmptRefCnstFieldObjDual<TRef>
   public ICmptRefCnstFieldObjDualObject<TRef>? As_RefCnstFieldObjDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstFieldObjDualObject<TRef>
   : Schema_constraint-field-obj+Dual
   , ICmptRefCnstFieldObjDualObject<TRef>
@@ -60,7 +60,7 @@ public class CmptRefCnstFieldObjDualObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstFieldObjDual
   : Schema_constraint-field-obj+Dual
   , ICmptPrntCnstFieldObjDual
@@ -69,7 +69,7 @@ public class CmptPrntCnstFieldObjDual
   public ICmptPrntCnstFieldObjDualObject? As_PrntCnstFieldObjDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstFieldObjDualObject
   : Schema_constraint-field-obj+Dual
   , ICmptPrntCnstFieldObjDualObject
@@ -81,7 +81,7 @@ public class CmptPrntCnstFieldObjDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstFieldObjDual
   : CmptPrntCnstFieldObjDual
   , ICmptAltCnstFieldObjDual
@@ -89,7 +89,7 @@ public class CmptAltCnstFieldObjDual
   public ICmptAltCnstFieldObjDualObject? As_AltCnstFieldObjDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstFieldObjDualObject
   : CmptPrntCnstFieldObjDualObject
   , ICmptAltCnstFieldObjDualObject

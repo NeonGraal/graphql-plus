@@ -13,7 +13,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_field_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldInp
   : Schema_field+Input
   , ICmptFieldInp
@@ -21,7 +21,7 @@ public class CmptFieldInp
   public ICmptFieldInpObject? As_FieldInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldInpObject
   : Schema_field+Input
   , ICmptFieldInpObject

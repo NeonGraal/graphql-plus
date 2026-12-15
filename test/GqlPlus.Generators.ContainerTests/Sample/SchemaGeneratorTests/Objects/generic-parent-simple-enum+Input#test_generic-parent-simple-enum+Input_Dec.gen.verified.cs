@@ -10,20 +10,20 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_simple_enum_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGnrcPrntSmplEnumInpDecoder : NullDecoder<ItestGnrcPrntSmplEnumInpObject>
 {
 
   internal static testGnrcPrntSmplEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldGnrcPrntSmplEnumInpDecoder<TRef>
 {
   public TRef Field { get; set; } = default!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumGnrcPrntSmplEnumInpDecoder : NullDecoder<testEnumGnrcPrntSmplEnumInp>
 {
   public string gnrcPrntSmplEnumInp { get; set; } = default!;
@@ -31,7 +31,7 @@ internal class testEnumGnrcPrntSmplEnumInpDecoder : NullDecoder<testEnumGnrcPrnt
   internal static testEnumGnrcPrntSmplEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_generic_parent_simple_enum_InputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_generic_parent_simple_enum_InputDecoders(this IDecoderRepositoryBuilder builder)

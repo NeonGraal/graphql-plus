@@ -14,21 +14,21 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_field_arg_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcFieldArgInp<TType>
   : Schema_generic-field-arg+Input
 {
   ICmptGnrcFieldArgInpObject<TType>? As_GnrcFieldArgInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcFieldArgInpObject<TType>
   : Schema_generic-field-arg+Input
 {
   ICmptRefGnrcFieldArgInp<TType> Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcFieldArgInp<TRef>
   : Schema_generic-field-arg+Input
 {
@@ -36,7 +36,7 @@ public interface ICmptRefGnrcFieldArgInp<TRef>
   ICmptRefGnrcFieldArgInpObject<TRef>? As_RefGnrcFieldArgInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcFieldArgInpObject<TRef>
   : Schema_generic-field-arg+Input
 {

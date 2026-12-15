@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_enum_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstEnumOutp
   : Schema_constraint-enum+Output
 {
@@ -23,27 +23,27 @@ public interface ICmptCnstEnumOutp
   ICmptCnstEnumOutpObject? As_CnstEnumOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstEnumOutpObject
   : Schema_constraint-enum+Output
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstEnumOutp<TType>
   : Schema_constraint-enum+Output
 {
   ICmptRefCnstEnumOutpObject<TType>? As_RefCnstEnumOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstEnumOutpObject<TType>
   : Schema_constraint-enum+Output
 {
   TType Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumCnstEnumOutp
 {
   cnstEnumOutp,

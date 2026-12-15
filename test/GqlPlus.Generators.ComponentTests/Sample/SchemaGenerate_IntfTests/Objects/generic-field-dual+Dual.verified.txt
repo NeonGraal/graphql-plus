@@ -15,21 +15,21 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_field_dual_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcFieldDualDual
   : Schema_generic-field-dual+Dual
 {
   ICmptGnrcFieldDualDualObject? As_GnrcFieldDualDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcFieldDualDualObject
   : Schema_generic-field-dual+Dual
 {
   ICmptRefGnrcFieldDualDual<ICmptAltGnrcFieldDualDual> Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcFieldDualDual<TRef>
   : Schema_generic-field-dual+Dual
 {
@@ -37,13 +37,13 @@ public interface ICmptRefGnrcFieldDualDual<TRef>
   ICmptRefGnrcFieldDualDualObject<TRef>? As_RefGnrcFieldDualDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcFieldDualDualObject<TRef>
   : Schema_generic-field-dual+Dual
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltGnrcFieldDualDual
   : Schema_generic-field-dual+Dual
 {
@@ -51,7 +51,7 @@ public interface ICmptAltGnrcFieldDualDual
   ICmptAltGnrcFieldDualDualObject? As_AltGnrcFieldDualDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltGnrcFieldDualDualObject
   : Schema_generic-field-dual+Dual
 {

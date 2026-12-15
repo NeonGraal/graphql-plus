@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Built_In;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Collections
   : GqlpModelBase
   , Itest_Collections
@@ -21,7 +21,7 @@ public class test_Collections
   public Itest_CollectionsObject? As__Collections { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_CollectionsObject
   : GqlpModelBase
   , Itest_CollectionsObject
@@ -33,7 +33,7 @@ public class test_CollectionsObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifierKeyed<TModifierKind>
   : test_Modifier<TModifierKind>
   , Itest_ModifierKeyed<TModifierKind>
@@ -41,7 +41,7 @@ public class test_ModifierKeyed<TModifierKind>
   public Itest_ModifierKeyedObject<TModifierKind>? As__ModifierKeyed { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifierKeyedObject<TModifierKind>
   : test_ModifierObject<TModifierKind>
   , Itest_ModifierKeyedObject<TModifierKind>
@@ -60,7 +60,7 @@ public class test_ModifierKeyedObject<TModifierKind>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Modifiers
   : GqlpModelBase
   , Itest_Modifiers
@@ -71,7 +71,7 @@ public class test_Modifiers
   public Itest_ModifiersObject? As__Modifiers { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifiersObject
   : GqlpModelBase
   , Itest_ModifiersObject
@@ -83,7 +83,7 @@ public class test_ModifiersObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Modifier<TModifierKind>
   : GqlpModelBase
   , Itest_Modifier<TModifierKind>
@@ -91,7 +91,7 @@ public class test_Modifier<TModifierKind>
   public Itest_ModifierObject<TModifierKind>? As__Modifier { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifierObject<TModifierKind>
   : GqlpModelBase
   , Itest_ModifierObject<TModifierKind>

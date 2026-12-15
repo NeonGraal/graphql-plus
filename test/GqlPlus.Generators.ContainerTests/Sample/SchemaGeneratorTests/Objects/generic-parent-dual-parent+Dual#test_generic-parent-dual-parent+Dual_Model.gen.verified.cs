@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_dual_parent_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualPrntDual
   : testRefGnrcPrntDualPrntDual<ItestAltGnrcPrntDualPrntDual>
   , ItestGnrcPrntDualPrntDual
@@ -18,7 +18,7 @@ public class testGnrcPrntDualPrntDual
   public ItestGnrcPrntDualPrntDualObject? As_GnrcPrntDualPrntDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualPrntDualObject
   : testRefGnrcPrntDualPrntDualObject<ItestAltGnrcPrntDualPrntDual>
   , ItestGnrcPrntDualPrntDualObject
@@ -30,7 +30,7 @@ public class testGnrcPrntDualPrntDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualPrntDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualPrntDual<TRef>
@@ -39,7 +39,7 @@ public class testRefGnrcPrntDualPrntDual<TRef>
   public ItestRefGnrcPrntDualPrntDualObject<TRef>? As_RefGnrcPrntDualPrntDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualPrntDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualPrntDualObject<TRef>
@@ -51,7 +51,7 @@ public class testRefGnrcPrntDualPrntDualObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualPrntDual
   : GqlpModelBase
   , ItestAltGnrcPrntDualPrntDual
@@ -60,7 +60,7 @@ public class testAltGnrcPrntDualPrntDual
   public ItestAltGnrcPrntDualPrntDualObject? As_AltGnrcPrntDualPrntDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualPrntDualObject
   : GqlpModelBase
   , ItestAltGnrcPrntDualPrntDualObject

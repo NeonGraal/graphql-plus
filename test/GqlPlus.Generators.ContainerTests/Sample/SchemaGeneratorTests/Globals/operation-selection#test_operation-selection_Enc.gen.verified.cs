@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_selection;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCatOprSlctEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCatOprSlctObject>
@@ -25,7 +25,7 @@ internal class testCatOprSlctEncoder(
   internal static testCatOprSlctEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAddrOprSlctEncoder : IEncoder<ItestAddrOprSlctObject>
 {
   public IGqlpValue Encode(ItestAddrOprSlctObject input)
@@ -37,7 +37,7 @@ internal class testAddrOprSlctEncoder : IEncoder<ItestAddrOprSlctObject>
   internal static testAddrOprSlctEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_operation_selectionEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_operation_selectionEncoders(this IEncoderRepositoryBuilder builder)

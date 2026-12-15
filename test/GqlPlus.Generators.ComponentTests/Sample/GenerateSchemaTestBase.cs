@@ -35,8 +35,11 @@ internal sealed class SchemaGeneratorChecks(
     IAstSchema schema = _schemaMerger.Merge(asts).First();
 
     GqlpGeneratorContext context = new(label + " " + test,
-      new($"Components.{label}_{test}", baseType, type),
-      new GqlpModelOptions("ComponentTests", "Cmpt"));
+      new GqlpModelOptions("ComponentTests", "Cmpt")) {
+      GeneratorName = "TestGenerator",
+      GeneratorVersion = "1.0.0",
+      GeneratorOptions = new($"Components.{label}_{test}", baseType, type),
+    };
 
     _schemaGenerator.Generate(schema, context);
 

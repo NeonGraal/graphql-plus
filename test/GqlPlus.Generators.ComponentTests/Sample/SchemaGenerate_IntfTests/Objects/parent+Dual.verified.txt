@@ -14,20 +14,20 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntDual
   : ICmptRefPrntDual
 {
   ICmptPrntDualObject? As_PrntDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntDualObject
   : ICmptRefPrntDualObject
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntDual
   : Schema_parent+Dual
 {
@@ -35,7 +35,7 @@ public interface ICmptRefPrntDual
   ICmptRefPrntDualObject? As_RefPrntDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntDualObject
   : Schema_parent+Dual
 {

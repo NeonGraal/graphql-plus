@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_param_same_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamSameOutp<TA>
   : testRefPrntParamSameOutp<TA>
   , ItestPrntParamSameOutp<TA>
@@ -18,7 +18,7 @@ public class testPrntParamSameOutp<TA>
   public ItestPrntParamSameOutpObject<TA>? As_PrntParamSameOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamSameOutpObject<TA>
   : testRefPrntParamSameOutpObject<TA>
   , ItestPrntParamSameOutpObject<TA>
@@ -33,7 +33,7 @@ public class testPrntParamSameOutpObject<TA>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamSameOutp<TA>
   : GqlpModelBase
   , ItestRefPrntParamSameOutp<TA>
@@ -42,7 +42,7 @@ public class testRefPrntParamSameOutp<TA>
   public ItestRefPrntParamSameOutpObject<TA>? As_RefPrntParamSameOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamSameOutpObject<TA>
   : GqlpModelBase
   , ItestRefPrntParamSameOutpObject<TA>

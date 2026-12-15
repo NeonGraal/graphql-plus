@@ -15,34 +15,34 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_field_domain_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstFieldDmnInp
   : ICmptRefCnstFieldDmnInp<ICmptDomCnstFieldDmnInp>
 {
   ICmptCnstFieldDmnInpObject? As_CnstFieldDmnInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstFieldDmnInpObject
   : ICmptRefCnstFieldDmnInpObject<ICmptDomCnstFieldDmnInp>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstFieldDmnInp<TRef>
   : Schema_constraint-field-domain+Input
 {
   ICmptRefCnstFieldDmnInpObject<TRef>? As_RefCnstFieldDmnInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstFieldDmnInpObject<TRef>
   : Schema_constraint-field-domain+Input
 {
   TRef Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDomCnstFieldDmnInp
   : IGqlpDomainString
 {

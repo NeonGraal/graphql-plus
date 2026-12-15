@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldDualEncoder : IEncoder<ItestFieldDualObject>
 {
   public IGqlpValue Encode(ItestFieldDualObject input)
@@ -20,7 +20,7 @@ internal class testFieldDualEncoder : IEncoder<ItestFieldDualObject>
   internal static testFieldDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_field_DualEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_field_DualEncoders(this IEncoderRepositoryBuilder builder)

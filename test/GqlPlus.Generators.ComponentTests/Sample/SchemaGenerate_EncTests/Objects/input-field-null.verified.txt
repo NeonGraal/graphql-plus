@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_input_field_null;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInpFieldNullEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptInpFieldNullObject>
@@ -27,7 +27,7 @@ internal class CmptInpFieldNullEncoder(
   internal static CmptInpFieldNullEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldInpFieldNullEncoder : IEncoder<ICmptFldInpFieldNullObject>
 {
   public IGqlpValue Encode(ICmptFldInpFieldNullObject input)
@@ -36,7 +36,7 @@ internal class CmptFldInpFieldNullEncoder : IEncoder<ICmptFldInpFieldNullObject>
   internal static CmptFldInpFieldNullEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_input_field_nullEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_input_field_nullEncoders(this IEncoderRepositoryBuilder builder)

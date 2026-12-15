@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_alias_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAliasInp
   : GqlpModelBase
   , ItestObjAliasInp
@@ -18,7 +18,7 @@ public class testObjAliasInp
   public ItestObjAliasInpObject? As_ObjAliasInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAliasInpObject
   : GqlpModelBase
   , ItestObjAliasInpObject

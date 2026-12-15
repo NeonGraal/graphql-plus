@@ -10,27 +10,27 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_obj_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstFieldObjDualDecoder : NullDecoder<ItestCnstFieldObjDualObject>
 {
 
   internal static testCnstFieldObjDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstFieldObjDualDecoder<TRef>
 {
   public TRef Field { get; set; } = default!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntCnstFieldObjDualDecoder : NullDecoder<ItestPrntCnstFieldObjDualObject>
 {
 
   internal static testPrntCnstFieldObjDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltCnstFieldObjDualDecoder : NullDecoder<ItestAltCnstFieldObjDualObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -38,7 +38,7 @@ internal class testAltCnstFieldObjDualDecoder : NullDecoder<ItestAltCnstFieldObj
   internal static testAltCnstFieldObjDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_constraint_field_obj_DualDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_constraint_field_obj_DualDecoders(this IDecoderRepositoryBuilder builder)

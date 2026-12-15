@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_param_dup_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamDupDual<TTest>
   : GqlpModelBase
   , ItestObjParamDupDual<TTest>
@@ -18,7 +18,7 @@ public class testObjParamDupDual<TTest>
   public ItestObjParamDupDualObject<TTest>? As_ObjParamDupDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamDupDualObject<TTest>
   : GqlpModelBase
   , ItestObjParamDupDualObject<TTest>

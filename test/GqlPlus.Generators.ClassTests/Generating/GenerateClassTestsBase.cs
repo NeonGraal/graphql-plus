@@ -9,8 +9,11 @@ public class GenerateClassTestsBase
     GqlpBaseType baseType = GqlpBaseType.Class,
     GqlpGeneratorType generatorType = GqlpGeneratorType.Model
   ) => new("testPath",
-    new("testNamespace.testClass", baseType, generatorType),
-    new("testNamespace", TestPrefix));
+    new("testNamespace", TestPrefix)) {
+    GeneratorName = "TestGenerator",
+    GeneratorVersion = "1.0.0",
+    GeneratorOptions = new("testNamespace.testClass", baseType, generatorType),
+  };
 
   internal void SkipBuiltInTypes(params string[] typeNames)
   {

@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_union_parent;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptUnionPrntDecoder : NullDecoder<ICmptUnionPrnt>
 {
   public String AsString { get; set; } = default!;
@@ -22,7 +22,7 @@ internal class CmptUnionPrntDecoder : NullDecoder<ICmptUnionPrnt>
   internal static CmptUnionPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntUnionPrntDecoder : NullDecoder<ICmptPrntUnionPrnt>
 {
   public Number AsNumber { get; set; } = default!;
@@ -30,7 +30,7 @@ internal class CmptPrntUnionPrntDecoder : NullDecoder<ICmptPrntUnionPrnt>
   internal static CmptPrntUnionPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_union_parentDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_union_parentDecoders(this IDecoderRepositoryBuilder builder)

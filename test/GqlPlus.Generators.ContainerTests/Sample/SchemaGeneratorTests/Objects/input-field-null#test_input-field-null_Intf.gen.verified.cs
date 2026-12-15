@@ -10,28 +10,28 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_input_field_null;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestInpFieldNull
   : IGqlpInterfaceBase
 {
   ItestInpFieldNullObject? As_InpFieldNull { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestInpFieldNullObject
   : IGqlpInterfaceBase
 {
   ItestFldInpFieldNull? Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFldInpFieldNull
   : IGqlpInterfaceBase
 {
   ItestFldInpFieldNullObject? As_FldInpFieldNull { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFldInpFieldNullObject
   : IGqlpInterfaceBase
 {

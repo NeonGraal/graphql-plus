@@ -16,20 +16,20 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_dom_enum_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstDomEnumInpDecoder : NullDecoder<ICmptCnstDomEnumInpObject>
 {
 
   internal static CmptCnstDomEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstDomEnumInpDecoder<TType>
 {
   public TType Field { get; set; } = default!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumCnstDomEnumInpDecoder : NullDecoder<CmptEnumCnstDomEnumInp>
 {
   public string cnstDomEnumInp { get; set; } = default!;
@@ -38,14 +38,14 @@ internal class CmptEnumCnstDomEnumInpDecoder : NullDecoder<CmptEnumCnstDomEnumIn
   internal static CmptEnumCnstDomEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptJustCnstDomEnumInpDecoder : NullDecoder<ICmptJustCnstDomEnumInp>
 {
 
   internal static CmptJustCnstDomEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_dom_enum_InputDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_dom_enum_InputDecoders(this IDecoderRepositoryBuilder builder)

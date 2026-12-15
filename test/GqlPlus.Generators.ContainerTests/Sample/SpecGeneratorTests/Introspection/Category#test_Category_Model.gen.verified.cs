@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Category;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Categories
   : test_AndType
   , Itest_Categories
@@ -19,7 +19,7 @@ public class test_Categories
   public Itest_CategoriesObject? As__Categories { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_CategoriesObject
   : test_AndTypeObject
   , Itest_CategoriesObject
@@ -34,7 +34,7 @@ public class test_CategoriesObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Category
   : test_Aliased
   , Itest_Category
@@ -42,7 +42,7 @@ public class test_Category
   public Itest_CategoryObject? As__Category { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_CategoryObject
   : test_AliasedObject
   , Itest_CategoryObject

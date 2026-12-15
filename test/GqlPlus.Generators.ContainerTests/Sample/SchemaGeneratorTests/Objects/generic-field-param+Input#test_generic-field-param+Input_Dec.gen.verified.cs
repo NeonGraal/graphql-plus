@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_field_param_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGnrcFieldParamInpDecoder : NullDecoder<ItestGnrcFieldParamInpObject>
 {
   public ItestRefGnrcFieldParamInp<ItestAltGnrcFieldParamInp> Field { get; set; } = default!;
@@ -18,12 +18,12 @@ internal class testGnrcFieldParamInpDecoder : NullDecoder<ItestGnrcFieldParamInp
   internal static testGnrcFieldParamInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefGnrcFieldParamInpDecoder<TRef>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltGnrcFieldParamInpDecoder : NullDecoder<ItestAltGnrcFieldParamInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -31,7 +31,7 @@ internal class testAltGnrcFieldParamInpDecoder : NullDecoder<ItestAltGnrcFieldPa
   internal static testAltGnrcFieldParamInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_generic_field_param_InputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_generic_field_param_InputDecoders(this IDecoderRepositoryBuilder builder)

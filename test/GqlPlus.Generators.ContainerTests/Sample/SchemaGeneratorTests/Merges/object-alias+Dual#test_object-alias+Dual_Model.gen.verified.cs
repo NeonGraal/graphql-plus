@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_alias_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAliasDual
   : GqlpModelBase
   , ItestObjAliasDual
@@ -18,7 +18,7 @@ public class testObjAliasDual
   public ItestObjAliasDualObject? As_ObjAliasDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAliasDualObject
   : GqlpModelBase
   , ItestObjAliasDualObject

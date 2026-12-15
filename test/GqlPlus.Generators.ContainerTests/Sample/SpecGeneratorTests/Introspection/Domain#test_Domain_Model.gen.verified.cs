@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Domain;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainRef<TDomainKind>
   : test_TypeRef<Itest_TypeKind>
   , Itest_DomainRef<TDomainKind>
@@ -18,7 +18,7 @@ public class test_DomainRef<TDomainKind>
   public Itest_DomainRefObject<TDomainKind>? As__DomainRef { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainRefObject<TDomainKind>
   : test_TypeRefObject<Itest_TypeKind>
   , Itest_DomainRefObject<TDomainKind>
@@ -33,7 +33,7 @@ public class test_DomainRefObject<TDomainKind>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseDomain<TDomainKind,TItem,TDomainItem>
   : test_ParentType<Itest_TypeKind, TItem, TDomainItem>
   , Itest_BaseDomain<TDomainKind,TItem,TDomainItem>
@@ -41,7 +41,7 @@ public class test_BaseDomain<TDomainKind,TItem,TDomainItem>
   public Itest_BaseDomainObject<TDomainKind,TItem,TDomainItem>? As__BaseDomain { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseDomainObject<TDomainKind,TItem,TDomainItem>
   : test_ParentTypeObject<Itest_TypeKind, TItem, TDomainItem>
   , Itest_BaseDomainObject<TDomainKind,TItem,TDomainItem>
@@ -56,7 +56,7 @@ public class test_BaseDomainObject<TDomainKind,TItem,TDomainItem>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseDomainItem
   : test_Described
   , Itest_BaseDomainItem
@@ -64,7 +64,7 @@ public class test_BaseDomainItem
   public Itest_BaseDomainItemObject? As__BaseDomainItem { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseDomainItemObject
   : test_DescribedObject
   , Itest_BaseDomainItemObject
@@ -79,7 +79,7 @@ public class test_BaseDomainItemObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItem<TItem>
   : GqlpModelBase
   , Itest_DomainItem<TItem>
@@ -88,7 +88,7 @@ public class test_DomainItem<TItem>
   public Itest_DomainItemObject<TItem>? As__DomainItem { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemObject<TItem>
   : GqlpModelBase
   , Itest_DomainItemObject<TItem>
@@ -103,7 +103,7 @@ public class test_DomainItemObject<TItem>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainValue<TDomainKind,TValue>
   : test_DomainRef<TDomainKind>
   , Itest_DomainValue<TDomainKind,TValue>
@@ -112,7 +112,7 @@ public class test_DomainValue<TDomainKind,TValue>
   public Itest_DomainValueObject<TDomainKind,TValue>? As__DomainValue { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainValueObject<TDomainKind,TValue>
   : test_DomainRefObject<TDomainKind>
   , Itest_DomainValueObject<TDomainKind,TValue>
@@ -128,7 +128,7 @@ public class test_DomainValueObject<TDomainKind,TValue>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BasicValue
   : GqlpModelBase
   , Itest_BasicValue
@@ -140,7 +140,7 @@ public class test_BasicValue
   public Itest_BasicValueObject? As__BasicValue { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BasicValueObject
   : GqlpModelBase
   , Itest_BasicValueObject
@@ -152,7 +152,7 @@ public class test_BasicValueObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainTrueFalse
   : test_BaseDomainItem
   , Itest_DomainTrueFalse
@@ -160,7 +160,7 @@ public class test_DomainTrueFalse
   public Itest_DomainTrueFalseObject? As__DomainTrueFalse { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainTrueFalseObject
   : test_BaseDomainItemObject
   , Itest_DomainTrueFalseObject
@@ -176,7 +176,7 @@ public class test_DomainTrueFalseObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemTrueFalse
   : test_DomainItem<Itest_DomainTrueFalse>
   , Itest_DomainItemTrueFalse
@@ -184,7 +184,7 @@ public class test_DomainItemTrueFalse
   public Itest_DomainItemTrueFalseObject? As__DomainItemTrueFalse { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemTrueFalseObject
   : test_DomainItemObject<Itest_DomainTrueFalse>
   , Itest_DomainItemTrueFalseObject
@@ -197,7 +197,7 @@ public class test_DomainItemTrueFalseObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainLabel
   : test_BaseDomainItem
   , Itest_DomainLabel
@@ -205,7 +205,7 @@ public class test_DomainLabel
   public Itest_DomainLabelObject? As__DomainLabel { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainLabelObject
   : test_BaseDomainItemObject
   , Itest_DomainLabelObject
@@ -221,7 +221,7 @@ public class test_DomainLabelObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemLabel
   : test_DomainItem<Itest_DomainLabel>
   , Itest_DomainItemLabel
@@ -229,7 +229,7 @@ public class test_DomainItemLabel
   public Itest_DomainItemLabelObject? As__DomainItemLabel { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemLabelObject
   : test_DomainItemObject<Itest_DomainLabel>
   , Itest_DomainItemLabelObject
@@ -242,7 +242,7 @@ public class test_DomainItemLabelObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainRange
   : test_BaseDomainItem
   , Itest_DomainRange
@@ -250,7 +250,7 @@ public class test_DomainRange
   public Itest_DomainRangeObject? As__DomainRange { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainRangeObject
   : test_BaseDomainItemObject
   , Itest_DomainRangeObject
@@ -265,7 +265,7 @@ public class test_DomainRangeObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemRange
   : test_DomainItem<Itest_DomainRange>
   , Itest_DomainItemRange
@@ -273,7 +273,7 @@ public class test_DomainItemRange
   public Itest_DomainItemRangeObject? As__DomainItemRange { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemRangeObject
   : test_DomainItemObject<Itest_DomainRange>
   , Itest_DomainItemRangeObject
@@ -286,7 +286,7 @@ public class test_DomainItemRangeObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainRegex
   : test_BaseDomainItem
   , Itest_DomainRegex
@@ -294,7 +294,7 @@ public class test_DomainRegex
   public Itest_DomainRegexObject? As__DomainRegex { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainRegexObject
   : test_BaseDomainItemObject
   , Itest_DomainRegexObject
@@ -310,7 +310,7 @@ public class test_DomainRegexObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemRegex
   : test_DomainItem<Itest_DomainRegex>
   , Itest_DomainItemRegex
@@ -318,7 +318,7 @@ public class test_DomainItemRegex
   public Itest_DomainItemRegexObject? As__DomainItemRegex { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DomainItemRegexObject
   : test_DomainItemObject<Itest_DomainRegex>
   , Itest_DomainItemRegexObject

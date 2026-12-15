@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_mod_param_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldModParamInpEncoder<TMod> : IEncoder<ItestFieldModParamInpObject<TMod>>
 {
   public IGqlpValue Encode(ItestFieldModParamInpObject<TMod> input)
     => new GqlpUnit();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFldFieldModParamInpEncoder : IEncoder<ItestFldFieldModParamInpObject>
 {
   public IGqlpValue Encode(ItestFldFieldModParamInpObject input)
@@ -27,7 +27,7 @@ internal class testFldFieldModParamInpEncoder : IEncoder<ItestFldFieldModParamIn
   internal static testFldFieldModParamInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_field_mod_param_InputEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_field_mod_param_InputEncoders(this IEncoderRepositoryBuilder builder)

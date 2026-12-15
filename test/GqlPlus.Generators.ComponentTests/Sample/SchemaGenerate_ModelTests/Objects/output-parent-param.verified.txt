@@ -17,7 +17,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_output_parent_param;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpPrntParam
   : CmptPrntOutpPrntParam
   , ICmptOutpPrntParam
@@ -25,7 +25,7 @@ public class CmptOutpPrntParam
   public ICmptOutpPrntParamObject? As_OutpPrntParam { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpPrntParamObject
   : CmptPrntOutpPrntParamObject
   , ICmptOutpPrntParamObject
@@ -41,7 +41,7 @@ public class CmptOutpPrntParamObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntOutpPrntParam
   : Schema_output-parent-param
   , ICmptPrntOutpPrntParam
@@ -49,7 +49,7 @@ public class CmptPrntOutpPrntParam
   public ICmptPrntOutpPrntParamObject? As_PrntOutpPrntParam { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntOutpPrntParamObject
   : Schema_output-parent-param
   , ICmptPrntOutpPrntParamObject
@@ -65,7 +65,7 @@ public class CmptPrntOutpPrntParamObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldOutpPrntParam
   : Schema_output-parent-param
   , ICmptFldOutpPrntParam
@@ -73,7 +73,7 @@ public class CmptFldOutpPrntParam
   public ICmptFldOutpPrntParamObject? As_FldOutpPrntParam { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldOutpPrntParamObject
   : Schema_output-parent-param
   , ICmptFldOutpPrntParamObject
@@ -85,7 +85,7 @@ public class CmptFldOutpPrntParamObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInOutpPrntParam
   : Schema_output-parent-param
   , ICmptInOutpPrntParam
@@ -94,7 +94,7 @@ public class CmptInOutpPrntParam
   public ICmptInOutpPrntParamObject? As_InOutpPrntParam { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInOutpPrntParamObject
   : Schema_output-parent-param
   , ICmptInOutpPrntParamObject
@@ -109,7 +109,7 @@ public class CmptInOutpPrntParamObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntOutpPrntParamIn
   : Schema_output-parent-param
   , ICmptPrntOutpPrntParamIn
@@ -118,7 +118,7 @@ public class CmptPrntOutpPrntParamIn
   public ICmptPrntOutpPrntParamInObject? As_PrntOutpPrntParamIn { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntOutpPrntParamInObject
   : Schema_output-parent-param
   , ICmptPrntOutpPrntParamInObject

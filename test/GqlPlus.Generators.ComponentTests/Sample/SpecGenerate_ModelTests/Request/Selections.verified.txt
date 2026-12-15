@@ -34,7 +34,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Selections;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OpSelection
   : Spec_Selections
   , ICmpt_OpSelection
@@ -45,7 +45,7 @@ public class Cmpt_OpSelection
   public ICmpt_OpSelectionObject? As__OpSelection { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OpSelectionObject
   : Spec_Selections
   , ICmpt_OpSelectionObject
@@ -57,7 +57,7 @@ public class Cmpt_OpSelectionObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OpField
   : Cmpt_OpDirectives
   , ICmpt_OpField
@@ -65,7 +65,7 @@ public class Cmpt_OpField
   public ICmpt_OpFieldObject? As__OpField { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OpFieldObject
   : Cmpt_OpDirectivesObject
   , ICmpt_OpFieldObject
@@ -82,7 +82,7 @@ public class Cmpt_OpFieldObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OpInline
   : Spec_Selections
   , ICmpt_OpInline
@@ -90,7 +90,7 @@ public class Cmpt_OpInline
   public ICmpt_OpInlineObject? As__OpInline { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OpInlineObject
   : Spec_Selections
   , ICmpt_OpInlineObject
@@ -106,7 +106,7 @@ public class Cmpt_OpInlineObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OpSpread
   : Spec_Selections
   , ICmpt_OpSpread
@@ -114,7 +114,7 @@ public class Cmpt_OpSpread
   public ICmpt_OpSpreadObject? As__OpSpread { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OpSpreadObject
   : Spec_Selections
   , ICmpt_OpSpreadObject

@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_domain_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDomCnstFieldDmnOutpDecoder : NullDecoder<ItestDomCnstFieldDmnOutp>
 {
 
   internal static testDomCnstFieldDmnOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_constraint_field_domain_OutputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_constraint_field_domain_OutputDecoders(this IDecoderRepositoryBuilder builder)

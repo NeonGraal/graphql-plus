@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_parent_obj_parent_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstPrntObjPrntDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptCnstPrntObjPrntDualObject>
@@ -28,14 +28,14 @@ internal class CmptCnstPrntObjPrntDualEncoder(
   internal static CmptCnstPrntObjPrntDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstPrntObjPrntDualEncoder<TRef> : IEncoder<ICmptRefCnstPrntObjPrntDualObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefCnstPrntObjPrntDualObject<TRef> input)
     => new GqlpUnit();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntCnstPrntObjPrntDualEncoder : IEncoder<ICmptPrntCnstPrntObjPrntDualObject>
 {
   public IGqlpValue Encode(ICmptPrntCnstPrntObjPrntDualObject input)
@@ -44,7 +44,7 @@ internal class CmptPrntCnstPrntObjPrntDualEncoder : IEncoder<ICmptPrntCnstPrntOb
   internal static CmptPrntCnstPrntObjPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltCnstPrntObjPrntDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptAltCnstPrntObjPrntDualObject>
@@ -57,7 +57,7 @@ internal class CmptAltCnstPrntObjPrntDualEncoder(
   internal static CmptAltCnstPrntObjPrntDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_parent_obj_parent_DualEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_parent_obj_parent_DualEncoders(this IEncoderRepositoryBuilder builder)

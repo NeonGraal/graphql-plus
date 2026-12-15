@@ -26,7 +26,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Category;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ResolutionDecoder : NullDecoder<Cmpt_Resolution>
 {
   public string Parallel { get; set; } = default!;
@@ -36,7 +36,7 @@ internal class Cmpt_ResolutionDecoder : NullDecoder<Cmpt_Resolution>
   internal static Cmpt_ResolutionDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_CategoryDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Spec_CategoryDecoders(this IDecoderRepositoryBuilder builder)

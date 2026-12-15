@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_param_same_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntParamSameDual<TA>
   : CmptRefPrntParamSameDual<TA>
   , ICmptPrntParamSameDual<TA>
@@ -22,7 +22,7 @@ public class CmptPrntParamSameDual<TA>
   public ICmptPrntParamSameDualObject<TA>? As_PrntParamSameDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntParamSameDualObject<TA>
   : CmptRefPrntParamSameDualObject<TA>
   , ICmptPrntParamSameDualObject<TA>
@@ -37,7 +37,7 @@ public class CmptPrntParamSameDualObject<TA>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntParamSameDual<TA>
   : Schema_parent-param-same+Dual
   , ICmptRefPrntParamSameDual<TA>
@@ -46,7 +46,7 @@ public class CmptRefPrntParamSameDual<TA>
   public ICmptRefPrntParamSameDualObject<TA>? As_RefPrntParamSameDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntParamSameDualObject<TA>
   : Schema_parent-param-same+Dual
   , ICmptRefPrntParamSameDualObject<TA>

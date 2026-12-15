@@ -14,14 +14,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_parent_descr_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntDescrInpDecoder : NullDecoder<ICmptPrntDescrInpObject>
 {
 
   internal static CmptPrntDescrInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefPrntDescrInpDecoder : NullDecoder<ICmptRefPrntDescrInpObject>
 {
   public decimal Parent { get; set; } = default!;
@@ -29,7 +29,7 @@ internal class CmptRefPrntDescrInpDecoder : NullDecoder<ICmptRefPrntDescrInpObje
   internal static CmptRefPrntDescrInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_parent_descr_InputDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_parent_descr_InputDecoders(this IDecoderRepositoryBuilder builder)

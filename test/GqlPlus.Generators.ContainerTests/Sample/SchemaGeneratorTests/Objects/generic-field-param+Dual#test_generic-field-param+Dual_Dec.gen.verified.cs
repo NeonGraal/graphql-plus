@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_field_param_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGnrcFieldParamDualDecoder : NullDecoder<ItestGnrcFieldParamDualObject>
 {
   public ItestRefGnrcFieldParamDual<ItestAltGnrcFieldParamDual> Field { get; set; } = default!;
@@ -18,12 +18,12 @@ internal class testGnrcFieldParamDualDecoder : NullDecoder<ItestGnrcFieldParamDu
   internal static testGnrcFieldParamDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefGnrcFieldParamDualDecoder<TRef>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltGnrcFieldParamDualDecoder : NullDecoder<ItestAltGnrcFieldParamDualObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -31,7 +31,7 @@ internal class testAltGnrcFieldParamDualDecoder : NullDecoder<ItestAltGnrcFieldP
   internal static testAltGnrcFieldParamDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_generic_field_param_DualDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_generic_field_param_DualDecoders(this IDecoderRepositoryBuilder builder)

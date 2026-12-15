@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_input_field_Enum;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInpFieldEnumEncoder : IEncoder<ICmptInpFieldEnumObject>
 {
   public IGqlpValue Encode(ICmptInpFieldEnumObject input)
@@ -24,7 +24,7 @@ internal class CmptInpFieldEnumEncoder : IEncoder<ICmptInpFieldEnumObject>
   internal static CmptInpFieldEnumEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumInpFieldEnumEncoder : IEncoder<CmptEnumInpFieldEnum>
 {
   public IGqlpValue Encode(CmptEnumInpFieldEnum input)
@@ -33,7 +33,7 @@ internal class CmptEnumInpFieldEnumEncoder : IEncoder<CmptEnumInpFieldEnum>
   internal static CmptEnumInpFieldEnumEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_input_field_EnumEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_input_field_EnumEncoders(this IEncoderRepositoryBuilder builder)

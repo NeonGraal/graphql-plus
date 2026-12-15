@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_alias_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAliasInp
   : Schema_object-alias+Input
   , ICmptObjAliasInp
@@ -22,7 +22,7 @@ public class CmptObjAliasInp
   public ICmptObjAliasInpObject? As_ObjAliasInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAliasInpObject
   : Schema_object-alias+Input
   , ICmptObjAliasInpObject

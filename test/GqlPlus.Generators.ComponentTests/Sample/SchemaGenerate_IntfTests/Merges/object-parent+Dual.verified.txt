@@ -15,27 +15,27 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_parent_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjPrntDual
   : ICmptRefObjPrntDual
 {
   ICmptObjPrntDualObject? As_ObjPrntDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjPrntDualObject
   : ICmptRefObjPrntDualObject
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefObjPrntDual
   : Schema_object-parent+Dual
 {
   ICmptRefObjPrntDualObject? As_RefObjPrntDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefObjPrntDualObject
   : Schema_object-parent+Dual
 {

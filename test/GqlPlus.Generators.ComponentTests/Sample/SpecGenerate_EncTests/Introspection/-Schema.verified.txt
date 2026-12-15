@@ -59,7 +59,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Schema;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_SchemaEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_SchemaObject>
@@ -71,7 +71,7 @@ internal class Cmpt_SchemaEncoder(
   internal static Cmpt_SchemaEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_NameEncoder : IEncoder<ICmpt_Name>
 {
   public IGqlpValue Encode(ICmpt_Name input)
@@ -80,7 +80,7 @@ internal class Cmpt_NameEncoder : IEncoder<ICmpt_Name>
   internal static Cmpt_NameEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_FilterEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_FilterObject>
@@ -97,7 +97,7 @@ internal class Cmpt_FilterEncoder(
   internal static Cmpt_FilterEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_NameFilterEncoder : IEncoder<ICmpt_NameFilter>
 {
   public IGqlpValue Encode(ICmpt_NameFilter input)
@@ -106,7 +106,7 @@ internal class Cmpt_NameFilterEncoder : IEncoder<ICmpt_NameFilter>
   internal static Cmpt_NameFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_CategoryFilterEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_CategoryFilterObject>
@@ -120,7 +120,7 @@ internal class Cmpt_CategoryFilterEncoder(
   internal static Cmpt_CategoryFilterEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeFilterEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_TypeFilterObject>
@@ -134,7 +134,7 @@ internal class Cmpt_TypeFilterEncoder(
   internal static Cmpt_TypeFilterEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_AliasedEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_AliasedObject>
@@ -148,7 +148,7 @@ internal class Cmpt_AliasedEncoder(
   internal static Cmpt_AliasedEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_NamedEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_NamedObject>
@@ -162,7 +162,7 @@ internal class Cmpt_NamedEncoder(
   internal static Cmpt_NamedEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DescribedEncoder : IEncoder<ICmpt_DescribedObject>
 {
   public IGqlpValue Encode(ICmpt_DescribedObject input)
@@ -172,7 +172,7 @@ internal class Cmpt_DescribedEncoder : IEncoder<ICmpt_DescribedObject>
   internal static Cmpt_DescribedEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_SchemaEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Spec_SchemaEncoders(this IEncoderRepositoryBuilder builder)

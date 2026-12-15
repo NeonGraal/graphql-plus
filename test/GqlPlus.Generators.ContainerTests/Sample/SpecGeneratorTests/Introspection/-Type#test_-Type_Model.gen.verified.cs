@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp__Type;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Type
   : GqlpModelBase
   , Itest_Type
@@ -29,7 +29,7 @@ public class test_Type
   public Itest_TypeObject? As__Type { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeObject
   : GqlpModelBase
   , Itest_TypeObject
@@ -41,7 +41,7 @@ public class test_TypeObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseType<TTypeKind>
   : test_Aliased
   , Itest_BaseType<TTypeKind>
@@ -49,7 +49,7 @@ public class test_BaseType<TTypeKind>
   public Itest_BaseTypeObject<TTypeKind>? As__BaseType { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseTypeObject<TTypeKind>
   : test_AliasedObject
   , Itest_BaseTypeObject<TTypeKind>
@@ -64,7 +64,7 @@ public class test_BaseTypeObject<TTypeKind>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ChildType<TTypeKind,TParent>
   : test_BaseType<TTypeKind>
   , Itest_ChildType<TTypeKind,TParent>
@@ -72,7 +72,7 @@ public class test_ChildType<TTypeKind,TParent>
   public Itest_ChildTypeObject<TTypeKind,TParent>? As__ChildType { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ChildTypeObject<TTypeKind,TParent>
   : test_BaseTypeObject<TTypeKind>
   , Itest_ChildTypeObject<TTypeKind,TParent>
@@ -88,7 +88,7 @@ public class test_ChildTypeObject<TTypeKind,TParent>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ParentType<TTypeKind,TItem,TAllItem>
   : test_ChildType<TTypeKind, Itest_Named>
   , Itest_ParentType<TTypeKind,TItem,TAllItem>
@@ -96,7 +96,7 @@ public class test_ParentType<TTypeKind,TItem,TAllItem>
   public Itest_ParentTypeObject<TTypeKind,TItem,TAllItem>? As__ParentType { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ParentTypeObject<TTypeKind,TItem,TAllItem>
   : test_ChildTypeObject<TTypeKind, Itest_Named>
   , Itest_ParentTypeObject<TTypeKind,TItem,TAllItem>
@@ -116,7 +116,7 @@ public class test_ParentTypeObject<TTypeKind,TItem,TAllItem>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeRef<TTypeKind>
   : test_Named
   , Itest_TypeRef<TTypeKind>
@@ -124,7 +124,7 @@ public class test_TypeRef<TTypeKind>
   public Itest_TypeRefObject<TTypeKind>? As__TypeRef { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeRefObject<TTypeKind>
   : test_NamedObject
   , Itest_TypeRefObject<TTypeKind>
@@ -139,7 +139,7 @@ public class test_TypeRefObject<TTypeKind>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeSimple
   : GqlpModelBase
   , Itest_TypeSimple
@@ -151,7 +151,7 @@ public class test_TypeSimple
   public Itest_TypeSimpleObject? As__TypeSimple { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeSimpleObject
   : GqlpModelBase
   , Itest_TypeSimpleObject
@@ -163,7 +163,7 @@ public class test_TypeSimpleObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Collections
   : GqlpModelBase
   , Itest_Collections
@@ -174,7 +174,7 @@ public class test_Collections
   public Itest_CollectionsObject? As__Collections { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_CollectionsObject
   : GqlpModelBase
   , Itest_CollectionsObject
@@ -186,7 +186,7 @@ public class test_CollectionsObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifierKeyed<TModifierKind>
   : test_Modifier<TModifierKind>
   , Itest_ModifierKeyed<TModifierKind>
@@ -194,7 +194,7 @@ public class test_ModifierKeyed<TModifierKind>
   public Itest_ModifierKeyedObject<TModifierKind>? As__ModifierKeyed { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifierKeyedObject<TModifierKind>
   : test_ModifierObject<TModifierKind>
   , Itest_ModifierKeyedObject<TModifierKind>
@@ -213,7 +213,7 @@ public class test_ModifierKeyedObject<TModifierKind>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Modifiers
   : GqlpModelBase
   , Itest_Modifiers
@@ -224,7 +224,7 @@ public class test_Modifiers
   public Itest_ModifiersObject? As__Modifiers { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifiersObject
   : GqlpModelBase
   , Itest_ModifiersObject
@@ -236,7 +236,7 @@ public class test_ModifiersObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Modifier<TModifierKind>
   : GqlpModelBase
   , Itest_Modifier<TModifierKind>
@@ -244,7 +244,7 @@ public class test_Modifier<TModifierKind>
   public Itest_ModifierObject<TModifierKind>? As__Modifier { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifierObject<TModifierKind>
   : GqlpModelBase
   , Itest_ModifierObject<TModifierKind>

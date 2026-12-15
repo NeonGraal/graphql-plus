@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_dual_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefPrntDualOutpDecoder : NullDecoder<ItestRefPrntDualOutpObject>
 {
   public decimal Parent { get; set; } = default!;
@@ -18,7 +18,7 @@ internal class testRefPrntDualOutpDecoder : NullDecoder<ItestRefPrntDualOutpObje
   internal static testRefPrntDualOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_parent_dual_OutputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_parent_dual_OutputDecoders(this IDecoderRepositoryBuilder builder)

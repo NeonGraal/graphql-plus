@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_field_enum_alias_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumAliasInp
   : Schema_object-field-enum-alias+Input
   , ICmptObjFieldEnumAliasInp
@@ -22,7 +22,7 @@ public class CmptObjFieldEnumAliasInp
   public ICmptObjFieldEnumAliasInpObject? As_ObjFieldEnumAliasInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumAliasInpObject
   : Schema_object-field-enum-alias+Input
   , ICmptObjFieldEnumAliasInpObject

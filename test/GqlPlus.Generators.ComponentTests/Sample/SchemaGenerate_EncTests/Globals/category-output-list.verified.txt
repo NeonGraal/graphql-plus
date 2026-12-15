@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_category_output_list;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCtgrOutpListEncoder : IEncoder<ICmptCtgrOutpListObject>
 {
   public IGqlpValue Encode(ICmptCtgrOutpListObject input)
@@ -23,7 +23,7 @@ internal class CmptCtgrOutpListEncoder : IEncoder<ICmptCtgrOutpListObject>
   internal static CmptCtgrOutpListEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_category_output_listEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_category_output_listEncoders(this IEncoderRepositoryBuilder builder)

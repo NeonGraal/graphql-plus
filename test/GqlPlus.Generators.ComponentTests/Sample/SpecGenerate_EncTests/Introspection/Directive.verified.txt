@@ -26,7 +26,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Directive;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DirectivesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DirectivesObject>
@@ -40,7 +40,7 @@ internal class Cmpt_DirectivesEncoder(
   internal static Cmpt_DirectivesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DirectiveEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DirectiveObject>
@@ -55,7 +55,7 @@ internal class Cmpt_DirectiveEncoder(
   internal static Cmpt_DirectiveEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_LocationEncoder : IEncoder<Cmpt_Location>
 {
   public IGqlpValue Encode(Cmpt_Location input)
@@ -64,7 +64,7 @@ internal class Cmpt_LocationEncoder : IEncoder<Cmpt_Location>
   internal static Cmpt_LocationEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_DirectiveEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Spec_DirectiveEncoders(this IEncoderRepositoryBuilder builder)

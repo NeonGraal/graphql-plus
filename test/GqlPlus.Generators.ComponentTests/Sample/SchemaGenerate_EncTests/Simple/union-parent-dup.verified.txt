@@ -38,7 +38,7 @@ internal class CmptPrntUnionPrntDupEncoder(
   internal static CmptPrntUnionPrntDupEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_union_parent_dupEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_union_parent_dupEncoders(this IEncoderRepositoryBuilder builder)

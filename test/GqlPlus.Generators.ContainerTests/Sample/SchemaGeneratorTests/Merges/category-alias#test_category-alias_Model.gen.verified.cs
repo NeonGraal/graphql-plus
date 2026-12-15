@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_category_alias;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrAlias
   : GqlpModelBase
   , ItestCtgrAlias
@@ -18,7 +18,7 @@ public class testCtgrAlias
   public ItestCtgrAliasObject? As_CtgrAlias { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrAliasObject
   : GqlpModelBase
   , ItestCtgrAliasObject

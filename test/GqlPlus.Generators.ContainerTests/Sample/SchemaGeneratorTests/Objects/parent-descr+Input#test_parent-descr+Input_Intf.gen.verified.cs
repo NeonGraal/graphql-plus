@@ -10,20 +10,20 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_descr_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestPrntDescrInp
   : ItestRefPrntDescrInp
 {
   ItestPrntDescrInpObject? As_PrntDescrInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestPrntDescrInpObject
   : ItestRefPrntDescrInpObject
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefPrntDescrInp
   : IGqlpInterfaceBase
 {
@@ -31,7 +31,7 @@ public interface ItestRefPrntDescrInp
   ItestRefPrntDescrInpObject? As_RefPrntDescrInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestRefPrntDescrInpObject
   : IGqlpInterfaceBase
 {

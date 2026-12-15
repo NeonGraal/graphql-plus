@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_field_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntFieldInpDecoder : NullDecoder<ItestPrntFieldInpObject>
 {
   public decimal Field { get; set; } = default!;
@@ -18,7 +18,7 @@ internal class testPrntFieldInpDecoder : NullDecoder<ItestPrntFieldInpObject>
   internal static testPrntFieldInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefPrntFieldInpDecoder : NullDecoder<ItestRefPrntFieldInpObject>
 {
   public decimal Parent { get; set; } = default!;
@@ -26,7 +26,7 @@ internal class testRefPrntFieldInpDecoder : NullDecoder<ItestRefPrntFieldInpObje
   internal static testRefPrntFieldInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_parent_field_InputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_parent_field_InputDecoders(this IDecoderRepositoryBuilder builder)

@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_field_mod_param_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldModParamDual<TMod>
   : Schema_field-mod-param+Dual
   , ICmptFieldModParamDual<TMod>
@@ -22,7 +22,7 @@ public class CmptFieldModParamDual<TMod>
   public ICmptFieldModParamDualObject<TMod>? As_FieldModParamDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldModParamDualObject<TMod>
   : Schema_field-mod-param+Dual
   , ICmptFieldModParamDualObject<TMod>
@@ -37,7 +37,7 @@ public class CmptFieldModParamDualObject<TMod>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldFieldModParamDual
   : Schema_field-mod-param+Dual
   , ICmptFldFieldModParamDual
@@ -46,7 +46,7 @@ public class CmptFldFieldModParamDual
   public ICmptFldFieldModParamDualObject? As_FldFieldModParamDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldFieldModParamDualObject
   : Schema_field-mod-param+Dual
   , ICmptFldFieldModParamDualObject

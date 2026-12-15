@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_alt_dual_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstAltDualInp
   : Schema_constraint-alt-dual+Input
 {
@@ -24,13 +24,13 @@ public interface ICmptCnstAltDualInp
   ICmptCnstAltDualInpObject? As_CnstAltDualInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstAltDualInpObject
   : Schema_constraint-alt-dual+Input
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstAltDualInp<TRef>
   : Schema_constraint-alt-dual+Input
 {
@@ -38,13 +38,13 @@ public interface ICmptRefCnstAltDualInp<TRef>
   ICmptRefCnstAltDualInpObject<TRef>? As_RefCnstAltDualInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstAltDualInpObject<TRef>
   : Schema_constraint-alt-dual+Input
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstAltDualInp
   : Schema_constraint-alt-dual+Input
 {
@@ -52,20 +52,20 @@ public interface ICmptPrntCnstAltDualInp
   ICmptPrntCnstAltDualInpObject? As_PrntCnstAltDualInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstAltDualInpObject
   : Schema_constraint-alt-dual+Input
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstAltDualInp
   : ICmptPrntCnstAltDualInp
 {
   ICmptAltCnstAltDualInpObject? As_AltCnstAltDualInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstAltDualInpObject
   : ICmptPrntCnstAltDualInpObject
 {

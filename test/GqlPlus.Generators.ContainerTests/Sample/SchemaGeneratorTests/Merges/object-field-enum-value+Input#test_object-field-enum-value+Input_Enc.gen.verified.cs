@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_field_enum_value_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testObjFieldEnumValueInpEncoder : IEncoder<ItestObjFieldEnumValueInpObject>
 {
   public IGqlpValue Encode(ItestObjFieldEnumValueInpObject input)
@@ -20,7 +20,7 @@ internal class testObjFieldEnumValueInpEncoder : IEncoder<ItestObjFieldEnumValue
   internal static testObjFieldEnumValueInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_object_field_enum_value_InputEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_object_field_enum_value_InputEncoders(this IEncoderRepositoryBuilder builder)

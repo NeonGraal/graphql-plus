@@ -24,14 +24,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_operation_selection_spread;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCatOprSlctSprd
   : Schema_operation-selection-spread
 {
   ICmptCatOprSlctSprdObject? As_CatOprSlctSprd { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCatOprSlctSprdObject
   : Schema_operation-selection-spread
 {
@@ -40,14 +40,14 @@ public interface ICmptCatOprSlctSprdObject
   ICmptAddrOprSlctSprd Address { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAddrOprSlctSprd
   : Schema_operation-selection-spread
 {
   ICmptAddrOprSlctSprdObject? As_AddrOprSlctSprd { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAddrOprSlctSprdObject
   : Schema_operation-selection-spread
 {

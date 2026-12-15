@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_exclude_parent;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnEnumExclPrntDecoder : NullDecoder<ItestDmnEnumExclPrnt>
 {
 
   internal static testDmnEnumExclPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumDmnEnumExclPrntDecoder : NullDecoder<testEnumDmnEnumExclPrnt>
 {
   public string prnt_dmnEnumExclPrnt { get; set; } = default!;
@@ -28,7 +28,7 @@ internal class testEnumDmnEnumExclPrntDecoder : NullDecoder<testEnumDmnEnumExclP
   internal static testEnumDmnEnumExclPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntDmnEnumExclPrntDecoder : NullDecoder<testPrntDmnEnumExclPrnt>
 {
   public string prnt_dmnEnumExclPrnt { get; set; } = default!;
@@ -37,7 +37,7 @@ internal class testPrntDmnEnumExclPrntDecoder : NullDecoder<testPrntDmnEnumExclP
   internal static testPrntDmnEnumExclPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_domain_enum_exclude_parentDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_domain_enum_exclude_parentDecoders(this IDecoderRepositoryBuilder builder)

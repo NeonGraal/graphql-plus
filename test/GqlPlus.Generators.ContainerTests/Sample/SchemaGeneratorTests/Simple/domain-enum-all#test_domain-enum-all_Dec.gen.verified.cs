@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_all;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnEnumAllDecoder : NullDecoder<ItestDmnEnumAll>
 {
 
   internal static testDmnEnumAllDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumDmnEnumAllDecoder : NullDecoder<testEnumDmnEnumAll>
 {
   public string dmnEnumAll { get; set; } = default!;
@@ -27,7 +27,7 @@ internal class testEnumDmnEnumAllDecoder : NullDecoder<testEnumDmnEnumAll>
   internal static testEnumDmnEnumAllDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_domain_enum_allDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_domain_enum_allDecoders(this IDecoderRepositoryBuilder builder)

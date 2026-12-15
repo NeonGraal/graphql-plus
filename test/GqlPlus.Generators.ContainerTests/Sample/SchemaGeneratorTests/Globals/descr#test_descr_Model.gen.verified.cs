@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescr
   : GqlpModelBase
   , ItestDescr
@@ -18,7 +18,7 @@ public class testDescr
   public ItestDescrObject? As_Descr { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescrObject
   : GqlpModelBase
   , ItestDescrObject

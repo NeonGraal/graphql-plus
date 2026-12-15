@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_simple_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltSmplDualDecoder : NullDecoder<ItestAltSmplDualObject>
 {
 
   internal static testAltSmplDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_alt_simple_DualDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_alt_simple_DualDecoders(this IDecoderRepositoryBuilder builder)

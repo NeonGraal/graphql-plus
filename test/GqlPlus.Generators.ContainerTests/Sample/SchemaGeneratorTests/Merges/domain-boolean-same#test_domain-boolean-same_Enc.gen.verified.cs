@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_boolean_same;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnBoolSameEncoder : IEncoder<ItestDmnBoolSame>
 {
   public IGqlpValue Encode(ItestDmnBoolSame input)
@@ -19,7 +19,7 @@ internal class testDmnBoolSameEncoder : IEncoder<ItestDmnBoolSame>
   internal static testDmnBoolSameEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_domain_boolean_sameEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_domain_boolean_sameEncoders(this IEncoderRepositoryBuilder builder)

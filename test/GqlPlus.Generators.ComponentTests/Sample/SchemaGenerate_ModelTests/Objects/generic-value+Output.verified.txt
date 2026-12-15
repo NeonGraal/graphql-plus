@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_value_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcValueOutp
   : Schema_generic-value+Output
   , ICmptGnrcValueOutp
@@ -24,7 +24,7 @@ public class CmptGnrcValueOutp
   public ICmptGnrcValueOutpObject? As_GnrcValueOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcValueOutpObject
   : Schema_generic-value+Output
   , ICmptGnrcValueOutpObject
@@ -36,7 +36,7 @@ public class CmptGnrcValueOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcValueOutp<TType>
   : Schema_generic-value+Output
   , ICmptRefGnrcValueOutp<TType>
@@ -44,7 +44,7 @@ public class CmptRefGnrcValueOutp<TType>
   public ICmptRefGnrcValueOutpObject<TType>? As_RefGnrcValueOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcValueOutpObject<TType>
   : Schema_generic-value+Output
   , ICmptRefGnrcValueOutpObject<TType>

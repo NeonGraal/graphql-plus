@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_unique;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnEnumUnqDecoder : NullDecoder<ItestDmnEnumUnq>
 {
 
   internal static testDmnEnumUnqDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumDmnEnumUnqDecoder : NullDecoder<testEnumDmnEnumUnq>
 {
   public string enum_dmnEnumUnq { get; set; } = default!;
@@ -27,7 +27,7 @@ internal class testEnumDmnEnumUnqDecoder : NullDecoder<testEnumDmnEnumUnq>
   internal static testEnumDmnEnumUnqDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDupDmnEnumUnqDecoder : NullDecoder<testDupDmnEnumUnq>
 {
   public string dmnEnumUnq { get; set; } = default!;
@@ -37,7 +37,7 @@ internal class testDupDmnEnumUnqDecoder : NullDecoder<testDupDmnEnumUnq>
   internal static testDupDmnEnumUnqDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_domain_enum_uniqueDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_domain_enum_uniqueDecoders(this IDecoderRepositoryBuilder builder)

@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_field_enum_parent_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldEnumPrntDualDecoder : NullDecoder<ICmptFieldEnumPrntDualObject>
 {
   public CmptEnumFieldEnumPrntDual Field { get; set; } = default!;
@@ -23,7 +23,7 @@ internal class CmptFieldEnumPrntDualDecoder : NullDecoder<ICmptFieldEnumPrntDual
   internal static CmptFieldEnumPrntDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumFieldEnumPrntDualDecoder : NullDecoder<CmptEnumFieldEnumPrntDual>
 {
   public string prnt_fieldEnumPrntDual { get; set; } = default!;
@@ -32,7 +32,7 @@ internal class CmptEnumFieldEnumPrntDualDecoder : NullDecoder<CmptEnumFieldEnumP
   internal static CmptEnumFieldEnumPrntDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntFieldEnumPrntDualDecoder : NullDecoder<CmptPrntFieldEnumPrntDual>
 {
   public string prnt_fieldEnumPrntDual { get; set; } = default!;
@@ -40,7 +40,7 @@ internal class CmptPrntFieldEnumPrntDualDecoder : NullDecoder<CmptPrntFieldEnumP
   internal static CmptPrntFieldEnumPrntDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_field_enum_parent_DualDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_field_enum_parent_DualDecoders(this IDecoderRepositoryBuilder builder)

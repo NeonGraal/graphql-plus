@@ -10,20 +10,20 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_enum_child_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGnrcPrntEnumChildDualDecoder : NullDecoder<ItestGnrcPrntEnumChildDualObject>
 {
 
   internal static testGnrcPrntEnumChildDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldGnrcPrntEnumChildDualDecoder<TRef>
 {
   public TRef Field { get; set; } = default!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumGnrcPrntEnumChildDualDecoder : NullDecoder<testEnumGnrcPrntEnumChildDual>
 {
   public string gnrcPrntEnumChildDualParent { get; set; } = default!;
@@ -32,7 +32,7 @@ internal class testEnumGnrcPrntEnumChildDualDecoder : NullDecoder<testEnumGnrcPr
   internal static testEnumGnrcPrntEnumChildDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testParentGnrcPrntEnumChildDualDecoder : NullDecoder<testParentGnrcPrntEnumChildDual>
 {
   public string gnrcPrntEnumChildDualParent { get; set; } = default!;
@@ -40,7 +40,7 @@ internal class testParentGnrcPrntEnumChildDualDecoder : NullDecoder<testParentGn
   internal static testParentGnrcPrntEnumChildDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_generic_parent_enum_child_DualDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_generic_parent_enum_child_DualDecoders(this IDecoderRepositoryBuilder builder)

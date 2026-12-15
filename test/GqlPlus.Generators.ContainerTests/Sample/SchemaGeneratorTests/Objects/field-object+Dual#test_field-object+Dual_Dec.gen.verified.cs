@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_object_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldObjDualDecoder : NullDecoder<ItestFieldObjDualObject>
 {
   public ItestFldFieldObjDual Field { get; set; } = default!;
@@ -18,7 +18,7 @@ internal class testFieldObjDualDecoder : NullDecoder<ItestFieldObjDualObject>
   internal static testFieldObjDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFldFieldObjDualDecoder : NullDecoder<ItestFldFieldObjDualObject>
 {
   public decimal Field { get; set; } = default!;
@@ -26,7 +26,7 @@ internal class testFldFieldObjDualDecoder : NullDecoder<ItestFldFieldObjDualObje
   internal static testFldFieldObjDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_field_object_DualDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_field_object_DualDecoders(this IDecoderRepositoryBuilder builder)

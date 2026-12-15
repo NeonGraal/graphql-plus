@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_mod_Boolean_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltModBoolDual
   : Schema_alt-mod-Boolean+Dual
   , ICmptAltModBoolDual
@@ -23,7 +23,7 @@ public class CmptAltModBoolDual
   public ICmptAltModBoolDualObject? As_AltModBoolDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltModBoolDualObject
   : Schema_alt-mod-Boolean+Dual
   , ICmptAltModBoolDualObject
@@ -35,7 +35,7 @@ public class CmptAltModBoolDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltAltModBoolDual
   : Schema_alt-mod-Boolean+Dual
   , ICmptAltAltModBoolDual
@@ -44,7 +44,7 @@ public class CmptAltAltModBoolDual
   public ICmptAltAltModBoolDualObject? As_AltAltModBoolDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltAltModBoolDualObject
   : Schema_alt-mod-Boolean+Dual
   , ICmptAltAltModBoolDualObject

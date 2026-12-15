@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_enum_parent_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumGnrcPrntEnumPrntOutpDecoder : NullDecoder<testEnumGnrcPrntEnumPrntOutp>
 {
   public string gnrcPrntEnumPrntOutpParent { get; set; } = default!;
@@ -19,7 +19,7 @@ internal class testEnumGnrcPrntEnumPrntOutpDecoder : NullDecoder<testEnumGnrcPrn
   internal static testEnumGnrcPrntEnumPrntOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testParentGnrcPrntEnumPrntOutpDecoder : NullDecoder<testParentGnrcPrntEnumPrntOutp>
 {
   public string gnrcPrntEnumPrntOutpParent { get; set; } = default!;
@@ -27,7 +27,7 @@ internal class testParentGnrcPrntEnumPrntOutpDecoder : NullDecoder<testParentGnr
   internal static testParentGnrcPrntEnumPrntOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_generic_parent_enum_parent_OutputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_generic_parent_enum_parent_OutputDecoders(this IDecoderRepositoryBuilder builder)

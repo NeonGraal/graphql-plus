@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_category_mod;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrMod
   : GqlpModelBase
   , ItestCtgrMod
@@ -18,7 +18,7 @@ public class testCtgrMod
   public ItestCtgrModObject? As_CtgrMod { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrModObject
   : GqlpModelBase
   , ItestCtgrModObject

@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_alt_enum_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltEnumDual
   : Schema_object-alt-enum+Dual
   , ICmptObjAltEnumDual
@@ -24,7 +24,7 @@ public class CmptObjAltEnumDual
   public ICmptObjAltEnumDualObject? As_ObjAltEnumDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltEnumDualObject
   : Schema_object-alt-enum+Dual
   , ICmptObjAltEnumDualObject

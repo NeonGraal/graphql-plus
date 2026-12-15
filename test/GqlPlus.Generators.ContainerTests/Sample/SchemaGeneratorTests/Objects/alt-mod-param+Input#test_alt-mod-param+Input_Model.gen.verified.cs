@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_mod_param_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModParamInp<TMod>
   : GqlpModelBase
   , ItestAltModParamInp<TMod>
@@ -19,7 +19,7 @@ public class testAltModParamInp<TMod>
   public ItestAltModParamInpObject<TMod>? As_AltModParamInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModParamInpObject<TMod>
   : GqlpModelBase
   , ItestAltModParamInpObject<TMod>
@@ -31,7 +31,7 @@ public class testAltModParamInpObject<TMod>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModParamInp
   : GqlpModelBase
   , ItestAltAltModParamInp
@@ -40,7 +40,7 @@ public class testAltAltModParamInp
   public ItestAltAltModParamInpObject? As_AltAltModParamInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModParamInpObject
   : GqlpModelBase
   , ItestAltAltModParamInpObject

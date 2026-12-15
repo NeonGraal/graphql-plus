@@ -52,7 +52,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_StarWars_StarWars;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptQuery
   : StarWars_StarWars
   , ICmptQuery
@@ -60,7 +60,7 @@ public class CmptQuery
   public ICmptQueryObject? As_Query { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptQueryObject
   : StarWars_StarWars
   , ICmptQueryObject
@@ -88,14 +88,14 @@ public class CmptQueryObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptId
   : GqlpDomainNumber
   , ICmptId
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRole
   : StarWars_StarWars
   , ICmptRole
@@ -103,7 +103,7 @@ public class CmptRole
   public ICmptRoleObject? As_Role { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRoleObject
   : StarWars_StarWars
   , ICmptRoleObject
@@ -124,7 +124,7 @@ public class CmptRoleObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAssociate
   : CmptRole
   , ICmptAssociate
@@ -132,7 +132,7 @@ public class CmptAssociate
   public ICmptAssociateObject? As_Associate { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAssociateObject
   : CmptRoleObject
   , ICmptAssociateObject
@@ -150,7 +150,7 @@ public class CmptAssociateObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptHuman
   : CmptAssociate
   , ICmptHuman
@@ -158,7 +158,7 @@ public class CmptHuman
   public ICmptHumanObject? As_Human { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptHumanObject
   : CmptAssociateObject
   , ICmptHumanObject
@@ -175,7 +175,7 @@ public class CmptHumanObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDroid
   : CmptAssociate
   , ICmptDroid
@@ -183,7 +183,7 @@ public class CmptDroid
   public ICmptDroidObject? As_Droid { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDroidObject
   : CmptAssociateObject
   , ICmptDroidObject
@@ -202,7 +202,7 @@ public class CmptDroidObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCharacter
   : StarWars_StarWars
   , ICmptCharacter
@@ -212,7 +212,7 @@ public class CmptCharacter
   public ICmptCharacterObject? As_Character { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCharacterObject
   : StarWars_StarWars
   , ICmptCharacterObject

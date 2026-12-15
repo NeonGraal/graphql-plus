@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_field_obj_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstFieldObjOutp
   : CmptRefCnstFieldObjOutp<ICmptAltCnstFieldObjOutp>
   , ICmptCnstFieldObjOutp
@@ -24,7 +24,7 @@ public class CmptCnstFieldObjOutp
   public ICmptCnstFieldObjOutpObject? As_CnstFieldObjOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstFieldObjOutpObject
   : CmptRefCnstFieldObjOutpObject<ICmptAltCnstFieldObjOutp>
   , ICmptCnstFieldObjOutpObject
@@ -37,7 +37,7 @@ public class CmptCnstFieldObjOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstFieldObjOutp<TRef>
   : Schema_constraint-field-obj+Output
   , ICmptRefCnstFieldObjOutp<TRef>
@@ -45,7 +45,7 @@ public class CmptRefCnstFieldObjOutp<TRef>
   public ICmptRefCnstFieldObjOutpObject<TRef>? As_RefCnstFieldObjOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstFieldObjOutpObject<TRef>
   : Schema_constraint-field-obj+Output
   , ICmptRefCnstFieldObjOutpObject<TRef>
@@ -60,7 +60,7 @@ public class CmptRefCnstFieldObjOutpObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstFieldObjOutp
   : Schema_constraint-field-obj+Output
   , ICmptPrntCnstFieldObjOutp
@@ -69,7 +69,7 @@ public class CmptPrntCnstFieldObjOutp
   public ICmptPrntCnstFieldObjOutpObject? As_PrntCnstFieldObjOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstFieldObjOutpObject
   : Schema_constraint-field-obj+Output
   , ICmptPrntCnstFieldObjOutpObject
@@ -81,7 +81,7 @@ public class CmptPrntCnstFieldObjOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstFieldObjOutp
   : CmptPrntCnstFieldObjOutp
   , ICmptAltCnstFieldObjOutp
@@ -89,7 +89,7 @@ public class CmptAltCnstFieldObjOutp
   public ICmptAltCnstFieldObjOutpObject? As_AltCnstFieldObjOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstFieldObjOutpObject
   : CmptPrntCnstFieldObjOutpObject
   , ICmptAltCnstFieldObjOutpObject

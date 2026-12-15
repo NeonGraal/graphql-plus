@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Definition;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class boolDecoder : NullDecoder<bool>
 {
   public string false { get; set; } = default!;
@@ -19,7 +19,7 @@ internal class boolDecoder : NullDecoder<bool>
   internal static boolDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class GqlpNullDecoder : NullDecoder<GqlpNull>
 {
   public string null { get; set; } = default!;
@@ -27,7 +27,7 @@ internal class GqlpNullDecoder : NullDecoder<GqlpNull>
   internal static GqlpNullDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class GqlpUnitDecoder : NullDecoder<GqlpUnit>
 {
   public string _ { get; set; } = default!;
@@ -35,28 +35,28 @@ internal class GqlpUnitDecoder : NullDecoder<GqlpUnit>
   internal static GqlpUnitDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class voidDecoder : NullDecoder<void>
 {
 
   internal static voidDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class decimalDecoder : NullDecoder<decimal>
 {
 
   internal static decimalDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class stringDecoder : NullDecoder<string>
 {
 
   internal static stringDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_BasicDecoder : NullDecoder<Itest_Basic>
 {
   public Boolean AsBoolean { get; set; } = default!;
@@ -67,7 +67,7 @@ internal class test_BasicDecoder : NullDecoder<Itest_Basic>
   internal static test_BasicDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_InternalDecoder : NullDecoder<Itest_Internal>
 {
   public Null AsNull { get; set; } = default!;
@@ -76,7 +76,7 @@ internal class test_InternalDecoder : NullDecoder<Itest_Internal>
   internal static test_InternalDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_KeyDecoder : NullDecoder<Itest_Key>
 {
   public _Basic As_Basic { get; set; } = default!;
@@ -86,49 +86,49 @@ internal class test_KeyDecoder : NullDecoder<Itest_Key>
   internal static test_KeyDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ObjectDecoder : NullDecoder<Itest_ObjectObject>
 {
 
   internal static test_ObjectDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainDecoder : NullDecoder<Itest_Domain>
 {
 
   internal static test_DomainDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DualDecoder : NullDecoder<Itest_DualObject>
 {
 
   internal static test_DualDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_EnumDecoder : NullDecoder<Itest_Enum>
 {
 
   internal static test_EnumDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_InputDecoder : NullDecoder<Itest_InputObject>
 {
 
   internal static test_InputDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_UnionDecoder : NullDecoder<Itest_Union>
 {
 
   internal static test_UnionDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_SimpleDecoder : NullDecoder<Itest_Simple>
 {
   public _Enum As_Enum { get; set; } = default!;
@@ -138,7 +138,7 @@ internal class test_SimpleDecoder : NullDecoder<Itest_Simple>
   internal static test_SimpleDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_DefinitionDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_DefinitionDecoders(this IDecoderRepositoryBuilder builder)

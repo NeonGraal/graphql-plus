@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_parent;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumPrnt
   : testPrntDmnEnumPrnt
   , ItestDmnEnumPrnt
@@ -18,7 +18,7 @@ public class testDmnEnumPrnt
   public new testEnumDmnEnumPrnt? Value { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDmnEnumPrnt
   : GqlpDomainEnum
   , ItestPrntDmnEnumPrnt

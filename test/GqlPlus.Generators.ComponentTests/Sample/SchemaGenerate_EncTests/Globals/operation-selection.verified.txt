@@ -24,7 +24,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_operation_selection;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCatOprSlctEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptCatOprSlctObject>
@@ -39,7 +39,7 @@ internal class CmptCatOprSlctEncoder(
   internal static CmptCatOprSlctEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAddrOprSlctEncoder : IEncoder<ICmptAddrOprSlctObject>
 {
   public IGqlpValue Encode(ICmptAddrOprSlctObject input)
@@ -51,7 +51,7 @@ internal class CmptAddrOprSlctEncoder : IEncoder<ICmptAddrOprSlctObject>
   internal static CmptAddrOprSlctEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_operation_selectionEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_operation_selectionEncoders(this IEncoderRepositoryBuilder builder)

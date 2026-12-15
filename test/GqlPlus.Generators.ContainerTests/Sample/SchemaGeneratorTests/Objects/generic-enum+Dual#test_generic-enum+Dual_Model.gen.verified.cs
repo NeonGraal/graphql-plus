@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_enum_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcEnumDual
   : GqlpModelBase
   , ItestGnrcEnumDual
@@ -19,7 +19,7 @@ public class testGnrcEnumDual
   public ItestGnrcEnumDualObject? As_GnrcEnumDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcEnumDualObject
   : GqlpModelBase
   , ItestGnrcEnumDualObject
@@ -31,7 +31,7 @@ public class testGnrcEnumDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcEnumDual<TType>
   : GqlpModelBase
   , ItestRefGnrcEnumDual<TType>
@@ -39,7 +39,7 @@ public class testRefGnrcEnumDual<TType>
   public ItestRefGnrcEnumDualObject<TType>? As_RefGnrcEnumDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcEnumDualObject<TType>
   : GqlpModelBase
   , ItestRefGnrcEnumDualObject<TType>

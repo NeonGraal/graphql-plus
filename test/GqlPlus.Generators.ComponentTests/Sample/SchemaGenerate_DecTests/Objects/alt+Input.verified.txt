@@ -14,14 +14,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltInpDecoder : NullDecoder<ICmptAltInpObject>
 {
 
   internal static CmptAltInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltAltInpDecoder : NullDecoder<ICmptAltAltInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -29,7 +29,7 @@ internal class CmptAltAltInpDecoder : NullDecoder<ICmptAltAltInpObject>
   internal static CmptAltAltInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_alt_InputDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_alt_InputDecoders(this IDecoderRepositoryBuilder builder)

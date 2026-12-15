@@ -14,14 +14,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_field_enum_alias_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldEnumAliasDual
   : Schema_object-field-enum-alias+Dual
 {
   ICmptObjFieldEnumAliasDualObject? As_ObjFieldEnumAliasDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldEnumAliasDualObject
   : Schema_object-field-enum-alias+Dual
 {

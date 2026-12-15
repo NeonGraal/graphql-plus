@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_domain_enum_parent_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumPrntDescr
   : CmptPrntDmnEnumPrntDescr
   , ICmptDmnEnumPrntDescr
@@ -23,7 +23,7 @@ public class CmptDmnEnumPrntDescr
   public new CmptEnumDmnEnumPrntDescr? Value { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDmnEnumPrntDescr
   : GqlpDomainEnum
   , ICmptPrntDmnEnumPrntDescr

@@ -111,7 +111,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_GraphQl_Samples;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptQueryEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptQueryObject>
@@ -132,7 +132,7 @@ internal class CmptQueryEncoder(
   internal static CmptQueryEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptMutationEncoder : IEncoder<ICmptMutationObject>
 {
   public IGqlpValue Encode(ICmptMutationObject input)
@@ -142,7 +142,7 @@ internal class CmptMutationEncoder : IEncoder<ICmptMutationObject>
   internal static CmptMutationEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptUserFilterEncoder : IEncoder<ICmptUserFilterObject>
 {
   public IGqlpValue Encode(ICmptUserFilterObject input)
@@ -152,7 +152,7 @@ internal class CmptUserFilterEncoder : IEncoder<ICmptUserFilterObject>
   internal static CmptUserFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptUserEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptUserObject>
@@ -169,7 +169,7 @@ internal class CmptUserEncoder(
   internal static CmptUserEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFullUserEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptFullUserObject>
@@ -185,7 +185,7 @@ internal class CmptFullUserEncoder(
   internal static CmptFullUserEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptUserListEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptUserListObject>
@@ -199,7 +199,7 @@ internal class CmptUserListEncoder(
   internal static CmptUserListEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptStoryFilterEncoder : IEncoder<ICmptStoryFilterObject>
 {
   public IGqlpValue Encode(ICmptStoryFilterObject input)
@@ -209,7 +209,7 @@ internal class CmptStoryFilterEncoder : IEncoder<ICmptStoryFilterObject>
   internal static CmptStoryFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptStoryEncoder : IEncoder<ICmptStoryObject>
 {
   public IGqlpValue Encode(ICmptStoryObject input)
@@ -219,7 +219,7 @@ internal class CmptStoryEncoder : IEncoder<ICmptStoryObject>
   internal static CmptStoryEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldFilterEncoder : IEncoder<ICmptFieldFilterObject>
 {
   public IGqlpValue Encode(ICmptFieldFilterObject input)
@@ -229,7 +229,7 @@ internal class CmptFieldFilterEncoder : IEncoder<ICmptFieldFilterObject>
   internal static CmptFieldFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPicFilterEncoder : IEncoder<ICmptPicFilterObject>
 {
   public IGqlpValue Encode(ICmptPicFilterObject input)
@@ -241,7 +241,7 @@ internal class CmptPicFilterEncoder : IEncoder<ICmptPicFilterObject>
   internal static CmptPicFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFriendsFilterEncoder : IEncoder<ICmptFriendsFilterObject>
 {
   public IGqlpValue Encode(ICmptFriendsFilterObject input)
@@ -251,7 +251,7 @@ internal class CmptFriendsFilterEncoder : IEncoder<ICmptFriendsFilterObject>
   internal static CmptFriendsFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptProfileEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptProfileObject>
@@ -264,7 +264,7 @@ internal class CmptProfileEncoder(
   internal static CmptProfileEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptProfileFilterEncoder : IEncoder<ICmptProfileFilterObject>
 {
   public IGqlpValue Encode(ICmptProfileFilterObject input)
@@ -274,7 +274,7 @@ internal class CmptProfileFilterEncoder : IEncoder<ICmptProfileFilterObject>
   internal static CmptProfileFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPageEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptPageObject>
@@ -288,7 +288,7 @@ internal class CmptPageEncoder(
   internal static CmptPageEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptIncludeParamsEncoder : IEncoder<ICmptIncludeParamsObject>
 {
   public IGqlpValue Encode(ICmptIncludeParamsObject input)
@@ -298,7 +298,7 @@ internal class CmptIncludeParamsEncoder : IEncoder<ICmptIncludeParamsObject>
   internal static CmptIncludeParamsEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEmailEncoder : IEncoder<ICmptEmailObject>
 {
   public IGqlpValue Encode(ICmptEmailObject input)
@@ -308,7 +308,7 @@ internal class CmptEmailEncoder : IEncoder<ICmptEmailObject>
   internal static CmptEmailEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptThingFilterEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptThingFilterObject>
@@ -321,7 +321,7 @@ internal class CmptThingFilterEncoder(
   internal static CmptThingFilterEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptLocationEncoder : IEncoder<ICmptLocationObject>
 {
   public IGqlpValue Encode(ICmptLocationObject input)
@@ -332,7 +332,7 @@ internal class CmptLocationEncoder : IEncoder<ICmptLocationObject>
   internal static CmptLocationEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptIntEncoder : IEncoder<ICmptInt>
 {
   public IGqlpValue Encode(ICmptInt input)
@@ -341,7 +341,7 @@ internal class CmptIntEncoder : IEncoder<ICmptInt>
   internal static CmptIntEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDateEncoder : IEncoder<ICmptDate>
 {
   public IGqlpValue Encode(ICmptDate input)
@@ -350,7 +350,7 @@ internal class CmptDateEncoder : IEncoder<ICmptDate>
   internal static CmptDateEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_GraphQl_SamplesEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_GraphQl_SamplesEncoders(this IEncoderRepositoryBuilder builder)

@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_field_enum_value_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumValueOutp
   : Schema_object-field-enum-value+Output
   , ICmptObjFieldEnumValueOutp
@@ -22,7 +22,7 @@ public class CmptObjFieldEnumValueOutp
   public ICmptObjFieldEnumValueOutpObject? As_ObjFieldEnumValueOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumValueOutpObject
   : Schema_object-field-enum-value+Output
   , ICmptObjFieldEnumValueOutpObject

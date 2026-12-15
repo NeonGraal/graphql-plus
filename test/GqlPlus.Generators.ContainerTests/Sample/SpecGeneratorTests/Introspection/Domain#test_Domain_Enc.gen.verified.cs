@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Domain;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainKindEncoder : IEncoder<test_DomainKind>
 {
   public IGqlpValue Encode(test_DomainKind input)
@@ -19,7 +19,7 @@ internal class test_DomainKindEncoder : IEncoder<test_DomainKind>
   internal static test_DomainKindEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainRefEncoder<TDomainKind>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DomainRefObject<TDomainKind>>
@@ -31,7 +31,7 @@ internal class test_DomainRefEncoder<TDomainKind>(
       .AddEncoded("domainKind", input.DomainKind, _domainKind);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_BaseDomainEncoder<TDomainKind,TItem,TDomainItem>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_BaseDomainObject<TDomainKind,TItem,TDomainItem>>
@@ -43,7 +43,7 @@ internal class test_BaseDomainEncoder<TDomainKind,TItem,TDomainItem>(
       .AddEncoded("domainKind", input.DomainKind, _domainKind);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_BaseDomainItemEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_BaseDomainItemObject>
@@ -56,7 +56,7 @@ internal class test_BaseDomainItemEncoder(
   internal static test_BaseDomainItemEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainItemEncoder<TItem>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DomainItemObject<TItem>>
@@ -67,7 +67,7 @@ internal class test_DomainItemEncoder<TItem>(
       .AddEncoded("domain", input.Domain, _itest_Name);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainValueEncoder<TDomainKind,TValue>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DomainValueObject<TDomainKind,TValue>>
@@ -79,7 +79,7 @@ internal class test_DomainValueEncoder<TDomainKind,TValue>(
       .AddEncoded("value", input.Value, _value);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_BasicValueEncoder : IEncoder<Itest_BasicValueObject>
 {
   public IGqlpValue Encode(Itest_BasicValueObject input)
@@ -88,7 +88,7 @@ internal class test_BasicValueEncoder : IEncoder<Itest_BasicValueObject>
   internal static test_BasicValueEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainTrueFalseEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DomainTrueFalseObject>
@@ -101,7 +101,7 @@ internal class test_DomainTrueFalseEncoder(
   internal static test_DomainTrueFalseEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainItemTrueFalseEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DomainItemTrueFalseObject>
@@ -113,7 +113,7 @@ internal class test_DomainItemTrueFalseEncoder(
   internal static test_DomainItemTrueFalseEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainLabelEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DomainLabelObject>
@@ -127,7 +127,7 @@ internal class test_DomainLabelEncoder(
   internal static test_DomainLabelEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainItemLabelEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DomainItemLabelObject>
@@ -139,7 +139,7 @@ internal class test_DomainItemLabelEncoder(
   internal static test_DomainItemLabelEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainRangeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DomainRangeObject>
@@ -153,7 +153,7 @@ internal class test_DomainRangeEncoder(
   internal static test_DomainRangeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainItemRangeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DomainItemRangeObject>
@@ -165,7 +165,7 @@ internal class test_DomainItemRangeEncoder(
   internal static test_DomainItemRangeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainRegexEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DomainRegexObject>
@@ -178,7 +178,7 @@ internal class test_DomainRegexEncoder(
   internal static test_DomainRegexEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DomainItemRegexEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DomainItemRegexObject>
@@ -190,7 +190,7 @@ internal class test_DomainItemRegexEncoder(
   internal static test_DomainItemRegexEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_DomainEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_DomainEncoders(this IEncoderRepositoryBuilder builder)

@@ -80,21 +80,21 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Base;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjectKind
   : IGqlpDomainEnum
 {
   new Cmpt_TypeKind? Value { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeObject<TObjectKind,TField>
   : ICmpt_ChildType<TObjectKind, ICmpt_ObjBase>
 {
   ICmpt_TypeObjectObject<TObjectKind,TField>? As__TypeObject { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeObjectObject<TObjectKind,TField>
   : ICmpt_ChildTypeObject<TObjectKind, ICmpt_ObjBase>
 {
@@ -105,21 +105,21 @@ public interface ICmpt_TypeObjectObject<TObjectKind,TField>
   ICollection<ICmpt_ObjectFor<ICmpt_ObjAlternate>> AllAlternates { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjTypeParam
   : ICmpt_Named
 {
   ICmpt_ObjTypeParamObject? As__ObjTypeParam { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjTypeParamObject
   : ICmpt_NamedObject
 {
   ICmpt_TypeRef<ICmpt_TypeKind> Constraint { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjBase
   : ICmpt_Named
 {
@@ -127,14 +127,14 @@ public interface ICmpt_ObjBase
   ICmpt_ObjBaseObject? As__ObjBase { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjBaseObject
   : ICmpt_NamedObject
 {
   ICollection<ICmpt_ObjTypeArg> TypeArgs { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjTypeArg
   : ICmpt_TypeRef<ICmpt_TypeKind>
 {
@@ -142,28 +142,28 @@ public interface ICmpt_ObjTypeArg
   ICmpt_ObjTypeArgObject? As__ObjTypeArg { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjTypeArgObject
   : ICmpt_TypeRefObject<ICmpt_TypeKind>
 {
   ICmpt_Name? Label { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeParam
   : ICmpt_Described
 {
   ICmpt_TypeParamObject? As__TypeParam { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeParamObject
   : ICmpt_DescribedObject
 {
   ICmpt_Name TypeParam { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjAlternate
   : Spec_Base
 {
@@ -171,7 +171,7 @@ public interface ICmpt_ObjAlternate
   ICmpt_ObjAlternateObject? As__ObjAlternate { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjAlternateObject
   : Spec_Base
 {
@@ -179,21 +179,21 @@ public interface ICmpt_ObjAlternateObject
   ICollection<ICmpt_Collections> Collections { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjAlternateEnum
   : ICmpt_TypeRef<ICmpt_TypeKind>
 {
   ICmpt_ObjAlternateEnumObject? As__ObjAlternateEnum { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjAlternateEnumObject
   : ICmpt_TypeRefObject<ICmpt_TypeKind>
 {
   ICmpt_Name Label { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjectFor<TFor>
   : Spec_Base
 {
@@ -201,28 +201,28 @@ public interface ICmpt_ObjectFor<TFor>
   ICmpt_ObjectForObject<TFor>? As__ObjectFor { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjectForObject<TFor>
   : Spec_Base
 {
   ICmpt_Name ObjectType { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjField<TType>
   : ICmpt_Aliased
 {
   ICmpt_ObjFieldObject<TType>? As__ObjField { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjFieldObject<TType>
   : ICmpt_AliasedObject
 {
   TType Type { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjFieldType
   : ICmpt_ObjBase
 {
@@ -230,28 +230,28 @@ public interface ICmpt_ObjFieldType
   ICmpt_ObjFieldTypeObject? As__ObjFieldType { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjFieldTypeObject
   : ICmpt_ObjBaseObject
 {
   ICollection<ICmpt_Modifiers> Modifiers { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjFieldEnum
   : ICmpt_TypeRef<ICmpt_TypeKind>
 {
   ICmpt_ObjFieldEnumObject? As__ObjFieldEnum { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjFieldEnumObject
   : ICmpt_TypeRefObject<ICmpt_TypeKind>
 {
   ICmpt_Name Label { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ForParam<TType>
   : Spec_Base
 {
@@ -260,7 +260,7 @@ public interface ICmpt_ForParam<TType>
   ICmpt_ForParamObject<TType>? As__ForParam { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ForParamObject<TType>
   : Spec_Base
 {

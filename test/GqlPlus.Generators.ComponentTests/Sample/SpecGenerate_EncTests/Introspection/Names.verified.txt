@@ -31,7 +31,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Names;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_AliasedEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_AliasedObject>
@@ -45,7 +45,7 @@ internal class Cmpt_AliasedEncoder(
   internal static Cmpt_AliasedEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_NamedEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_NamedObject>
@@ -59,7 +59,7 @@ internal class Cmpt_NamedEncoder(
   internal static Cmpt_NamedEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DescribedEncoder : IEncoder<ICmpt_DescribedObject>
 {
   public IGqlpValue Encode(ICmpt_DescribedObject input)
@@ -69,7 +69,7 @@ internal class Cmpt_DescribedEncoder : IEncoder<ICmpt_DescribedObject>
   internal static Cmpt_DescribedEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_AndTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_AndTypeObject>
@@ -83,7 +83,7 @@ internal class Cmpt_AndTypeEncoder(
   internal static Cmpt_AndTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_NamesEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Spec_NamesEncoders(this IEncoderRepositoryBuilder builder)

@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_selection;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCatOprSlct
   : IGqlpInterfaceBase
 {
   ItestCatOprSlctObject? As_CatOprSlct { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestCatOprSlctObject
   : IGqlpInterfaceBase
 {
@@ -26,14 +26,14 @@ public interface ItestCatOprSlctObject
   ItestAddrOprSlct Address { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAddrOprSlct
   : IGqlpInterfaceBase
 {
   ItestAddrOprSlctObject? As_AddrOprSlct { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAddrOprSlctObject
   : IGqlpInterfaceBase
 {

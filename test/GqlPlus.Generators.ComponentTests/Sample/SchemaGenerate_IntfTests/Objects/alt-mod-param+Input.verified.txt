@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_mod_param_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltModParamInp<TMod>
   : Schema_alt-mod-param+Input
 {
@@ -22,13 +22,13 @@ public interface ICmptAltModParamInp<TMod>
   ICmptAltModParamInpObject<TMod>? As_AltModParamInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltModParamInpObject<TMod>
   : Schema_alt-mod-param+Input
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltAltModParamInp
   : Schema_alt-mod-param+Input
 {
@@ -36,7 +36,7 @@ public interface ICmptAltAltModParamInp
   ICmptAltAltModParamInpObject? As_AltAltModParamInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltAltModParamInpObject
   : Schema_alt-mod-param+Input
 {

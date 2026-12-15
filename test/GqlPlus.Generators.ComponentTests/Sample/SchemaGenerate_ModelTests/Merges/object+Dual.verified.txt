@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjDual
   : Schema_object+Dual
   , ICmptObjDual
@@ -22,7 +22,7 @@ public class CmptObjDual
   public ICmptObjDualObject? As_ObjDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjDualObject
   : Schema_object+Dual
   , ICmptObjDualObject

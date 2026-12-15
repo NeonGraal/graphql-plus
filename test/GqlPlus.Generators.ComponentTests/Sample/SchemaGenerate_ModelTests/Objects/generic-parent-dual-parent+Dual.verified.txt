@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_parent_dual_parent_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntDualPrntDual
   : CmptRefGnrcPrntDualPrntDual<ICmptAltGnrcPrntDualPrntDual>
   , ICmptGnrcPrntDualPrntDual
@@ -23,7 +23,7 @@ public class CmptGnrcPrntDualPrntDual
   public ICmptGnrcPrntDualPrntDualObject? As_GnrcPrntDualPrntDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntDualPrntDualObject
   : CmptRefGnrcPrntDualPrntDualObject<ICmptAltGnrcPrntDualPrntDual>
   , ICmptGnrcPrntDualPrntDualObject
@@ -35,7 +35,7 @@ public class CmptGnrcPrntDualPrntDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcPrntDualPrntDual<TRef>
   : Schema_generic-parent-dual-parent+Dual
   , ICmptRefGnrcPrntDualPrntDual<TRef>
@@ -44,7 +44,7 @@ public class CmptRefGnrcPrntDualPrntDual<TRef>
   public ICmptRefGnrcPrntDualPrntDualObject<TRef>? As_RefGnrcPrntDualPrntDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcPrntDualPrntDualObject<TRef>
   : Schema_generic-parent-dual-parent+Dual
   , ICmptRefGnrcPrntDualPrntDualObject<TRef>
@@ -56,7 +56,7 @@ public class CmptRefGnrcPrntDualPrntDualObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltGnrcPrntDualPrntDual
   : Schema_generic-parent-dual-parent+Dual
   , ICmptAltGnrcPrntDualPrntDual
@@ -65,7 +65,7 @@ public class CmptAltGnrcPrntDualPrntDual
   public ICmptAltGnrcPrntDualPrntDualObject? As_AltGnrcPrntDualPrntDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltGnrcPrntDualPrntDualObject
   : Schema_generic-parent-dual-parent+Dual
   , ICmptAltGnrcPrntDualPrntDualObject

@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_field_mod_param_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldModParamOutp<TMod>
   : Schema_field-mod-param+Output
   , ICmptFieldModParamOutp<TMod>
@@ -22,7 +22,7 @@ public class CmptFieldModParamOutp<TMod>
   public ICmptFieldModParamOutpObject<TMod>? As_FieldModParamOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldModParamOutpObject<TMod>
   : Schema_field-mod-param+Output
   , ICmptFieldModParamOutpObject<TMod>
@@ -37,7 +37,7 @@ public class CmptFieldModParamOutpObject<TMod>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldFieldModParamOutp
   : Schema_field-mod-param+Output
   , ICmptFldFieldModParamOutp
@@ -46,7 +46,7 @@ public class CmptFldFieldModParamOutp
   public ICmptFldFieldModParamOutpObject? As_FldFieldModParamOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldFieldModParamOutpObject
   : Schema_field-mod-param+Output
   , ICmptFldFieldModParamOutpObject

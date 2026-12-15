@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Enum;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_EnumLabel
   : test_Aliased
   , Itest_EnumLabel
@@ -18,7 +18,7 @@ public class test_EnumLabel
   public Itest_EnumLabelObject? As__EnumLabel { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_EnumLabelObject
   : test_AliasedObject
   , Itest_EnumLabelObject
@@ -33,7 +33,7 @@ public class test_EnumLabelObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_EnumValue
   : test_TypeRef<Itest_TypeKind>
   , Itest_EnumValue
@@ -41,7 +41,7 @@ public class test_EnumValue
   public Itest_EnumValueObject? As__EnumValue { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_EnumValueObject
   : test_TypeRefObject<Itest_TypeKind>
   , Itest_EnumValueObject

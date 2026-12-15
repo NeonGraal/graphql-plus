@@ -10,26 +10,26 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_parent_obj_parent_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstPrntObjPrntInpDecoder : NullDecoder<ItestCnstPrntObjPrntInpObject>
 {
 
   internal static testCnstPrntObjPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstPrntObjPrntInpDecoder<TRef>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntCnstPrntObjPrntInpDecoder : NullDecoder<ItestPrntCnstPrntObjPrntInpObject>
 {
 
   internal static testPrntCnstPrntObjPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltCnstPrntObjPrntInpDecoder : NullDecoder<ItestAltCnstPrntObjPrntInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -37,7 +37,7 @@ internal class testAltCnstPrntObjPrntInpDecoder : NullDecoder<ItestAltCnstPrntOb
   internal static testAltCnstPrntObjPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_constraint_parent_obj_parent_InputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_constraint_parent_obj_parent_InputDecoders(this IDecoderRepositoryBuilder builder)

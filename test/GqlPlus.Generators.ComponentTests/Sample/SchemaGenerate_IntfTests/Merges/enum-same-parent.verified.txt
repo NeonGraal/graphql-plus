@@ -15,14 +15,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_enum_same_parent;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumSamePrnt
 {
   prnt_enumSamePrnt = CmptPrntEnumSamePrnt.prnt_enumSamePrnt,
   enumSamePrnt,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntEnumSamePrnt
 {
   prnt_enumSamePrnt,

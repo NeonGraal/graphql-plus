@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_mod_Boolean_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltModBoolInp
   : Schema_alt-mod-Boolean+Input
   , ICmptAltModBoolInp
@@ -23,7 +23,7 @@ public class CmptAltModBoolInp
   public ICmptAltModBoolInpObject? As_AltModBoolInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltModBoolInpObject
   : Schema_alt-mod-Boolean+Input
   , ICmptAltModBoolInpObject
@@ -35,7 +35,7 @@ public class CmptAltModBoolInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltAltModBoolInp
   : Schema_alt-mod-Boolean+Input
   , ICmptAltAltModBoolInp
@@ -44,7 +44,7 @@ public class CmptAltAltModBoolInp
   public ICmptAltAltModBoolInpObject? As_AltAltModBoolInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltAltModBoolInpObject
   : Schema_alt-mod-Boolean+Input
   , ICmptAltAltModBoolInpObject

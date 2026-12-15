@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Samples;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testQueryEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestQueryObject>
@@ -31,7 +31,7 @@ internal class testQueryEncoder(
   internal static testQueryEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testMutationEncoder : IEncoder<ItestMutationObject>
 {
   public IGqlpValue Encode(ItestMutationObject input)
@@ -41,7 +41,7 @@ internal class testMutationEncoder : IEncoder<ItestMutationObject>
   internal static testMutationEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testUserFilterEncoder : IEncoder<ItestUserFilterObject>
 {
   public IGqlpValue Encode(ItestUserFilterObject input)
@@ -51,7 +51,7 @@ internal class testUserFilterEncoder : IEncoder<ItestUserFilterObject>
   internal static testUserFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testUserEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestUserObject>
@@ -68,7 +68,7 @@ internal class testUserEncoder(
   internal static testUserEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFullUserEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestFullUserObject>
@@ -84,7 +84,7 @@ internal class testFullUserEncoder(
   internal static testFullUserEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testUserListEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestUserListObject>
@@ -98,7 +98,7 @@ internal class testUserListEncoder(
   internal static testUserListEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testStoryFilterEncoder : IEncoder<ItestStoryFilterObject>
 {
   public IGqlpValue Encode(ItestStoryFilterObject input)
@@ -108,7 +108,7 @@ internal class testStoryFilterEncoder : IEncoder<ItestStoryFilterObject>
   internal static testStoryFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testStoryEncoder : IEncoder<ItestStoryObject>
 {
   public IGqlpValue Encode(ItestStoryObject input)
@@ -118,7 +118,7 @@ internal class testStoryEncoder : IEncoder<ItestStoryObject>
   internal static testStoryEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldFilterEncoder : IEncoder<ItestFieldFilterObject>
 {
   public IGqlpValue Encode(ItestFieldFilterObject input)
@@ -128,7 +128,7 @@ internal class testFieldFilterEncoder : IEncoder<ItestFieldFilterObject>
   internal static testFieldFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPicFilterEncoder : IEncoder<ItestPicFilterObject>
 {
   public IGqlpValue Encode(ItestPicFilterObject input)
@@ -140,7 +140,7 @@ internal class testPicFilterEncoder : IEncoder<ItestPicFilterObject>
   internal static testPicFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFriendsFilterEncoder : IEncoder<ItestFriendsFilterObject>
 {
   public IGqlpValue Encode(ItestFriendsFilterObject input)
@@ -150,7 +150,7 @@ internal class testFriendsFilterEncoder : IEncoder<ItestFriendsFilterObject>
   internal static testFriendsFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testProfileEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestProfileObject>
@@ -163,7 +163,7 @@ internal class testProfileEncoder(
   internal static testProfileEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testProfileFilterEncoder : IEncoder<ItestProfileFilterObject>
 {
   public IGqlpValue Encode(ItestProfileFilterObject input)
@@ -173,7 +173,7 @@ internal class testProfileFilterEncoder : IEncoder<ItestProfileFilterObject>
   internal static testProfileFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPageEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestPageObject>
@@ -187,7 +187,7 @@ internal class testPageEncoder(
   internal static testPageEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testIncludeParamsEncoder : IEncoder<ItestIncludeParamsObject>
 {
   public IGqlpValue Encode(ItestIncludeParamsObject input)
@@ -197,7 +197,7 @@ internal class testIncludeParamsEncoder : IEncoder<ItestIncludeParamsObject>
   internal static testIncludeParamsEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEmailEncoder : IEncoder<ItestEmailObject>
 {
   public IGqlpValue Encode(ItestEmailObject input)
@@ -207,7 +207,7 @@ internal class testEmailEncoder : IEncoder<ItestEmailObject>
   internal static testEmailEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testThingFilterEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestThingFilterObject>
@@ -220,7 +220,7 @@ internal class testThingFilterEncoder(
   internal static testThingFilterEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testLocationEncoder : IEncoder<ItestLocationObject>
 {
   public IGqlpValue Encode(ItestLocationObject input)
@@ -231,7 +231,7 @@ internal class testLocationEncoder : IEncoder<ItestLocationObject>
   internal static testLocationEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testIntEncoder : IEncoder<ItestInt>
 {
   public IGqlpValue Encode(ItestInt input)
@@ -240,7 +240,7 @@ internal class testIntEncoder : IEncoder<ItestInt>
   internal static testIntEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDateEncoder : IEncoder<ItestDate>
 {
   public IGqlpValue Encode(ItestDate input)
@@ -249,7 +249,7 @@ internal class testDateEncoder : IEncoder<ItestDate>
   internal static testDateEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_SamplesEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_SamplesEncoders(this IEncoderRepositoryBuilder builder)

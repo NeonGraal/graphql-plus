@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_selection_inline;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCatOprSlctInlnEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCatOprSlctInlnObject>
@@ -25,7 +25,7 @@ internal class testCatOprSlctInlnEncoder(
   internal static testCatOprSlctInlnEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAddrOprSlctInlnEncoder : IEncoder<ItestAddrOprSlctInlnObject>
 {
   public IGqlpValue Encode(ItestAddrOprSlctInlnObject input)
@@ -34,7 +34,7 @@ internal class testAddrOprSlctInlnEncoder : IEncoder<ItestAddrOprSlctInlnObject>
   internal static testAddrOprSlctInlnEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFullOprSlctInlnEncoder : IEncoder<ItestFullOprSlctInlnObject>
 {
   public IGqlpValue Encode(ItestFullOprSlctInlnObject input)
@@ -46,7 +46,7 @@ internal class testFullOprSlctInlnEncoder : IEncoder<ItestFullOprSlctInlnObject>
   internal static testFullOprSlctInlnEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_operation_selection_inlineEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_operation_selection_inlineEncoders(this IEncoderRepositoryBuilder builder)

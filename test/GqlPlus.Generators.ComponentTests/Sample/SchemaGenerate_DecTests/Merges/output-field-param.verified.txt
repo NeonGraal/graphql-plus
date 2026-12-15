@@ -17,28 +17,28 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_output_field_param;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptOutpFieldParam1Decoder : NullDecoder<ICmptOutpFieldParam1Object>
 {
 
   internal static CmptOutpFieldParam1Decoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptOutpFieldParam2Decoder : NullDecoder<ICmptOutpFieldParam2Object>
 {
 
   internal static CmptOutpFieldParam2Decoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldOutpFieldParamDecoder : NullDecoder<ICmptFldOutpFieldParamObject>
 {
 
   internal static CmptFldOutpFieldParamDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_output_field_paramDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_output_field_paramDecoders(this IDecoderRepositoryBuilder builder)

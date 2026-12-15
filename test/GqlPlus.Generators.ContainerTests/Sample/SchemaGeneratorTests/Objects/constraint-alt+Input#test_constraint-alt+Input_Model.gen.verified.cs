@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltInp<TType>
   : GqlpModelBase
   , ItestCnstAltInp<TType>
@@ -19,7 +19,7 @@ public class testCnstAltInp<TType>
   public ItestCnstAltInpObject<TType>? As_CnstAltInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltInpObject<TType>
   : GqlpModelBase
   , ItestCnstAltInpObject<TType>

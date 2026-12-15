@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_field_alias_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testObjFieldAliasOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestObjFieldAliasOutpObject>
@@ -23,7 +23,7 @@ internal class testObjFieldAliasOutpEncoder(
   internal static testObjFieldAliasOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFldObjFieldAliasOutpEncoder : IEncoder<ItestFldObjFieldAliasOutpObject>
 {
   public IGqlpValue Encode(ItestFldObjFieldAliasOutpObject input)
@@ -32,7 +32,7 @@ internal class testFldObjFieldAliasOutpEncoder : IEncoder<ItestFldObjFieldAliasO
   internal static testFldObjFieldAliasOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_object_field_alias_OutputEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_object_field_alias_OutputEncoders(this IEncoderRepositoryBuilder builder)

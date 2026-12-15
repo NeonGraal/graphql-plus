@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_string_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnStrDescrDecoder : NullDecoder<ItestDmnStrDescr>
 {
 
   internal static testDmnStrDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_domain_string_descrDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_domain_string_descrDecoders(this IDecoderRepositoryBuilder builder)

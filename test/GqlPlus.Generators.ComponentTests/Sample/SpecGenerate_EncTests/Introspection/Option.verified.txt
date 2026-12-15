@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Option;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_SettingEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_SettingObject>
@@ -30,7 +30,7 @@ internal class Cmpt_SettingEncoder(
   internal static Cmpt_SettingEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_OptionEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Spec_OptionEncoders(this IEncoderRepositoryBuilder builder)

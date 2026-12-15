@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_dom_enum_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstDomEnumOutpEncoder : IEncoder<ItestCnstDomEnumOutpObject>
 {
   public IGqlpValue Encode(ItestCnstDomEnumOutpObject input)
@@ -19,7 +19,7 @@ internal class testCnstDomEnumOutpEncoder : IEncoder<ItestCnstDomEnumOutpObject>
   internal static testCnstDomEnumOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstDomEnumOutpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefCnstDomEnumOutpObject<TType>>
@@ -30,7 +30,7 @@ internal class testRefCnstDomEnumOutpEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumCnstDomEnumOutpEncoder : IEncoder<testEnumCnstDomEnumOutp>
 {
   public IGqlpValue Encode(testEnumCnstDomEnumOutp input)
@@ -39,7 +39,7 @@ internal class testEnumCnstDomEnumOutpEncoder : IEncoder<testEnumCnstDomEnumOutp
   internal static testEnumCnstDomEnumOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testJustCnstDomEnumOutpEncoder : IEncoder<ItestJustCnstDomEnumOutp>
 {
   public IGqlpValue Encode(ItestJustCnstDomEnumOutp input)
@@ -48,7 +48,7 @@ internal class testJustCnstDomEnumOutpEncoder : IEncoder<ItestJustCnstDomEnumOut
   internal static testJustCnstDomEnumOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_constraint_dom_enum_OutputEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_constraint_dom_enum_OutputEncoders(this IEncoderRepositoryBuilder builder)

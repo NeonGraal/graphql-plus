@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_mod_Boolean_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltModBoolInp
   : IGqlpInterfaceBase
 {
@@ -18,13 +18,13 @@ public interface ItestAltModBoolInp
   ItestAltModBoolInpObject? As_AltModBoolInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltModBoolInpObject
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltAltModBoolInp
   : IGqlpInterfaceBase
 {
@@ -32,7 +32,7 @@ public interface ItestAltAltModBoolInp
   ItestAltAltModBoolInpObject? As_AltAltModBoolInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltAltModBoolInpObject
   : IGqlpInterfaceBase
 {

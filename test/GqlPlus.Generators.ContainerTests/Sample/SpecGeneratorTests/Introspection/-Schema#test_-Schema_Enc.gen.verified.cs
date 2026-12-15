@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp__Schema;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_SchemaEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_SchemaObject>
@@ -22,7 +22,7 @@ internal class test_SchemaEncoder(
   internal static test_SchemaEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_NameEncoder : IEncoder<Itest_Name>
 {
   public IGqlpValue Encode(Itest_Name input)
@@ -31,7 +31,7 @@ internal class test_NameEncoder : IEncoder<Itest_Name>
   internal static test_NameEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_FilterEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_FilterObject>
@@ -48,7 +48,7 @@ internal class test_FilterEncoder(
   internal static test_FilterEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_NameFilterEncoder : IEncoder<Itest_NameFilter>
 {
   public IGqlpValue Encode(Itest_NameFilter input)
@@ -57,7 +57,7 @@ internal class test_NameFilterEncoder : IEncoder<Itest_NameFilter>
   internal static test_NameFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_CategoryFilterEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_CategoryFilterObject>
@@ -71,7 +71,7 @@ internal class test_CategoryFilterEncoder(
   internal static test_CategoryFilterEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_TypeFilterEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_TypeFilterObject>
@@ -85,7 +85,7 @@ internal class test_TypeFilterEncoder(
   internal static test_TypeFilterEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_AliasedEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_AliasedObject>
@@ -99,7 +99,7 @@ internal class test_AliasedEncoder(
   internal static test_AliasedEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_NamedEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_NamedObject>
@@ -113,7 +113,7 @@ internal class test_NamedEncoder(
   internal static test_NamedEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DescribedEncoder : IEncoder<Itest_DescribedObject>
 {
   public IGqlpValue Encode(Itest_DescribedObject input)
@@ -123,7 +123,7 @@ internal class test_DescribedEncoder : IEncoder<Itest_DescribedObject>
   internal static test_DescribedEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test__SchemaEncoders
 {
   public static IEncoderRepositoryBuilder Addtest__SchemaEncoders(this IEncoderRepositoryBuilder builder)

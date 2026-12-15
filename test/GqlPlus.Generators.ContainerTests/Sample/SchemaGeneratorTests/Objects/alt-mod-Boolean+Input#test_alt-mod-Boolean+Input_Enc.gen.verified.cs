@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_mod_Boolean_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltModBoolInpEncoder : IEncoder<ItestAltModBoolInpObject>
 {
   public IGqlpValue Encode(ItestAltModBoolInpObject input)
@@ -19,7 +19,7 @@ internal class testAltModBoolInpEncoder : IEncoder<ItestAltModBoolInpObject>
   internal static testAltModBoolInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltAltModBoolInpEncoder : IEncoder<ItestAltAltModBoolInpObject>
 {
   public IGqlpValue Encode(ItestAltAltModBoolInpObject input)
@@ -29,7 +29,7 @@ internal class testAltAltModBoolInpEncoder : IEncoder<ItestAltAltModBoolInpObjec
   internal static testAltAltModBoolInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_alt_mod_Boolean_InputEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_alt_mod_Boolean_InputEncoders(this IEncoderRepositoryBuilder builder)

@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_string_diff;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnStrDiffDecoder : NullDecoder<ItestDmnStrDiff>
 {
 
   internal static testDmnStrDiffDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_domain_string_diffDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_domain_string_diffDecoders(this IDecoderRepositoryBuilder builder)

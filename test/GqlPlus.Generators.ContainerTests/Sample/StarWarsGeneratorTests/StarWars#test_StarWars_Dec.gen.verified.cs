@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_StarWars;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEpisodeDecoder : NullDecoder<testEpisode>
 {
   public string NewHope { get; set; } = default!;
@@ -20,14 +20,14 @@ internal class testEpisodeDecoder : NullDecoder<testEpisode>
   internal static testEpisodeDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testIdDecoder : NullDecoder<ItestId>
 {
 
   internal static testIdDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_StarWarsDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_StarWarsDecoders(this IDecoderRepositoryBuilder builder)

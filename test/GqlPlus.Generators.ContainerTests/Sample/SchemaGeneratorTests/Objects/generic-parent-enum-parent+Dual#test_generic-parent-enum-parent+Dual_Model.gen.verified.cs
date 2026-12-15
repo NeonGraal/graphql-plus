@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_enum_parent_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumPrntDual
   : testFieldGnrcPrntEnumPrntDual<testEnumGnrcPrntEnumPrntDual>
   , ItestGnrcPrntEnumPrntDual
@@ -18,7 +18,7 @@ public class testGnrcPrntEnumPrntDual
   public ItestGnrcPrntEnumPrntDualObject? As_GnrcPrntEnumPrntDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumPrntDualObject
   : testFieldGnrcPrntEnumPrntDualObject<testEnumGnrcPrntEnumPrntDual>
   , ItestGnrcPrntEnumPrntDualObject
@@ -31,7 +31,7 @@ public class testGnrcPrntEnumPrntDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumPrntDual<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumPrntDual<TRef>
@@ -39,7 +39,7 @@ public class testFieldGnrcPrntEnumPrntDual<TRef>
   public ItestFieldGnrcPrntEnumPrntDualObject<TRef>? As_FieldGnrcPrntEnumPrntDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumPrntDualObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumPrntDualObject<TRef>

@@ -17,14 +17,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_output_parent_param;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldOutpPrntParamDecoder : NullDecoder<ICmptFldOutpPrntParamObject>
 {
 
   internal static CmptFldOutpPrntParamDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInOutpPrntParamDecoder : NullDecoder<ICmptInOutpPrntParamObject>
 {
   public decimal Param { get; set; } = default!;
@@ -32,7 +32,7 @@ internal class CmptInOutpPrntParamDecoder : NullDecoder<ICmptInOutpPrntParamObje
   internal static CmptInOutpPrntParamDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntOutpPrntParamInDecoder : NullDecoder<ICmptPrntOutpPrntParamInObject>
 {
   public decimal Parent { get; set; } = default!;
@@ -40,7 +40,7 @@ internal class CmptPrntOutpPrntParamInDecoder : NullDecoder<ICmptPrntOutpPrntPar
   internal static CmptPrntOutpPrntParamInDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_output_parent_paramDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_output_parent_paramDecoders(this IDecoderRepositoryBuilder builder)

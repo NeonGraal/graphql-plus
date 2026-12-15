@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_field_param_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldParamDual
   : GqlpModelBase
   , ItestGnrcFieldParamDual
@@ -18,7 +18,7 @@ public class testGnrcFieldParamDual
   public ItestGnrcFieldParamDualObject? As_GnrcFieldParamDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldParamDualObject
   : GqlpModelBase
   , ItestGnrcFieldParamDualObject
@@ -33,7 +33,7 @@ public class testGnrcFieldParamDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldParamDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldParamDual<TRef>
@@ -42,7 +42,7 @@ public class testRefGnrcFieldParamDual<TRef>
   public ItestRefGnrcFieldParamDualObject<TRef>? As_RefGnrcFieldParamDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldParamDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldParamDualObject<TRef>
@@ -54,7 +54,7 @@ public class testRefGnrcFieldParamDualObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldParamDual
   : GqlpModelBase
   , ItestAltGnrcFieldParamDual
@@ -63,7 +63,7 @@ public class testAltGnrcFieldParamDual
   public ItestAltGnrcFieldParamDualObject? As_AltGnrcFieldParamDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldParamDualObject
   : GqlpModelBase
   , ItestAltGnrcFieldParamDualObject

@@ -15,20 +15,20 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_enum_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstEnumInpDecoder : NullDecoder<ICmptCnstEnumInpObject>
 {
 
   internal static CmptCnstEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstEnumInpDecoder<TType>
 {
   public TType Field { get; set; } = default!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumCnstEnumInpDecoder : NullDecoder<CmptEnumCnstEnumInp>
 {
   public string cnstEnumInp { get; set; } = default!;
@@ -36,7 +36,7 @@ internal class CmptEnumCnstEnumInpDecoder : NullDecoder<CmptEnumCnstEnumInp>
   internal static CmptEnumCnstEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_enum_InputDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_enum_InputDecoders(this IDecoderRepositoryBuilder builder)

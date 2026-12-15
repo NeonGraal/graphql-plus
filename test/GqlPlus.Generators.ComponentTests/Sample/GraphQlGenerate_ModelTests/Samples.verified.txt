@@ -111,7 +111,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_GraphQl_Samples;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptQuery
   : GraphQl_Samples
   , ICmptQuery
@@ -120,7 +120,7 @@ public class CmptQuery
   public ICmptQueryObject? As_Query { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptQueryObject
   : GraphQl_Samples
   , ICmptQueryObject
@@ -159,7 +159,7 @@ public class CmptQueryObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptMutation
   : GraphQl_Samples
   , ICmptMutation
@@ -167,7 +167,7 @@ public class CmptMutation
   public ICmptMutationObject? As_Mutation { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptMutationObject
   : GraphQl_Samples
   , ICmptMutationObject
@@ -183,7 +183,7 @@ public class CmptMutationObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptUserFilter
   : GraphQl_Samples
   , ICmptUserFilter
@@ -191,7 +191,7 @@ public class CmptUserFilter
   public ICmptUserFilterObject? As_UserFilter { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptUserFilterObject
   : GraphQl_Samples
   , ICmptUserFilterObject
@@ -206,7 +206,7 @@ public class CmptUserFilterObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptUser
   : GraphQl_Samples
   , ICmptUser
@@ -214,7 +214,7 @@ public class CmptUser
   public ICmptUserObject? As_User { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptUserObject
   : GraphQl_Samples
   , ICmptUserObject
@@ -241,7 +241,7 @@ public class CmptUserObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFullUser
   : CmptUser
   , ICmptFullUser
@@ -249,7 +249,7 @@ public class CmptFullUser
   public ICmptFullUserObject? As_FullUser { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFullUserObject
   : CmptUserObject
   , ICmptFullUserObject
@@ -278,7 +278,7 @@ public class CmptFullUserObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptUserList
   : GraphQl_Samples
   , ICmptUserList
@@ -287,7 +287,7 @@ public class CmptUserList
   public ICmptUserListObject? As_UserList { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptUserListObject
   : GraphQl_Samples
   , ICmptUserListObject
@@ -305,7 +305,7 @@ public class CmptUserListObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptStoryFilter
   : GraphQl_Samples
   , ICmptStoryFilter
@@ -313,7 +313,7 @@ public class CmptStoryFilter
   public ICmptStoryFilterObject? As_StoryFilter { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptStoryFilterObject
   : GraphQl_Samples
   , ICmptStoryFilterObject
@@ -328,7 +328,7 @@ public class CmptStoryFilterObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptStory
   : GraphQl_Samples
   , ICmptStory
@@ -336,7 +336,7 @@ public class CmptStory
   public ICmptStoryObject? As_Story { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptStoryObject
   : GraphQl_Samples
   , ICmptStoryObject
@@ -351,7 +351,7 @@ public class CmptStoryObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldFilter
   : GraphQl_Samples
   , ICmptFieldFilter
@@ -359,7 +359,7 @@ public class CmptFieldFilter
   public ICmptFieldFilterObject? As_FieldFilter { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldFilterObject
   : GraphQl_Samples
   , ICmptFieldFilterObject
@@ -372,7 +372,7 @@ public class CmptFieldFilterObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPicFilter
   : GraphQl_Samples
   , ICmptPicFilter
@@ -380,7 +380,7 @@ public class CmptPicFilter
   public ICmptPicFilterObject? As_PicFilter { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPicFilterObject
   : GraphQl_Samples
   , ICmptPicFilterObject
@@ -401,7 +401,7 @@ public class CmptPicFilterObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFriendsFilter
   : GraphQl_Samples
   , ICmptFriendsFilter
@@ -409,7 +409,7 @@ public class CmptFriendsFilter
   public ICmptFriendsFilterObject? As_FriendsFilter { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFriendsFilterObject
   : GraphQl_Samples
   , ICmptFriendsFilterObject
@@ -424,7 +424,7 @@ public class CmptFriendsFilterObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptProfile
   : CmptUser
   , ICmptProfile
@@ -433,7 +433,7 @@ public class CmptProfile
   public ICmptProfileObject? As_Profile { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptProfileObject
   : CmptUserObject
   , ICmptProfileObject
@@ -453,7 +453,7 @@ public class CmptProfileObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptProfileFilter
   : GraphQl_Samples
   , ICmptProfileFilter
@@ -461,7 +461,7 @@ public class CmptProfileFilter
   public ICmptProfileFilterObject? As_ProfileFilter { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptProfileFilterObject
   : GraphQl_Samples
   , ICmptProfileFilterObject
@@ -476,7 +476,7 @@ public class CmptProfileFilterObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPage
   : GraphQl_Samples
   , ICmptPage
@@ -484,7 +484,7 @@ public class CmptPage
   public ICmptPageObject? As_Page { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPageObject
   : GraphQl_Samples
   , ICmptPageObject
@@ -502,7 +502,7 @@ public class CmptPageObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptIncludeParams
   : GraphQl_Samples
   , ICmptIncludeParams
@@ -510,7 +510,7 @@ public class CmptIncludeParams
   public ICmptIncludeParamsObject? As_IncludeParams { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptIncludeParamsObject
   : GraphQl_Samples
   , ICmptIncludeParamsObject
@@ -525,7 +525,7 @@ public class CmptIncludeParamsObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptEmail
   : GraphQl_Samples
   , ICmptEmail
@@ -533,7 +533,7 @@ public class CmptEmail
   public ICmptEmailObject? As_Email { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptEmailObject
   : GraphQl_Samples
   , ICmptEmailObject
@@ -548,7 +548,7 @@ public class CmptEmailObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptThingFilter
   : GraphQl_Samples
   , ICmptThingFilter
@@ -556,7 +556,7 @@ public class CmptThingFilter
   public ICmptThingFilterObject? As_ThingFilter { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptThingFilterObject
   : GraphQl_Samples
   , ICmptThingFilterObject
@@ -571,7 +571,7 @@ public class CmptThingFilterObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptLocation
   : GraphQl_Samples
   , ICmptLocation
@@ -579,7 +579,7 @@ public class CmptLocation
   public ICmptLocationObject? As_Location { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptLocationObject
   : GraphQl_Samples
   , ICmptLocationObject
@@ -597,14 +597,14 @@ public class CmptLocationObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInt
   : GqlpDomainNumber
   , ICmptInt
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDate
   : GqlpDomainString
   , ICmptDate

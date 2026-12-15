@@ -1,3 +1,4 @@
+using System.Security.AccessControl;
 using GqlPlus.Generating;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -27,8 +28,11 @@ public class GeneratorRepositoryTests
     IAstSchema ast = A.Of<IAstSchema>();
     GqlpGeneratorOptions generatorOptions = new("Test", GqlpBaseType.Interface, GqlpGeneratorType.Interface);
     GqlpModelOptions modelOptions = new("Test.Test", "Test");
-    GqlpGeneratorContext context = new(".", generatorOptions, modelOptions);
-
+    GqlpGeneratorContext context = new(".", modelOptions) {
+      GeneratorName = "TestGenerator",
+      GeneratorVersion = "1.0.0",
+      GeneratorOptions = generatorOptions,
+    };
     // Act
     factory.Generate(ast, context);
   }

@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_parent_obj_parent_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstPrntObjPrntInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptCnstPrntObjPrntInpObject>
@@ -28,14 +28,14 @@ internal class CmptCnstPrntObjPrntInpEncoder(
   internal static CmptCnstPrntObjPrntInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstPrntObjPrntInpEncoder<TRef> : IEncoder<ICmptRefCnstPrntObjPrntInpObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefCnstPrntObjPrntInpObject<TRef> input)
     => new GqlpUnit();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntCnstPrntObjPrntInpEncoder : IEncoder<ICmptPrntCnstPrntObjPrntInpObject>
 {
   public IGqlpValue Encode(ICmptPrntCnstPrntObjPrntInpObject input)
@@ -44,7 +44,7 @@ internal class CmptPrntCnstPrntObjPrntInpEncoder : IEncoder<ICmptPrntCnstPrntObj
   internal static CmptPrntCnstPrntObjPrntInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltCnstPrntObjPrntInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptAltCnstPrntObjPrntInpObject>
@@ -57,7 +57,7 @@ internal class CmptAltCnstPrntObjPrntInpEncoder(
   internal static CmptAltCnstPrntObjPrntInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_parent_obj_parent_InputEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_parent_obj_parent_InputEncoders(this IEncoderRepositoryBuilder builder)

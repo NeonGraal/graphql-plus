@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_domain_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDmnInp
   : testRefCnstFieldDmnInp<ItestDomCnstFieldDmnInp>
   , ItestCnstFieldDmnInp
@@ -18,7 +18,7 @@ public class testCnstFieldDmnInp
   public ItestCnstFieldDmnInpObject? As_CnstFieldDmnInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDmnInpObject
   : testRefCnstFieldDmnInpObject<ItestDomCnstFieldDmnInp>
   , ItestCnstFieldDmnInpObject
@@ -31,7 +31,7 @@ public class testCnstFieldDmnInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDmnInp<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDmnInp<TRef>
@@ -39,7 +39,7 @@ public class testRefCnstFieldDmnInp<TRef>
   public ItestRefCnstFieldDmnInpObject<TRef>? As_RefCnstFieldDmnInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDmnInpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDmnInpObject<TRef>
@@ -54,7 +54,7 @@ public class testRefCnstFieldDmnInpObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomCnstFieldDmnInp
   : GqlpDomainString
   , ItestDomCnstFieldDmnInp

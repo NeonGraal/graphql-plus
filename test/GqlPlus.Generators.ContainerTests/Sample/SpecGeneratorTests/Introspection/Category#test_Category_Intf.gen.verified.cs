@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Category;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_Categories
   : Itest_AndType
 {
@@ -18,21 +18,21 @@ public interface Itest_Categories
   Itest_CategoriesObject? As__Categories { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_CategoriesObject
   : Itest_AndTypeObject
 {
   Itest_Category Category { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_Category
   : Itest_Aliased
 {
   Itest_CategoryObject? As__Category { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_CategoryObject
   : Itest_AliasedObject
 {
@@ -41,7 +41,7 @@ public interface Itest_CategoryObject
   ICollection<Itest_Modifiers> Modifiers { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public enum test_Resolution
 {
   Parallel,

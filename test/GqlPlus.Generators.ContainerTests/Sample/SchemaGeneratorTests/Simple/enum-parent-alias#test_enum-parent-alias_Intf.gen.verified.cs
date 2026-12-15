@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_enum_parent_alias;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public enum testEnumPrntAlias
 {
   prnt_enumPrntAlias = testPrntEnumPrntAlias.prnt_enumPrntAlias,
@@ -19,7 +19,7 @@ public enum testEnumPrntAlias
   enumPrntAlias = prnt_enumPrntAlias,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public enum testPrntEnumPrntAlias
 {
   prnt_enumPrntAlias,

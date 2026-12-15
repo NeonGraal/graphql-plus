@@ -34,7 +34,7 @@ internal class testPrntUnionSamePrntEncoder(
   internal static testPrntUnionSamePrntEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_union_same_parentEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_union_same_parentEncoders(this IEncoderRepositoryBuilder builder)

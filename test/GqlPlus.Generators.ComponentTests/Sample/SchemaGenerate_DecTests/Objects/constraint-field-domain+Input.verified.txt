@@ -15,27 +15,27 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_field_domain_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstFieldDmnInpDecoder : NullDecoder<ICmptCnstFieldDmnInpObject>
 {
 
   internal static CmptCnstFieldDmnInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstFieldDmnInpDecoder<TRef>
 {
   public TRef Field { get; set; } = default!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDomCnstFieldDmnInpDecoder : NullDecoder<ICmptDomCnstFieldDmnInp>
 {
 
   internal static CmptDomCnstFieldDmnInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_field_domain_InputDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_field_domain_InputDecoders(this IDecoderRepositoryBuilder builder)

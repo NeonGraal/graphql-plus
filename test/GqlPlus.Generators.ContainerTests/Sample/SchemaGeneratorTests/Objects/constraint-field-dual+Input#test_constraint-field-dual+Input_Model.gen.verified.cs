@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_dual_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDualInp
   : testRefCnstFieldDualInp<ItestAltCnstFieldDualInp>
   , ItestCnstFieldDualInp
@@ -18,7 +18,7 @@ public class testCnstFieldDualInp
   public ItestCnstFieldDualInpObject? As_CnstFieldDualInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDualInpObject
   : testRefCnstFieldDualInpObject<ItestAltCnstFieldDualInp>
   , ItestCnstFieldDualInpObject
@@ -31,7 +31,7 @@ public class testCnstFieldDualInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDualInp<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDualInp<TRef>
@@ -39,7 +39,7 @@ public class testRefCnstFieldDualInp<TRef>
   public ItestRefCnstFieldDualInpObject<TRef>? As_RefCnstFieldDualInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDualInpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDualInpObject<TRef>
@@ -54,7 +54,7 @@ public class testRefCnstFieldDualInpObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldDualInp
   : GqlpModelBase
   , ItestPrntCnstFieldDualInp
@@ -63,7 +63,7 @@ public class testPrntCnstFieldDualInp
   public ItestPrntCnstFieldDualInpObject? As_PrntCnstFieldDualInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldDualInpObject
   : GqlpModelBase
   , ItestPrntCnstFieldDualInpObject
@@ -75,7 +75,7 @@ public class testPrntCnstFieldDualInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldDualInp
   : testPrntCnstFieldDualInp
   , ItestAltCnstFieldDualInp
@@ -83,7 +83,7 @@ public class testAltCnstFieldDualInp
   public ItestAltCnstFieldDualInpObject? As_AltCnstFieldDualInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldDualInpObject
   : testPrntCnstFieldDualInpObject
   , ItestAltCnstFieldDualInpObject

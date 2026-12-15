@@ -44,7 +44,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Full;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Request
   : Spec_Full
 {
@@ -52,7 +52,7 @@ public interface ICmpt_Request
   ICmpt_RequestObject? As__Request { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_RequestObject
   : Spec_Full
 {
@@ -62,13 +62,13 @@ public interface ICmpt_RequestObject
   object? Parameters { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Identifier
   : IGqlpDomainString
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Collections
   : Spec_Full
 {
@@ -78,20 +78,20 @@ public interface ICmpt_Collections
   ICmpt_CollectionsObject? As__Collections { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_CollectionsObject
   : Spec_Full
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifierKeyed<TModifierKind>
   : ICmpt_Modifier<TModifierKind>
 {
   ICmpt_ModifierKeyedObject<TModifierKind>? As__ModifierKeyed { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifierKeyedObject<TModifierKind>
   : ICmpt_ModifierObject<TModifierKind>
 {
@@ -99,7 +99,7 @@ public interface ICmpt_ModifierKeyedObject<TModifierKind>
   bool IsOptional { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Modifiers
   : Spec_Full
 {
@@ -108,13 +108,13 @@ public interface ICmpt_Modifiers
   ICmpt_ModifiersObject? As__Modifiers { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifiersObject
   : Spec_Full
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_ModifierKind
 {
   Opt,
@@ -126,14 +126,14 @@ public enum Cmpt_ModifierKind
   TypeParam = Param,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Modifier<TModifierKind>
   : Spec_Full
 {
   ICmpt_ModifierObject<TModifierKind>? As__Modifier { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifierObject<TModifierKind>
   : Spec_Full
 {

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_default;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testQueryEncoder : IEncoder<ItestQueryObject>
 {
   public IGqlpValue Encode(ItestQueryObject input)
@@ -19,7 +19,7 @@ internal class testQueryEncoder : IEncoder<ItestQueryObject>
   internal static testQueryEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testMutationEncoder : IEncoder<ItestMutationObject>
 {
   public IGqlpValue Encode(ItestMutationObject input)
@@ -28,7 +28,7 @@ internal class testMutationEncoder : IEncoder<ItestMutationObject>
   internal static testMutationEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testSubscriptionEncoder : IEncoder<ItestSubscriptionObject>
 {
   public IGqlpValue Encode(ItestSubscriptionObject input)
@@ -37,7 +37,7 @@ internal class testSubscriptionEncoder : IEncoder<ItestSubscriptionObject>
   internal static testSubscriptionEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_SchemaEncoder : IEncoder<Itest_SchemaObject>
 {
   public IGqlpValue Encode(Itest_SchemaObject input)
@@ -46,7 +46,7 @@ internal class test_SchemaEncoder : IEncoder<Itest_SchemaObject>
   internal static test_SchemaEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_defaultEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_defaultEncoders(this IEncoderRepositoryBuilder builder)

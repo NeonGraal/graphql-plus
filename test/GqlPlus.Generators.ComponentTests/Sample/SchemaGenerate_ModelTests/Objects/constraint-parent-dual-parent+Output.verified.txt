@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_parent_dual_parent_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstPrntDualPrntOutp
   : CmptRefCnstPrntDualPrntOutp<ICmptAltCnstPrntDualPrntOutp>
   , ICmptCnstPrntDualPrntOutp
@@ -24,7 +24,7 @@ public class CmptCnstPrntDualPrntOutp
   public ICmptCnstPrntDualPrntOutpObject? As_CnstPrntDualPrntOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstPrntDualPrntOutpObject
   : CmptRefCnstPrntDualPrntOutpObject<ICmptAltCnstPrntDualPrntOutp>
   , ICmptCnstPrntDualPrntOutpObject
@@ -36,7 +36,7 @@ public class CmptCnstPrntDualPrntOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstPrntDualPrntOutp<TRef>
   : Schema_constraint-parent-dual-parent+Output
   , ICmptRefCnstPrntDualPrntOutp<TRef>
@@ -45,7 +45,7 @@ public class CmptRefCnstPrntDualPrntOutp<TRef>
   public ICmptRefCnstPrntDualPrntOutpObject<TRef>? As_RefCnstPrntDualPrntOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstPrntDualPrntOutpObject<TRef>
   : Schema_constraint-parent-dual-parent+Output
   , ICmptRefCnstPrntDualPrntOutpObject<TRef>
@@ -57,7 +57,7 @@ public class CmptRefCnstPrntDualPrntOutpObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstPrntDualPrntOutp
   : Schema_constraint-parent-dual-parent+Output
   , ICmptPrntCnstPrntDualPrntOutp
@@ -66,7 +66,7 @@ public class CmptPrntCnstPrntDualPrntOutp
   public ICmptPrntCnstPrntDualPrntOutpObject? As_PrntCnstPrntDualPrntOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstPrntDualPrntOutpObject
   : Schema_constraint-parent-dual-parent+Output
   , ICmptPrntCnstPrntDualPrntOutpObject
@@ -78,7 +78,7 @@ public class CmptPrntCnstPrntDualPrntOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstPrntDualPrntOutp
   : CmptPrntCnstPrntDualPrntOutp
   , ICmptAltCnstPrntDualPrntOutp
@@ -86,7 +86,7 @@ public class CmptAltCnstPrntDualPrntOutp
   public ICmptAltCnstPrntDualPrntOutpObject? As_AltCnstPrntDualPrntOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstPrntDualPrntOutpObject
   : CmptPrntCnstPrntDualPrntOutpObject
   , ICmptAltCnstPrntDualPrntOutpObject

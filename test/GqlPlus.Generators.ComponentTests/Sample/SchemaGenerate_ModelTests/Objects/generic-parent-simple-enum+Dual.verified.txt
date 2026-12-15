@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_parent_simple_enum_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntSmplEnumDual
   : CmptFieldGnrcPrntSmplEnumDual<CmptEnumGnrcPrntSmplEnumDual>
   , ICmptGnrcPrntSmplEnumDual
@@ -23,7 +23,7 @@ public class CmptGnrcPrntSmplEnumDual
   public ICmptGnrcPrntSmplEnumDualObject? As_GnrcPrntSmplEnumDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntSmplEnumDualObject
   : CmptFieldGnrcPrntSmplEnumDualObject<CmptEnumGnrcPrntSmplEnumDual>
   , ICmptGnrcPrntSmplEnumDualObject
@@ -36,7 +36,7 @@ public class CmptGnrcPrntSmplEnumDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldGnrcPrntSmplEnumDual<TRef>
   : Schema_generic-parent-simple-enum+Dual
   , ICmptFieldGnrcPrntSmplEnumDual<TRef>
@@ -44,7 +44,7 @@ public class CmptFieldGnrcPrntSmplEnumDual<TRef>
   public ICmptFieldGnrcPrntSmplEnumDualObject<TRef>? As_FieldGnrcPrntSmplEnumDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldGnrcPrntSmplEnumDualObject<TRef>
   : Schema_generic-parent-simple-enum+Dual
   , ICmptFieldGnrcPrntSmplEnumDualObject<TRef>

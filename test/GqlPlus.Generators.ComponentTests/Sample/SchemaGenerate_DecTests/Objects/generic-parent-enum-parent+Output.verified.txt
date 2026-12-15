@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_parent_enum_parent_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumGnrcPrntEnumPrntOutpDecoder : NullDecoder<CmptEnumGnrcPrntEnumPrntOutp>
 {
   public string gnrcPrntEnumPrntOutpParent { get; set; } = default!;
@@ -25,7 +25,7 @@ internal class CmptEnumGnrcPrntEnumPrntOutpDecoder : NullDecoder<CmptEnumGnrcPrn
   internal static CmptEnumGnrcPrntEnumPrntOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptParentGnrcPrntEnumPrntOutpDecoder : NullDecoder<CmptParentGnrcPrntEnumPrntOutp>
 {
   public string gnrcPrntEnumPrntOutpParent { get; set; } = default!;
@@ -33,7 +33,7 @@ internal class CmptParentGnrcPrntEnumPrntOutpDecoder : NullDecoder<CmptParentGnr
   internal static CmptParentGnrcPrntEnumPrntOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_generic_parent_enum_parent_OutputDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_generic_parent_enum_parent_OutputDecoders(this IDecoderRepositoryBuilder builder)

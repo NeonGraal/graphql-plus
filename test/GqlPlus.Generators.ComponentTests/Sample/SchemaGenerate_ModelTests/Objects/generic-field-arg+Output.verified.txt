@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_field_arg_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcFieldArgOutp<TType>
   : Schema_generic-field-arg+Output
   , ICmptGnrcFieldArgOutp<TType>
@@ -22,7 +22,7 @@ public class CmptGnrcFieldArgOutp<TType>
   public ICmptGnrcFieldArgOutpObject<TType>? As_GnrcFieldArgOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcFieldArgOutpObject<TType>
   : Schema_generic-field-arg+Output
   , ICmptGnrcFieldArgOutpObject<TType>
@@ -37,7 +37,7 @@ public class CmptGnrcFieldArgOutpObject<TType>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcFieldArgOutp<TRef>
   : Schema_generic-field-arg+Output
   , ICmptRefGnrcFieldArgOutp<TRef>
@@ -46,7 +46,7 @@ public class CmptRefGnrcFieldArgOutp<TRef>
   public ICmptRefGnrcFieldArgOutpObject<TRef>? As_RefGnrcFieldArgOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcFieldArgOutpObject<TRef>
   : Schema_generic-field-arg+Output
   , ICmptRefGnrcFieldArgOutpObject<TRef>

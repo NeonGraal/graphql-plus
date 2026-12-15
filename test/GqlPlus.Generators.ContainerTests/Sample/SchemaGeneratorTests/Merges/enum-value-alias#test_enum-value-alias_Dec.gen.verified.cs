@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_enum_value_alias;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumValueAliasDecoder : NullDecoder<testEnumValueAlias>
 {
   public string enumValueAlias { get; set; } = default!;
@@ -20,7 +20,7 @@ internal class testEnumValueAliasDecoder : NullDecoder<testEnumValueAlias>
   internal static testEnumValueAliasDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_enum_value_aliasDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_enum_value_aliasDecoders(this IDecoderRepositoryBuilder builder)

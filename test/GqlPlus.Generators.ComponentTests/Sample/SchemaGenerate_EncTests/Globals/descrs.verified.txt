@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_descrs;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDscrsEncoder : IEncoder<ICmptDscrsObject>
 {
   public IGqlpValue Encode(ICmptDscrsObject input)
@@ -24,7 +24,7 @@ internal class CmptDscrsEncoder : IEncoder<ICmptDscrsObject>
   internal static CmptDscrsEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_descrsEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_descrsEncoders(this IEncoderRepositoryBuilder builder)

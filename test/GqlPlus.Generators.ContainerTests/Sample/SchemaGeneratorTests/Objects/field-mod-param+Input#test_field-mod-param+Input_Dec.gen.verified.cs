@@ -10,13 +10,13 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_mod_param_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldModParamInpDecoder<TMod>
 {
   public IDictionary<TMod, ItestFldFieldModParamInp> Field { get; set; } = default!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFldFieldModParamInpDecoder : NullDecoder<ItestFldFieldModParamInpObject>
 {
   public decimal Field { get; set; } = default!;
@@ -24,7 +24,7 @@ internal class testFldFieldModParamInpDecoder : NullDecoder<ItestFldFieldModPara
   internal static testFldFieldModParamInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_field_mod_param_InputDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_field_mod_param_InputDecoders(this IDecoderRepositoryBuilder builder)

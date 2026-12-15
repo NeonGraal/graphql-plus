@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_simple_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltSmplInpEncoder : IEncoder<ItestAltSmplInpObject>
 {
   public IGqlpValue Encode(ItestAltSmplInpObject input)
@@ -19,7 +19,7 @@ internal class testAltSmplInpEncoder : IEncoder<ItestAltSmplInpObject>
   internal static testAltSmplInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_alt_simple_InputEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_alt_simple_InputEncoders(this IEncoderRepositoryBuilder builder)

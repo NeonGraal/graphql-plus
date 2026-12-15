@@ -10,13 +10,13 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_all;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestGuid
   : IGqlpDomainString
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public enum testOne
 {
   Two,
@@ -30,21 +30,21 @@ public interface ItestMany
   T AsA<T>();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestField
   : IGqlpInterfaceBase
 {
   ItestFieldObject? As_Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFieldObject
   : IGqlpInterfaceBase
 {
   ICollection<string> Strings { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestParam
   : IGqlpInterfaceBase
 {
@@ -52,7 +52,7 @@ public interface ItestParam
   ItestParamObject? As_Param { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestParamObject
   : IGqlpInterfaceBase
 {
@@ -60,7 +60,7 @@ public interface ItestParamObject
   ItestMany BeforeId { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAll
   : IGqlpInterfaceBase
 {
@@ -68,7 +68,7 @@ public interface ItestAll
   ItestAllObject? As_All { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAllObject
   : IGqlpInterfaceBase
 {

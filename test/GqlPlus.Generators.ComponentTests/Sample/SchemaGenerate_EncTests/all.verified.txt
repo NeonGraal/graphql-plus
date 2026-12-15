@@ -37,7 +37,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_all;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGuidEncoder : IEncoder<ICmptGuid>
 {
   public IGqlpValue Encode(ICmptGuid input)
@@ -46,7 +46,7 @@ internal class CmptGuidEncoder : IEncoder<ICmptGuid>
   internal static CmptGuidEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptOneEncoder : IEncoder<CmptOne>
 {
   public IGqlpValue Encode(CmptOne input)
@@ -69,7 +69,7 @@ internal class CmptManyEncoder(
   internal static CmptManyEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldEncoder : IEncoder<ICmptFieldObject>
 {
   public IGqlpValue Encode(ICmptFieldObject input)
@@ -79,7 +79,7 @@ internal class CmptFieldEncoder : IEncoder<ICmptFieldObject>
   internal static CmptFieldEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptParamObject>
@@ -93,7 +93,7 @@ internal class CmptParamEncoder(
   internal static CmptParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAllEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptAllObject>
@@ -106,7 +106,7 @@ internal class CmptAllEncoder(
   internal static CmptAllEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_allEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_allEncoders(this IEncoderRepositoryBuilder builder)

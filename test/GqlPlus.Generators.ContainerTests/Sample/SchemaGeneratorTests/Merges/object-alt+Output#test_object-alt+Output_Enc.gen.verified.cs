@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_alt_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testObjAltOutpEncoder : IEncoder<ItestObjAltOutpObject>
 {
   public IGqlpValue Encode(ItestObjAltOutpObject input)
@@ -19,7 +19,7 @@ internal class testObjAltOutpEncoder : IEncoder<ItestObjAltOutpObject>
   internal static testObjAltOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testObjAltOutpTypeEncoder : IEncoder<ItestObjAltOutpTypeObject>
 {
   public IGqlpValue Encode(ItestObjAltOutpTypeObject input)
@@ -28,7 +28,7 @@ internal class testObjAltOutpTypeEncoder : IEncoder<ItestObjAltOutpTypeObject>
   internal static testObjAltOutpTypeEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_object_alt_OutputEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_object_alt_OutputEncoders(this IEncoderRepositoryBuilder builder)

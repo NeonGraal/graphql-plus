@@ -15,19 +15,19 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_alt_param_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcAltParamInpDecoder : NullDecoder<ICmptGnrcAltParamInpObject>
 {
 
   internal static CmptGnrcAltParamInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefGnrcAltParamInpDecoder<TRef>
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltGnrcAltParamInpDecoder : NullDecoder<ICmptAltGnrcAltParamInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -35,7 +35,7 @@ internal class CmptAltGnrcAltParamInpDecoder : NullDecoder<ICmptAltGnrcAltParamI
   internal static CmptAltGnrcAltParamInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_generic_alt_param_InputDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_generic_alt_param_InputDecoders(this IDecoderRepositoryBuilder builder)

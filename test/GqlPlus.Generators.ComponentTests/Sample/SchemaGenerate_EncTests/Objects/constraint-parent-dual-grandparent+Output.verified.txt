@@ -17,7 +17,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_parent_dual_grandparent_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstPrntDualGrndOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptCnstPrntDualGrndOutpObject>
@@ -29,14 +29,14 @@ internal class CmptCnstPrntDualGrndOutpEncoder(
   internal static CmptCnstPrntDualGrndOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstPrntDualGrndOutpEncoder<TRef> : IEncoder<ICmptRefCnstPrntDualGrndOutpObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefCnstPrntDualGrndOutpObject<TRef> input)
     => new GqlpUnit();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGrndCnstPrntDualGrndOutpEncoder : IEncoder<ICmptGrndCnstPrntDualGrndOutpObject>
 {
   public IGqlpValue Encode(ICmptGrndCnstPrntDualGrndOutpObject input)
@@ -45,7 +45,7 @@ internal class CmptGrndCnstPrntDualGrndOutpEncoder : IEncoder<ICmptGrndCnstPrntD
   internal static CmptGrndCnstPrntDualGrndOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntCnstPrntDualGrndOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptPrntCnstPrntDualGrndOutpObject>
@@ -57,7 +57,7 @@ internal class CmptPrntCnstPrntDualGrndOutpEncoder(
   internal static CmptPrntCnstPrntDualGrndOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltCnstPrntDualGrndOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptAltCnstPrntDualGrndOutpObject>
@@ -70,7 +70,7 @@ internal class CmptAltCnstPrntDualGrndOutpEncoder(
   internal static CmptAltCnstPrntDualGrndOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_parent_dual_grandparent_OutputEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_parent_dual_grandparent_OutputEncoders(this IEncoderRepositoryBuilder builder)

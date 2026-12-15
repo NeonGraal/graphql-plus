@@ -44,7 +44,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Full;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_RequestDecoder : NullDecoder<ICmpt_RequestObject>
 {
   public ICmpt_Identifier? Category { get; set; } = default!;
@@ -55,35 +55,35 @@ internal class Cmpt_RequestDecoder : NullDecoder<ICmpt_RequestObject>
   internal static Cmpt_RequestDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_IdentifierDecoder : NullDecoder<ICmpt_Identifier>
 {
 
   internal static Cmpt_IdentifierDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_CollectionsDecoder : NullDecoder<ICmpt_CollectionsObject>
 {
 
   internal static Cmpt_CollectionsDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ModifierKeyedDecoder<TModifierKind>
 {
   public ICmpt_Identifier By { get; set; } = default!;
   public bool IsOptional { get; set; } = default!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ModifiersDecoder : NullDecoder<ICmpt_ModifiersObject>
 {
 
   internal static Cmpt_ModifiersDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ModifierKindDecoder : NullDecoder<Cmpt_ModifierKind>
 {
   public string Opt { get; set; } = default!;
@@ -97,13 +97,13 @@ internal class Cmpt_ModifierKindDecoder : NullDecoder<Cmpt_ModifierKind>
   internal static Cmpt_ModifierKindDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ModifierDecoder<TModifierKind>
 {
   public TModifierKind ModifierKind { get; set; } = default!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_FullDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Spec_FullDecoders(this IDecoderRepositoryBuilder builder)

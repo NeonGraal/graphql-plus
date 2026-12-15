@@ -14,14 +14,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_mod_param_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltModParamOutpEncoder<TMod> : IEncoder<ICmptAltModParamOutpObject<TMod>>
 {
   public IGqlpValue Encode(ICmptAltModParamOutpObject<TMod> input)
     => new GqlpUnit();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltAltModParamOutpEncoder : IEncoder<ICmptAltAltModParamOutpObject>
 {
   public IGqlpValue Encode(ICmptAltAltModParamOutpObject input)
@@ -31,7 +31,7 @@ internal class CmptAltAltModParamOutpEncoder : IEncoder<ICmptAltAltModParamOutpO
   internal static CmptAltAltModParamOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_alt_mod_param_OutputEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_alt_mod_param_OutputEncoders(this IEncoderRepositoryBuilder builder)

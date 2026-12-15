@@ -15,27 +15,27 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_parent_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjPrntInp
   : ICmptRefObjPrntInp
 {
   ICmptObjPrntInpObject? As_ObjPrntInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjPrntInpObject
   : ICmptRefObjPrntInpObject
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefObjPrntInp
   : Schema_object-parent+Input
 {
   ICmptRefObjPrntInpObject? As_RefObjPrntInp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefObjPrntInpObject
   : Schema_object-parent+Input
 {

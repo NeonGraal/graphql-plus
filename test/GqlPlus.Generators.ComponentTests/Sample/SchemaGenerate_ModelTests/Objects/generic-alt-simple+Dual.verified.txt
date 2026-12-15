@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_alt_simple_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcAltSmplDual
   : Schema_generic-alt-simple+Dual
   , ICmptGnrcAltSmplDual
@@ -23,7 +23,7 @@ public class CmptGnrcAltSmplDual
   public ICmptGnrcAltSmplDualObject? As_GnrcAltSmplDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcAltSmplDualObject
   : Schema_generic-alt-simple+Dual
   , ICmptGnrcAltSmplDualObject
@@ -35,7 +35,7 @@ public class CmptGnrcAltSmplDualObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltSmplDual<TRef>
   : Schema_generic-alt-simple+Dual
   , ICmptRefGnrcAltSmplDual<TRef>
@@ -44,7 +44,7 @@ public class CmptRefGnrcAltSmplDual<TRef>
   public ICmptRefGnrcAltSmplDualObject<TRef>? As_RefGnrcAltSmplDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltSmplDualObject<TRef>
   : Schema_generic-alt-simple+Dual
   , ICmptRefGnrcAltSmplDualObject<TRef>

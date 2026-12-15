@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_string_dom_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntStrDomInp
   : testFieldGnrcPrntStrDomInp<ItestDomGnrcPrntStrDomInp>
   , ItestGnrcPrntStrDomInp
@@ -18,7 +18,7 @@ public class testGnrcPrntStrDomInp
   public ItestGnrcPrntStrDomInpObject? As_GnrcPrntStrDomInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntStrDomInpObject
   : testFieldGnrcPrntStrDomInpObject<ItestDomGnrcPrntStrDomInp>
   , ItestGnrcPrntStrDomInpObject
@@ -31,7 +31,7 @@ public class testGnrcPrntStrDomInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntStrDomInp<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntStrDomInp<TRef>
@@ -39,7 +39,7 @@ public class testFieldGnrcPrntStrDomInp<TRef>
   public ItestFieldGnrcPrntStrDomInpObject<TRef>? As_FieldGnrcPrntStrDomInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntStrDomInpObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntStrDomInpObject<TRef>
@@ -54,7 +54,7 @@ public class testFieldGnrcPrntStrDomInpObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomGnrcPrntStrDomInp
   : GqlpDomainString
   , ItestDomGnrcPrntStrDomInp

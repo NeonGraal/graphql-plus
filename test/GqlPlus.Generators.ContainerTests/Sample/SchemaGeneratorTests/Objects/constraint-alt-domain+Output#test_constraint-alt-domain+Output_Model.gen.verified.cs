@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_domain_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDmnOutp
   : GqlpModelBase
   , ItestCnstAltDmnOutp
@@ -19,7 +19,7 @@ public class testCnstAltDmnOutp
   public ItestCnstAltDmnOutpObject? As_CnstAltDmnOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDmnOutpObject
   : GqlpModelBase
   , ItestCnstAltDmnOutpObject
@@ -31,7 +31,7 @@ public class testCnstAltDmnOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDmnOutp<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDmnOutp<TRef>
@@ -40,7 +40,7 @@ public class testRefCnstAltDmnOutp<TRef>
   public ItestRefCnstAltDmnOutpObject<TRef>? As_RefCnstAltDmnOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDmnOutpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDmnOutpObject<TRef>
@@ -52,7 +52,7 @@ public class testRefCnstAltDmnOutpObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomCnstAltDmnOutp
   : GqlpDomainString
   , ItestDomCnstAltDmnOutp

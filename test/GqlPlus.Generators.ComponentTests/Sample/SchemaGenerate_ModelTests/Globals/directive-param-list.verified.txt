@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_directive_param_list;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInDrctParamList
   : Schema_directive-param-list
   , ICmptInDrctParamList
@@ -22,7 +22,7 @@ public class CmptInDrctParamList
   public ICmptInDrctParamListObject? As_InDrctParamList { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInDrctParamListObject
   : Schema_directive-param-list
   , ICmptInDrctParamListObject

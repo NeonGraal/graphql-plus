@@ -57,7 +57,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Common;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_SimpleKindDecoder : NullDecoder<Cmpt_SimpleKind>
 {
   public string Basic { get; set; } = default!;
@@ -69,7 +69,7 @@ internal class Cmpt_SimpleKindDecoder : NullDecoder<Cmpt_SimpleKind>
   internal static Cmpt_SimpleKindDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeKindDecoder : NullDecoder<Cmpt_TypeKind>
 {
   public string Basic { get; set; } = default!;
@@ -84,20 +84,20 @@ internal class Cmpt_TypeKindDecoder : NullDecoder<Cmpt_TypeKind>
   internal static Cmpt_TypeKindDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeRefDecoder<TTypeKind>
 {
   public TTypeKind TypeKind { get; set; } = default!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeSimpleDecoder : NullDecoder<ICmpt_TypeSimpleObject>
 {
 
   internal static Cmpt_TypeSimpleDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Spec_CommonDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Spec_CommonDecoders(this IDecoderRepositoryBuilder builder)

@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_alt_dual_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstAltDualOutp
   : Schema_constraint-alt-dual+Output
   , ICmptCnstAltDualOutp
@@ -25,7 +25,7 @@ public class CmptCnstAltDualOutp
   public ICmptCnstAltDualOutpObject? As_CnstAltDualOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstAltDualOutpObject
   : Schema_constraint-alt-dual+Output
   , ICmptCnstAltDualOutpObject
@@ -37,7 +37,7 @@ public class CmptCnstAltDualOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstAltDualOutp<TRef>
   : Schema_constraint-alt-dual+Output
   , ICmptRefCnstAltDualOutp<TRef>
@@ -46,7 +46,7 @@ public class CmptRefCnstAltDualOutp<TRef>
   public ICmptRefCnstAltDualOutpObject<TRef>? As_RefCnstAltDualOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstAltDualOutpObject<TRef>
   : Schema_constraint-alt-dual+Output
   , ICmptRefCnstAltDualOutpObject<TRef>
@@ -58,7 +58,7 @@ public class CmptRefCnstAltDualOutpObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstAltDualOutp
   : Schema_constraint-alt-dual+Output
   , ICmptPrntCnstAltDualOutp
@@ -67,7 +67,7 @@ public class CmptPrntCnstAltDualOutp
   public ICmptPrntCnstAltDualOutpObject? As_PrntCnstAltDualOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstAltDualOutpObject
   : Schema_constraint-alt-dual+Output
   , ICmptPrntCnstAltDualOutpObject
@@ -79,7 +79,7 @@ public class CmptPrntCnstAltDualOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstAltDualOutp
   : CmptPrntCnstAltDualOutp
   , ICmptAltCnstAltDualOutp
@@ -87,7 +87,7 @@ public class CmptAltCnstAltDualOutp
   public ICmptAltCnstAltDualOutpObject? As_AltCnstAltDualOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstAltDualOutpObject
   : CmptPrntCnstAltDualOutpObject
   , ICmptAltCnstAltDualOutpObject

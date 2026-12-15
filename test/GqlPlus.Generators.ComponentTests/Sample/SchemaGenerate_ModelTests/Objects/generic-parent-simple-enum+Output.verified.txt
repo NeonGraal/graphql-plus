@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_parent_simple_enum_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntSmplEnumOutp
   : CmptFieldGnrcPrntSmplEnumOutp<CmptEnumGnrcPrntSmplEnumOutp>
   , ICmptGnrcPrntSmplEnumOutp
@@ -23,7 +23,7 @@ public class CmptGnrcPrntSmplEnumOutp
   public ICmptGnrcPrntSmplEnumOutpObject? As_GnrcPrntSmplEnumOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntSmplEnumOutpObject
   : CmptFieldGnrcPrntSmplEnumOutpObject<CmptEnumGnrcPrntSmplEnumOutp>
   , ICmptGnrcPrntSmplEnumOutpObject
@@ -36,7 +36,7 @@ public class CmptGnrcPrntSmplEnumOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldGnrcPrntSmplEnumOutp<TRef>
   : Schema_generic-parent-simple-enum+Output
   , ICmptFieldGnrcPrntSmplEnumOutp<TRef>
@@ -44,7 +44,7 @@ public class CmptFieldGnrcPrntSmplEnumOutp<TRef>
   public ICmptFieldGnrcPrntSmplEnumOutpObject<TRef>? As_FieldGnrcPrntSmplEnumOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldGnrcPrntSmplEnumOutpObject<TRef>
   : Schema_generic-parent-simple-enum+Output
   , ICmptFieldGnrcPrntSmplEnumOutpObject<TRef>

@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltOutp
   : Schema_alt+Output
 {
@@ -22,13 +22,13 @@ public interface ICmptAltOutp
   ICmptAltOutpObject? As_AltOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltOutpObject
   : Schema_alt+Output
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltAltOutp
   : Schema_alt+Output
 {
@@ -36,7 +36,7 @@ public interface ICmptAltAltOutp
   ICmptAltAltOutpObject? As_AltAltOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltAltOutpObject
   : Schema_alt+Output
 {

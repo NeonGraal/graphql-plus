@@ -14,14 +14,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_field_type_alias_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldTypeAliasOutp
   : Schema_object-field-type-alias+Output
 {
   ICmptObjFieldTypeAliasOutpObject? As_ObjFieldTypeAliasOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldTypeAliasOutpObject
   : Schema_object-field-type-alias+Output
 {

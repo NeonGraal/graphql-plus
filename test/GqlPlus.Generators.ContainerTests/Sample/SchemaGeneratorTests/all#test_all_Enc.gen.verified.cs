@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_all;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGuidEncoder : IEncoder<ItestGuid>
 {
   public IGqlpValue Encode(ItestGuid input)
@@ -19,7 +19,7 @@ internal class testGuidEncoder : IEncoder<ItestGuid>
   internal static testGuidEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testOneEncoder : IEncoder<testOne>
 {
   public IGqlpValue Encode(testOne input)
@@ -42,7 +42,7 @@ internal class testManyEncoder(
   internal static testManyEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldEncoder : IEncoder<ItestFieldObject>
 {
   public IGqlpValue Encode(ItestFieldObject input)
@@ -52,7 +52,7 @@ internal class testFieldEncoder : IEncoder<ItestFieldObject>
   internal static testFieldEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestParamObject>
@@ -66,7 +66,7 @@ internal class testParamEncoder(
   internal static testParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAllEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestAllObject>
@@ -79,7 +79,7 @@ internal class testAllEncoder(
   internal static testAllEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_allEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_allEncoders(this IEncoderRepositoryBuilder builder)

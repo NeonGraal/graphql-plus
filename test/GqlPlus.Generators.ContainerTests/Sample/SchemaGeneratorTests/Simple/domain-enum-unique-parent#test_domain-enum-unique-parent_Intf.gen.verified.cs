@@ -10,13 +10,13 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_unique_parent;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestDmnEnumUnqPrnt
   : IGqlpDomainEnum
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public enum testEnumDmnEnumUnqPrnt
 {
   dmnEnumUnqPrnt = testPrntDmnEnumUnqPrnt.dmnEnumUnqPrnt,
@@ -26,7 +26,7 @@ public enum testEnumDmnEnumUnqPrnt
   dmnEnumUnqPrntValue,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public enum testPrntDmnEnumUnqPrnt
 {
   dmnEnumUnqPrnt,
@@ -34,7 +34,7 @@ public enum testPrntDmnEnumUnqPrnt
   dmnEnumUnqPrntPrnt,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public enum testDupDmnEnumUnqPrnt
 {
   dmnEnumUnqPrnt,

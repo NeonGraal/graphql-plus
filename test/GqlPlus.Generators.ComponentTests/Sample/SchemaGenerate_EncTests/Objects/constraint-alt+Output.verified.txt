@@ -13,7 +13,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_alt_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstAltOutpEncoder<TType> : IEncoder<ICmptCnstAltOutpObject<TType>>
 {
   public IGqlpValue Encode(ICmptCnstAltOutpObject<TType> input)

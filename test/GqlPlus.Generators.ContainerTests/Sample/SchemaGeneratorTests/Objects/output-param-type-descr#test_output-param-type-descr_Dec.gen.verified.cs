@@ -10,14 +10,14 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_output_param_type_descr;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFldOutpParamTypeDescrDecoder : NullDecoder<ItestFldOutpParamTypeDescrObject>
 {
 
   internal static testFldOutpParamTypeDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testInOutpParamTypeDescrDecoder : NullDecoder<ItestInOutpParamTypeDescrObject>
 {
   public decimal Param { get; set; } = default!;
@@ -25,7 +25,7 @@ internal class testInOutpParamTypeDescrDecoder : NullDecoder<ItestInOutpParamTyp
   internal static testInOutpParamTypeDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_output_param_type_descrDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_output_param_type_descrDecoders(this IDecoderRepositoryBuilder builder)

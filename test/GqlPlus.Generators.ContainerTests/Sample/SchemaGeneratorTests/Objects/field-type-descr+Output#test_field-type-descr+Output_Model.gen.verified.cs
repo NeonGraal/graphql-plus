@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_type_descr_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldTypeDescrOutp
   : GqlpModelBase
   , ItestFieldTypeDescrOutp
@@ -18,7 +18,7 @@ public class testFieldTypeDescrOutp
   public ItestFieldTypeDescrOutpObject? As_FieldTypeDescrOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldTypeDescrOutpObject
   : GqlpModelBase
   , ItestFieldTypeDescrOutpObject

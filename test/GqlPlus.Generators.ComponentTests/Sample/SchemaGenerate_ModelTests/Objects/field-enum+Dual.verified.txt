@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_field_enum_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldEnumDual
   : Schema_field-enum+Dual
   , ICmptFieldEnumDual
@@ -22,7 +22,7 @@ public class CmptFieldEnumDual
   public ICmptFieldEnumDualObject? As_FieldEnumDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldEnumDualObject
   : Schema_field-enum+Dual
   , ICmptFieldEnumDualObject

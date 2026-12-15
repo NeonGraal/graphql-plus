@@ -52,14 +52,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_StarWars_StarWars;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptQuery
   : StarWars_StarWars
 {
   ICmptQueryObject? As_Query { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptQueryObject
   : StarWars_StarWars
 {
@@ -73,7 +73,7 @@ public interface ICmptQueryObject
   ICollection<ICmptCharacter>? Characters();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEpisode
 {
   NewHope,
@@ -81,20 +81,20 @@ public enum CmptEpisode
   Jedi,
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptId
   : IGqlpDomainNumber
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRole
   : StarWars_StarWars
 {
   ICmptRoleObject? As_Role { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRoleObject
   : StarWars_StarWars
 {
@@ -103,49 +103,49 @@ public interface ICmptRoleObject
   ICollection<CmptEpisode> AppearsIn { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAssociate
   : ICmptRole
 {
   ICmptAssociateObject? As_Associate { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAssociateObject
   : ICmptRoleObject
 {
   ICollection<ICmptRole> Friends { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptHuman
   : ICmptAssociate
 {
   ICmptHumanObject? As_Human { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptHumanObject
   : ICmptAssociateObject
 {
   string? HomePlanet { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDroid
   : ICmptAssociate
 {
   ICmptDroidObject? As_Droid { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDroidObject
   : ICmptAssociateObject
 {
   string PrimaryFunction { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCharacter
   : StarWars_StarWars
 {
@@ -154,7 +154,7 @@ public interface ICmptCharacter
   ICmptCharacterObject? As_Character { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCharacterObject
   : StarWars_StarWars
 {

@@ -16,14 +16,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_category_descrs;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCtgrDscrs
   : Schema_category-descrs
 {
   ICmptCtgrDscrsObject? As_CtgrDscrs { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCtgrDscrsObject
   : Schema_category-descrs
 {

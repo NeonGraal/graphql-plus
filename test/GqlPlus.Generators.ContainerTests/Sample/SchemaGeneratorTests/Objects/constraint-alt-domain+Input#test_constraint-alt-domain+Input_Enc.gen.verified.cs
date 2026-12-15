@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_domain_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstAltDmnInpEncoder : IEncoder<ItestCnstAltDmnInpObject>
 {
   public IGqlpValue Encode(ItestCnstAltDmnInpObject input)
@@ -19,14 +19,14 @@ internal class testCnstAltDmnInpEncoder : IEncoder<ItestCnstAltDmnInpObject>
   internal static testCnstAltDmnInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstAltDmnInpEncoder<TRef> : IEncoder<ItestRefCnstAltDmnInpObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefCnstAltDmnInpObject<TRef> input)
     => new GqlpUnit();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDomCnstAltDmnInpEncoder : IEncoder<ItestDomCnstAltDmnInp>
 {
   public IGqlpValue Encode(ItestDomCnstAltDmnInp input)
@@ -35,7 +35,7 @@ internal class testDomCnstAltDmnInpEncoder : IEncoder<ItestDomCnstAltDmnInp>
   internal static testDomCnstAltDmnInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_constraint_alt_domain_InputEncoders
 {
   public static IEncoderRepositoryBuilder Addtest_constraint_alt_domain_InputEncoders(this IEncoderRepositoryBuilder builder)

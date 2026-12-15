@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_default;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testQuery
   : GqlpModelBase
   , ItestQuery
@@ -18,7 +18,7 @@ public class testQuery
   public ItestQueryObject? As_Query { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testQueryObject
   : GqlpModelBase
   , ItestQueryObject
@@ -30,7 +30,7 @@ public class testQueryObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testMutation
   : GqlpModelBase
   , ItestMutation
@@ -38,7 +38,7 @@ public class testMutation
   public ItestMutationObject? As_Mutation { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testMutationObject
   : GqlpModelBase
   , ItestMutationObject
@@ -50,7 +50,7 @@ public class testMutationObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testSubscription
   : GqlpModelBase
   , ItestSubscription
@@ -58,7 +58,7 @@ public class testSubscription
   public ItestSubscriptionObject? As_Subscription { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testSubscriptionObject
   : GqlpModelBase
   , ItestSubscriptionObject
@@ -70,7 +70,7 @@ public class testSubscriptionObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Schema
   : GqlpModelBase
   , Itest_Schema
@@ -78,7 +78,7 @@ public class test_Schema
   public Itest_SchemaObject? As__Schema { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_SchemaObject
   : GqlpModelBase
   , Itest_SchemaObject

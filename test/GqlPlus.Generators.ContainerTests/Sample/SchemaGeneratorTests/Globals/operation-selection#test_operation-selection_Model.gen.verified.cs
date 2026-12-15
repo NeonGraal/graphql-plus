@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_selection;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlct
   : GqlpModelBase
   , ItestCatOprSlct
@@ -18,7 +18,7 @@ public class testCatOprSlct
   public ItestCatOprSlctObject? As_CatOprSlct { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlctObject
   : GqlpModelBase
   , ItestCatOprSlctObject
@@ -39,7 +39,7 @@ public class testCatOprSlctObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlct
   : GqlpModelBase
   , ItestAddrOprSlct
@@ -47,7 +47,7 @@ public class testAddrOprSlct
   public ItestAddrOprSlctObject? As_AddrOprSlct { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlctObject
   : GqlpModelBase
   , ItestAddrOprSlctObject

@@ -16,7 +16,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_parent_enum_child_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcPrntEnumChildOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptGnrcPrntEnumChildOutpObject>
@@ -28,7 +28,7 @@ internal class CmptGnrcPrntEnumChildOutpEncoder(
   internal static CmptGnrcPrntEnumChildOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldGnrcPrntEnumChildOutpEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptFieldGnrcPrntEnumChildOutpObject<TRef>>
@@ -39,7 +39,7 @@ internal class CmptFieldGnrcPrntEnumChildOutpEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumGnrcPrntEnumChildOutpEncoder : IEncoder<CmptEnumGnrcPrntEnumChildOutp>
 {
   public IGqlpValue Encode(CmptEnumGnrcPrntEnumChildOutp input)
@@ -48,7 +48,7 @@ internal class CmptEnumGnrcPrntEnumChildOutpEncoder : IEncoder<CmptEnumGnrcPrntE
   internal static CmptEnumGnrcPrntEnumChildOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptParentGnrcPrntEnumChildOutpEncoder : IEncoder<CmptParentGnrcPrntEnumChildOutp>
 {
   public IGqlpValue Encode(CmptParentGnrcPrntEnumChildOutp input)
@@ -57,7 +57,7 @@ internal class CmptParentGnrcPrntEnumChildOutpEncoder : IEncoder<CmptParentGnrcP
   internal static CmptParentGnrcPrntEnumChildOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_generic_parent_enum_child_OutputEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_generic_parent_enum_child_OutputEncoders(this IEncoderRepositoryBuilder builder)

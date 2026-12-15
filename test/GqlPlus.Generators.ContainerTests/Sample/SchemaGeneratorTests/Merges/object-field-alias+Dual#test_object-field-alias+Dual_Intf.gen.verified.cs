@@ -10,28 +10,28 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_field_alias_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjFieldAliasDual
   : IGqlpInterfaceBase
 {
   ItestObjFieldAliasDualObject? As_ObjFieldAliasDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjFieldAliasDualObject
   : IGqlpInterfaceBase
 {
   ItestFldObjFieldAliasDual Field { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFldObjFieldAliasDual
   : IGqlpInterfaceBase
 {
   ItestFldObjFieldAliasDualObject? As_FldObjFieldAliasDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestFldObjFieldAliasDualObject
   : IGqlpInterfaceBase
 {

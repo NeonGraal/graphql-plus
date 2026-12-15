@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_alt_dual_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltDualOutpEncoder : IEncoder<ICmptAltDualOutpObject>
 {
   public IGqlpValue Encode(ICmptAltDualOutpObject input)
@@ -23,7 +23,7 @@ internal class CmptAltDualOutpEncoder : IEncoder<ICmptAltDualOutpObject>
   internal static CmptAltDualOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptObjDualAltDualOutpEncoder : IEncoder<ICmptObjDualAltDualOutpObject>
 {
   public IGqlpValue Encode(ICmptObjDualAltDualOutpObject input)
@@ -33,7 +33,7 @@ internal class CmptObjDualAltDualOutpEncoder : IEncoder<ICmptObjDualAltDualOutpO
   internal static CmptObjDualAltDualOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_alt_dual_OutputEncoders
 {
   public static IEncoderRepositoryBuilder AddCmpt_Schema_alt_dual_OutputEncoders(this IEncoderRepositoryBuilder builder)

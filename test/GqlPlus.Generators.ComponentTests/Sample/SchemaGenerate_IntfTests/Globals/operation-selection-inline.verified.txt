@@ -28,14 +28,14 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_operation_selection_inline;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCatOprSlctInln
   : Schema_operation-selection-inline
 {
   ICmptCatOprSlctInlnObject? As_CatOprSlctInln { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCatOprSlctInlnObject
   : Schema_operation-selection-inline
 {
@@ -44,7 +44,7 @@ public interface ICmptCatOprSlctInlnObject
   ICmptAddrOprSlctInln Address { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAddrOprSlctInln
   : Schema_operation-selection-inline
 {
@@ -53,20 +53,20 @@ public interface ICmptAddrOprSlctInln
   ICmptAddrOprSlctInlnObject? As_AddrOprSlctInln { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAddrOprSlctInlnObject
   : Schema_operation-selection-inline
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFullOprSlctInln
   : Schema_operation-selection-inline
 {
   ICmptFullOprSlctInlnObject? As_FullOprSlctInln { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFullOprSlctInlnObject
   : Schema_operation-selection-inline
 {

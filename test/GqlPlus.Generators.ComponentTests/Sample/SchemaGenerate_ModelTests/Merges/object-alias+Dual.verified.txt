@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_object_alias_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAliasDual
   : Schema_object-alias+Dual
   , ICmptObjAliasDual
@@ -22,7 +22,7 @@ public class CmptObjAliasDual
   public ICmptObjAliasDualObject? As_ObjAliasDual { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAliasDualObject
   : Schema_object-alias+Dual
   , ICmptObjAliasDualObject

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_union_diff;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testUnionDiffDecoder : NullDecoder<ItestUnionDiff>
 {
   public Boolean AsBoolean { get; set; } = default!;
@@ -19,7 +19,7 @@ internal class testUnionDiffDecoder : NullDecoder<ItestUnionDiff>
   internal static testUnionDiffDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public static class test_union_diffDecoders
 {
   public static IDecoderRepositoryBuilder Addtest_union_diffDecoders(this IDecoderRepositoryBuilder builder)

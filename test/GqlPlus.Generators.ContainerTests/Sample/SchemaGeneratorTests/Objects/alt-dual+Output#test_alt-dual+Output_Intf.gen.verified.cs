@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_dual_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltDualOutp
   : IGqlpInterfaceBase
 {
@@ -18,13 +18,13 @@ public interface ItestAltDualOutp
   ItestAltDualOutpObject? As_AltDualOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltDualOutpObject
   : IGqlpInterfaceBase
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjDualAltDualOutp
   : IGqlpInterfaceBase
 {
@@ -32,7 +32,7 @@ public interface ItestObjDualAltDualOutp
   ItestObjDualAltDualOutpObject? As_ObjDualAltDualOutp { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjDualAltDualOutpObject
   : IGqlpInterfaceBase
 {

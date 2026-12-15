@@ -16,27 +16,27 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_constraint_field_obj_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstFieldObjInpDecoder : NullDecoder<ICmptCnstFieldObjInpObject>
 {
 
   internal static CmptCnstFieldObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstFieldObjInpDecoder<TRef>
 {
   public TRef Field { get; set; } = default!;
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntCnstFieldObjInpDecoder : NullDecoder<ICmptPrntCnstFieldObjInpObject>
 {
 
   internal static CmptPrntCnstFieldObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltCnstFieldObjInpDecoder : NullDecoder<ICmptAltCnstFieldObjInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -44,7 +44,7 @@ internal class CmptAltCnstFieldObjInpDecoder : NullDecoder<ICmptAltCnstFieldObjI
   internal static CmptAltCnstFieldObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public static class Cmpt_Schema_constraint_field_obj_InputDecoders
 {
   public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_field_obj_InputDecoders(this IDecoderRepositoryBuilder builder)

@@ -10,7 +10,7 @@ using System.CodeDom.Compiler;
 
 namespace GqlPlus.GeneratorTests.Gqlp_Directive;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Directives
   : test_AndType
   , Itest_Directives
@@ -19,7 +19,7 @@ public class test_Directives
   public Itest_DirectivesObject? As__Directives { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DirectivesObject
   : test_AndTypeObject
   , Itest_DirectivesObject
@@ -34,7 +34,7 @@ public class test_DirectivesObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Directive
   : test_Aliased
   , Itest_Directive
@@ -42,7 +42,7 @@ public class test_Directive
   public Itest_DirectiveObject? As__Directive { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_DirectiveObject
   : test_AliasedObject
   , Itest_DirectiveObject

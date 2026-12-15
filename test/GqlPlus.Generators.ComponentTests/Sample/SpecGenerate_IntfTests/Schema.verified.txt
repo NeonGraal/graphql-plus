@@ -34,7 +34,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Spec_Schema;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Req<TT>
   : Spec_Schema
 {
@@ -42,13 +42,13 @@ public interface ICmpt_Req<TT>
   ICmpt_ReqObject<TT>? As__Req { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ReqObject<TT>
   : Spec_Schema
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Opt<TT>
   : Spec_Schema
 {
@@ -57,13 +57,13 @@ public interface ICmpt_Opt<TT>
   ICmpt_OptObject<TT>? As__Opt { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OptObject<TT>
   : Spec_Schema
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_List<TT>
   : Spec_Schema
 {
@@ -71,13 +71,13 @@ public interface ICmpt_List<TT>
   ICmpt_ListObject<TT>? As__List { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ListObject<TT>
   : Spec_Schema
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Dict<TK,TT>
   : Spec_Schema
 {
@@ -85,13 +85,13 @@ public interface ICmpt_Dict<TK,TT>
   ICmpt_DictObject<TK,TT>? As__Dict { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DictObject<TK,TT>
   : Spec_Schema
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Map<TT>
   : Spec_Schema
 {
@@ -99,13 +99,13 @@ public interface ICmpt_Map<TT>
   ICmpt_MapObject<TT>? As__Map { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_MapObject<TT>
   : Spec_Schema
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Array<TT>
   : Spec_Schema
 {
@@ -113,13 +113,13 @@ public interface ICmpt_Array<TT>
   ICmpt_ArrayObject<TT>? As__Array { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ArrayObject<TT>
   : Spec_Schema
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_IfElse<TT>
   : Spec_Schema
 {
@@ -127,13 +127,13 @@ public interface ICmpt_IfElse<TT>
   ICmpt_IfElseObject<TT>? As__IfElse { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_IfElseObject<TT>
   : Spec_Schema
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Set<TK>
   : Spec_Schema
 {
@@ -141,13 +141,13 @@ public interface ICmpt_Set<TK>
   ICmpt_SetObject<TK>? As__Set { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_SetObject<TK>
   : Spec_Schema
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Mask<TK>
   : Spec_Schema
 {
@@ -155,7 +155,7 @@ public interface ICmpt_Mask<TK>
   ICmpt_MaskObject<TK>? As__Mask { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_MaskObject<TK>
   : Spec_Schema
 {
@@ -168,14 +168,14 @@ public interface ICmpt_Key
   T AsA<T>();
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface object
   : Spec_Schema
 {
   objectObject? As__Any { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface objectObject
   : Spec_Schema
 {

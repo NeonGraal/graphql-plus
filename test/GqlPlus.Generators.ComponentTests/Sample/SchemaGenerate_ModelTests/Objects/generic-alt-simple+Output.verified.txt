@@ -14,7 +14,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_alt_simple_Output;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcAltSmplOutp
   : Schema_generic-alt-simple+Output
   , ICmptGnrcAltSmplOutp
@@ -23,7 +23,7 @@ public class CmptGnrcAltSmplOutp
   public ICmptGnrcAltSmplOutpObject? As_GnrcAltSmplOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcAltSmplOutpObject
   : Schema_generic-alt-simple+Output
   , ICmptGnrcAltSmplOutpObject
@@ -35,7 +35,7 @@ public class CmptGnrcAltSmplOutpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltSmplOutp<TRef>
   : Schema_generic-alt-simple+Output
   , ICmptRefGnrcAltSmplOutp<TRef>
@@ -44,7 +44,7 @@ public class CmptRefGnrcAltSmplOutp<TRef>
   public ICmptRefGnrcAltSmplOutpObject<TRef>? As_RefGnrcAltSmplOutp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltSmplOutpObject<TRef>
   : Schema_generic-alt-simple+Output
   , ICmptRefGnrcAltSmplOutpObject<TRef>

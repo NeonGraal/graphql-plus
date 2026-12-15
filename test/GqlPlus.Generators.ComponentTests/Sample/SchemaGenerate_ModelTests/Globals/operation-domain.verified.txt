@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_operation_domain;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCatOprDmn
   : Schema_operation-domain
   , ICmptCatOprDmn
@@ -23,7 +23,7 @@ public class CmptCatOprDmn
   public ICmptCatOprDmnObject? As_CatOprDmn { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCatOprDmnObject
   : Schema_operation-domain
   , ICmptCatOprDmnObject

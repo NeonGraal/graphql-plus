@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_parent_param_parent_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntParamPrntInp
   : CmptRefGnrcPrntParamPrntInp<ICmptAltGnrcPrntParamPrntInp>
   , ICmptGnrcPrntParamPrntInp
@@ -23,7 +23,7 @@ public class CmptGnrcPrntParamPrntInp
   public ICmptGnrcPrntParamPrntInpObject? As_GnrcPrntParamPrntInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntParamPrntInpObject
   : CmptRefGnrcPrntParamPrntInpObject<ICmptAltGnrcPrntParamPrntInp>
   , ICmptGnrcPrntParamPrntInpObject
@@ -35,7 +35,7 @@ public class CmptGnrcPrntParamPrntInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcPrntParamPrntInp<TRef>
   : Schema_generic-parent-param-parent+Input
   , ICmptRefGnrcPrntParamPrntInp<TRef>
@@ -44,7 +44,7 @@ public class CmptRefGnrcPrntParamPrntInp<TRef>
   public ICmptRefGnrcPrntParamPrntInpObject<TRef>? As_RefGnrcPrntParamPrntInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcPrntParamPrntInpObject<TRef>
   : Schema_generic-parent-param-parent+Input
   , ICmptRefGnrcPrntParamPrntInpObject<TRef>
@@ -56,7 +56,7 @@ public class CmptRefGnrcPrntParamPrntInpObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltGnrcPrntParamPrntInp
   : Schema_generic-parent-param-parent+Input
   , ICmptAltGnrcPrntParamPrntInp
@@ -65,7 +65,7 @@ public class CmptAltGnrcPrntParamPrntInp
   public ICmptAltGnrcPrntParamPrntInpObject? As_AltGnrcPrntParamPrntInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltGnrcPrntParamPrntInpObject
   : Schema_generic-parent-param-parent+Input
   , ICmptAltGnrcPrntParamPrntInpObject

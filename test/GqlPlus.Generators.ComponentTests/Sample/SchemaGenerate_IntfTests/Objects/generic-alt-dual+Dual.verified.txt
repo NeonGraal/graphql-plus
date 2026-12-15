@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_alt_dual_Dual;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltDualDual
   : Schema_generic-alt-dual+Dual
 {
@@ -23,13 +23,13 @@ public interface ICmptGnrcAltDualDual
   ICmptGnrcAltDualDualObject? As_GnrcAltDualDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltDualDualObject
   : Schema_generic-alt-dual+Dual
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltDualDual<TRef>
   : Schema_generic-alt-dual+Dual
 {
@@ -37,13 +37,13 @@ public interface ICmptRefGnrcAltDualDual<TRef>
   ICmptRefGnrcAltDualDualObject<TRef>? As_RefGnrcAltDualDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltDualDualObject<TRef>
   : Schema_generic-alt-dual+Dual
 {
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltGnrcAltDualDual
   : Schema_generic-alt-dual+Dual
 {
@@ -51,7 +51,7 @@ public interface ICmptAltGnrcAltDualDual
   ICmptAltGnrcAltDualDualObject? As_AltGnrcAltDualDual { get; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltGnrcAltDualDualObject
   : Schema_generic-alt-dual+Dual
 {

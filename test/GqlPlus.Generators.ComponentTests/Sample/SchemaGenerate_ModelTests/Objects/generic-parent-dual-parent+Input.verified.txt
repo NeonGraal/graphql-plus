@@ -15,7 +15,7 @@ using System.CodeDom.Compiler;
 
 namespace Components.Gqlp_Schema_generic_parent_dual_parent_Input;
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntDualPrntInp
   : CmptRefGnrcPrntDualPrntInp<ICmptAltGnrcPrntDualPrntInp>
   , ICmptGnrcPrntDualPrntInp
@@ -23,7 +23,7 @@ public class CmptGnrcPrntDualPrntInp
   public ICmptGnrcPrntDualPrntInpObject? As_GnrcPrntDualPrntInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntDualPrntInpObject
   : CmptRefGnrcPrntDualPrntInpObject<ICmptAltGnrcPrntDualPrntInp>
   , ICmptGnrcPrntDualPrntInpObject
@@ -35,7 +35,7 @@ public class CmptGnrcPrntDualPrntInpObject
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcPrntDualPrntInp<TRef>
   : Schema_generic-parent-dual-parent+Input
   , ICmptRefGnrcPrntDualPrntInp<TRef>
@@ -44,7 +44,7 @@ public class CmptRefGnrcPrntDualPrntInp<TRef>
   public ICmptRefGnrcPrntDualPrntInpObject<TRef>? As_RefGnrcPrntDualPrntInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcPrntDualPrntInpObject<TRef>
   : Schema_generic-parent-dual-parent+Input
   , ICmptRefGnrcPrntDualPrntInpObject<TRef>
@@ -56,7 +56,7 @@ public class CmptRefGnrcPrntDualPrntInpObject<TRef>
   }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltGnrcPrntDualPrntInp
   : Schema_generic-parent-dual-parent+Input
   , ICmptAltGnrcPrntDualPrntInp
@@ -65,7 +65,7 @@ public class CmptAltGnrcPrntDualPrntInp
   public ICmptAltGnrcPrntDualPrntInpObject? As_AltGnrcPrntDualPrntInp { get; set; }
 }
 
-[GeneratedCode("GqlPlus Generator", "0.4.1")]
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltGnrcPrntDualPrntInpObject
   : Schema_generic-parent-dual-parent+Input
   , ICmptAltGnrcPrntDualPrntInpObject

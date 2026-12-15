@@ -4,26 +4,15 @@ public class RequestBodyDecoder
   : IRequestBodyDecoder
 {
   public RequestBodyInput Decode(IGqlpValue body)
-  {
-    if (body is null || body is GqlpNull or GqlpVoid or GqlpUnit
-        || body is GqlpScalar { Kind: GqlpScalarKind.Boolean or GqlpScalarKind.Number }) {
-      return InvalidBody();
-    }
-
-    if (body is GqlpScalar { Text: not null } scalar) {
-      return new RequestBodyInput(null, null, scalar.Text, null);
-    }
-
-    if (body is GqlpList list) {
-      return DecodeList(list.Items);
-    }
-
-    if (body is GqlpMap map) {
-      return DecodeMap(map);
-    }
-
-    return InvalidBody();
-  }
+    => body switch {
+      GqlpScalar { Text: not null } scalar
+        => new RequestBodyInput(null, null, scalar.Text, null),
+      GqlpList list
+        => DecodeList(list.Items),
+      GqlpMap map
+        => DecodeMap(map),
+      _ => InvalidBody(),
+    };
 
   private static RequestBodyInput DecodeList(IReadOnlyList<IGqlpValue> list)
   {

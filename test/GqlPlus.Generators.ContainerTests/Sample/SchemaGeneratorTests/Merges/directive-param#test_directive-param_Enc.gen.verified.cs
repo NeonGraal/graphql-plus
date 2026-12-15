@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}directive-param.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_directive_param;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testInDrctParamEncoder : IEncoder<ItestInDrctParamObject>
 {
   public IGqlpValue Encode(ItestInDrctParamObject input)
@@ -15,9 +19,10 @@ internal class testInDrctParamEncoder : IEncoder<ItestInDrctParamObject>
   internal static testInDrctParamEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_directive_paramEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_directive_paramEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_directive_paramEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_directive_paramEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestInDrctParamObject>(testInDrctParamEncoder.Factory);
 }

@@ -18,11 +18,15 @@ enum _Location { Operation Variable Field Inline Spread Fragment }
 // Generated from Spec Directive
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Directive, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Directive;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Directives
   : Cmpt_AndType
   , ICmpt_Directives
@@ -31,6 +35,7 @@ public class Cmpt_Directives
   public ICmpt_DirectivesObject? As__Directives { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DirectivesObject
   : Cmpt_AndTypeObject
   , ICmpt_DirectivesObject
@@ -45,6 +50,7 @@ public class Cmpt_DirectivesObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Directive
   : Cmpt_Aliased
   , ICmpt_Directive
@@ -52,6 +58,7 @@ public class Cmpt_Directive
   public ICmpt_DirectiveObject? As__Directive { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DirectiveObject
   : Cmpt_AliasedObject
   , ICmpt_DirectiveObject

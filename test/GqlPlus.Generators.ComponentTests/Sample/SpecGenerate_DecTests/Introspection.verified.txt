@@ -440,17 +440,22 @@ output _OutputFieldType {
 // Generated from Spec Introspection
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Introspection, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Introspection;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_NameDecoder : NullDecoder<ICmpt_Name>
 {
 
   internal static Cmpt_NameDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_FilterDecoder : NullDecoder<ICmpt_FilterObject>
 {
   public ICollection<ICmpt_NameFilter> Names { get; set; } = default!;
@@ -462,12 +467,14 @@ internal class Cmpt_FilterDecoder : NullDecoder<ICmpt_FilterObject>
   internal static Cmpt_FilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_NameFilterDecoder : NullDecoder<ICmpt_NameFilter>
 {
 
   internal static Cmpt_NameFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_CategoryFilterDecoder : NullDecoder<ICmpt_CategoryFilterObject>
 {
   public ICollection<Cmpt_Resolution> Resolutions { get; set; } = default!;
@@ -475,6 +482,7 @@ internal class Cmpt_CategoryFilterDecoder : NullDecoder<ICmpt_CategoryFilterObje
   internal static Cmpt_CategoryFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_TypeFilterDecoder : NullDecoder<ICmpt_TypeFilterObject>
 {
   public ICollection<Cmpt_TypeKind> Kinds { get; set; } = default!;
@@ -482,6 +490,7 @@ internal class Cmpt_TypeFilterDecoder : NullDecoder<ICmpt_TypeFilterObject>
   internal static Cmpt_TypeFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_AliasedDecoder : NullDecoder<ICmpt_AliasedObject>
 {
   public ICollection<ICmpt_Name> Aliases { get; set; } = default!;
@@ -489,6 +498,7 @@ internal class Cmpt_AliasedDecoder : NullDecoder<ICmpt_AliasedObject>
   internal static Cmpt_AliasedDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_NamedDecoder : NullDecoder<ICmpt_NamedObject>
 {
   public ICmpt_Name Name { get; set; } = default!;
@@ -496,6 +506,7 @@ internal class Cmpt_NamedDecoder : NullDecoder<ICmpt_NamedObject>
   internal static Cmpt_NamedDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DescribedDecoder : NullDecoder<ICmpt_DescribedObject>
 {
   public ICollection<string> Description { get; set; } = default!;
@@ -503,6 +514,7 @@ internal class Cmpt_DescribedDecoder : NullDecoder<ICmpt_DescribedObject>
   internal static Cmpt_DescribedDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ResolutionDecoder : NullDecoder<Cmpt_Resolution>
 {
   public string Parallel { get; set; } = default!;
@@ -512,6 +524,7 @@ internal class Cmpt_ResolutionDecoder : NullDecoder<Cmpt_Resolution>
   internal static Cmpt_ResolutionDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_LocationDecoder : NullDecoder<Cmpt_Location>
 {
   public string Operation { get; set; } = default!;
@@ -524,6 +537,7 @@ internal class Cmpt_LocationDecoder : NullDecoder<Cmpt_Location>
   internal static Cmpt_LocationDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OpDirectiveDecoder : NullDecoder<ICmpt_OpDirectiveObject>
 {
   public ICmpt_OpArgument? Argument { get; set; } = default!;
@@ -531,12 +545,14 @@ internal class Cmpt_OpDirectiveDecoder : NullDecoder<ICmpt_OpDirectiveObject>
   internal static Cmpt_OpDirectiveDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OpArgumentDecoder : NullDecoder<ICmpt_OpArgumentObject>
 {
 
   internal static Cmpt_OpArgumentDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OpArgValueDecoder : NullDecoder<ICmpt_OpArgValueObject>
 {
   public ICmpt_Name Variable { get; set; } = default!;
@@ -544,12 +560,14 @@ internal class Cmpt_OpArgValueDecoder : NullDecoder<ICmpt_OpArgValueObject>
   internal static Cmpt_OpArgValueDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OpArgListDecoder : NullDecoder<ICmpt_OpArgListObject>
 {
 
   internal static Cmpt_OpArgListDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OpArgMapDecoder : NullDecoder<ICmpt_OpArgMapObject>
 {
   public ICmpt_OpArgValue Value { get; set; } = default!;
@@ -558,12 +576,14 @@ internal class Cmpt_OpArgMapDecoder : NullDecoder<ICmpt_OpArgMapObject>
   internal static Cmpt_OpArgMapDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_PathDecoder : NullDecoder<ICmpt_Path>
 {
 
   internal static Cmpt_PathDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_SimpleKindDecoder : NullDecoder<Cmpt_SimpleKind>
 {
   public string Basic { get; set; } = default!;
@@ -575,6 +595,7 @@ internal class Cmpt_SimpleKindDecoder : NullDecoder<Cmpt_SimpleKind>
   internal static Cmpt_SimpleKindDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_TypeKindDecoder : NullDecoder<Cmpt_TypeKind>
 {
   public string Basic { get; set; } = default!;
@@ -589,35 +610,41 @@ internal class Cmpt_TypeKindDecoder : NullDecoder<Cmpt_TypeKind>
   internal static Cmpt_TypeKindDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_TypeRefDecoder<TTypeKind>
 {
   public TTypeKind TypeKind { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_TypeSimpleDecoder : NullDecoder<ICmpt_TypeSimpleObject>
 {
 
   internal static Cmpt_TypeSimpleDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_CollectionsDecoder : NullDecoder<ICmpt_CollectionsObject>
 {
 
   internal static Cmpt_CollectionsDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ModifierKeyedDecoder<TModifierKind>
 {
   public ICmpt_TypeSimple By { get; set; } = default!;
   public bool IsOptional { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ModifiersDecoder : NullDecoder<ICmpt_ModifiersObject>
 {
 
   internal static Cmpt_ModifiersDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ModifierKindDecoder : NullDecoder<Cmpt_ModifierKind>
 {
   public string Req { get; set; } = default!;
@@ -633,11 +660,13 @@ internal class Cmpt_ModifierKindDecoder : NullDecoder<Cmpt_ModifierKind>
   internal static Cmpt_ModifierKindDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ModifierDecoder<TModifierKind>
 {
   public TModifierKind ModifierKind { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainKindDecoder : NullDecoder<Cmpt_DomainKind>
 {
   public string Boolean { get; set; } = default!;
@@ -648,6 +677,7 @@ internal class Cmpt_DomainKindDecoder : NullDecoder<Cmpt_DomainKind>
   internal static Cmpt_DomainKindDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_BaseDomainItemDecoder : NullDecoder<ICmpt_BaseDomainItemObject>
 {
   public bool Exclude { get; set; } = default!;
@@ -655,6 +685,7 @@ internal class Cmpt_BaseDomainItemDecoder : NullDecoder<ICmpt_BaseDomainItemObje
   internal static Cmpt_BaseDomainItemDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainTrueFalseDecoder : NullDecoder<ICmpt_DomainTrueFalseObject>
 {
   public bool Value { get; set; } = default!;
@@ -662,6 +693,7 @@ internal class Cmpt_DomainTrueFalseDecoder : NullDecoder<ICmpt_DomainTrueFalseOb
   internal static Cmpt_DomainTrueFalseDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainRangeDecoder : NullDecoder<ICmpt_DomainRangeObject>
 {
   public decimal? Lower { get; set; } = default!;
@@ -670,6 +702,7 @@ internal class Cmpt_DomainRangeDecoder : NullDecoder<ICmpt_DomainRangeObject>
   internal static Cmpt_DomainRangeDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainRegexDecoder : NullDecoder<ICmpt_DomainRegexObject>
 {
   public string Pattern { get; set; } = default!;
@@ -677,6 +710,7 @@ internal class Cmpt_DomainRegexDecoder : NullDecoder<ICmpt_DomainRegexObject>
   internal static Cmpt_DomainRegexDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_EnumLabelDecoder : NullDecoder<ICmpt_EnumLabelObject>
 {
   public ICmpt_Name EnumType { get; set; } = default!;
@@ -684,16 +718,18 @@ internal class Cmpt_EnumLabelDecoder : NullDecoder<ICmpt_EnumLabelObject>
   internal static Cmpt_EnumLabelDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ObjectKindDecoder : NullDecoder<ICmpt_ObjectKind>
 {
 
   internal static Cmpt_ObjectKindDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Spec_IntrospectionDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Spec_IntrospectionDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Spec_IntrospectionDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Spec_IntrospectionDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmpt_Name>(Cmpt_NameDecoder.Factory)
       .AddDecoder<ICmpt_FilterObject>(Cmpt_FilterDecoder.Factory)
       .AddDecoder<ICmpt_NameFilter>(Cmpt_NameFilterDecoder.Factory)

@@ -6,11 +6,15 @@ enum PrntEnumPrntAlias { prnt_enumPrntAlias }
 // Generated from Schema enum-parent-alias
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_enum-parent-alias, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_enum_parent_alias;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumPrntAliasEncoder : IEncoder<CmptEnumPrntAlias>
 {
   public IGqlpValue Encode(CmptEnumPrntAlias input)
@@ -19,6 +23,7 @@ internal class CmptEnumPrntAliasEncoder : IEncoder<CmptEnumPrntAlias>
   internal static CmptEnumPrntAliasEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntEnumPrntAliasEncoder : IEncoder<CmptPrntEnumPrntAlias>
 {
   public IGqlpValue Encode(CmptPrntEnumPrntAlias input)
@@ -27,10 +32,11 @@ internal class CmptPrntEnumPrntAliasEncoder : IEncoder<CmptPrntEnumPrntAlias>
   internal static CmptPrntEnumPrntAliasEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_enum_parent_aliasEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_enum_parent_aliasEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_enum_parent_aliasEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_enum_parent_aliasEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<CmptEnumPrntAlias>(CmptEnumPrntAliasEncoder.Factory)
       .AddEncoder<CmptPrntEnumPrntAlias>(CmptPrntEnumPrntAliasEncoder.Factory);
 }

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-alt-domain+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_domain_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCnstAltDmnDualEncoder : IEncoder<ItestCnstAltDmnDualObject>
 {
   public IGqlpValue Encode(ItestCnstAltDmnDualObject input)
@@ -15,12 +19,14 @@ internal class testCnstAltDmnDualEncoder : IEncoder<ItestCnstAltDmnDualObject>
   internal static testCnstAltDmnDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefCnstAltDmnDualEncoder<TRef> : IEncoder<ItestRefCnstAltDmnDualObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefCnstAltDmnDualObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDomCnstAltDmnDualEncoder : IEncoder<ItestDomCnstAltDmnDual>
 {
   public IGqlpValue Encode(ItestDomCnstAltDmnDual input)
@@ -29,10 +35,11 @@ internal class testDomCnstAltDmnDualEncoder : IEncoder<ItestDomCnstAltDmnDual>
   internal static testDomCnstAltDmnDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_constraint_alt_domain_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_constraint_alt_domain_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_constraint_alt_domain_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_constraint_alt_domain_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCnstAltDmnDualObject>(testCnstAltDmnDualEncoder.Factory)
       .AddEncoder<ItestDomCnstAltDmnDual>(testDomCnstAltDmnDualEncoder.Factory);
 }

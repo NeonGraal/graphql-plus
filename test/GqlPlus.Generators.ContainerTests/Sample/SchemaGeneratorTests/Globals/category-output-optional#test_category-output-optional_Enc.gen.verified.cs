@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}category-output-optional.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_category_output_optional;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCtgrOutpOptlEncoder : IEncoder<ItestCtgrOutpOptlObject>
 {
   public IGqlpValue Encode(ItestCtgrOutpOptlObject input)
@@ -15,9 +19,10 @@ internal class testCtgrOutpOptlEncoder : IEncoder<ItestCtgrOutpOptlObject>
   internal static testCtgrOutpOptlEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_category_output_optionalEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_category_output_optionalEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_category_output_optionalEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_category_output_optionalEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCtgrOutpOptlObject>(testCtgrOutpOptlEncoder.Factory);
 }

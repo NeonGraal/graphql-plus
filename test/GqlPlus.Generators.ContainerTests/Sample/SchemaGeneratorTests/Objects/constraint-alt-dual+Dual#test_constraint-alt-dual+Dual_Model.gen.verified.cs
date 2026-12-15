@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-alt-dual+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_dual_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCnstAltDualDual
   : GqlpModelBase
   , ItestCnstAltDualDual
@@ -15,6 +19,7 @@ public class testCnstAltDualDual
   public ItestCnstAltDualDualObject? As_CnstAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCnstAltDualDualObject
   : GqlpModelBase
   , ItestCnstAltDualDualObject
@@ -26,6 +31,7 @@ public class testCnstAltDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefCnstAltDualDual<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDualDual<TRef>
@@ -34,6 +40,7 @@ public class testRefCnstAltDualDual<TRef>
   public ItestRefCnstAltDualDualObject<TRef>? As_RefCnstAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefCnstAltDualDualObject<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDualDualObject<TRef>
@@ -45,6 +52,7 @@ public class testRefCnstAltDualDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntCnstAltDualDual
   : GqlpModelBase
   , ItestPrntCnstAltDualDual
@@ -53,6 +61,7 @@ public class testPrntCnstAltDualDual
   public ItestPrntCnstAltDualDualObject? As_PrntCnstAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntCnstAltDualDualObject
   : GqlpModelBase
   , ItestPrntCnstAltDualDualObject
@@ -64,6 +73,7 @@ public class testPrntCnstAltDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltCnstAltDualDual
   : testPrntCnstAltDualDual
   , ItestAltCnstAltDualDual
@@ -71,6 +81,7 @@ public class testAltCnstAltDualDual
   public ItestAltCnstAltDualDualObject? As_AltCnstAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltCnstAltDualDualObject
   : testPrntCnstAltDualDualObject
   , ItestAltCnstAltDualDualObject

@@ -7,11 +7,15 @@ input ObjAltInpType { }
 // Generated from Schema object-alt+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-alt+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_alt_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptObjAltInp
   : Schema_object-alt+Input
   , ICmptObjAltInp
@@ -20,6 +24,7 @@ public class CmptObjAltInp
   public ICmptObjAltInpObject? As_ObjAltInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptObjAltInpObject
   : Schema_object-alt+Input
   , ICmptObjAltInpObject
@@ -31,6 +36,7 @@ public class CmptObjAltInpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptObjAltInpType
   : Schema_object-alt+Input
   , ICmptObjAltInpType
@@ -38,6 +44,7 @@ public class CmptObjAltInpType
   public ICmptObjAltInpTypeObject? As_ObjAltInpType { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptObjAltInpTypeObject
   : Schema_object-alt+Input
   , ICmptObjAltInpTypeObject

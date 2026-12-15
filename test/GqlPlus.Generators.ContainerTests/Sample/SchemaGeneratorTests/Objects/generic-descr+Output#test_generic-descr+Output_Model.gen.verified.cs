@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-descr+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_descr_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcDescrOutp<TType>
   : GqlpModelBase
   , ItestGnrcDescrOutp<TType>
@@ -14,6 +18,7 @@ public class testGnrcDescrOutp<TType>
   public ItestGnrcDescrOutpObject<TType>? As_GnrcDescrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcDescrOutpObject<TType>
   : GqlpModelBase
   , ItestGnrcDescrOutpObject<TType>

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-parent-param-parent+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_param_parent_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testGnrcPrntParamPrntOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestGnrcPrntParamPrntOutpObject>
@@ -18,12 +22,14 @@ internal class testGnrcPrntParamPrntOutpEncoder(
   internal static testGnrcPrntParamPrntOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefGnrcPrntParamPrntOutpEncoder<TRef> : IEncoder<ItestRefGnrcPrntParamPrntOutpObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefGnrcPrntParamPrntOutpObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltGnrcPrntParamPrntOutpEncoder : IEncoder<ItestAltGnrcPrntParamPrntOutpObject>
 {
   public IGqlpValue Encode(ItestAltGnrcPrntParamPrntOutpObject input)
@@ -33,10 +39,11 @@ internal class testAltGnrcPrntParamPrntOutpEncoder : IEncoder<ItestAltGnrcPrntPa
   internal static testAltGnrcPrntParamPrntOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_generic_parent_param_parent_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_generic_parent_param_parent_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_generic_parent_param_parent_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_generic_parent_param_parent_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestGnrcPrntParamPrntOutpObject>(testGnrcPrntParamPrntOutpEncoder.Factory)
       .AddEncoder<ItestAltGnrcPrntParamPrntOutpObject>(testAltGnrcPrntParamPrntOutpEncoder.Factory);
 }

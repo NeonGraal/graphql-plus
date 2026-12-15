@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-dom-enum+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_dom_enum_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCnstDomEnumInpEncoder : IEncoder<ItestCnstDomEnumInpObject>
 {
   public IGqlpValue Encode(ItestCnstDomEnumInpObject input)
@@ -15,6 +19,7 @@ internal class testCnstDomEnumInpEncoder : IEncoder<ItestCnstDomEnumInpObject>
   internal static testCnstDomEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefCnstDomEnumInpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefCnstDomEnumInpObject<TType>>
@@ -25,6 +30,7 @@ internal class testRefCnstDomEnumInpEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumCnstDomEnumInpEncoder : IEncoder<testEnumCnstDomEnumInp>
 {
   public IGqlpValue Encode(testEnumCnstDomEnumInp input)
@@ -33,6 +39,7 @@ internal class testEnumCnstDomEnumInpEncoder : IEncoder<testEnumCnstDomEnumInp>
   internal static testEnumCnstDomEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testJustCnstDomEnumInpEncoder : IEncoder<ItestJustCnstDomEnumInp>
 {
   public IGqlpValue Encode(ItestJustCnstDomEnumInp input)
@@ -41,10 +48,11 @@ internal class testJustCnstDomEnumInpEncoder : IEncoder<ItestJustCnstDomEnumInp>
   internal static testJustCnstDomEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_constraint_dom_enum_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_constraint_dom_enum_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_constraint_dom_enum_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_constraint_dom_enum_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCnstDomEnumInpObject>(testCnstDomEnumInpEncoder.Factory)
       .AddEncoder<testEnumCnstDomEnumInp>(testEnumCnstDomEnumInpEncoder.Factory)
       .AddEncoder<ItestJustCnstDomEnumInp>(testJustCnstDomEnumInpEncoder.Factory);

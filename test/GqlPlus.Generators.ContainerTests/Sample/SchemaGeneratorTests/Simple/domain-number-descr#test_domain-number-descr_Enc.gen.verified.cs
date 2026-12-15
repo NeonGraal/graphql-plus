@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-number-descr.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_number_descr;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnNmbrDescrEncoder : IEncoder<ItestDmnNmbrDescr>
 {
   public IGqlpValue Encode(ItestDmnNmbrDescr input)
@@ -15,9 +19,10 @@ internal class testDmnNmbrDescrEncoder : IEncoder<ItestDmnNmbrDescr>
   internal static testDmnNmbrDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_number_descrEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_number_descrEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_number_descrEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_number_descrEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnNmbrDescr>(testDmnNmbrDescrEncoder.Factory);
 }

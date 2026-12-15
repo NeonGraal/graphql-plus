@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}+Simple.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp__Simple;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnBoolDescrEncoder : IEncoder<ItestDmnBoolDescr>
 {
   public IGqlpValue Encode(ItestDmnBoolDescr input)
@@ -15,6 +19,7 @@ internal class testDmnBoolDescrEncoder : IEncoder<ItestDmnBoolDescr>
   internal static testDmnBoolDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnBoolPrntEncoder : IEncoder<ItestDmnBoolPrnt>
 {
   public IGqlpValue Encode(ItestDmnBoolPrnt input)
@@ -23,6 +28,7 @@ internal class testDmnBoolPrntEncoder : IEncoder<ItestDmnBoolPrnt>
   internal static testDmnBoolPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnBoolPrntEncoder : IEncoder<ItestPrntDmnBoolPrnt>
 {
   public IGqlpValue Encode(ItestPrntDmnBoolPrnt input)
@@ -31,6 +37,7 @@ internal class testPrntDmnBoolPrntEncoder : IEncoder<ItestPrntDmnBoolPrnt>
   internal static testPrntDmnBoolPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnBoolPrntDescrEncoder : IEncoder<ItestDmnBoolPrntDescr>
 {
   public IGqlpValue Encode(ItestDmnBoolPrntDescr input)
@@ -39,6 +46,7 @@ internal class testDmnBoolPrntDescrEncoder : IEncoder<ItestDmnBoolPrntDescr>
   internal static testDmnBoolPrntDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnBoolPrntDescrEncoder : IEncoder<ItestPrntDmnBoolPrntDescr>
 {
   public IGqlpValue Encode(ItestPrntDmnBoolPrntDescr input)
@@ -47,6 +55,7 @@ internal class testPrntDmnBoolPrntDescrEncoder : IEncoder<ItestPrntDmnBoolPrntDe
   internal static testPrntDmnBoolPrntDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumAllEncoder : IEncoder<ItestDmnEnumAll>
 {
   public IGqlpValue Encode(ItestDmnEnumAll input)
@@ -55,6 +64,7 @@ internal class testDmnEnumAllEncoder : IEncoder<ItestDmnEnumAll>
   internal static testDmnEnumAllEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumAllEncoder : IEncoder<testEnumDmnEnumAll>
 {
   public IGqlpValue Encode(testEnumDmnEnumAll input)
@@ -63,6 +73,7 @@ internal class testEnumDmnEnumAllEncoder : IEncoder<testEnumDmnEnumAll>
   internal static testEnumDmnEnumAllEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumAllDescrEncoder : IEncoder<ItestDmnEnumAllDescr>
 {
   public IGqlpValue Encode(ItestDmnEnumAllDescr input)
@@ -71,6 +82,7 @@ internal class testDmnEnumAllDescrEncoder : IEncoder<ItestDmnEnumAllDescr>
   internal static testDmnEnumAllDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumAllDescrEncoder : IEncoder<testEnumDmnEnumAllDescr>
 {
   public IGqlpValue Encode(testEnumDmnEnumAllDescr input)
@@ -79,6 +91,7 @@ internal class testEnumDmnEnumAllDescrEncoder : IEncoder<testEnumDmnEnumAllDescr
   internal static testEnumDmnEnumAllDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumAllPrntEncoder : IEncoder<ItestDmnEnumAllPrnt>
 {
   public IGqlpValue Encode(ItestDmnEnumAllPrnt input)
@@ -87,6 +100,7 @@ internal class testDmnEnumAllPrntEncoder : IEncoder<ItestDmnEnumAllPrnt>
   internal static testDmnEnumAllPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumAllPrntEncoder : IEncoder<testEnumDmnEnumAllPrnt>
 {
   public IGqlpValue Encode(testEnumDmnEnumAllPrnt input)
@@ -95,6 +109,7 @@ internal class testEnumDmnEnumAllPrntEncoder : IEncoder<testEnumDmnEnumAllPrnt>
   internal static testEnumDmnEnumAllPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnEnumAllPrntEncoder : IEncoder<testPrntDmnEnumAllPrnt>
 {
   public IGqlpValue Encode(testPrntDmnEnumAllPrnt input)
@@ -103,6 +118,7 @@ internal class testPrntDmnEnumAllPrntEncoder : IEncoder<testPrntDmnEnumAllPrnt>
   internal static testPrntDmnEnumAllPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumDescrEncoder : IEncoder<ItestDmnEnumDescr>
 {
   public IGqlpValue Encode(ItestDmnEnumDescr input)
@@ -111,6 +127,7 @@ internal class testDmnEnumDescrEncoder : IEncoder<ItestDmnEnumDescr>
   internal static testDmnEnumDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumDescrEncoder : IEncoder<testEnumDmnEnumDescr>
 {
   public IGqlpValue Encode(testEnumDmnEnumDescr input)
@@ -119,6 +136,7 @@ internal class testEnumDmnEnumDescrEncoder : IEncoder<testEnumDmnEnumDescr>
   internal static testEnumDmnEnumDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumExclEncoder : IEncoder<ItestDmnEnumExcl>
 {
   public IGqlpValue Encode(ItestDmnEnumExcl input)
@@ -127,6 +145,7 @@ internal class testDmnEnumExclEncoder : IEncoder<ItestDmnEnumExcl>
   internal static testDmnEnumExclEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumExclEncoder : IEncoder<testEnumDmnEnumExcl>
 {
   public IGqlpValue Encode(testEnumDmnEnumExcl input)
@@ -135,6 +154,7 @@ internal class testEnumDmnEnumExclEncoder : IEncoder<testEnumDmnEnumExcl>
   internal static testEnumDmnEnumExclEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumExclPrntEncoder : IEncoder<ItestDmnEnumExclPrnt>
 {
   public IGqlpValue Encode(ItestDmnEnumExclPrnt input)
@@ -143,6 +163,7 @@ internal class testDmnEnumExclPrntEncoder : IEncoder<ItestDmnEnumExclPrnt>
   internal static testDmnEnumExclPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumExclPrntEncoder : IEncoder<testEnumDmnEnumExclPrnt>
 {
   public IGqlpValue Encode(testEnumDmnEnumExclPrnt input)
@@ -151,6 +172,7 @@ internal class testEnumDmnEnumExclPrntEncoder : IEncoder<testEnumDmnEnumExclPrnt
   internal static testEnumDmnEnumExclPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnEnumExclPrntEncoder : IEncoder<testPrntDmnEnumExclPrnt>
 {
   public IGqlpValue Encode(testPrntDmnEnumExclPrnt input)
@@ -159,6 +181,7 @@ internal class testPrntDmnEnumExclPrntEncoder : IEncoder<testPrntDmnEnumExclPrnt
   internal static testPrntDmnEnumExclPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumLabelEncoder : IEncoder<ItestDmnEnumLabel>
 {
   public IGqlpValue Encode(ItestDmnEnumLabel input)
@@ -167,6 +190,7 @@ internal class testDmnEnumLabelEncoder : IEncoder<ItestDmnEnumLabel>
   internal static testDmnEnumLabelEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumLabelEncoder : IEncoder<testEnumDmnEnumLabel>
 {
   public IGqlpValue Encode(testEnumDmnEnumLabel input)
@@ -175,6 +199,7 @@ internal class testEnumDmnEnumLabelEncoder : IEncoder<testEnumDmnEnumLabel>
   internal static testEnumDmnEnumLabelEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumPrntEncoder : IEncoder<ItestDmnEnumPrnt>
 {
   public IGqlpValue Encode(ItestDmnEnumPrnt input)
@@ -183,6 +208,7 @@ internal class testDmnEnumPrntEncoder : IEncoder<ItestDmnEnumPrnt>
   internal static testDmnEnumPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnEnumPrntEncoder : IEncoder<ItestPrntDmnEnumPrnt>
 {
   public IGqlpValue Encode(ItestPrntDmnEnumPrnt input)
@@ -191,6 +217,7 @@ internal class testPrntDmnEnumPrntEncoder : IEncoder<ItestPrntDmnEnumPrnt>
   internal static testPrntDmnEnumPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumPrntEncoder : IEncoder<testEnumDmnEnumPrnt>
 {
   public IGqlpValue Encode(testEnumDmnEnumPrnt input)
@@ -199,6 +226,7 @@ internal class testEnumDmnEnumPrntEncoder : IEncoder<testEnumDmnEnumPrnt>
   internal static testEnumDmnEnumPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumPrntDescrEncoder : IEncoder<ItestDmnEnumPrntDescr>
 {
   public IGqlpValue Encode(ItestDmnEnumPrntDescr input)
@@ -207,6 +235,7 @@ internal class testDmnEnumPrntDescrEncoder : IEncoder<ItestDmnEnumPrntDescr>
   internal static testDmnEnumPrntDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnEnumPrntDescrEncoder : IEncoder<ItestPrntDmnEnumPrntDescr>
 {
   public IGqlpValue Encode(ItestPrntDmnEnumPrntDescr input)
@@ -215,6 +244,7 @@ internal class testPrntDmnEnumPrntDescrEncoder : IEncoder<ItestPrntDmnEnumPrntDe
   internal static testPrntDmnEnumPrntDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumPrntDescrEncoder : IEncoder<testEnumDmnEnumPrntDescr>
 {
   public IGqlpValue Encode(testEnumDmnEnumPrntDescr input)
@@ -223,6 +253,7 @@ internal class testEnumDmnEnumPrntDescrEncoder : IEncoder<testEnumDmnEnumPrntDes
   internal static testEnumDmnEnumPrntDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumUnqEncoder : IEncoder<ItestDmnEnumUnq>
 {
   public IGqlpValue Encode(ItestDmnEnumUnq input)
@@ -231,6 +262,7 @@ internal class testDmnEnumUnqEncoder : IEncoder<ItestDmnEnumUnq>
   internal static testDmnEnumUnqEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumUnqEncoder : IEncoder<testEnumDmnEnumUnq>
 {
   public IGqlpValue Encode(testEnumDmnEnumUnq input)
@@ -239,6 +271,7 @@ internal class testEnumDmnEnumUnqEncoder : IEncoder<testEnumDmnEnumUnq>
   internal static testEnumDmnEnumUnqEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDupDmnEnumUnqEncoder : IEncoder<testDupDmnEnumUnq>
 {
   public IGqlpValue Encode(testDupDmnEnumUnq input)
@@ -247,6 +280,7 @@ internal class testDupDmnEnumUnqEncoder : IEncoder<testDupDmnEnumUnq>
   internal static testDupDmnEnumUnqEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumUnqPrntEncoder : IEncoder<ItestDmnEnumUnqPrnt>
 {
   public IGqlpValue Encode(ItestDmnEnumUnqPrnt input)
@@ -255,6 +289,7 @@ internal class testDmnEnumUnqPrntEncoder : IEncoder<ItestDmnEnumUnqPrnt>
   internal static testDmnEnumUnqPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumUnqPrntEncoder : IEncoder<testEnumDmnEnumUnqPrnt>
 {
   public IGqlpValue Encode(testEnumDmnEnumUnqPrnt input)
@@ -263,6 +298,7 @@ internal class testEnumDmnEnumUnqPrntEncoder : IEncoder<testEnumDmnEnumUnqPrnt>
   internal static testEnumDmnEnumUnqPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnEnumUnqPrntEncoder : IEncoder<testPrntDmnEnumUnqPrnt>
 {
   public IGqlpValue Encode(testPrntDmnEnumUnqPrnt input)
@@ -271,6 +307,7 @@ internal class testPrntDmnEnumUnqPrntEncoder : IEncoder<testPrntDmnEnumUnqPrnt>
   internal static testPrntDmnEnumUnqPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDupDmnEnumUnqPrntEncoder : IEncoder<testDupDmnEnumUnqPrnt>
 {
   public IGqlpValue Encode(testDupDmnEnumUnqPrnt input)
@@ -279,6 +316,7 @@ internal class testDupDmnEnumUnqPrntEncoder : IEncoder<testDupDmnEnumUnqPrnt>
   internal static testDupDmnEnumUnqPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumValueEncoder : IEncoder<ItestDmnEnumValue>
 {
   public IGqlpValue Encode(ItestDmnEnumValue input)
@@ -287,6 +325,7 @@ internal class testDmnEnumValueEncoder : IEncoder<ItestDmnEnumValue>
   internal static testDmnEnumValueEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumValueEncoder : IEncoder<testEnumDmnEnumValue>
 {
   public IGqlpValue Encode(testEnumDmnEnumValue input)
@@ -295,6 +334,7 @@ internal class testEnumDmnEnumValueEncoder : IEncoder<testEnumDmnEnumValue>
   internal static testEnumDmnEnumValueEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumValuePrntEncoder : IEncoder<ItestDmnEnumValuePrnt>
 {
   public IGqlpValue Encode(ItestDmnEnumValuePrnt input)
@@ -303,6 +343,7 @@ internal class testDmnEnumValuePrntEncoder : IEncoder<ItestDmnEnumValuePrnt>
   internal static testDmnEnumValuePrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumValuePrntEncoder : IEncoder<testEnumDmnEnumValuePrnt>
 {
   public IGqlpValue Encode(testEnumDmnEnumValuePrnt input)
@@ -311,6 +352,7 @@ internal class testEnumDmnEnumValuePrntEncoder : IEncoder<testEnumDmnEnumValuePr
   internal static testEnumDmnEnumValuePrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnEnumValuePrntEncoder : IEncoder<testPrntDmnEnumValuePrnt>
 {
   public IGqlpValue Encode(testPrntDmnEnumValuePrnt input)
@@ -319,6 +361,7 @@ internal class testPrntDmnEnumValuePrntEncoder : IEncoder<testPrntDmnEnumValuePr
   internal static testPrntDmnEnumValuePrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnNmbrDescrEncoder : IEncoder<ItestDmnNmbrDescr>
 {
   public IGqlpValue Encode(ItestDmnNmbrDescr input)
@@ -327,6 +370,7 @@ internal class testDmnNmbrDescrEncoder : IEncoder<ItestDmnNmbrDescr>
   internal static testDmnNmbrDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnNmbrPrntEncoder : IEncoder<ItestDmnNmbrPrnt>
 {
   public IGqlpValue Encode(ItestDmnNmbrPrnt input)
@@ -335,6 +379,7 @@ internal class testDmnNmbrPrntEncoder : IEncoder<ItestDmnNmbrPrnt>
   internal static testDmnNmbrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnNmbrPrntEncoder : IEncoder<ItestPrntDmnNmbrPrnt>
 {
   public IGqlpValue Encode(ItestPrntDmnNmbrPrnt input)
@@ -343,6 +388,7 @@ internal class testPrntDmnNmbrPrntEncoder : IEncoder<ItestPrntDmnNmbrPrnt>
   internal static testPrntDmnNmbrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRegexDmnNmbrPrntEncoder : IEncoder<ItestRegexDmnNmbrPrnt>
 {
   public IGqlpValue Encode(ItestRegexDmnNmbrPrnt input)
@@ -351,6 +397,7 @@ internal class testRegexDmnNmbrPrntEncoder : IEncoder<ItestRegexDmnNmbrPrnt>
   internal static testRegexDmnNmbrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnNmbrPrntDescrEncoder : IEncoder<ItestDmnNmbrPrntDescr>
 {
   public IGqlpValue Encode(ItestDmnNmbrPrntDescr input)
@@ -359,6 +406,7 @@ internal class testDmnNmbrPrntDescrEncoder : IEncoder<ItestDmnNmbrPrntDescr>
   internal static testDmnNmbrPrntDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnNmbrPrntDescrEncoder : IEncoder<ItestPrntDmnNmbrPrntDescr>
 {
   public IGqlpValue Encode(ItestPrntDmnNmbrPrntDescr input)
@@ -367,6 +415,7 @@ internal class testPrntDmnNmbrPrntDescrEncoder : IEncoder<ItestPrntDmnNmbrPrntDe
   internal static testPrntDmnNmbrPrntDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnNmbrPstvEncoder : IEncoder<ItestDmnNmbrPstv>
 {
   public IGqlpValue Encode(ItestDmnNmbrPstv input)
@@ -375,6 +424,7 @@ internal class testDmnNmbrPstvEncoder : IEncoder<ItestDmnNmbrPstv>
   internal static testDmnNmbrPstvEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnNmbrRangeEncoder : IEncoder<ItestDmnNmbrRange>
 {
   public IGqlpValue Encode(ItestDmnNmbrRange input)
@@ -383,6 +433,7 @@ internal class testDmnNmbrRangeEncoder : IEncoder<ItestDmnNmbrRange>
   internal static testDmnNmbrRangeEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRegexDmnNmbrRangeEncoder : IEncoder<ItestRegexDmnNmbrRange>
 {
   public IGqlpValue Encode(ItestRegexDmnNmbrRange input)
@@ -391,6 +442,7 @@ internal class testRegexDmnNmbrRangeEncoder : IEncoder<ItestRegexDmnNmbrRange>
   internal static testRegexDmnNmbrRangeEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnStrDescrEncoder : IEncoder<ItestDmnStrDescr>
 {
   public IGqlpValue Encode(ItestDmnStrDescr input)
@@ -399,6 +451,7 @@ internal class testDmnStrDescrEncoder : IEncoder<ItestDmnStrDescr>
   internal static testDmnStrDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnStrNonEmptyEncoder : IEncoder<ItestDmnStrNonEmpty>
 {
   public IGqlpValue Encode(ItestDmnStrNonEmpty input)
@@ -407,6 +460,7 @@ internal class testDmnStrNonEmptyEncoder : IEncoder<ItestDmnStrNonEmpty>
   internal static testDmnStrNonEmptyEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRegexDmnStrNonEmptyEncoder : IEncoder<ItestRegexDmnStrNonEmpty>
 {
   public IGqlpValue Encode(ItestRegexDmnStrNonEmpty input)
@@ -415,6 +469,7 @@ internal class testRegexDmnStrNonEmptyEncoder : IEncoder<ItestRegexDmnStrNonEmpt
   internal static testRegexDmnStrNonEmptyEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnStrPrntEncoder : IEncoder<ItestDmnStrPrnt>
 {
   public IGqlpValue Encode(ItestDmnStrPrnt input)
@@ -423,6 +478,7 @@ internal class testDmnStrPrntEncoder : IEncoder<ItestDmnStrPrnt>
   internal static testDmnStrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnStrPrntEncoder : IEncoder<ItestPrntDmnStrPrnt>
 {
   public IGqlpValue Encode(ItestPrntDmnStrPrnt input)
@@ -431,6 +487,7 @@ internal class testPrntDmnStrPrntEncoder : IEncoder<ItestPrntDmnStrPrnt>
   internal static testPrntDmnStrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRegexDmnStrPrntEncoder : IEncoder<ItestRegexDmnStrPrnt>
 {
   public IGqlpValue Encode(ItestRegexDmnStrPrnt input)
@@ -439,6 +496,7 @@ internal class testRegexDmnStrPrntEncoder : IEncoder<ItestRegexDmnStrPrnt>
   internal static testRegexDmnStrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnStrPrntDescrEncoder : IEncoder<ItestDmnStrPrntDescr>
 {
   public IGqlpValue Encode(ItestDmnStrPrntDescr input)
@@ -447,6 +505,7 @@ internal class testDmnStrPrntDescrEncoder : IEncoder<ItestDmnStrPrntDescr>
   internal static testDmnStrPrntDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnStrPrntDescrEncoder : IEncoder<ItestPrntDmnStrPrntDescr>
 {
   public IGqlpValue Encode(ItestPrntDmnStrPrntDescr input)
@@ -455,6 +514,7 @@ internal class testPrntDmnStrPrntDescrEncoder : IEncoder<ItestPrntDmnStrPrntDesc
   internal static testPrntDmnStrPrntDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDescrEncoder : IEncoder<testEnumDescr>
 {
   public IGqlpValue Encode(testEnumDescr input)
@@ -463,6 +523,7 @@ internal class testEnumDescrEncoder : IEncoder<testEnumDescr>
   internal static testEnumDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumPrntEncoder : IEncoder<testEnumPrnt>
 {
   public IGqlpValue Encode(testEnumPrnt input)
@@ -471,6 +532,7 @@ internal class testEnumPrntEncoder : IEncoder<testEnumPrnt>
   internal static testEnumPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntEnumPrntEncoder : IEncoder<testPrntEnumPrnt>
 {
   public IGqlpValue Encode(testPrntEnumPrnt input)
@@ -479,6 +541,7 @@ internal class testPrntEnumPrntEncoder : IEncoder<testPrntEnumPrnt>
   internal static testPrntEnumPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumPrntAliasEncoder : IEncoder<testEnumPrntAlias>
 {
   public IGqlpValue Encode(testEnumPrntAlias input)
@@ -487,6 +550,7 @@ internal class testEnumPrntAliasEncoder : IEncoder<testEnumPrntAlias>
   internal static testEnumPrntAliasEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntEnumPrntAliasEncoder : IEncoder<testPrntEnumPrntAlias>
 {
   public IGqlpValue Encode(testPrntEnumPrntAlias input)
@@ -495,6 +559,7 @@ internal class testPrntEnumPrntAliasEncoder : IEncoder<testPrntEnumPrntAlias>
   internal static testPrntEnumPrntAliasEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumPrntDescrEncoder : IEncoder<testEnumPrntDescr>
 {
   public IGqlpValue Encode(testEnumPrntDescr input)
@@ -503,6 +568,7 @@ internal class testEnumPrntDescrEncoder : IEncoder<testEnumPrntDescr>
   internal static testEnumPrntDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntEnumPrntDescrEncoder : IEncoder<testPrntEnumPrntDescr>
 {
   public IGqlpValue Encode(testPrntEnumPrntDescr input)
@@ -511,6 +577,7 @@ internal class testPrntEnumPrntDescrEncoder : IEncoder<testPrntEnumPrntDescr>
   internal static testPrntEnumPrntDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumPrntDupEncoder : IEncoder<testEnumPrntDup>
 {
   public IGqlpValue Encode(testEnumPrntDup input)
@@ -519,6 +586,7 @@ internal class testEnumPrntDupEncoder : IEncoder<testEnumPrntDup>
   internal static testEnumPrntDupEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntEnumPrntDupEncoder : IEncoder<testPrntEnumPrntDup>
 {
   public IGqlpValue Encode(testPrntEnumPrntDup input)
@@ -611,10 +679,11 @@ internal class testPrntUnionPrntDupEncoder(
   internal static testPrntUnionPrntDupEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test__SimpleEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test__SimpleEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest__SimpleEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest__SimpleEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnBoolDescr>(testDmnBoolDescrEncoder.Factory)
       .AddEncoder<ItestDmnBoolPrnt>(testDmnBoolPrntEncoder.Factory)
       .AddEncoder<ItestPrntDmnBoolPrnt>(testPrntDmnBoolPrntEncoder.Factory)

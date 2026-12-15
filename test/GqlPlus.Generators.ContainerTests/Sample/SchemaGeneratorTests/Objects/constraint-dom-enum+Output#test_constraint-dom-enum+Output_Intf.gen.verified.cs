@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-dom-enum+Output.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_dom_enum_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstDomEnumOutp
   : IGqlpInterfaceBase
 {
@@ -14,29 +18,34 @@ public interface ItestCnstDomEnumOutp
   ItestCnstDomEnumOutpObject? As_CnstDomEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstDomEnumOutpObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefCnstDomEnumOutp<TType>
   : IGqlpInterfaceBase
 {
   ItestRefCnstDomEnumOutpObject<TType>? As_RefCnstDomEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefCnstDomEnumOutpObject<TType>
   : IGqlpInterfaceBase
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum testEnumCnstDomEnumOutp
 {
   cnstDomEnumOutp,
   other,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestJustCnstDomEnumOutp
   : IGqlpDomainEnum
 {

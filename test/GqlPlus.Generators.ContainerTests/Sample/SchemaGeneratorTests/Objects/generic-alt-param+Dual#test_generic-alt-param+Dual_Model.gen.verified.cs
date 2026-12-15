@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-alt-param+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_param_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcAltParamDual
   : GqlpModelBase
   , ItestGnrcAltParamDual
@@ -15,6 +19,7 @@ public class testGnrcAltParamDual
   public ItestGnrcAltParamDualObject? As_GnrcAltParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcAltParamDualObject
   : GqlpModelBase
   , ItestGnrcAltParamDualObject
@@ -26,6 +31,7 @@ public class testGnrcAltParamDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcAltParamDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltParamDual<TRef>
@@ -34,6 +40,7 @@ public class testRefGnrcAltParamDual<TRef>
   public ItestRefGnrcAltParamDualObject<TRef>? As_RefGnrcAltParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcAltParamDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltParamDualObject<TRef>
@@ -45,6 +52,7 @@ public class testRefGnrcAltParamDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltGnrcAltParamDual
   : GqlpModelBase
   , ItestAltGnrcAltParamDual
@@ -53,6 +61,7 @@ public class testAltGnrcAltParamDual
   public ItestAltGnrcAltParamDualObject? As_AltGnrcAltParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltGnrcAltParamDualObject
   : GqlpModelBase
   , ItestAltGnrcAltParamDualObject

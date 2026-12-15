@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-alt-dual+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_dual_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testGnrcAltDualInpEncoder : IEncoder<ItestGnrcAltDualInpObject>
 {
   public IGqlpValue Encode(ItestGnrcAltDualInpObject input)
@@ -15,12 +19,14 @@ internal class testGnrcAltDualInpEncoder : IEncoder<ItestGnrcAltDualInpObject>
   internal static testGnrcAltDualInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefGnrcAltDualInpEncoder<TRef> : IEncoder<ItestRefGnrcAltDualInpObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefGnrcAltDualInpObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltGnrcAltDualInpEncoder : IEncoder<ItestAltGnrcAltDualInpObject>
 {
   public IGqlpValue Encode(ItestAltGnrcAltDualInpObject input)
@@ -30,10 +36,11 @@ internal class testAltGnrcAltDualInpEncoder : IEncoder<ItestAltGnrcAltDualInpObj
   internal static testAltGnrcAltDualInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_generic_alt_dual_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_generic_alt_dual_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_generic_alt_dual_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_generic_alt_dual_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestGnrcAltDualInpObject>(testGnrcAltDualInpEncoder.Factory)
       .AddEncoder<ItestAltGnrcAltDualInpObject>(testAltGnrcAltDualInpEncoder.Factory);
 }

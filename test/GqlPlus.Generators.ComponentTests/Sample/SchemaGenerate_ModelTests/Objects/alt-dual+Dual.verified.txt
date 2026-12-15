@@ -6,11 +6,15 @@ dual ObjDualAltDualDual { alt: Number | String }
 // Generated from Schema alt-dual+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-dual+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_dual_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltDualDual
   : Schema_alt-dual+Dual
   , ICmptAltDualDual
@@ -19,6 +23,7 @@ public class CmptAltDualDual
   public ICmptAltDualDualObject? As_AltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltDualDualObject
   : Schema_alt-dual+Dual
   , ICmptAltDualDualObject
@@ -30,6 +35,7 @@ public class CmptAltDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptObjDualAltDualDual
   : Schema_alt-dual+Dual
   , ICmptObjDualAltDualDual
@@ -38,6 +44,7 @@ public class CmptObjDualAltDualDual
   public ICmptObjDualAltDualDualObject? As_ObjDualAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptObjDualAltDualDualObject
   : Schema_alt-dual+Dual
   , ICmptObjDualAltDualDualObject

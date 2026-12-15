@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-enum-unique-parent.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_unique_parent;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumUnqPrntEncoder : IEncoder<ItestDmnEnumUnqPrnt>
 {
   public IGqlpValue Encode(ItestDmnEnumUnqPrnt input)
@@ -15,6 +19,7 @@ internal class testDmnEnumUnqPrntEncoder : IEncoder<ItestDmnEnumUnqPrnt>
   internal static testDmnEnumUnqPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumUnqPrntEncoder : IEncoder<testEnumDmnEnumUnqPrnt>
 {
   public IGqlpValue Encode(testEnumDmnEnumUnqPrnt input)
@@ -23,6 +28,7 @@ internal class testEnumDmnEnumUnqPrntEncoder : IEncoder<testEnumDmnEnumUnqPrnt>
   internal static testEnumDmnEnumUnqPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnEnumUnqPrntEncoder : IEncoder<testPrntDmnEnumUnqPrnt>
 {
   public IGqlpValue Encode(testPrntDmnEnumUnqPrnt input)
@@ -31,6 +37,7 @@ internal class testPrntDmnEnumUnqPrntEncoder : IEncoder<testPrntDmnEnumUnqPrnt>
   internal static testPrntDmnEnumUnqPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDupDmnEnumUnqPrntEncoder : IEncoder<testDupDmnEnumUnqPrnt>
 {
   public IGqlpValue Encode(testDupDmnEnumUnqPrnt input)
@@ -39,10 +46,11 @@ internal class testDupDmnEnumUnqPrntEncoder : IEncoder<testDupDmnEnumUnqPrnt>
   internal static testDupDmnEnumUnqPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_enum_unique_parentEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_enum_unique_parentEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_enum_unique_parentEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_enum_unique_parentEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnEnumUnqPrnt>(testDmnEnumUnqPrntEncoder.Factory)
       .AddEncoder<testEnumDmnEnumUnqPrnt>(testEnumDmnEnumUnqPrntEncoder.Factory)
       .AddEncoder<testPrntDmnEnumUnqPrnt>(testPrntDmnEnumUnqPrntEncoder.Factory)

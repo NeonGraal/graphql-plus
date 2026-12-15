@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field-object+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_object_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFieldObjInpDecoder : NullDecoder<ItestFieldObjInpObject>
 {
   public ItestFldFieldObjInp Field { get; set; } = default!;
@@ -14,6 +18,7 @@ internal class testFieldObjInpDecoder : NullDecoder<ItestFieldObjInpObject>
   internal static testFieldObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFldFieldObjInpDecoder : NullDecoder<ItestFldFieldObjInpObject>
 {
   public decimal Field { get; set; } = default!;
@@ -21,10 +26,11 @@ internal class testFldFieldObjInpDecoder : NullDecoder<ItestFldFieldObjInpObject
   internal static testFldFieldObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_field_object_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_field_object_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_field_object_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_field_object_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestFieldObjInpObject>(testFieldObjInpDecoder.Factory)
       .AddDecoder<ItestFldFieldObjInpObject>(testFldFieldObjInpDecoder.Factory);
 }

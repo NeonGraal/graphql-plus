@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Common.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Common;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_Type
   : IGqlpInterfaceBase
 {
@@ -24,41 +28,48 @@ public interface Itest_Type
   Itest_TypeObject? As__Type { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_TypeObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_BaseType<TTypeKind>
   : Itest_Aliased
 {
   Itest_BaseTypeObject<TTypeKind>? As__BaseType { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_BaseTypeObject<TTypeKind>
   : Itest_AliasedObject
 {
   TTypeKind TypeKind { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ChildType<TTypeKind,TParent>
   : Itest_BaseType<TTypeKind>
 {
   Itest_ChildTypeObject<TTypeKind,TParent>? As__ChildType { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ChildTypeObject<TTypeKind,TParent>
   : Itest_BaseTypeObject<TTypeKind>
 {
   TParent Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ParentType<TTypeKind,TItem,TAllItem>
   : Itest_ChildType<TTypeKind, Itest_Named>
 {
   Itest_ParentTypeObject<TTypeKind,TItem,TAllItem>? As__ParentType { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ParentTypeObject<TTypeKind,TItem,TAllItem>
   : Itest_ChildTypeObject<TTypeKind, Itest_Named>
 {
@@ -66,6 +77,7 @@ public interface Itest_ParentTypeObject<TTypeKind,TItem,TAllItem>
   ICollection<TAllItem> AllItems { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum test_SimpleKind
 {
   Basic,
@@ -75,6 +87,7 @@ public enum test_SimpleKind
   Union,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum test_TypeKind
 {
   Basic = test_SimpleKind.Basic,
@@ -87,18 +100,21 @@ public enum test_TypeKind
   Output,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_TypeRef<TTypeKind>
   : Itest_Named
 {
   Itest_TypeRefObject<TTypeKind>? As__TypeRef { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_TypeRefObject<TTypeKind>
   : Itest_NamedObject
 {
   TTypeKind TypeKind { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_TypeSimple
   : IGqlpInterfaceBase
 {
@@ -109,6 +125,7 @@ public interface Itest_TypeSimple
   Itest_TypeSimpleObject? As__TypeSimple { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_TypeSimpleObject
   : IGqlpInterfaceBase
 {

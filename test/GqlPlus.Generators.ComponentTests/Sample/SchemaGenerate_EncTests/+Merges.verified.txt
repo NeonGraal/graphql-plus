@@ -1,11 +1,15 @@
 ﻿// Generated from Schema +Merges
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_+Merges, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_Merges;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCtgrEncoder : IEncoder<ICmptCtgrObject>
 {
   public IGqlpValue Encode(ICmptCtgrObject input)
@@ -14,6 +18,7 @@ internal class CmptCtgrEncoder : IEncoder<ICmptCtgrObject>
   internal static CmptCtgrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCtgrAliasEncoder : IEncoder<ICmptCtgrAliasObject>
 {
   public IGqlpValue Encode(ICmptCtgrAliasObject input)
@@ -22,6 +27,7 @@ internal class CmptCtgrAliasEncoder : IEncoder<ICmptCtgrAliasObject>
   internal static CmptCtgrAliasEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCtgrDescrEncoder : IEncoder<ICmptCtgrDescrObject>
 {
   public IGqlpValue Encode(ICmptCtgrDescrObject input)
@@ -30,6 +36,7 @@ internal class CmptCtgrDescrEncoder : IEncoder<ICmptCtgrDescrObject>
   internal static CmptCtgrDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCtgrModEncoder : IEncoder<ICmptCtgrModObject>
 {
   public IGqlpValue Encode(ICmptCtgrModObject input)
@@ -38,6 +45,7 @@ internal class CmptCtgrModEncoder : IEncoder<ICmptCtgrModObject>
   internal static CmptCtgrModEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptInDrctParamEncoder : IEncoder<ICmptInDrctParamObject>
 {
   public IGqlpValue Encode(ICmptInDrctParamObject input)
@@ -46,6 +54,7 @@ internal class CmptInDrctParamEncoder : IEncoder<ICmptInDrctParamObject>
   internal static CmptInDrctParamEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnAliasEncoder : IEncoder<ICmptDmnAlias>
 {
   public IGqlpValue Encode(ICmptDmnAlias input)
@@ -54,6 +63,7 @@ internal class CmptDmnAliasEncoder : IEncoder<ICmptDmnAlias>
   internal static CmptDmnAliasEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnBoolEncoder : IEncoder<ICmptDmnBool>
 {
   public IGqlpValue Encode(ICmptDmnBool input)
@@ -62,6 +72,7 @@ internal class CmptDmnBoolEncoder : IEncoder<ICmptDmnBool>
   internal static CmptDmnBoolEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnBoolDiffEncoder : IEncoder<ICmptDmnBoolDiff>
 {
   public IGqlpValue Encode(ICmptDmnBoolDiff input)
@@ -70,6 +81,7 @@ internal class CmptDmnBoolDiffEncoder : IEncoder<ICmptDmnBoolDiff>
   internal static CmptDmnBoolDiffEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnBoolSameEncoder : IEncoder<ICmptDmnBoolSame>
 {
   public IGqlpValue Encode(ICmptDmnBoolSame input)
@@ -78,6 +90,7 @@ internal class CmptDmnBoolSameEncoder : IEncoder<ICmptDmnBoolSame>
   internal static CmptDmnBoolSameEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumDiffEncoder : IEncoder<ICmptDmnEnumDiff>
 {
   public IGqlpValue Encode(ICmptDmnEnumDiff input)
@@ -86,6 +99,7 @@ internal class CmptDmnEnumDiffEncoder : IEncoder<ICmptDmnEnumDiff>
   internal static CmptDmnEnumDiffEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumSameEncoder : IEncoder<ICmptDmnEnumSame>
 {
   public IGqlpValue Encode(ICmptDmnEnumSame input)
@@ -94,6 +108,7 @@ internal class CmptDmnEnumSameEncoder : IEncoder<ICmptDmnEnumSame>
   internal static CmptDmnEnumSameEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnNmbrEncoder : IEncoder<ICmptDmnNmbr>
 {
   public IGqlpValue Encode(ICmptDmnNmbr input)
@@ -102,6 +117,7 @@ internal class CmptDmnNmbrEncoder : IEncoder<ICmptDmnNmbr>
   internal static CmptDmnNmbrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnNmbrDiffEncoder : IEncoder<ICmptDmnNmbrDiff>
 {
   public IGqlpValue Encode(ICmptDmnNmbrDiff input)
@@ -110,6 +126,7 @@ internal class CmptDmnNmbrDiffEncoder : IEncoder<ICmptDmnNmbrDiff>
   internal static CmptDmnNmbrDiffEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnNmbrSameEncoder : IEncoder<ICmptDmnNmbrSame>
 {
   public IGqlpValue Encode(ICmptDmnNmbrSame input)
@@ -118,6 +135,7 @@ internal class CmptDmnNmbrSameEncoder : IEncoder<ICmptDmnNmbrSame>
   internal static CmptDmnNmbrSameEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnStrEncoder : IEncoder<ICmptDmnStr>
 {
   public IGqlpValue Encode(ICmptDmnStr input)
@@ -126,6 +144,7 @@ internal class CmptDmnStrEncoder : IEncoder<ICmptDmnStr>
   internal static CmptDmnStrEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnStrDiffEncoder : IEncoder<ICmptDmnStrDiff>
 {
   public IGqlpValue Encode(ICmptDmnStrDiff input)
@@ -134,6 +153,7 @@ internal class CmptDmnStrDiffEncoder : IEncoder<ICmptDmnStrDiff>
   internal static CmptDmnStrDiffEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnStrSameEncoder : IEncoder<ICmptDmnStrSame>
 {
   public IGqlpValue Encode(ICmptDmnStrSame input)
@@ -142,6 +162,7 @@ internal class CmptDmnStrSameEncoder : IEncoder<ICmptDmnStrSame>
   internal static CmptDmnStrSameEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumAliasEncoder : IEncoder<CmptEnumAlias>
 {
   public IGqlpValue Encode(CmptEnumAlias input)
@@ -150,6 +171,7 @@ internal class CmptEnumAliasEncoder : IEncoder<CmptEnumAlias>
   internal static CmptEnumAliasEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDiffEncoder : IEncoder<CmptEnumDiff>
 {
   public IGqlpValue Encode(CmptEnumDiff input)
@@ -158,6 +180,7 @@ internal class CmptEnumDiffEncoder : IEncoder<CmptEnumDiff>
   internal static CmptEnumDiffEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumSameEncoder : IEncoder<CmptEnumSame>
 {
   public IGqlpValue Encode(CmptEnumSame input)
@@ -166,6 +189,7 @@ internal class CmptEnumSameEncoder : IEncoder<CmptEnumSame>
   internal static CmptEnumSameEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumSamePrntEncoder : IEncoder<CmptEnumSamePrnt>
 {
   public IGqlpValue Encode(CmptEnumSamePrnt input)
@@ -174,6 +198,7 @@ internal class CmptEnumSamePrntEncoder : IEncoder<CmptEnumSamePrnt>
   internal static CmptEnumSamePrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntEnumSamePrntEncoder : IEncoder<CmptPrntEnumSamePrnt>
 {
   public IGqlpValue Encode(CmptPrntEnumSamePrnt input)
@@ -182,6 +207,7 @@ internal class CmptPrntEnumSamePrntEncoder : IEncoder<CmptPrntEnumSamePrnt>
   internal static CmptPrntEnumSamePrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumValueAliasEncoder : IEncoder<CmptEnumValueAlias>
 {
   public IGqlpValue Encode(CmptEnumValueAlias input)
@@ -190,6 +216,7 @@ internal class CmptEnumValueAliasEncoder : IEncoder<CmptEnumValueAlias>
   internal static CmptEnumValueAliasEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjDualEncoder : IEncoder<ICmptObjDualObject>
 {
   public IGqlpValue Encode(ICmptObjDualObject input)
@@ -198,6 +225,7 @@ internal class CmptObjDualEncoder : IEncoder<ICmptObjDualObject>
   internal static CmptObjDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjInpEncoder : IEncoder<ICmptObjInpObject>
 {
   public IGqlpValue Encode(ICmptObjInpObject input)
@@ -206,6 +234,7 @@ internal class CmptObjInpEncoder : IEncoder<ICmptObjInpObject>
   internal static CmptObjInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjOutpEncoder : IEncoder<ICmptObjOutpObject>
 {
   public IGqlpValue Encode(ICmptObjOutpObject input)
@@ -214,6 +243,7 @@ internal class CmptObjOutpEncoder : IEncoder<ICmptObjOutpObject>
   internal static CmptObjOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjAliasDualEncoder : IEncoder<ICmptObjAliasDualObject>
 {
   public IGqlpValue Encode(ICmptObjAliasDualObject input)
@@ -222,6 +252,7 @@ internal class CmptObjAliasDualEncoder : IEncoder<ICmptObjAliasDualObject>
   internal static CmptObjAliasDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjAliasInpEncoder : IEncoder<ICmptObjAliasInpObject>
 {
   public IGqlpValue Encode(ICmptObjAliasInpObject input)
@@ -230,6 +261,7 @@ internal class CmptObjAliasInpEncoder : IEncoder<ICmptObjAliasInpObject>
   internal static CmptObjAliasInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjAliasOutpEncoder : IEncoder<ICmptObjAliasOutpObject>
 {
   public IGqlpValue Encode(ICmptObjAliasOutpObject input)
@@ -238,6 +270,7 @@ internal class CmptObjAliasOutpEncoder : IEncoder<ICmptObjAliasOutpObject>
   internal static CmptObjAliasOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjAltDualEncoder : IEncoder<ICmptObjAltDualObject>
 {
   public IGqlpValue Encode(ICmptObjAltDualObject input)
@@ -246,6 +279,7 @@ internal class CmptObjAltDualEncoder : IEncoder<ICmptObjAltDualObject>
   internal static CmptObjAltDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjAltDualTypeEncoder : IEncoder<ICmptObjAltDualTypeObject>
 {
   public IGqlpValue Encode(ICmptObjAltDualTypeObject input)
@@ -254,6 +288,7 @@ internal class CmptObjAltDualTypeEncoder : IEncoder<ICmptObjAltDualTypeObject>
   internal static CmptObjAltDualTypeEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjAltInpEncoder : IEncoder<ICmptObjAltInpObject>
 {
   public IGqlpValue Encode(ICmptObjAltInpObject input)
@@ -262,6 +297,7 @@ internal class CmptObjAltInpEncoder : IEncoder<ICmptObjAltInpObject>
   internal static CmptObjAltInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjAltInpTypeEncoder : IEncoder<ICmptObjAltInpTypeObject>
 {
   public IGqlpValue Encode(ICmptObjAltInpTypeObject input)
@@ -270,6 +306,7 @@ internal class CmptObjAltInpTypeEncoder : IEncoder<ICmptObjAltInpTypeObject>
   internal static CmptObjAltInpTypeEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjAltOutpEncoder : IEncoder<ICmptObjAltOutpObject>
 {
   public IGqlpValue Encode(ICmptObjAltOutpObject input)
@@ -278,6 +315,7 @@ internal class CmptObjAltOutpEncoder : IEncoder<ICmptObjAltOutpObject>
   internal static CmptObjAltOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjAltOutpTypeEncoder : IEncoder<ICmptObjAltOutpTypeObject>
 {
   public IGqlpValue Encode(ICmptObjAltOutpTypeObject input)
@@ -286,6 +324,7 @@ internal class CmptObjAltOutpTypeEncoder : IEncoder<ICmptObjAltOutpTypeObject>
   internal static CmptObjAltOutpTypeEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjAltEnumDualEncoder : IEncoder<ICmptObjAltEnumDualObject>
 {
   public IGqlpValue Encode(ICmptObjAltEnumDualObject input)
@@ -294,6 +333,7 @@ internal class CmptObjAltEnumDualEncoder : IEncoder<ICmptObjAltEnumDualObject>
   internal static CmptObjAltEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjAltEnumInpEncoder : IEncoder<ICmptObjAltEnumInpObject>
 {
   public IGqlpValue Encode(ICmptObjAltEnumInpObject input)
@@ -302,6 +342,7 @@ internal class CmptObjAltEnumInpEncoder : IEncoder<ICmptObjAltEnumInpObject>
   internal static CmptObjAltEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjAltEnumOutpEncoder : IEncoder<ICmptObjAltEnumOutpObject>
 {
   public IGqlpValue Encode(ICmptObjAltEnumOutpObject input)
@@ -310,6 +351,7 @@ internal class CmptObjAltEnumOutpEncoder : IEncoder<ICmptObjAltEnumOutpObject>
   internal static CmptObjAltEnumOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjCnstDualEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjCnstDualObject<TType>>
@@ -321,6 +363,7 @@ internal class CmptObjCnstDualEncoder<TType>(
       .AddEncoded("str", input.Str, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjCnstInpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjCnstInpObject<TType>>
@@ -332,6 +375,7 @@ internal class CmptObjCnstInpEncoder<TType>(
       .AddEncoded("str", input.Str, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjCnstOutpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjCnstOutpObject<TType>>
@@ -343,6 +387,7 @@ internal class CmptObjCnstOutpEncoder<TType>(
       .AddEncoded("str", input.Str, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjFieldDualObject>
@@ -355,6 +400,7 @@ internal class CmptObjFieldDualEncoder(
   internal static CmptObjFieldDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFldObjFieldDualEncoder : IEncoder<ICmptFldObjFieldDualObject>
 {
   public IGqlpValue Encode(ICmptFldObjFieldDualObject input)
@@ -363,6 +409,7 @@ internal class CmptFldObjFieldDualEncoder : IEncoder<ICmptFldObjFieldDualObject>
   internal static CmptFldObjFieldDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjFieldInpObject>
@@ -375,6 +422,7 @@ internal class CmptObjFieldInpEncoder(
   internal static CmptObjFieldInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFldObjFieldInpEncoder : IEncoder<ICmptFldObjFieldInpObject>
 {
   public IGqlpValue Encode(ICmptFldObjFieldInpObject input)
@@ -383,6 +431,7 @@ internal class CmptFldObjFieldInpEncoder : IEncoder<ICmptFldObjFieldInpObject>
   internal static CmptFldObjFieldInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjFieldOutpObject>
@@ -395,6 +444,7 @@ internal class CmptObjFieldOutpEncoder(
   internal static CmptObjFieldOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFldObjFieldOutpEncoder : IEncoder<ICmptFldObjFieldOutpObject>
 {
   public IGqlpValue Encode(ICmptFldObjFieldOutpObject input)
@@ -403,6 +453,7 @@ internal class CmptFldObjFieldOutpEncoder : IEncoder<ICmptFldObjFieldOutpObject>
   internal static CmptFldObjFieldOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldAliasDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjFieldAliasDualObject>
@@ -415,6 +466,7 @@ internal class CmptObjFieldAliasDualEncoder(
   internal static CmptObjFieldAliasDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFldObjFieldAliasDualEncoder : IEncoder<ICmptFldObjFieldAliasDualObject>
 {
   public IGqlpValue Encode(ICmptFldObjFieldAliasDualObject input)
@@ -423,6 +475,7 @@ internal class CmptFldObjFieldAliasDualEncoder : IEncoder<ICmptFldObjFieldAliasD
   internal static CmptFldObjFieldAliasDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldAliasInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjFieldAliasInpObject>
@@ -435,6 +488,7 @@ internal class CmptObjFieldAliasInpEncoder(
   internal static CmptObjFieldAliasInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFldObjFieldAliasInpEncoder : IEncoder<ICmptFldObjFieldAliasInpObject>
 {
   public IGqlpValue Encode(ICmptFldObjFieldAliasInpObject input)
@@ -443,6 +497,7 @@ internal class CmptFldObjFieldAliasInpEncoder : IEncoder<ICmptFldObjFieldAliasIn
   internal static CmptFldObjFieldAliasInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldAliasOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjFieldAliasOutpObject>
@@ -455,6 +510,7 @@ internal class CmptObjFieldAliasOutpEncoder(
   internal static CmptObjFieldAliasOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFldObjFieldAliasOutpEncoder : IEncoder<ICmptFldObjFieldAliasOutpObject>
 {
   public IGqlpValue Encode(ICmptFldObjFieldAliasOutpObject input)
@@ -463,6 +519,7 @@ internal class CmptFldObjFieldAliasOutpEncoder : IEncoder<ICmptFldObjFieldAliasO
   internal static CmptFldObjFieldAliasOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldEnumAliasDualEncoder : IEncoder<ICmptObjFieldEnumAliasDualObject>
 {
   public IGqlpValue Encode(ICmptObjFieldEnumAliasDualObject input)
@@ -472,6 +529,7 @@ internal class CmptObjFieldEnumAliasDualEncoder : IEncoder<ICmptObjFieldEnumAlia
   internal static CmptObjFieldEnumAliasDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldEnumAliasInpEncoder : IEncoder<ICmptObjFieldEnumAliasInpObject>
 {
   public IGqlpValue Encode(ICmptObjFieldEnumAliasInpObject input)
@@ -481,6 +539,7 @@ internal class CmptObjFieldEnumAliasInpEncoder : IEncoder<ICmptObjFieldEnumAlias
   internal static CmptObjFieldEnumAliasInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldEnumAliasOutpEncoder : IEncoder<ICmptObjFieldEnumAliasOutpObject>
 {
   public IGqlpValue Encode(ICmptObjFieldEnumAliasOutpObject input)
@@ -490,6 +549,7 @@ internal class CmptObjFieldEnumAliasOutpEncoder : IEncoder<ICmptObjFieldEnumAlia
   internal static CmptObjFieldEnumAliasOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldEnumValueDualEncoder : IEncoder<ICmptObjFieldEnumValueDualObject>
 {
   public IGqlpValue Encode(ICmptObjFieldEnumValueDualObject input)
@@ -499,6 +559,7 @@ internal class CmptObjFieldEnumValueDualEncoder : IEncoder<ICmptObjFieldEnumValu
   internal static CmptObjFieldEnumValueDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldEnumValueInpEncoder : IEncoder<ICmptObjFieldEnumValueInpObject>
 {
   public IGqlpValue Encode(ICmptObjFieldEnumValueInpObject input)
@@ -508,6 +569,7 @@ internal class CmptObjFieldEnumValueInpEncoder : IEncoder<ICmptObjFieldEnumValue
   internal static CmptObjFieldEnumValueInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldEnumValueOutpEncoder : IEncoder<ICmptObjFieldEnumValueOutpObject>
 {
   public IGqlpValue Encode(ICmptObjFieldEnumValueOutpObject input)
@@ -517,6 +579,7 @@ internal class CmptObjFieldEnumValueOutpEncoder : IEncoder<ICmptObjFieldEnumValu
   internal static CmptObjFieldEnumValueOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldTypeAliasDualEncoder : IEncoder<ICmptObjFieldTypeAliasDualObject>
 {
   public IGqlpValue Encode(ICmptObjFieldTypeAliasDualObject input)
@@ -526,6 +589,7 @@ internal class CmptObjFieldTypeAliasDualEncoder : IEncoder<ICmptObjFieldTypeAlia
   internal static CmptObjFieldTypeAliasDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldTypeAliasInpEncoder : IEncoder<ICmptObjFieldTypeAliasInpObject>
 {
   public IGqlpValue Encode(ICmptObjFieldTypeAliasInpObject input)
@@ -535,6 +599,7 @@ internal class CmptObjFieldTypeAliasInpEncoder : IEncoder<ICmptObjFieldTypeAlias
   internal static CmptObjFieldTypeAliasInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldTypeAliasOutpEncoder : IEncoder<ICmptObjFieldTypeAliasOutpObject>
 {
   public IGqlpValue Encode(ICmptObjFieldTypeAliasOutpObject input)
@@ -544,6 +609,7 @@ internal class CmptObjFieldTypeAliasOutpEncoder : IEncoder<ICmptObjFieldTypeAlia
   internal static CmptObjFieldTypeAliasOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjParamDualEncoder<TTest,TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjParamDualObject<TTest,TType>>
@@ -556,6 +622,7 @@ internal class CmptObjParamDualEncoder<TTest,TType>(
       .AddEncoded("type", input.Type, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjParamInpEncoder<TTest,TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjParamInpObject<TTest,TType>>
@@ -568,6 +635,7 @@ internal class CmptObjParamInpEncoder<TTest,TType>(
       .AddEncoded("type", input.Type, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjParamOutpEncoder<TTest,TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjParamOutpObject<TTest,TType>>
@@ -580,6 +648,7 @@ internal class CmptObjParamOutpEncoder<TTest,TType>(
       .AddEncoded("type", input.Type, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjParamDupDualEncoder<TTest>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjParamDupDualObject<TTest>>
@@ -591,6 +660,7 @@ internal class CmptObjParamDupDualEncoder<TTest>(
       .AddEncoded("type", input.Type, _test);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjParamDupInpEncoder<TTest>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjParamDupInpObject<TTest>>
@@ -602,6 +672,7 @@ internal class CmptObjParamDupInpEncoder<TTest>(
       .AddEncoded("type", input.Type, _test);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjParamDupOutpEncoder<TTest>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjParamDupOutpObject<TTest>>
@@ -613,6 +684,7 @@ internal class CmptObjParamDupOutpEncoder<TTest>(
       .AddEncoded("type", input.Type, _test);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjPrntDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjPrntDualObject>
@@ -624,6 +696,7 @@ internal class CmptObjPrntDualEncoder(
   internal static CmptObjPrntDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefObjPrntDualEncoder : IEncoder<ICmptRefObjPrntDualObject>
 {
   public IGqlpValue Encode(ICmptRefObjPrntDualObject input)
@@ -632,6 +705,7 @@ internal class CmptRefObjPrntDualEncoder : IEncoder<ICmptRefObjPrntDualObject>
   internal static CmptRefObjPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjPrntInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjPrntInpObject>
@@ -643,6 +717,7 @@ internal class CmptObjPrntInpEncoder(
   internal static CmptObjPrntInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefObjPrntInpEncoder : IEncoder<ICmptRefObjPrntInpObject>
 {
   public IGqlpValue Encode(ICmptRefObjPrntInpObject input)
@@ -651,6 +726,7 @@ internal class CmptRefObjPrntInpEncoder : IEncoder<ICmptRefObjPrntInpObject>
   internal static CmptRefObjPrntInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjPrntOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjPrntOutpObject>
@@ -662,6 +738,7 @@ internal class CmptObjPrntOutpEncoder(
   internal static CmptObjPrntOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefObjPrntOutpEncoder : IEncoder<ICmptRefObjPrntOutpObject>
 {
   public IGqlpValue Encode(ICmptRefObjPrntOutpObject input)
@@ -670,6 +747,7 @@ internal class CmptRefObjPrntOutpEncoder : IEncoder<ICmptRefObjPrntOutpObject>
   internal static CmptRefObjPrntOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptOpEncoder : IEncoder<ICmptOpObject>
 {
   public IGqlpValue Encode(ICmptOpObject input)
@@ -678,6 +756,7 @@ internal class CmptOpEncoder : IEncoder<ICmptOpObject>
   internal static CmptOpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptOutpFieldParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptOutpFieldParamObject>
@@ -690,6 +769,7 @@ internal class CmptOutpFieldParamEncoder(
   internal static CmptOutpFieldParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptOutpFieldParam1Encoder : IEncoder<ICmptOutpFieldParam1Object>
 {
   public IGqlpValue Encode(ICmptOutpFieldParam1Object input)
@@ -698,6 +778,7 @@ internal class CmptOutpFieldParam1Encoder : IEncoder<ICmptOutpFieldParam1Object>
   internal static CmptOutpFieldParam1Encoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptOutpFieldParam2Encoder : IEncoder<ICmptOutpFieldParam2Object>
 {
   public IGqlpValue Encode(ICmptOutpFieldParam2Object input)
@@ -706,6 +787,7 @@ internal class CmptOutpFieldParam2Encoder : IEncoder<ICmptOutpFieldParam2Object>
   internal static CmptOutpFieldParam2Encoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFldOutpFieldParamEncoder : IEncoder<ICmptFldOutpFieldParamObject>
 {
   public IGqlpValue Encode(ICmptFldOutpFieldParamObject input)
@@ -778,10 +860,11 @@ internal class CmptPrntUnionSamePrntEncoder(
   internal static CmptPrntUnionSamePrntEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Schema_MergesEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_MergesEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_MergesEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_MergesEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCtgrObject>(CmptCtgrEncoder.Factory)
       .AddEncoder<ICmptCtgrAliasObject>(CmptCtgrAliasEncoder.Factory)
       .AddEncoder<ICmptCtgrDescrObject>(CmptCtgrDescrEncoder.Factory)

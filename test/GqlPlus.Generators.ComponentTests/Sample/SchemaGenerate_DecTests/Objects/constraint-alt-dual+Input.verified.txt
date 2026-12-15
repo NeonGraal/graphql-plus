@@ -8,27 +8,34 @@ input AltCnstAltDualInp { :PrntCnstAltDualInp alt: Number }
 // Generated from Schema constraint-alt-dual+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-alt-dual+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_dual_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstAltDualInpDecoder : NullDecoder<ICmptCnstAltDualInpObject>
 {
 
   internal static CmptCnstAltDualInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstAltDualInpDecoder<TRef>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntCnstAltDualInpDecoder : NullDecoder<ICmptPrntCnstAltDualInpObject>
 {
 
   internal static CmptPrntCnstAltDualInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltCnstAltDualInpDecoder : NullDecoder<ICmptAltCnstAltDualInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -36,10 +43,11 @@ internal class CmptAltCnstAltDualInpDecoder : NullDecoder<ICmptAltCnstAltDualInp
   internal static CmptAltCnstAltDualInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_alt_dual_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_alt_dual_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_alt_dual_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_alt_dual_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptCnstAltDualInpObject>(CmptCnstAltDualInpDecoder.Factory)
       .AddDecoder<ICmptPrntCnstAltDualInpObject>(CmptPrntCnstAltDualInpDecoder.Factory)
       .AddDecoder<ICmptAltCnstAltDualInpObject>(CmptAltCnstAltDualInpDecoder.Factory);

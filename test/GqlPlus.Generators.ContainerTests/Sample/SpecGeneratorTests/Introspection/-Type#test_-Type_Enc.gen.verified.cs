@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}-Type.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp__Type;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_TypeEncoder : IEncoder<Itest_TypeObject>
 {
   public IGqlpValue Encode(Itest_TypeObject input)
@@ -15,6 +19,7 @@ internal class test_TypeEncoder : IEncoder<Itest_TypeObject>
   internal static test_TypeEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_BaseTypeEncoder<TTypeKind>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_BaseTypeObject<TTypeKind>>
@@ -26,6 +31,7 @@ internal class test_BaseTypeEncoder<TTypeKind>(
       .AddEncoded("typeKind", input.TypeKind, _typeKind);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_ChildTypeEncoder<TTypeKind,TParent>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ChildTypeObject<TTypeKind,TParent>>
@@ -37,6 +43,7 @@ internal class test_ChildTypeEncoder<TTypeKind,TParent>(
       .AddEncoded("parent", input.Parent, _parent);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_ParentTypeEncoder<TTypeKind,TItem,TAllItem>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ParentTypeObject<TTypeKind,TItem,TAllItem>>
@@ -50,6 +57,7 @@ internal class test_ParentTypeEncoder<TTypeKind,TItem,TAllItem>(
       .AddList("allItems", input.AllItems, _allItem);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_SimpleKindEncoder : IEncoder<test_SimpleKind>
 {
   public IGqlpValue Encode(test_SimpleKind input)
@@ -58,6 +66,7 @@ internal class test_SimpleKindEncoder : IEncoder<test_SimpleKind>
   internal static test_SimpleKindEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_TypeKindEncoder : IEncoder<test_TypeKind>
 {
   public IGqlpValue Encode(test_TypeKind input)
@@ -66,6 +75,7 @@ internal class test_TypeKindEncoder : IEncoder<test_TypeKind>
   internal static test_TypeKindEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_TypeRefEncoder<TTypeKind>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_TypeRefObject<TTypeKind>>
@@ -77,6 +87,7 @@ internal class test_TypeRefEncoder<TTypeKind>(
       .AddEncoded("typeKind", input.TypeKind, _typeKind);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_TypeSimpleEncoder : IEncoder<Itest_TypeSimpleObject>
 {
   public IGqlpValue Encode(Itest_TypeSimpleObject input)
@@ -85,6 +96,7 @@ internal class test_TypeSimpleEncoder : IEncoder<Itest_TypeSimpleObject>
   internal static test_TypeSimpleEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_CollectionsEncoder : IEncoder<Itest_CollectionsObject>
 {
   public IGqlpValue Encode(Itest_CollectionsObject input)
@@ -93,6 +105,7 @@ internal class test_CollectionsEncoder : IEncoder<Itest_CollectionsObject>
   internal static test_CollectionsEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_ModifierKeyedEncoder<TModifierKind>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ModifierKeyedObject<TModifierKind>>
@@ -105,6 +118,7 @@ internal class test_ModifierKeyedEncoder<TModifierKind>(
       .Add("isOptional", input.IsOptional.Encode());
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_ModifiersEncoder : IEncoder<Itest_ModifiersObject>
 {
   public IGqlpValue Encode(Itest_ModifiersObject input)
@@ -113,6 +127,7 @@ internal class test_ModifiersEncoder : IEncoder<Itest_ModifiersObject>
   internal static test_ModifiersEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_ModifierKindEncoder : IEncoder<test_ModifierKind>
 {
   public IGqlpValue Encode(test_ModifierKind input)
@@ -121,6 +136,7 @@ internal class test_ModifierKindEncoder : IEncoder<test_ModifierKind>
   internal static test_ModifierKindEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_ModifierEncoder<TModifierKind>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ModifierObject<TModifierKind>>
@@ -131,10 +147,11 @@ internal class test_ModifierEncoder<TModifierKind>(
       .AddEncoded("modifierKind", input.ModifierKind, _modifierKind);
 }
 
-internal static class test__TypeEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test__TypeEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest__TypeEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest__TypeEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<Itest_TypeObject>(test_TypeEncoder.Factory)
       .AddEncoder<test_SimpleKind>(test_SimpleKindEncoder.Factory)
       .AddEncoder<test_TypeKind>(test_TypeKindEncoder.Factory)

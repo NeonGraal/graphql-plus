@@ -6,22 +6,28 @@ dual RefPrntDescrDual { parent: Number | String }
 // Generated from Schema parent-descr+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_parent-descr+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_descr_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDescrDual
   : ICmptRefPrntDescrDual
 {
   ICmptPrntDescrDualObject? As_PrntDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDescrDualObject
   : ICmptRefPrntDescrDualObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDescrDual
   : Schema_parent-descr+Dual
 {
@@ -29,6 +35,7 @@ public interface ICmptRefPrntDescrDual
   ICmptRefPrntDescrDualObject? As_RefPrntDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDescrDualObject
   : Schema_parent-descr+Dual
 {

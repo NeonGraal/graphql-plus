@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-parent-dual+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_dual_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testGnrcPrntDualOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestGnrcPrntDualOutpObject>
@@ -18,12 +22,14 @@ internal class testGnrcPrntDualOutpEncoder(
   internal static testGnrcPrntDualOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefGnrcPrntDualOutpEncoder<TRef> : IEncoder<ItestRefGnrcPrntDualOutpObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefGnrcPrntDualOutpObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltGnrcPrntDualOutpEncoder : IEncoder<ItestAltGnrcPrntDualOutpObject>
 {
   public IGqlpValue Encode(ItestAltGnrcPrntDualOutpObject input)
@@ -33,10 +39,11 @@ internal class testAltGnrcPrntDualOutpEncoder : IEncoder<ItestAltGnrcPrntDualOut
   internal static testAltGnrcPrntDualOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_generic_parent_dual_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_generic_parent_dual_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_generic_parent_dual_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_generic_parent_dual_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestGnrcPrntDualOutpObject>(testGnrcPrntDualOutpEncoder.Factory)
       .AddEncoder<ItestAltGnrcPrntDualOutpObject>(testAltGnrcPrntDualOutpEncoder.Factory);
 }

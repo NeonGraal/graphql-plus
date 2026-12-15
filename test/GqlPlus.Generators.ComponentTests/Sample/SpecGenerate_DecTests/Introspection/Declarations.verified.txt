@@ -37,17 +37,22 @@ input _TypeFilter {
 // Generated from Spec Declarations
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Declarations, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Declarations;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_NameDecoder : NullDecoder<ICmpt_Name>
 {
 
   internal static Cmpt_NameDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_FilterDecoder : NullDecoder<ICmpt_FilterObject>
 {
   public ICollection<ICmpt_NameFilter> Names { get; set; } = default!;
@@ -59,12 +64,14 @@ internal class Cmpt_FilterDecoder : NullDecoder<ICmpt_FilterObject>
   internal static Cmpt_FilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_NameFilterDecoder : NullDecoder<ICmpt_NameFilter>
 {
 
   internal static Cmpt_NameFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_CategoryFilterDecoder : NullDecoder<ICmpt_CategoryFilterObject>
 {
   public ICollection<ICmpt_Resolution> Resolutions { get; set; } = default!;
@@ -72,6 +79,7 @@ internal class Cmpt_CategoryFilterDecoder : NullDecoder<ICmpt_CategoryFilterObje
   internal static Cmpt_CategoryFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_TypeFilterDecoder : NullDecoder<ICmpt_TypeFilterObject>
 {
   public ICollection<ICmpt_TypeKind> Kinds { get; set; } = default!;
@@ -79,10 +87,11 @@ internal class Cmpt_TypeFilterDecoder : NullDecoder<ICmpt_TypeFilterObject>
   internal static Cmpt_TypeFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Spec_DeclarationsDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Spec_DeclarationsDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Spec_DeclarationsDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Spec_DeclarationsDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmpt_Name>(Cmpt_NameDecoder.Factory)
       .AddDecoder<ICmpt_FilterObject>(Cmpt_FilterDecoder.Factory)
       .AddDecoder<ICmpt_NameFilter>(Cmpt_NameFilterDecoder.Factory)

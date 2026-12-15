@@ -26,11 +26,15 @@ dual _OpSpread {
 // Generated from Spec Selections
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Selections, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Selections;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OpSelectionEncoder : IEncoder<ICmpt_OpSelectionObject>
 {
   public IGqlpValue Encode(ICmpt_OpSelectionObject input)
@@ -39,6 +43,7 @@ internal class Cmpt_OpSelectionEncoder : IEncoder<ICmpt_OpSelectionObject>
   internal static Cmpt_OpSelectionEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OpFieldEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpFieldObject>
@@ -56,6 +61,7 @@ internal class Cmpt_OpFieldEncoder(
   internal static Cmpt_OpFieldEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OpInlineEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpInlineObject>
@@ -70,6 +76,7 @@ internal class Cmpt_OpInlineEncoder(
   internal static Cmpt_OpInlineEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OpSpreadEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpSpreadObject>
@@ -84,10 +91,11 @@ internal class Cmpt_OpSpreadEncoder(
   internal static Cmpt_OpSpreadEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Spec_SelectionsEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Spec_SelectionsEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Spec_SelectionsEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Spec_SelectionsEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmpt_OpSelectionObject>(Cmpt_OpSelectionEncoder.Factory)
       .AddEncoder<ICmpt_OpFieldObject>(Cmpt_OpFieldEncoder.Factory)
       .AddEncoder<ICmpt_OpInlineObject>(Cmpt_OpInlineEncoder.Factory)

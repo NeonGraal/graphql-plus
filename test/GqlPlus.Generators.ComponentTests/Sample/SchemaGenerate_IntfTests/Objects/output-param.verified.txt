@@ -7,17 +7,22 @@ input InOutpParam { param: Number | String }
 // Generated from Schema output-param
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_output-param, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_param;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParam
   : Schema_output-param
 {
   ICmptOutpParamObject? As_OutpParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamObject
   : Schema_output-param
 {
@@ -25,17 +30,20 @@ public interface ICmptOutpParamObject
   ICmptFldOutpParam? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpParam
   : Schema_output-param
 {
   ICmptFldOutpParamObject? As_FldOutpParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpParamObject
   : Schema_output-param
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParam
   : Schema_output-param
 {
@@ -43,6 +51,7 @@ public interface ICmptInOutpParam
   ICmptInOutpParamObject? As_InOutpParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamObject
   : Schema_output-param
 {

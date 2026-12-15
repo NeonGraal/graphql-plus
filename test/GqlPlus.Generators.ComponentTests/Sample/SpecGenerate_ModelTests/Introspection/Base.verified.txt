@@ -72,11 +72,15 @@ output _ForParam<$type:_ObjFieldType> {
 // Generated from Spec Base
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Base, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Base;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjectKind
   : GqlpDomainEnum
   , ICmpt_ObjectKind
@@ -84,6 +88,7 @@ public class Cmpt_ObjectKind
   public new Cmpt_TypeKind? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_TypeObject<TObjectKind,TField>
   : Cmpt_ChildType<TObjectKind, ICmpt_ObjBase>
   , ICmpt_TypeObject<TObjectKind,TField>
@@ -91,6 +96,7 @@ public class Cmpt_TypeObject<TObjectKind,TField>
   public ICmpt_TypeObjectObject<TObjectKind,TField>? As__TypeObject { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_TypeObjectObject<TObjectKind,TField>
   : Cmpt_ChildTypeObject<TObjectKind, ICmpt_ObjBase>
   , ICmpt_TypeObjectObject<TObjectKind,TField>
@@ -117,6 +123,7 @@ public class Cmpt_TypeObjectObject<TObjectKind,TField>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjTypeParam
   : Cmpt_Named
   , ICmpt_ObjTypeParam
@@ -124,6 +131,7 @@ public class Cmpt_ObjTypeParam
   public ICmpt_ObjTypeParamObject? As__ObjTypeParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjTypeParamObject
   : Cmpt_NamedObject
   , ICmpt_ObjTypeParamObject
@@ -138,6 +146,7 @@ public class Cmpt_ObjTypeParamObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjBase
   : Cmpt_Named
   , ICmpt_ObjBase
@@ -146,6 +155,7 @@ public class Cmpt_ObjBase
   public ICmpt_ObjBaseObject? As__ObjBase { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjBaseObject
   : Cmpt_NamedObject
   , ICmpt_ObjBaseObject
@@ -160,6 +170,7 @@ public class Cmpt_ObjBaseObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjTypeArg
   : Cmpt_TypeRef<ICmpt_TypeKind>
   , ICmpt_ObjTypeArg
@@ -168,6 +179,7 @@ public class Cmpt_ObjTypeArg
   public ICmpt_ObjTypeArgObject? As__ObjTypeArg { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjTypeArgObject
   : Cmpt_TypeRefObject<ICmpt_TypeKind>
   , ICmpt_ObjTypeArgObject
@@ -180,6 +192,7 @@ public class Cmpt_ObjTypeArgObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_TypeParam
   : Cmpt_Described
   , ICmpt_TypeParam
@@ -187,6 +200,7 @@ public class Cmpt_TypeParam
   public ICmpt_TypeParamObject? As__TypeParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_TypeParamObject
   : Cmpt_DescribedObject
   , ICmpt_TypeParamObject
@@ -201,6 +215,7 @@ public class Cmpt_TypeParamObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjAlternate
   : Spec_Base
   , ICmpt_ObjAlternate
@@ -209,6 +224,7 @@ public class Cmpt_ObjAlternate
   public ICmpt_ObjAlternateObject? As__ObjAlternate { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjAlternateObject
   : Spec_Base
   , ICmpt_ObjAlternateObject
@@ -226,6 +242,7 @@ public class Cmpt_ObjAlternateObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjAlternateEnum
   : Cmpt_TypeRef<ICmpt_TypeKind>
   , ICmpt_ObjAlternateEnum
@@ -233,6 +250,7 @@ public class Cmpt_ObjAlternateEnum
   public ICmpt_ObjAlternateEnumObject? As__ObjAlternateEnum { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjAlternateEnumObject
   : Cmpt_TypeRefObject<ICmpt_TypeKind>
   , ICmpt_ObjAlternateEnumObject
@@ -247,6 +265,7 @@ public class Cmpt_ObjAlternateEnumObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjectFor<TFor>
   : Spec_Base
   , ICmpt_ObjectFor<TFor>
@@ -255,6 +274,7 @@ public class Cmpt_ObjectFor<TFor>
   public ICmpt_ObjectForObject<TFor>? As__ObjectFor { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjectForObject<TFor>
   : Spec_Base
   , ICmpt_ObjectForObject<TFor>
@@ -269,6 +289,7 @@ public class Cmpt_ObjectForObject<TFor>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjField<TType>
   : Cmpt_Aliased
   , ICmpt_ObjField<TType>
@@ -276,6 +297,7 @@ public class Cmpt_ObjField<TType>
   public ICmpt_ObjFieldObject<TType>? As__ObjField { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjFieldObject<TType>
   : Cmpt_AliasedObject
   , ICmpt_ObjFieldObject<TType>
@@ -290,6 +312,7 @@ public class Cmpt_ObjFieldObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjFieldType
   : Cmpt_ObjBase
   , ICmpt_ObjFieldType
@@ -298,6 +321,7 @@ public class Cmpt_ObjFieldType
   public ICmpt_ObjFieldTypeObject? As__ObjFieldType { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjFieldTypeObject
   : Cmpt_ObjBaseObject
   , ICmpt_ObjFieldTypeObject
@@ -313,6 +337,7 @@ public class Cmpt_ObjFieldTypeObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjFieldEnum
   : Cmpt_TypeRef<ICmpt_TypeKind>
   , ICmpt_ObjFieldEnum
@@ -320,6 +345,7 @@ public class Cmpt_ObjFieldEnum
   public ICmpt_ObjFieldEnumObject? As__ObjFieldEnum { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ObjFieldEnumObject
   : Cmpt_TypeRefObject<ICmpt_TypeKind>
   , ICmpt_ObjFieldEnumObject
@@ -334,6 +360,7 @@ public class Cmpt_ObjFieldEnumObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ForParam<TType>
   : Spec_Base
   , ICmpt_ForParam<TType>
@@ -343,6 +370,7 @@ public class Cmpt_ForParam<TType>
   public ICmpt_ForParamObject<TType>? As__ForParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ForParamObject<TType>
   : Spec_Base
   , ICmpt_ForParamObject<TType>

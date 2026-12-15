@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}object-param-dup+Dual.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_param_dup_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestObjParamDupDual<TTest>
   : IGqlpInterfaceBase
 {
   ItestObjParamDupDualObject<TTest>? As_ObjParamDupDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestObjParamDupDualObject<TTest>
   : IGqlpInterfaceBase
 {

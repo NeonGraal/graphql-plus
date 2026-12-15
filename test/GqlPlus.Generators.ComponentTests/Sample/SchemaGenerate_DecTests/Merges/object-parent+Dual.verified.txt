@@ -7,27 +7,33 @@ dual RefObjPrntDual { }
 // Generated from Schema object-parent+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-parent+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_parent_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjPrntDualDecoder : NullDecoder<ICmptObjPrntDualObject>
 {
 
   internal static CmptObjPrntDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefObjPrntDualDecoder : NullDecoder<ICmptRefObjPrntDualObject>
 {
 
   internal static CmptRefObjPrntDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_object_parent_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_object_parent_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_object_parent_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_object_parent_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptObjPrntDualObject>(CmptObjPrntDualDecoder.Factory)
       .AddDecoder<ICmptRefObjPrntDualObject>(CmptRefObjPrntDualDecoder.Factory);
 }

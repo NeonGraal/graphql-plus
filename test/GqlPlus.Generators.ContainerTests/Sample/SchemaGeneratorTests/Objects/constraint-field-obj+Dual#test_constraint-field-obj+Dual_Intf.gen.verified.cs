@@ -2,34 +2,42 @@
 // Generated from {CurrentDirectory}constraint-field-obj+Dual.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_obj_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstFieldObjDual
   : ItestRefCnstFieldObjDual<ItestAltCnstFieldObjDual>
 {
   ItestCnstFieldObjDualObject? As_CnstFieldObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstFieldObjDualObject
   : ItestRefCnstFieldObjDualObject<ItestAltCnstFieldObjDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefCnstFieldObjDual<TRef>
   : IGqlpInterfaceBase
 {
   ItestRefCnstFieldObjDualObject<TRef>? As_RefCnstFieldObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefCnstFieldObjDualObject<TRef>
   : IGqlpInterfaceBase
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestPrntCnstFieldObjDual
   : IGqlpInterfaceBase
 {
@@ -37,17 +45,20 @@ public interface ItestPrntCnstFieldObjDual
   ItestPrntCnstFieldObjDualObject? As_PrntCnstFieldObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestPrntCnstFieldObjDualObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltCnstFieldObjDual
   : ItestPrntCnstFieldObjDual
 {
   ItestAltCnstFieldObjDualObject? As_AltCnstFieldObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltCnstFieldObjDualObject
   : ItestPrntCnstFieldObjDualObject
 {

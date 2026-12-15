@@ -7,11 +7,15 @@ input RefObjPrntInp { }
 // Generated from Schema object-parent+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-parent+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_parent_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptObjPrntInp
   : CmptRefObjPrntInp
   , ICmptObjPrntInp
@@ -19,6 +23,7 @@ public class CmptObjPrntInp
   public ICmptObjPrntInpObject? As_ObjPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptObjPrntInpObject
   : CmptRefObjPrntInpObject
   , ICmptObjPrntInpObject
@@ -30,6 +35,7 @@ public class CmptObjPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefObjPrntInp
   : Schema_object-parent+Input
   , ICmptRefObjPrntInp
@@ -37,6 +43,7 @@ public class CmptRefObjPrntInp
   public ICmptRefObjPrntInpObject? As_RefObjPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefObjPrntInpObject
   : Schema_object-parent+Input
   , ICmptRefObjPrntInpObject

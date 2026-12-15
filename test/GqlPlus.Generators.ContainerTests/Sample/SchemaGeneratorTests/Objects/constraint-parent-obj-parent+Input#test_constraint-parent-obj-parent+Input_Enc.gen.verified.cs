@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-parent-obj-parent+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_parent_obj_parent_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCnstPrntObjPrntInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCnstPrntObjPrntInpObject>
@@ -18,12 +22,14 @@ internal class testCnstPrntObjPrntInpEncoder(
   internal static testCnstPrntObjPrntInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefCnstPrntObjPrntInpEncoder<TRef> : IEncoder<ItestRefCnstPrntObjPrntInpObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefCnstPrntObjPrntInpObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntCnstPrntObjPrntInpEncoder : IEncoder<ItestPrntCnstPrntObjPrntInpObject>
 {
   public IGqlpValue Encode(ItestPrntCnstPrntObjPrntInpObject input)
@@ -32,6 +38,7 @@ internal class testPrntCnstPrntObjPrntInpEncoder : IEncoder<ItestPrntCnstPrntObj
   internal static testPrntCnstPrntObjPrntInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltCnstPrntObjPrntInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestAltCnstPrntObjPrntInpObject>
@@ -44,10 +51,11 @@ internal class testAltCnstPrntObjPrntInpEncoder(
   internal static testAltCnstPrntObjPrntInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_constraint_parent_obj_parent_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_constraint_parent_obj_parent_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_constraint_parent_obj_parent_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_constraint_parent_obj_parent_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCnstPrntObjPrntInpObject>(testCnstPrntObjPrntInpEncoder.Factory)
       .AddEncoder<ItestPrntCnstPrntObjPrntInpObject>(testPrntCnstPrntObjPrntInpEncoder.Factory)
       .AddEncoder<ItestAltCnstPrntObjPrntInpObject>(testAltCnstPrntObjPrntInpEncoder.Factory);

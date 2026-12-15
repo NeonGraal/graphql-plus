@@ -8,22 +8,28 @@ enum ParentGnrcPrntEnumChildInp { gnrcPrntEnumChildInpParent }
 // Generated from Schema generic-parent-enum-child+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-enum-child+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_enum_child_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptGnrcPrntEnumChildInpDecoder : NullDecoder<ICmptGnrcPrntEnumChildInpObject>
 {
 
   internal static CmptGnrcPrntEnumChildInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFieldGnrcPrntEnumChildInpDecoder<TRef>
 {
   public TRef Field { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumGnrcPrntEnumChildInpDecoder : NullDecoder<CmptEnumGnrcPrntEnumChildInp>
 {
   public string gnrcPrntEnumChildInpParent { get; set; } = default!;
@@ -32,6 +38,7 @@ internal class CmptEnumGnrcPrntEnumChildInpDecoder : NullDecoder<CmptEnumGnrcPrn
   internal static CmptEnumGnrcPrntEnumChildInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptParentGnrcPrntEnumChildInpDecoder : NullDecoder<CmptParentGnrcPrntEnumChildInp>
 {
   public string gnrcPrntEnumChildInpParent { get; set; } = default!;
@@ -39,10 +46,11 @@ internal class CmptParentGnrcPrntEnumChildInpDecoder : NullDecoder<CmptParentGnr
   internal static CmptParentGnrcPrntEnumChildInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_parent_enum_child_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_generic_parent_enum_child_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_generic_parent_enum_child_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_generic_parent_enum_child_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptGnrcPrntEnumChildInpObject>(CmptGnrcPrntEnumChildInpDecoder.Factory)
       .AddDecoder<CmptEnumGnrcPrntEnumChildInp>(CmptEnumGnrcPrntEnumChildInpDecoder.Factory)
       .AddDecoder<CmptParentGnrcPrntEnumChildInp>(CmptParentGnrcPrntEnumChildInpDecoder.Factory);

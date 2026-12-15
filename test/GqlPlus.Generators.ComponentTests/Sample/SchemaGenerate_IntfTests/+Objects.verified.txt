@@ -1,11 +1,15 @@
 ﻿// Generated from Schema +Objects
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_+Objects, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_Objects;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDual
   : Schema_+Objects
 {
@@ -13,11 +17,13 @@ public interface ICmptAltDual
   ICmptAltDualObject? As_AltDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltDual
   : Schema_+Objects
 {
@@ -25,12 +31,14 @@ public interface ICmptAltAltDual
   ICmptAltAltDualObject? As_AltAltDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltDualObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltInp
   : Schema_+Objects
 {
@@ -38,11 +46,13 @@ public interface ICmptAltInp
   ICmptAltInpObject? As_AltInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltInp
   : Schema_+Objects
 {
@@ -50,12 +60,14 @@ public interface ICmptAltAltInp
   ICmptAltAltInpObject? As_AltAltInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltInpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltOutp
   : Schema_+Objects
 {
@@ -63,11 +75,13 @@ public interface ICmptAltOutp
   ICmptAltOutpObject? As_AltOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltOutp
   : Schema_+Objects
 {
@@ -75,12 +89,14 @@ public interface ICmptAltAltOutp
   ICmptAltAltOutpObject? As_AltAltOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltOutpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDescrDual
   : Schema_+Objects
 {
@@ -88,11 +104,13 @@ public interface ICmptAltDescrDual
   ICmptAltDescrDualObject? As_AltDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDescrDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDescrInp
   : Schema_+Objects
 {
@@ -100,11 +118,13 @@ public interface ICmptAltDescrInp
   ICmptAltDescrInpObject? As_AltDescrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDescrInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDescrOutp
   : Schema_+Objects
 {
@@ -112,11 +132,13 @@ public interface ICmptAltDescrOutp
   ICmptAltDescrOutpObject? As_AltDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDescrOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDualDual
   : Schema_+Objects
 {
@@ -124,11 +146,13 @@ public interface ICmptAltDualDual
   ICmptAltDualDualObject? As_AltDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDualDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjDualAltDualDual
   : Schema_+Objects
 {
@@ -136,12 +160,14 @@ public interface ICmptObjDualAltDualDual
   ICmptObjDualAltDualDualObject? As_ObjDualAltDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjDualAltDualDualObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDualInp
   : Schema_+Objects
 {
@@ -149,11 +175,13 @@ public interface ICmptAltDualInp
   ICmptAltDualInpObject? As_AltDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDualInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjDualAltDualInp
   : Schema_+Objects
 {
@@ -161,12 +189,14 @@ public interface ICmptObjDualAltDualInp
   ICmptObjDualAltDualInpObject? As_ObjDualAltDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjDualAltDualInpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDualOutp
   : Schema_+Objects
 {
@@ -174,11 +204,13 @@ public interface ICmptAltDualOutp
   ICmptAltDualOutpObject? As_AltDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltDualOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjDualAltDualOutp
   : Schema_+Objects
 {
@@ -186,12 +218,14 @@ public interface ICmptObjDualAltDualOutp
   ICmptObjDualAltDualOutpObject? As_ObjDualAltDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjDualAltDualOutpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltEnumDual
   : Schema_+Objects
 {
@@ -199,16 +233,19 @@ public interface ICmptAltEnumDual
   ICmptAltEnumDualObject? As_AltEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltEnumDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumAltEnumDual
 {
   altEnumDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltEnumInp
   : Schema_+Objects
 {
@@ -216,16 +253,19 @@ public interface ICmptAltEnumInp
   ICmptAltEnumInpObject? As_AltEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltEnumInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumAltEnumInp
 {
   altEnumInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltEnumOutp
   : Schema_+Objects
 {
@@ -233,16 +273,19 @@ public interface ICmptAltEnumOutp
   ICmptAltEnumOutpObject? As_AltEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltEnumOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumAltEnumOutp
 {
   altEnumOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltModBoolDual
   : Schema_+Objects
 {
@@ -250,11 +293,13 @@ public interface ICmptAltModBoolDual
   ICmptAltModBoolDualObject? As_AltModBoolDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltModBoolDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltModBoolDual
   : Schema_+Objects
 {
@@ -262,12 +307,14 @@ public interface ICmptAltAltModBoolDual
   ICmptAltAltModBoolDualObject? As_AltAltModBoolDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltModBoolDualObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltModBoolInp
   : Schema_+Objects
 {
@@ -275,11 +322,13 @@ public interface ICmptAltModBoolInp
   ICmptAltModBoolInpObject? As_AltModBoolInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltModBoolInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltModBoolInp
   : Schema_+Objects
 {
@@ -287,12 +336,14 @@ public interface ICmptAltAltModBoolInp
   ICmptAltAltModBoolInpObject? As_AltAltModBoolInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltModBoolInpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltModBoolOutp
   : Schema_+Objects
 {
@@ -300,11 +351,13 @@ public interface ICmptAltModBoolOutp
   ICmptAltModBoolOutpObject? As_AltModBoolOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltModBoolOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltModBoolOutp
   : Schema_+Objects
 {
@@ -312,12 +365,14 @@ public interface ICmptAltAltModBoolOutp
   ICmptAltAltModBoolOutpObject? As_AltAltModBoolOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltModBoolOutpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltModParamDual<TMod>
   : Schema_+Objects
 {
@@ -325,11 +380,13 @@ public interface ICmptAltModParamDual<TMod>
   ICmptAltModParamDualObject<TMod>? As_AltModParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltModParamDualObject<TMod>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltModParamDual
   : Schema_+Objects
 {
@@ -337,12 +394,14 @@ public interface ICmptAltAltModParamDual
   ICmptAltAltModParamDualObject? As_AltAltModParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltModParamDualObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltModParamInp<TMod>
   : Schema_+Objects
 {
@@ -350,11 +409,13 @@ public interface ICmptAltModParamInp<TMod>
   ICmptAltModParamInpObject<TMod>? As_AltModParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltModParamInpObject<TMod>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltModParamInp
   : Schema_+Objects
 {
@@ -362,12 +423,14 @@ public interface ICmptAltAltModParamInp
   ICmptAltAltModParamInpObject? As_AltAltModParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltModParamInpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltModParamOutp<TMod>
   : Schema_+Objects
 {
@@ -375,11 +438,13 @@ public interface ICmptAltModParamOutp<TMod>
   ICmptAltModParamOutpObject<TMod>? As_AltModParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltModParamOutpObject<TMod>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltModParamOutp
   : Schema_+Objects
 {
@@ -387,12 +452,14 @@ public interface ICmptAltAltModParamOutp
   ICmptAltAltModParamOutpObject? As_AltAltModParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltAltModParamOutpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltSmplDual
   : Schema_+Objects
 {
@@ -400,11 +467,13 @@ public interface ICmptAltSmplDual
   ICmptAltSmplDualObject? As_AltSmplDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltSmplDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltSmplInp
   : Schema_+Objects
 {
@@ -412,11 +481,13 @@ public interface ICmptAltSmplInp
   ICmptAltSmplInpObject? As_AltSmplInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltSmplInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltSmplOutp
   : Schema_+Objects
 {
@@ -424,11 +495,13 @@ public interface ICmptAltSmplOutp
   ICmptAltSmplOutpObject? As_AltSmplOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltSmplOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDual<TType>
   : Schema_+Objects
 {
@@ -436,11 +509,13 @@ public interface ICmptCnstAltDual<TType>
   ICmptCnstAltDualObject<TType>? As_CnstAltDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDualObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltInp<TType>
   : Schema_+Objects
 {
@@ -448,11 +523,13 @@ public interface ICmptCnstAltInp<TType>
   ICmptCnstAltInpObject<TType>? As_CnstAltInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltInpObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltOutp<TType>
   : Schema_+Objects
 {
@@ -460,11 +537,13 @@ public interface ICmptCnstAltOutp<TType>
   ICmptCnstAltOutpObject<TType>? As_CnstAltOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltOutpObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDmnDual
   : Schema_+Objects
 {
@@ -472,11 +551,13 @@ public interface ICmptCnstAltDmnDual
   ICmptCnstAltDmnDualObject? As_CnstAltDmnDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDmnDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDmnDual<TRef>
   : Schema_+Objects
 {
@@ -484,16 +565,19 @@ public interface ICmptRefCnstAltDmnDual<TRef>
   ICmptRefCnstAltDmnDualObject<TRef>? As_RefCnstAltDmnDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDmnDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomCnstAltDmnDual
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDmnInp
   : Schema_+Objects
 {
@@ -501,11 +585,13 @@ public interface ICmptCnstAltDmnInp
   ICmptCnstAltDmnInpObject? As_CnstAltDmnInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDmnInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDmnInp<TRef>
   : Schema_+Objects
 {
@@ -513,16 +599,19 @@ public interface ICmptRefCnstAltDmnInp<TRef>
   ICmptRefCnstAltDmnInpObject<TRef>? As_RefCnstAltDmnInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDmnInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomCnstAltDmnInp
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDmnOutp
   : Schema_+Objects
 {
@@ -530,11 +619,13 @@ public interface ICmptCnstAltDmnOutp
   ICmptCnstAltDmnOutpObject? As_CnstAltDmnOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDmnOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDmnOutp<TRef>
   : Schema_+Objects
 {
@@ -542,16 +633,19 @@ public interface ICmptRefCnstAltDmnOutp<TRef>
   ICmptRefCnstAltDmnOutpObject<TRef>? As_RefCnstAltDmnOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDmnOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomCnstAltDmnOutp
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDualDual
   : Schema_+Objects
 {
@@ -559,11 +653,13 @@ public interface ICmptCnstAltDualDual
   ICmptCnstAltDualDualObject? As_CnstAltDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDualDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDualDual<TRef>
   : Schema_+Objects
 {
@@ -571,11 +667,13 @@ public interface ICmptRefCnstAltDualDual<TRef>
   ICmptRefCnstAltDualDualObject<TRef>? As_RefCnstAltDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDualDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstAltDualDual
   : Schema_+Objects
 {
@@ -583,23 +681,27 @@ public interface ICmptPrntCnstAltDualDual
   ICmptPrntCnstAltDualDualObject? As_PrntCnstAltDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstAltDualDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstAltDualDual
   : ICmptPrntCnstAltDualDual
 {
   ICmptAltCnstAltDualDualObject? As_AltCnstAltDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstAltDualDualObject
   : ICmptPrntCnstAltDualDualObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDualInp
   : Schema_+Objects
 {
@@ -607,11 +709,13 @@ public interface ICmptCnstAltDualInp
   ICmptCnstAltDualInpObject? As_CnstAltDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDualInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDualInp<TRef>
   : Schema_+Objects
 {
@@ -619,11 +723,13 @@ public interface ICmptRefCnstAltDualInp<TRef>
   ICmptRefCnstAltDualInpObject<TRef>? As_RefCnstAltDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDualInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstAltDualInp
   : Schema_+Objects
 {
@@ -631,23 +737,27 @@ public interface ICmptPrntCnstAltDualInp
   ICmptPrntCnstAltDualInpObject? As_PrntCnstAltDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstAltDualInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstAltDualInp
   : ICmptPrntCnstAltDualInp
 {
   ICmptAltCnstAltDualInpObject? As_AltCnstAltDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstAltDualInpObject
   : ICmptPrntCnstAltDualInpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDualOutp
   : Schema_+Objects
 {
@@ -655,11 +765,13 @@ public interface ICmptCnstAltDualOutp
   ICmptCnstAltDualOutpObject? As_CnstAltDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDualOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDualOutp<TRef>
   : Schema_+Objects
 {
@@ -667,11 +779,13 @@ public interface ICmptRefCnstAltDualOutp<TRef>
   ICmptRefCnstAltDualOutpObject<TRef>? As_RefCnstAltDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDualOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstAltDualOutp
   : Schema_+Objects
 {
@@ -679,23 +793,27 @@ public interface ICmptPrntCnstAltDualOutp
   ICmptPrntCnstAltDualOutpObject? As_PrntCnstAltDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstAltDualOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstAltDualOutp
   : ICmptPrntCnstAltDualOutp
 {
   ICmptAltCnstAltDualOutpObject? As_AltCnstAltDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstAltDualOutpObject
   : ICmptPrntCnstAltDualOutpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltObjDual
   : Schema_+Objects
 {
@@ -703,11 +821,13 @@ public interface ICmptCnstAltObjDual
   ICmptCnstAltObjDualObject? As_CnstAltObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltObjDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltObjDual<TRef>
   : Schema_+Objects
 {
@@ -715,11 +835,13 @@ public interface ICmptRefCnstAltObjDual<TRef>
   ICmptRefCnstAltObjDualObject<TRef>? As_RefCnstAltObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltObjDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstAltObjDual
   : Schema_+Objects
 {
@@ -727,23 +849,27 @@ public interface ICmptPrntCnstAltObjDual
   ICmptPrntCnstAltObjDualObject? As_PrntCnstAltObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstAltObjDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstAltObjDual
   : ICmptPrntCnstAltObjDual
 {
   ICmptAltCnstAltObjDualObject? As_AltCnstAltObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstAltObjDualObject
   : ICmptPrntCnstAltObjDualObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltObjInp
   : Schema_+Objects
 {
@@ -751,11 +877,13 @@ public interface ICmptCnstAltObjInp
   ICmptCnstAltObjInpObject? As_CnstAltObjInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltObjInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltObjInp<TRef>
   : Schema_+Objects
 {
@@ -763,11 +891,13 @@ public interface ICmptRefCnstAltObjInp<TRef>
   ICmptRefCnstAltObjInpObject<TRef>? As_RefCnstAltObjInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltObjInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstAltObjInp
   : Schema_+Objects
 {
@@ -775,23 +905,27 @@ public interface ICmptPrntCnstAltObjInp
   ICmptPrntCnstAltObjInpObject? As_PrntCnstAltObjInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstAltObjInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstAltObjInp
   : ICmptPrntCnstAltObjInp
 {
   ICmptAltCnstAltObjInpObject? As_AltCnstAltObjInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstAltObjInpObject
   : ICmptPrntCnstAltObjInpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltObjOutp
   : Schema_+Objects
 {
@@ -799,11 +933,13 @@ public interface ICmptCnstAltObjOutp
   ICmptCnstAltObjOutpObject? As_CnstAltObjOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltObjOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltObjOutp<TRef>
   : Schema_+Objects
 {
@@ -811,11 +947,13 @@ public interface ICmptRefCnstAltObjOutp<TRef>
   ICmptRefCnstAltObjOutpObject<TRef>? As_RefCnstAltObjOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltObjOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstAltObjOutp
   : Schema_+Objects
 {
@@ -823,23 +961,27 @@ public interface ICmptPrntCnstAltObjOutp
   ICmptPrntCnstAltObjOutpObject? As_PrntCnstAltObjOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstAltObjOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstAltObjOutp
   : ICmptPrntCnstAltObjOutp
 {
   ICmptAltCnstAltObjOutpObject? As_AltCnstAltObjOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstAltObjOutpObject
   : ICmptPrntCnstAltObjOutpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstDomEnumDual
   : Schema_+Objects
 {
@@ -847,35 +989,41 @@ public interface ICmptCnstDomEnumDual
   ICmptCnstDomEnumDualObject? As_CnstDomEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstDomEnumDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstDomEnumDual<TType>
   : Schema_+Objects
 {
   ICmptRefCnstDomEnumDualObject<TType>? As_RefCnstDomEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstDomEnumDualObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumCnstDomEnumDual
 {
   cnstDomEnumDual,
   other,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptJustCnstDomEnumDual
   : IGqlpDomainEnum
 {
   new CmptEnumCnstDomEnumDual? Value { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstDomEnumInp
   : Schema_+Objects
 {
@@ -883,35 +1031,41 @@ public interface ICmptCnstDomEnumInp
   ICmptCnstDomEnumInpObject? As_CnstDomEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstDomEnumInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstDomEnumInp<TType>
   : Schema_+Objects
 {
   ICmptRefCnstDomEnumInpObject<TType>? As_RefCnstDomEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstDomEnumInpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumCnstDomEnumInp
 {
   cnstDomEnumInp,
   other,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptJustCnstDomEnumInp
   : IGqlpDomainEnum
 {
   new CmptEnumCnstDomEnumInp? Value { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstDomEnumOutp
   : Schema_+Objects
 {
@@ -919,35 +1073,41 @@ public interface ICmptCnstDomEnumOutp
   ICmptCnstDomEnumOutpObject? As_CnstDomEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstDomEnumOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstDomEnumOutp<TType>
   : Schema_+Objects
 {
   ICmptRefCnstDomEnumOutpObject<TType>? As_RefCnstDomEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstDomEnumOutpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumCnstDomEnumOutp
 {
   cnstDomEnumOutp,
   other,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptJustCnstDomEnumOutp
   : IGqlpDomainEnum
 {
   new CmptEnumCnstDomEnumOutp? Value { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstEnumDual
   : Schema_+Objects
 {
@@ -955,28 +1115,33 @@ public interface ICmptCnstEnumDual
   ICmptCnstEnumDualObject? As_CnstEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstEnumDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstEnumDual<TType>
   : Schema_+Objects
 {
   ICmptRefCnstEnumDualObject<TType>? As_RefCnstEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstEnumDualObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumCnstEnumDual
 {
   cnstEnumDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstEnumInp
   : Schema_+Objects
 {
@@ -984,28 +1149,33 @@ public interface ICmptCnstEnumInp
   ICmptCnstEnumInpObject? As_CnstEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstEnumInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstEnumInp<TType>
   : Schema_+Objects
 {
   ICmptRefCnstEnumInpObject<TType>? As_RefCnstEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstEnumInpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumCnstEnumInp
 {
   cnstEnumInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstEnumOutp
   : Schema_+Objects
 {
@@ -1013,28 +1183,33 @@ public interface ICmptCnstEnumOutp
   ICmptCnstEnumOutpObject? As_CnstEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstEnumOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstEnumOutp<TType>
   : Schema_+Objects
 {
   ICmptRefCnstEnumOutpObject<TType>? As_RefCnstEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstEnumOutpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumCnstEnumOutp
 {
   cnstEnumOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstEnumPrntDual
   : Schema_+Objects
 {
@@ -1042,34 +1217,40 @@ public interface ICmptCnstEnumPrntDual
   ICmptCnstEnumPrntDualObject? As_CnstEnumPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstEnumPrntDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstEnumPrntDual<TType>
   : Schema_+Objects
 {
   ICmptRefCnstEnumPrntDualObject<TType>? As_RefCnstEnumPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstEnumPrntDualObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumCnstEnumPrntDual
 {
   parentCnstEnumPrntDual = CmptParentCnstEnumPrntDual.parentCnstEnumPrntDual,
   cnstEnumPrntDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptParentCnstEnumPrntDual
 {
   parentCnstEnumPrntDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstEnumPrntInp
   : Schema_+Objects
 {
@@ -1077,34 +1258,40 @@ public interface ICmptCnstEnumPrntInp
   ICmptCnstEnumPrntInpObject? As_CnstEnumPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstEnumPrntInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstEnumPrntInp<TType>
   : Schema_+Objects
 {
   ICmptRefCnstEnumPrntInpObject<TType>? As_RefCnstEnumPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstEnumPrntInpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumCnstEnumPrntInp
 {
   parentCnstEnumPrntInp = CmptParentCnstEnumPrntInp.parentCnstEnumPrntInp,
   cnstEnumPrntInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptParentCnstEnumPrntInp
 {
   parentCnstEnumPrntInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstEnumPrntOutp
   : Schema_+Objects
 {
@@ -1112,141 +1299,166 @@ public interface ICmptCnstEnumPrntOutp
   ICmptCnstEnumPrntOutpObject? As_CnstEnumPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstEnumPrntOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstEnumPrntOutp<TType>
   : Schema_+Objects
 {
   ICmptRefCnstEnumPrntOutpObject<TType>? As_RefCnstEnumPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstEnumPrntOutpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumCnstEnumPrntOutp
 {
   parentCnstEnumPrntOutp = CmptParentCnstEnumPrntOutp.parentCnstEnumPrntOutp,
   cnstEnumPrntOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptParentCnstEnumPrntOutp
 {
   parentCnstEnumPrntOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDmnDual
   : ICmptRefCnstFieldDmnDual<ICmptDomCnstFieldDmnDual>
 {
   ICmptCnstFieldDmnDualObject? As_CnstFieldDmnDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDmnDualObject
   : ICmptRefCnstFieldDmnDualObject<ICmptDomCnstFieldDmnDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDmnDual<TRef>
   : Schema_+Objects
 {
   ICmptRefCnstFieldDmnDualObject<TRef>? As_RefCnstFieldDmnDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDmnDualObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomCnstFieldDmnDual
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDmnInp
   : ICmptRefCnstFieldDmnInp<ICmptDomCnstFieldDmnInp>
 {
   ICmptCnstFieldDmnInpObject? As_CnstFieldDmnInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDmnInpObject
   : ICmptRefCnstFieldDmnInpObject<ICmptDomCnstFieldDmnInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDmnInp<TRef>
   : Schema_+Objects
 {
   ICmptRefCnstFieldDmnInpObject<TRef>? As_RefCnstFieldDmnInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDmnInpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomCnstFieldDmnInp
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDmnOutp
   : ICmptRefCnstFieldDmnOutp<ICmptDomCnstFieldDmnOutp>
 {
   ICmptCnstFieldDmnOutpObject? As_CnstFieldDmnOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDmnOutpObject
   : ICmptRefCnstFieldDmnOutpObject<ICmptDomCnstFieldDmnOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDmnOutp<TRef>
   : Schema_+Objects
 {
   ICmptRefCnstFieldDmnOutpObject<TRef>? As_RefCnstFieldDmnOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDmnOutpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomCnstFieldDmnOutp
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDualDual
   : ICmptRefCnstFieldDualDual<ICmptAltCnstFieldDualDual>
 {
   ICmptCnstFieldDualDualObject? As_CnstFieldDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDualDualObject
   : ICmptRefCnstFieldDualDualObject<ICmptAltCnstFieldDualDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDualDual<TRef>
   : Schema_+Objects
 {
   ICmptRefCnstFieldDualDualObject<TRef>? As_RefCnstFieldDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDualDualObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldDualDual
   : Schema_+Objects
 {
@@ -1254,46 +1466,54 @@ public interface ICmptPrntCnstFieldDualDual
   ICmptPrntCnstFieldDualDualObject? As_PrntCnstFieldDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldDualDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldDualDual
   : ICmptPrntCnstFieldDualDual
 {
   ICmptAltCnstFieldDualDualObject? As_AltCnstFieldDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldDualDualObject
   : ICmptPrntCnstFieldDualDualObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDualInp
   : ICmptRefCnstFieldDualInp<ICmptAltCnstFieldDualInp>
 {
   ICmptCnstFieldDualInpObject? As_CnstFieldDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDualInpObject
   : ICmptRefCnstFieldDualInpObject<ICmptAltCnstFieldDualInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDualInp<TRef>
   : Schema_+Objects
 {
   ICmptRefCnstFieldDualInpObject<TRef>? As_RefCnstFieldDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDualInpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldDualInp
   : Schema_+Objects
 {
@@ -1301,46 +1521,54 @@ public interface ICmptPrntCnstFieldDualInp
   ICmptPrntCnstFieldDualInpObject? As_PrntCnstFieldDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldDualInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldDualInp
   : ICmptPrntCnstFieldDualInp
 {
   ICmptAltCnstFieldDualInpObject? As_AltCnstFieldDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldDualInpObject
   : ICmptPrntCnstFieldDualInpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDualOutp
   : ICmptRefCnstFieldDualOutp<ICmptAltCnstFieldDualOutp>
 {
   ICmptCnstFieldDualOutpObject? As_CnstFieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDualOutpObject
   : ICmptRefCnstFieldDualOutpObject<ICmptAltCnstFieldDualOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDualOutp<TRef>
   : Schema_+Objects
 {
   ICmptRefCnstFieldDualOutpObject<TRef>? As_RefCnstFieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDualOutpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldDualOutp
   : Schema_+Objects
 {
@@ -1348,46 +1576,54 @@ public interface ICmptPrntCnstFieldDualOutp
   ICmptPrntCnstFieldDualOutpObject? As_PrntCnstFieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldDualOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldDualOutp
   : ICmptPrntCnstFieldDualOutp
 {
   ICmptAltCnstFieldDualOutpObject? As_AltCnstFieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldDualOutpObject
   : ICmptPrntCnstFieldDualOutpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldObjDual
   : ICmptRefCnstFieldObjDual<ICmptAltCnstFieldObjDual>
 {
   ICmptCnstFieldObjDualObject? As_CnstFieldObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldObjDualObject
   : ICmptRefCnstFieldObjDualObject<ICmptAltCnstFieldObjDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldObjDual<TRef>
   : Schema_+Objects
 {
   ICmptRefCnstFieldObjDualObject<TRef>? As_RefCnstFieldObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldObjDualObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldObjDual
   : Schema_+Objects
 {
@@ -1395,46 +1631,54 @@ public interface ICmptPrntCnstFieldObjDual
   ICmptPrntCnstFieldObjDualObject? As_PrntCnstFieldObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldObjDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldObjDual
   : ICmptPrntCnstFieldObjDual
 {
   ICmptAltCnstFieldObjDualObject? As_AltCnstFieldObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldObjDualObject
   : ICmptPrntCnstFieldObjDualObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldObjInp
   : ICmptRefCnstFieldObjInp<ICmptAltCnstFieldObjInp>
 {
   ICmptCnstFieldObjInpObject? As_CnstFieldObjInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldObjInpObject
   : ICmptRefCnstFieldObjInpObject<ICmptAltCnstFieldObjInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldObjInp<TRef>
   : Schema_+Objects
 {
   ICmptRefCnstFieldObjInpObject<TRef>? As_RefCnstFieldObjInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldObjInpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldObjInp
   : Schema_+Objects
 {
@@ -1442,46 +1686,54 @@ public interface ICmptPrntCnstFieldObjInp
   ICmptPrntCnstFieldObjInpObject? As_PrntCnstFieldObjInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldObjInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldObjInp
   : ICmptPrntCnstFieldObjInp
 {
   ICmptAltCnstFieldObjInpObject? As_AltCnstFieldObjInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldObjInpObject
   : ICmptPrntCnstFieldObjInpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldObjOutp
   : ICmptRefCnstFieldObjOutp<ICmptAltCnstFieldObjOutp>
 {
   ICmptCnstFieldObjOutpObject? As_CnstFieldObjOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldObjOutpObject
   : ICmptRefCnstFieldObjOutpObject<ICmptAltCnstFieldObjOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldObjOutp<TRef>
   : Schema_+Objects
 {
   ICmptRefCnstFieldObjOutpObject<TRef>? As_RefCnstFieldObjOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldObjOutpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldObjOutp
   : Schema_+Objects
 {
@@ -1489,34 +1741,40 @@ public interface ICmptPrntCnstFieldObjOutp
   ICmptPrntCnstFieldObjOutpObject? As_PrntCnstFieldObjOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldObjOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldObjOutp
   : ICmptPrntCnstFieldObjOutp
 {
   ICmptAltCnstFieldObjOutpObject? As_AltCnstFieldObjOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldObjOutpObject
   : ICmptPrntCnstFieldObjOutpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualGrndDual
   : ICmptRefCnstPrntDualGrndDual<ICmptAltCnstPrntDualGrndDual>
 {
   ICmptCnstPrntDualGrndDualObject? As_CnstPrntDualGrndDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualGrndDualObject
   : ICmptRefCnstPrntDualGrndDualObject<ICmptAltCnstPrntDualGrndDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualGrndDual<TRef>
   : Schema_+Objects
 {
@@ -1524,11 +1782,13 @@ public interface ICmptRefCnstPrntDualGrndDual<TRef>
   ICmptRefCnstPrntDualGrndDualObject<TRef>? As_RefCnstPrntDualGrndDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualGrndDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGrndCnstPrntDualGrndDual
   : Schema_+Objects
 {
@@ -1536,45 +1796,53 @@ public interface ICmptGrndCnstPrntDualGrndDual
   ICmptGrndCnstPrntDualGrndDualObject? As_GrndCnstPrntDualGrndDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGrndCnstPrntDualGrndDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualGrndDual
   : ICmptGrndCnstPrntDualGrndDual
 {
   ICmptPrntCnstPrntDualGrndDualObject? As_PrntCnstPrntDualGrndDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualGrndDualObject
   : ICmptGrndCnstPrntDualGrndDualObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualGrndDual
   : ICmptPrntCnstPrntDualGrndDual
 {
   ICmptAltCnstPrntDualGrndDualObject? As_AltCnstPrntDualGrndDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualGrndDualObject
   : ICmptPrntCnstPrntDualGrndDualObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualGrndInp
   : ICmptRefCnstPrntDualGrndInp<ICmptAltCnstPrntDualGrndInp>
 {
   ICmptCnstPrntDualGrndInpObject? As_CnstPrntDualGrndInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualGrndInpObject
   : ICmptRefCnstPrntDualGrndInpObject<ICmptAltCnstPrntDualGrndInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualGrndInp<TRef>
   : Schema_+Objects
 {
@@ -1582,11 +1850,13 @@ public interface ICmptRefCnstPrntDualGrndInp<TRef>
   ICmptRefCnstPrntDualGrndInpObject<TRef>? As_RefCnstPrntDualGrndInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualGrndInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGrndCnstPrntDualGrndInp
   : Schema_+Objects
 {
@@ -1594,45 +1864,53 @@ public interface ICmptGrndCnstPrntDualGrndInp
   ICmptGrndCnstPrntDualGrndInpObject? As_GrndCnstPrntDualGrndInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGrndCnstPrntDualGrndInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualGrndInp
   : ICmptGrndCnstPrntDualGrndInp
 {
   ICmptPrntCnstPrntDualGrndInpObject? As_PrntCnstPrntDualGrndInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualGrndInpObject
   : ICmptGrndCnstPrntDualGrndInpObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualGrndInp
   : ICmptPrntCnstPrntDualGrndInp
 {
   ICmptAltCnstPrntDualGrndInpObject? As_AltCnstPrntDualGrndInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualGrndInpObject
   : ICmptPrntCnstPrntDualGrndInpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualGrndOutp
   : ICmptRefCnstPrntDualGrndOutp<ICmptAltCnstPrntDualGrndOutp>
 {
   ICmptCnstPrntDualGrndOutpObject? As_CnstPrntDualGrndOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualGrndOutpObject
   : ICmptRefCnstPrntDualGrndOutpObject<ICmptAltCnstPrntDualGrndOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualGrndOutp<TRef>
   : Schema_+Objects
 {
@@ -1640,11 +1918,13 @@ public interface ICmptRefCnstPrntDualGrndOutp<TRef>
   ICmptRefCnstPrntDualGrndOutpObject<TRef>? As_RefCnstPrntDualGrndOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualGrndOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGrndCnstPrntDualGrndOutp
   : Schema_+Objects
 {
@@ -1652,45 +1932,53 @@ public interface ICmptGrndCnstPrntDualGrndOutp
   ICmptGrndCnstPrntDualGrndOutpObject? As_GrndCnstPrntDualGrndOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGrndCnstPrntDualGrndOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualGrndOutp
   : ICmptGrndCnstPrntDualGrndOutp
 {
   ICmptPrntCnstPrntDualGrndOutpObject? As_PrntCnstPrntDualGrndOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualGrndOutpObject
   : ICmptGrndCnstPrntDualGrndOutpObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualGrndOutp
   : ICmptPrntCnstPrntDualGrndOutp
 {
   ICmptAltCnstPrntDualGrndOutpObject? As_AltCnstPrntDualGrndOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualGrndOutpObject
   : ICmptPrntCnstPrntDualGrndOutpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualPrntDual
   : ICmptRefCnstPrntDualPrntDual<ICmptAltCnstPrntDualPrntDual>
 {
   ICmptCnstPrntDualPrntDualObject? As_CnstPrntDualPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualPrntDualObject
   : ICmptRefCnstPrntDualPrntDualObject<ICmptAltCnstPrntDualPrntDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualPrntDual<TRef>
   : Schema_+Objects
 {
@@ -1698,11 +1986,13 @@ public interface ICmptRefCnstPrntDualPrntDual<TRef>
   ICmptRefCnstPrntDualPrntDualObject<TRef>? As_RefCnstPrntDualPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualPrntDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualPrntDual
   : Schema_+Objects
 {
@@ -1710,34 +2000,40 @@ public interface ICmptPrntCnstPrntDualPrntDual
   ICmptPrntCnstPrntDualPrntDualObject? As_PrntCnstPrntDualPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualPrntDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualPrntDual
   : ICmptPrntCnstPrntDualPrntDual
 {
   ICmptAltCnstPrntDualPrntDualObject? As_AltCnstPrntDualPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualPrntDualObject
   : ICmptPrntCnstPrntDualPrntDualObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualPrntInp
   : ICmptRefCnstPrntDualPrntInp<ICmptAltCnstPrntDualPrntInp>
 {
   ICmptCnstPrntDualPrntInpObject? As_CnstPrntDualPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualPrntInpObject
   : ICmptRefCnstPrntDualPrntInpObject<ICmptAltCnstPrntDualPrntInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualPrntInp<TRef>
   : Schema_+Objects
 {
@@ -1745,11 +2041,13 @@ public interface ICmptRefCnstPrntDualPrntInp<TRef>
   ICmptRefCnstPrntDualPrntInpObject<TRef>? As_RefCnstPrntDualPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualPrntInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualPrntInp
   : Schema_+Objects
 {
@@ -1757,34 +2055,40 @@ public interface ICmptPrntCnstPrntDualPrntInp
   ICmptPrntCnstPrntDualPrntInpObject? As_PrntCnstPrntDualPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualPrntInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualPrntInp
   : ICmptPrntCnstPrntDualPrntInp
 {
   ICmptAltCnstPrntDualPrntInpObject? As_AltCnstPrntDualPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualPrntInpObject
   : ICmptPrntCnstPrntDualPrntInpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualPrntOutp
   : ICmptRefCnstPrntDualPrntOutp<ICmptAltCnstPrntDualPrntOutp>
 {
   ICmptCnstPrntDualPrntOutpObject? As_CnstPrntDualPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualPrntOutpObject
   : ICmptRefCnstPrntDualPrntOutpObject<ICmptAltCnstPrntDualPrntOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualPrntOutp<TRef>
   : Schema_+Objects
 {
@@ -1792,11 +2096,13 @@ public interface ICmptRefCnstPrntDualPrntOutp<TRef>
   ICmptRefCnstPrntDualPrntOutpObject<TRef>? As_RefCnstPrntDualPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualPrntOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualPrntOutp
   : Schema_+Objects
 {
@@ -1804,23 +2110,27 @@ public interface ICmptPrntCnstPrntDualPrntOutp
   ICmptPrntCnstPrntDualPrntOutpObject? As_PrntCnstPrntDualPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualPrntOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualPrntOutp
   : ICmptPrntCnstPrntDualPrntOutp
 {
   ICmptAltCnstPrntDualPrntOutpObject? As_AltCnstPrntDualPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualPrntOutpObject
   : ICmptPrntCnstPrntDualPrntOutpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntEnumDual
   : Schema_+Objects
 {
@@ -1828,34 +2138,40 @@ public interface ICmptCnstPrntEnumDual
   ICmptCnstPrntEnumDualObject? As_CnstPrntEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntEnumDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntEnumDual<TType>
   : Schema_+Objects
 {
   ICmptRefCnstPrntEnumDualObject<TType>? As_RefCnstPrntEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntEnumDualObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumCnstPrntEnumDual
 {
   parentCnstPrntEnumDual = CmptParentCnstPrntEnumDual.parentCnstPrntEnumDual,
   cnstPrntEnumDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptParentCnstPrntEnumDual
 {
   parentCnstPrntEnumDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntEnumInp
   : Schema_+Objects
 {
@@ -1863,34 +2179,40 @@ public interface ICmptCnstPrntEnumInp
   ICmptCnstPrntEnumInpObject? As_CnstPrntEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntEnumInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntEnumInp<TType>
   : Schema_+Objects
 {
   ICmptRefCnstPrntEnumInpObject<TType>? As_RefCnstPrntEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntEnumInpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumCnstPrntEnumInp
 {
   parentCnstPrntEnumInp = CmptParentCnstPrntEnumInp.parentCnstPrntEnumInp,
   cnstPrntEnumInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptParentCnstPrntEnumInp
 {
   parentCnstPrntEnumInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntEnumOutp
   : Schema_+Objects
 {
@@ -1898,45 +2220,53 @@ public interface ICmptCnstPrntEnumOutp
   ICmptCnstPrntEnumOutpObject? As_CnstPrntEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntEnumOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntEnumOutp<TType>
   : Schema_+Objects
 {
   ICmptRefCnstPrntEnumOutpObject<TType>? As_RefCnstPrntEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntEnumOutpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumCnstPrntEnumOutp
 {
   parentCnstPrntEnumOutp = CmptParentCnstPrntEnumOutp.parentCnstPrntEnumOutp,
   cnstPrntEnumOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptParentCnstPrntEnumOutp
 {
   parentCnstPrntEnumOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntObjPrntDual
   : ICmptRefCnstPrntObjPrntDual<ICmptAltCnstPrntObjPrntDual>
 {
   ICmptCnstPrntObjPrntDualObject? As_CnstPrntObjPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntObjPrntDualObject
   : ICmptRefCnstPrntObjPrntDualObject<ICmptAltCnstPrntObjPrntDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntObjPrntDual<TRef>
   : Schema_+Objects
 {
@@ -1944,11 +2274,13 @@ public interface ICmptRefCnstPrntObjPrntDual<TRef>
   ICmptRefCnstPrntObjPrntDualObject<TRef>? As_RefCnstPrntObjPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntObjPrntDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntObjPrntDual
   : Schema_+Objects
 {
@@ -1956,34 +2288,40 @@ public interface ICmptPrntCnstPrntObjPrntDual
   ICmptPrntCnstPrntObjPrntDualObject? As_PrntCnstPrntObjPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntObjPrntDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntObjPrntDual
   : ICmptPrntCnstPrntObjPrntDual
 {
   ICmptAltCnstPrntObjPrntDualObject? As_AltCnstPrntObjPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntObjPrntDualObject
   : ICmptPrntCnstPrntObjPrntDualObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntObjPrntInp
   : ICmptRefCnstPrntObjPrntInp<ICmptAltCnstPrntObjPrntInp>
 {
   ICmptCnstPrntObjPrntInpObject? As_CnstPrntObjPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntObjPrntInpObject
   : ICmptRefCnstPrntObjPrntInpObject<ICmptAltCnstPrntObjPrntInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntObjPrntInp<TRef>
   : Schema_+Objects
 {
@@ -1991,11 +2329,13 @@ public interface ICmptRefCnstPrntObjPrntInp<TRef>
   ICmptRefCnstPrntObjPrntInpObject<TRef>? As_RefCnstPrntObjPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntObjPrntInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntObjPrntInp
   : Schema_+Objects
 {
@@ -2003,34 +2343,40 @@ public interface ICmptPrntCnstPrntObjPrntInp
   ICmptPrntCnstPrntObjPrntInpObject? As_PrntCnstPrntObjPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntObjPrntInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntObjPrntInp
   : ICmptPrntCnstPrntObjPrntInp
 {
   ICmptAltCnstPrntObjPrntInpObject? As_AltCnstPrntObjPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntObjPrntInpObject
   : ICmptPrntCnstPrntObjPrntInpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntObjPrntOutp
   : ICmptRefCnstPrntObjPrntOutp<ICmptAltCnstPrntObjPrntOutp>
 {
   ICmptCnstPrntObjPrntOutpObject? As_CnstPrntObjPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntObjPrntOutpObject
   : ICmptRefCnstPrntObjPrntOutpObject<ICmptAltCnstPrntObjPrntOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntObjPrntOutp<TRef>
   : Schema_+Objects
 {
@@ -2038,11 +2384,13 @@ public interface ICmptRefCnstPrntObjPrntOutp<TRef>
   ICmptRefCnstPrntObjPrntOutpObject<TRef>? As_RefCnstPrntObjPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntObjPrntOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntObjPrntOutp
   : Schema_+Objects
 {
@@ -2050,107 +2398,125 @@ public interface ICmptPrntCnstPrntObjPrntOutp
   ICmptPrntCnstPrntObjPrntOutpObject? As_PrntCnstPrntObjPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntObjPrntOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntObjPrntOutp
   : ICmptPrntCnstPrntObjPrntOutp
 {
   ICmptAltCnstPrntObjPrntOutpObject? As_AltCnstPrntObjPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntObjPrntOutpObject
   : ICmptPrntCnstPrntObjPrntOutpObject
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDual
   : Schema_+Objects
 {
   ICmptFieldDualObject? As_FieldDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDualObject
   : Schema_+Objects
 {
   string Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldInp
   : Schema_+Objects
 {
   ICmptFieldInpObject? As_FieldInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldInpObject
   : Schema_+Objects
 {
   string Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldOutp
   : Schema_+Objects
 {
   ICmptFieldOutpObject? As_FieldOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldOutpObject
   : Schema_+Objects
 {
   string Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDescrDual
   : Schema_+Objects
 {
   ICmptFieldDescrDualObject? As_FieldDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDescrDualObject
   : Schema_+Objects
 {
   string Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDescrInp
   : Schema_+Objects
 {
   ICmptFieldDescrInpObject? As_FieldDescrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDescrInpObject
   : Schema_+Objects
 {
   string Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDescrOutp
   : Schema_+Objects
 {
   ICmptFieldDescrOutpObject? As_FieldDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDescrOutpObject
   : Schema_+Objects
 {
   string Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDualDual
   : Schema_+Objects
 {
   ICmptFieldDualDualObject? As_FieldDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDualDualObject
   : Schema_+Objects
 {
   ICmptFldFieldDualDual Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldDualDual
   : Schema_+Objects
 {
@@ -2158,24 +2524,28 @@ public interface ICmptFldFieldDualDual
   ICmptFldFieldDualDualObject? As_FldFieldDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldDualDualObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDualInp
   : Schema_+Objects
 {
   ICmptFieldDualInpObject? As_FieldDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDualInpObject
   : Schema_+Objects
 {
   ICmptFldFieldDualInp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldDualInp
   : Schema_+Objects
 {
@@ -2183,24 +2553,28 @@ public interface ICmptFldFieldDualInp
   ICmptFldFieldDualInpObject? As_FldFieldDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldDualInpObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDualOutp
   : Schema_+Objects
 {
   ICmptFieldDualOutpObject? As_FieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDualOutpObject
   : Schema_+Objects
 {
   ICmptFldFieldDualOutp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldDualOutp
   : Schema_+Objects
 {
@@ -2208,195 +2582,229 @@ public interface ICmptFldFieldDualOutp
   ICmptFldFieldDualOutpObject? As_FldFieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldDualOutpObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldEnumDual
   : Schema_+Objects
 {
   ICmptFieldEnumDualObject? As_FieldEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldEnumDualObject
   : Schema_+Objects
 {
   CmptEnumFieldEnumDual Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldEnumDual
 {
   fieldEnumDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldEnumInp
   : Schema_+Objects
 {
   ICmptFieldEnumInpObject? As_FieldEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldEnumInpObject
   : Schema_+Objects
 {
   CmptEnumFieldEnumInp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldEnumInp
 {
   fieldEnumInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldEnumOutp
   : Schema_+Objects
 {
   ICmptFieldEnumOutpObject? As_FieldEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldEnumOutpObject
   : Schema_+Objects
 {
   CmptEnumFieldEnumOutp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldEnumOutp
 {
   fieldEnumOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldEnumPrntDual
   : Schema_+Objects
 {
   ICmptFieldEnumPrntDualObject? As_FieldEnumPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldEnumPrntDualObject
   : Schema_+Objects
 {
   CmptEnumFieldEnumPrntDual Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldEnumPrntDual
 {
   prnt_fieldEnumPrntDual = CmptPrntFieldEnumPrntDual.prnt_fieldEnumPrntDual,
   fieldEnumPrntDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptPrntFieldEnumPrntDual
 {
   prnt_fieldEnumPrntDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldEnumPrntInp
   : Schema_+Objects
 {
   ICmptFieldEnumPrntInpObject? As_FieldEnumPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldEnumPrntInpObject
   : Schema_+Objects
 {
   CmptEnumFieldEnumPrntInp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldEnumPrntInp
 {
   prnt_fieldEnumPrntInp = CmptPrntFieldEnumPrntInp.prnt_fieldEnumPrntInp,
   fieldEnumPrntInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptPrntFieldEnumPrntInp
 {
   prnt_fieldEnumPrntInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldEnumPrntOutp
   : Schema_+Objects
 {
   ICmptFieldEnumPrntOutpObject? As_FieldEnumPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldEnumPrntOutpObject
   : Schema_+Objects
 {
   CmptEnumFieldEnumPrntOutp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldEnumPrntOutp
 {
   prnt_fieldEnumPrntOutp = CmptPrntFieldEnumPrntOutp.prnt_fieldEnumPrntOutp,
   fieldEnumPrntOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptPrntFieldEnumPrntOutp
 {
   prnt_fieldEnumPrntOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldModEnumDual
   : Schema_+Objects
 {
   ICmptFieldModEnumDualObject? As_FieldModEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldModEnumDualObject
   : Schema_+Objects
 {
   IDictionary<CmptEnumFieldModEnumDual, string> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldModEnumDual
 {
   value,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldModEnumInp
   : Schema_+Objects
 {
   ICmptFieldModEnumInpObject? As_FieldModEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldModEnumInpObject
   : Schema_+Objects
 {
   IDictionary<CmptEnumFieldModEnumInp, string> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldModEnumInp
 {
   value,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldModEnumOutp
   : Schema_+Objects
 {
   ICmptFieldModEnumOutpObject? As_FieldModEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldModEnumOutpObject
   : Schema_+Objects
 {
   IDictionary<CmptEnumFieldModEnumOutp, string> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldModEnumOutp
 {
   value,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldModParamDual<TMod>
   : Schema_+Objects
 {
   ICmptFieldModParamDualObject<TMod>? As_FieldModParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldModParamDualObject<TMod>
   : Schema_+Objects
 {
   IDictionary<TMod, ICmptFldFieldModParamDual> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldModParamDual
   : Schema_+Objects
 {
@@ -2404,24 +2812,28 @@ public interface ICmptFldFieldModParamDual
   ICmptFldFieldModParamDualObject? As_FldFieldModParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldModParamDualObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldModParamInp<TMod>
   : Schema_+Objects
 {
   ICmptFieldModParamInpObject<TMod>? As_FieldModParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldModParamInpObject<TMod>
   : Schema_+Objects
 {
   IDictionary<TMod, ICmptFldFieldModParamInp> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldModParamInp
   : Schema_+Objects
 {
@@ -2429,24 +2841,28 @@ public interface ICmptFldFieldModParamInp
   ICmptFldFieldModParamInpObject? As_FldFieldModParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldModParamInpObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldModParamOutp<TMod>
   : Schema_+Objects
 {
   ICmptFieldModParamOutpObject<TMod>? As_FieldModParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldModParamOutpObject<TMod>
   : Schema_+Objects
 {
   IDictionary<TMod, ICmptFldFieldModParamOutp> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldModParamOutp
   : Schema_+Objects
 {
@@ -2454,24 +2870,28 @@ public interface ICmptFldFieldModParamOutp
   ICmptFldFieldModParamOutpObject? As_FldFieldModParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldModParamOutpObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldObjDual
   : Schema_+Objects
 {
   ICmptFieldObjDualObject? As_FieldObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldObjDualObject
   : Schema_+Objects
 {
   ICmptFldFieldObjDual Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldObjDual
   : Schema_+Objects
 {
@@ -2479,24 +2899,28 @@ public interface ICmptFldFieldObjDual
   ICmptFldFieldObjDualObject? As_FldFieldObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldObjDualObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldObjInp
   : Schema_+Objects
 {
   ICmptFieldObjInpObject? As_FieldObjInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldObjInpObject
   : Schema_+Objects
 {
   ICmptFldFieldObjInp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldObjInp
   : Schema_+Objects
 {
@@ -2504,24 +2928,28 @@ public interface ICmptFldFieldObjInp
   ICmptFldFieldObjInpObject? As_FldFieldObjInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldObjInpObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldObjOutp
   : Schema_+Objects
 {
   ICmptFieldObjOutpObject? As_FieldObjOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldObjOutpObject
   : Schema_+Objects
 {
   ICmptFldFieldObjOutp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldObjOutp
   : Schema_+Objects
 {
@@ -2529,186 +2957,218 @@ public interface ICmptFldFieldObjOutp
   ICmptFldFieldObjOutpObject? As_FldFieldObjOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldObjOutpObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldSmplDual
   : Schema_+Objects
 {
   ICmptFieldSmplDualObject? As_FieldSmplDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldSmplDualObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldSmplInp
   : Schema_+Objects
 {
   ICmptFieldSmplInpObject? As_FieldSmplInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldSmplInpObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldSmplOutp
   : Schema_+Objects
 {
   ICmptFieldSmplOutpObject? As_FieldSmplOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldSmplOutpObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldTypeDescrDual
   : Schema_+Objects
 {
   ICmptFieldTypeDescrDualObject? As_FieldTypeDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldTypeDescrDualObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldTypeDescrInp
   : Schema_+Objects
 {
   ICmptFieldTypeDescrInpObject? As_FieldTypeDescrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldTypeDescrInpObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldTypeDescrOutp
   : Schema_+Objects
 {
   ICmptFieldTypeDescrOutpObject? As_FieldTypeDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldTypeDescrOutpObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldValueDual
   : Schema_+Objects
 {
   ICmptFieldValueDualObject? As_FieldValueDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldValueDualObject
   : Schema_+Objects
 {
   CmptEnumFieldValueDual Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldValueDual
 {
   fieldValueDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldValueInp
   : Schema_+Objects
 {
   ICmptFieldValueInpObject? As_FieldValueInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldValueInpObject
   : Schema_+Objects
 {
   CmptEnumFieldValueInp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldValueInp
 {
   fieldValueInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldValueOutp
   : Schema_+Objects
 {
   ICmptFieldValueOutpObject? As_FieldValueOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldValueOutpObject
   : Schema_+Objects
 {
   CmptEnumFieldValueOutp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldValueOutp
 {
   fieldValueOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldValueDescrDual
   : Schema_+Objects
 {
   ICmptFieldValueDescrDualObject? As_FieldValueDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldValueDescrDualObject
   : Schema_+Objects
 {
   CmptEnumFieldValueDescrDual Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldValueDescrDual
 {
   fieldValueDescrDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldValueDescrInp
   : Schema_+Objects
 {
   ICmptFieldValueDescrInpObject? As_FieldValueDescrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldValueDescrInpObject
   : Schema_+Objects
 {
   CmptEnumFieldValueDescrInp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldValueDescrInp
 {
   fieldValueDescrInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldValueDescrOutp
   : Schema_+Objects
 {
   ICmptFieldValueDescrOutpObject? As_FieldValueDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldValueDescrOutpObject
   : Schema_+Objects
 {
   CmptEnumFieldValueDescrOutp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumFieldValueDescrOutp
 {
   fieldValueDescrOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltDual<TType>
   : Schema_+Objects
 {
@@ -2716,11 +3176,13 @@ public interface ICmptGnrcAltDual<TType>
   ICmptGnrcAltDualObject<TType>? As_GnrcAltDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltDualObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltInp<TType>
   : Schema_+Objects
 {
@@ -2728,11 +3190,13 @@ public interface ICmptGnrcAltInp<TType>
   ICmptGnrcAltInpObject<TType>? As_GnrcAltInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltInpObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltOutp<TType>
   : Schema_+Objects
 {
@@ -2740,11 +3204,13 @@ public interface ICmptGnrcAltOutp<TType>
   ICmptGnrcAltOutpObject<TType>? As_GnrcAltOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltOutpObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgDual<TType>
   : Schema_+Objects
 {
@@ -2752,11 +3218,13 @@ public interface ICmptGnrcAltArgDual<TType>
   ICmptGnrcAltArgDualObject<TType>? As_GnrcAltArgDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgDualObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgDual<TRef>
   : Schema_+Objects
 {
@@ -2764,11 +3232,13 @@ public interface ICmptRefGnrcAltArgDual<TRef>
   ICmptRefGnrcAltArgDualObject<TRef>? As_RefGnrcAltArgDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgInp<TType>
   : Schema_+Objects
 {
@@ -2776,11 +3246,13 @@ public interface ICmptGnrcAltArgInp<TType>
   ICmptGnrcAltArgInpObject<TType>? As_GnrcAltArgInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgInpObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgInp<TRef>
   : Schema_+Objects
 {
@@ -2788,11 +3260,13 @@ public interface ICmptRefGnrcAltArgInp<TRef>
   ICmptRefGnrcAltArgInpObject<TRef>? As_RefGnrcAltArgInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgOutp<TType>
   : Schema_+Objects
 {
@@ -2800,11 +3274,13 @@ public interface ICmptGnrcAltArgOutp<TType>
   ICmptGnrcAltArgOutpObject<TType>? As_GnrcAltArgOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgOutpObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgOutp<TRef>
   : Schema_+Objects
 {
@@ -2812,11 +3288,13 @@ public interface ICmptRefGnrcAltArgOutp<TRef>
   ICmptRefGnrcAltArgOutpObject<TRef>? As_RefGnrcAltArgOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgDescrDual<TType>
   : Schema_+Objects
 {
@@ -2824,11 +3302,13 @@ public interface ICmptGnrcAltArgDescrDual<TType>
   ICmptGnrcAltArgDescrDualObject<TType>? As_GnrcAltArgDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgDescrDualObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgDescrDual<TRef>
   : Schema_+Objects
 {
@@ -2836,11 +3316,13 @@ public interface ICmptRefGnrcAltArgDescrDual<TRef>
   ICmptRefGnrcAltArgDescrDualObject<TRef>? As_RefGnrcAltArgDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgDescrDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgDescrInp<TType>
   : Schema_+Objects
 {
@@ -2848,11 +3330,13 @@ public interface ICmptGnrcAltArgDescrInp<TType>
   ICmptGnrcAltArgDescrInpObject<TType>? As_GnrcAltArgDescrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgDescrInpObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgDescrInp<TRef>
   : Schema_+Objects
 {
@@ -2860,11 +3344,13 @@ public interface ICmptRefGnrcAltArgDescrInp<TRef>
   ICmptRefGnrcAltArgDescrInpObject<TRef>? As_RefGnrcAltArgDescrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgDescrInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgDescrOutp<TType>
   : Schema_+Objects
 {
@@ -2872,11 +3358,13 @@ public interface ICmptGnrcAltArgDescrOutp<TType>
   ICmptGnrcAltArgDescrOutpObject<TType>? As_GnrcAltArgDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgDescrOutpObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgDescrOutp<TRef>
   : Schema_+Objects
 {
@@ -2884,11 +3372,13 @@ public interface ICmptRefGnrcAltArgDescrOutp<TRef>
   ICmptRefGnrcAltArgDescrOutpObject<TRef>? As_RefGnrcAltArgDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgDescrOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltDualDual
   : Schema_+Objects
 {
@@ -2896,11 +3386,13 @@ public interface ICmptGnrcAltDualDual
   ICmptGnrcAltDualDualObject? As_GnrcAltDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltDualDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltDualDual<TRef>
   : Schema_+Objects
 {
@@ -2908,11 +3400,13 @@ public interface ICmptRefGnrcAltDualDual<TRef>
   ICmptRefGnrcAltDualDualObject<TRef>? As_RefGnrcAltDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltDualDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltDualDual
   : Schema_+Objects
 {
@@ -2920,12 +3414,14 @@ public interface ICmptAltGnrcAltDualDual
   ICmptAltGnrcAltDualDualObject? As_AltGnrcAltDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltDualDualObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltDualInp
   : Schema_+Objects
 {
@@ -2933,11 +3429,13 @@ public interface ICmptGnrcAltDualInp
   ICmptGnrcAltDualInpObject? As_GnrcAltDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltDualInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltDualInp<TRef>
   : Schema_+Objects
 {
@@ -2945,11 +3443,13 @@ public interface ICmptRefGnrcAltDualInp<TRef>
   ICmptRefGnrcAltDualInpObject<TRef>? As_RefGnrcAltDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltDualInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltDualInp
   : Schema_+Objects
 {
@@ -2957,12 +3457,14 @@ public interface ICmptAltGnrcAltDualInp
   ICmptAltGnrcAltDualInpObject? As_AltGnrcAltDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltDualInpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltDualOutp
   : Schema_+Objects
 {
@@ -2970,11 +3472,13 @@ public interface ICmptGnrcAltDualOutp
   ICmptGnrcAltDualOutpObject? As_GnrcAltDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltDualOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltDualOutp<TRef>
   : Schema_+Objects
 {
@@ -2982,11 +3486,13 @@ public interface ICmptRefGnrcAltDualOutp<TRef>
   ICmptRefGnrcAltDualOutpObject<TRef>? As_RefGnrcAltDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltDualOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltDualOutp
   : Schema_+Objects
 {
@@ -2994,12 +3500,14 @@ public interface ICmptAltGnrcAltDualOutp
   ICmptAltGnrcAltDualOutpObject? As_AltGnrcAltDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltDualOutpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltModParamDual<TRef,TMod>
   : Schema_+Objects
 {
@@ -3007,11 +3515,13 @@ public interface ICmptRefGnrcAltModParamDual<TRef,TMod>
   ICmptRefGnrcAltModParamDualObject<TRef,TMod>? As_RefGnrcAltModParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltModParamDualObject<TRef,TMod>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltModParamInp<TRef,TMod>
   : Schema_+Objects
 {
@@ -3019,11 +3529,13 @@ public interface ICmptRefGnrcAltModParamInp<TRef,TMod>
   ICmptRefGnrcAltModParamInpObject<TRef,TMod>? As_RefGnrcAltModParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltModParamInpObject<TRef,TMod>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltModParamOutp<TRef,TMod>
   : Schema_+Objects
 {
@@ -3031,11 +3543,13 @@ public interface ICmptRefGnrcAltModParamOutp<TRef,TMod>
   ICmptRefGnrcAltModParamOutpObject<TRef,TMod>? As_RefGnrcAltModParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltModParamOutpObject<TRef,TMod>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltModStrDual<TRef>
   : Schema_+Objects
 {
@@ -3043,11 +3557,13 @@ public interface ICmptRefGnrcAltModStrDual<TRef>
   ICmptRefGnrcAltModStrDualObject<TRef>? As_RefGnrcAltModStrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltModStrDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltModStrInp<TRef>
   : Schema_+Objects
 {
@@ -3055,11 +3571,13 @@ public interface ICmptRefGnrcAltModStrInp<TRef>
   ICmptRefGnrcAltModStrInpObject<TRef>? As_RefGnrcAltModStrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltModStrInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltModStrOutp<TRef>
   : Schema_+Objects
 {
@@ -3067,11 +3585,13 @@ public interface ICmptRefGnrcAltModStrOutp<TRef>
   ICmptRefGnrcAltModStrOutpObject<TRef>? As_RefGnrcAltModStrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltModStrOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltParamDual
   : Schema_+Objects
 {
@@ -3079,11 +3599,13 @@ public interface ICmptGnrcAltParamDual
   ICmptGnrcAltParamDualObject? As_GnrcAltParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltParamDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltParamDual<TRef>
   : Schema_+Objects
 {
@@ -3091,11 +3613,13 @@ public interface ICmptRefGnrcAltParamDual<TRef>
   ICmptRefGnrcAltParamDualObject<TRef>? As_RefGnrcAltParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltParamDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltParamDual
   : Schema_+Objects
 {
@@ -3103,12 +3627,14 @@ public interface ICmptAltGnrcAltParamDual
   ICmptAltGnrcAltParamDualObject? As_AltGnrcAltParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltParamDualObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltParamInp
   : Schema_+Objects
 {
@@ -3116,11 +3642,13 @@ public interface ICmptGnrcAltParamInp
   ICmptGnrcAltParamInpObject? As_GnrcAltParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltParamInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltParamInp<TRef>
   : Schema_+Objects
 {
@@ -3128,11 +3656,13 @@ public interface ICmptRefGnrcAltParamInp<TRef>
   ICmptRefGnrcAltParamInpObject<TRef>? As_RefGnrcAltParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltParamInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltParamInp
   : Schema_+Objects
 {
@@ -3140,12 +3670,14 @@ public interface ICmptAltGnrcAltParamInp
   ICmptAltGnrcAltParamInpObject? As_AltGnrcAltParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltParamInpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltParamOutp
   : Schema_+Objects
 {
@@ -3153,11 +3685,13 @@ public interface ICmptGnrcAltParamOutp
   ICmptGnrcAltParamOutpObject? As_GnrcAltParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltParamOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltParamOutp<TRef>
   : Schema_+Objects
 {
@@ -3165,11 +3699,13 @@ public interface ICmptRefGnrcAltParamOutp<TRef>
   ICmptRefGnrcAltParamOutpObject<TRef>? As_RefGnrcAltParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltParamOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltParamOutp
   : Schema_+Objects
 {
@@ -3177,12 +3713,14 @@ public interface ICmptAltGnrcAltParamOutp
   ICmptAltGnrcAltParamOutpObject? As_AltGnrcAltParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltParamOutpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltSmplDual
   : Schema_+Objects
 {
@@ -3190,11 +3728,13 @@ public interface ICmptGnrcAltSmplDual
   ICmptGnrcAltSmplDualObject? As_GnrcAltSmplDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltSmplDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltSmplDual<TRef>
   : Schema_+Objects
 {
@@ -3202,11 +3742,13 @@ public interface ICmptRefGnrcAltSmplDual<TRef>
   ICmptRefGnrcAltSmplDualObject<TRef>? As_RefGnrcAltSmplDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltSmplDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltSmplInp
   : Schema_+Objects
 {
@@ -3214,11 +3756,13 @@ public interface ICmptGnrcAltSmplInp
   ICmptGnrcAltSmplInpObject? As_GnrcAltSmplInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltSmplInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltSmplInp<TRef>
   : Schema_+Objects
 {
@@ -3226,11 +3770,13 @@ public interface ICmptRefGnrcAltSmplInp<TRef>
   ICmptRefGnrcAltSmplInpObject<TRef>? As_RefGnrcAltSmplInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltSmplInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltSmplOutp
   : Schema_+Objects
 {
@@ -3238,11 +3784,13 @@ public interface ICmptGnrcAltSmplOutp
   ICmptGnrcAltSmplOutpObject? As_GnrcAltSmplOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltSmplOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltSmplOutp<TRef>
   : Schema_+Objects
 {
@@ -3250,47 +3798,55 @@ public interface ICmptRefGnrcAltSmplOutp<TRef>
   ICmptRefGnrcAltSmplOutpObject<TRef>? As_RefGnrcAltSmplOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltSmplOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcDescrDual<TType>
   : Schema_+Objects
 {
   ICmptGnrcDescrDualObject<TType>? As_GnrcDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcDescrDualObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcDescrInp<TType>
   : Schema_+Objects
 {
   ICmptGnrcDescrInpObject<TType>? As_GnrcDescrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcDescrInpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcDescrOutp<TType>
   : Schema_+Objects
 {
   ICmptGnrcDescrOutpObject<TType>? As_GnrcDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcDescrOutpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcEnumDual
   : Schema_+Objects
 {
@@ -3298,28 +3854,33 @@ public interface ICmptGnrcEnumDual
   ICmptGnrcEnumDualObject? As_GnrcEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcEnumDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcEnumDual<TType>
   : Schema_+Objects
 {
   ICmptRefGnrcEnumDualObject<TType>? As_RefGnrcEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcEnumDualObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcEnumDual
 {
   gnrcEnumDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcEnumInp
   : Schema_+Objects
 {
@@ -3327,28 +3888,33 @@ public interface ICmptGnrcEnumInp
   ICmptGnrcEnumInpObject? As_GnrcEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcEnumInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcEnumInp<TType>
   : Schema_+Objects
 {
   ICmptRefGnrcEnumInpObject<TType>? As_RefGnrcEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcEnumInpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcEnumInp
 {
   gnrcEnumInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcEnumOutp
   : Schema_+Objects
 {
@@ -3356,76 +3922,89 @@ public interface ICmptGnrcEnumOutp
   ICmptGnrcEnumOutpObject? As_GnrcEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcEnumOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcEnumOutp<TType>
   : Schema_+Objects
 {
   ICmptRefGnrcEnumOutpObject<TType>? As_RefGnrcEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcEnumOutpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcEnumOutp
 {
   gnrcEnumOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldDual<TType>
   : Schema_+Objects
 {
   ICmptGnrcFieldDualObject<TType>? As_GnrcFieldDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldDualObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldInp<TType>
   : Schema_+Objects
 {
   ICmptGnrcFieldInpObject<TType>? As_GnrcFieldInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldInpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldOutp<TType>
   : Schema_+Objects
 {
   ICmptGnrcFieldOutpObject<TType>? As_GnrcFieldOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldOutpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldArgDual<TType>
   : Schema_+Objects
 {
   ICmptGnrcFieldArgDualObject<TType>? As_GnrcFieldArgDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldArgDualObject<TType>
   : Schema_+Objects
 {
   ICmptRefGnrcFieldArgDual<TType> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldArgDual<TRef>
   : Schema_+Objects
 {
@@ -3433,23 +4012,27 @@ public interface ICmptRefGnrcFieldArgDual<TRef>
   ICmptRefGnrcFieldArgDualObject<TRef>? As_RefGnrcFieldArgDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldArgDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldArgInp<TType>
   : Schema_+Objects
 {
   ICmptGnrcFieldArgInpObject<TType>? As_GnrcFieldArgInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldArgInpObject<TType>
   : Schema_+Objects
 {
   ICmptRefGnrcFieldArgInp<TType> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldArgInp<TRef>
   : Schema_+Objects
 {
@@ -3457,23 +4040,27 @@ public interface ICmptRefGnrcFieldArgInp<TRef>
   ICmptRefGnrcFieldArgInpObject<TRef>? As_RefGnrcFieldArgInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldArgInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldArgOutp<TType>
   : Schema_+Objects
 {
   ICmptGnrcFieldArgOutpObject<TType>? As_GnrcFieldArgOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldArgOutpObject<TType>
   : Schema_+Objects
 {
   ICmptRefGnrcFieldArgOutp<TType> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldArgOutp<TRef>
   : Schema_+Objects
 {
@@ -3481,23 +4068,27 @@ public interface ICmptRefGnrcFieldArgOutp<TRef>
   ICmptRefGnrcFieldArgOutpObject<TRef>? As_RefGnrcFieldArgOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldArgOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldDualDual
   : Schema_+Objects
 {
   ICmptGnrcFieldDualDualObject? As_GnrcFieldDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldDualDualObject
   : Schema_+Objects
 {
   ICmptRefGnrcFieldDualDual<ICmptAltGnrcFieldDualDual> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldDualDual<TRef>
   : Schema_+Objects
 {
@@ -3505,11 +4096,13 @@ public interface ICmptRefGnrcFieldDualDual<TRef>
   ICmptRefGnrcFieldDualDualObject<TRef>? As_RefGnrcFieldDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldDualDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldDualDual
   : Schema_+Objects
 {
@@ -3517,24 +4110,28 @@ public interface ICmptAltGnrcFieldDualDual
   ICmptAltGnrcFieldDualDualObject? As_AltGnrcFieldDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldDualDualObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldDualInp
   : Schema_+Objects
 {
   ICmptGnrcFieldDualInpObject? As_GnrcFieldDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldDualInpObject
   : Schema_+Objects
 {
   ICmptRefGnrcFieldDualInp<ICmptAltGnrcFieldDualInp> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldDualInp<TRef>
   : Schema_+Objects
 {
@@ -3542,11 +4139,13 @@ public interface ICmptRefGnrcFieldDualInp<TRef>
   ICmptRefGnrcFieldDualInpObject<TRef>? As_RefGnrcFieldDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldDualInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldDualInp
   : Schema_+Objects
 {
@@ -3554,24 +4153,28 @@ public interface ICmptAltGnrcFieldDualInp
   ICmptAltGnrcFieldDualInpObject? As_AltGnrcFieldDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldDualInpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldDualOutp
   : Schema_+Objects
 {
   ICmptGnrcFieldDualOutpObject? As_GnrcFieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldDualOutpObject
   : Schema_+Objects
 {
   ICmptRefGnrcFieldDualOutp<ICmptAltGnrcFieldDualOutp> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldDualOutp<TRef>
   : Schema_+Objects
 {
@@ -3579,11 +4182,13 @@ public interface ICmptRefGnrcFieldDualOutp<TRef>
   ICmptRefGnrcFieldDualOutpObject<TRef>? As_RefGnrcFieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldDualOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldDualOutp
   : Schema_+Objects
 {
@@ -3591,24 +4196,28 @@ public interface ICmptAltGnrcFieldDualOutp
   ICmptAltGnrcFieldDualOutpObject? As_AltGnrcFieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldDualOutpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldParamDual
   : Schema_+Objects
 {
   ICmptGnrcFieldParamDualObject? As_GnrcFieldParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldParamDualObject
   : Schema_+Objects
 {
   ICmptRefGnrcFieldParamDual<ICmptAltGnrcFieldParamDual> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldParamDual<TRef>
   : Schema_+Objects
 {
@@ -3616,11 +4225,13 @@ public interface ICmptRefGnrcFieldParamDual<TRef>
   ICmptRefGnrcFieldParamDualObject<TRef>? As_RefGnrcFieldParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldParamDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldParamDual
   : Schema_+Objects
 {
@@ -3628,24 +4239,28 @@ public interface ICmptAltGnrcFieldParamDual
   ICmptAltGnrcFieldParamDualObject? As_AltGnrcFieldParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldParamDualObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldParamInp
   : Schema_+Objects
 {
   ICmptGnrcFieldParamInpObject? As_GnrcFieldParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldParamInpObject
   : Schema_+Objects
 {
   ICmptRefGnrcFieldParamInp<ICmptAltGnrcFieldParamInp> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldParamInp<TRef>
   : Schema_+Objects
 {
@@ -3653,11 +4268,13 @@ public interface ICmptRefGnrcFieldParamInp<TRef>
   ICmptRefGnrcFieldParamInpObject<TRef>? As_RefGnrcFieldParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldParamInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldParamInp
   : Schema_+Objects
 {
@@ -3665,24 +4282,28 @@ public interface ICmptAltGnrcFieldParamInp
   ICmptAltGnrcFieldParamInpObject? As_AltGnrcFieldParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldParamInpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldParamOutp
   : Schema_+Objects
 {
   ICmptGnrcFieldParamOutpObject? As_GnrcFieldParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldParamOutpObject
   : Schema_+Objects
 {
   ICmptRefGnrcFieldParamOutp<ICmptAltGnrcFieldParamOutp> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldParamOutp<TRef>
   : Schema_+Objects
 {
@@ -3690,11 +4311,13 @@ public interface ICmptRefGnrcFieldParamOutp<TRef>
   ICmptRefGnrcFieldParamOutpObject<TRef>? As_RefGnrcFieldParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldParamOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldParamOutp
   : Schema_+Objects
 {
@@ -3702,12 +4325,14 @@ public interface ICmptAltGnrcFieldParamOutp
   ICmptAltGnrcFieldParamOutpObject? As_AltGnrcFieldParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldParamOutpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDual<TType>
   : Schema_+Objects
 {
@@ -3715,11 +4340,13 @@ public interface ICmptGnrcPrntDual<TType>
   ICmptGnrcPrntDualObject<TType>? As_GnrcPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntInp<TType>
   : Schema_+Objects
 {
@@ -3727,11 +4354,13 @@ public interface ICmptGnrcPrntInp<TType>
   ICmptGnrcPrntInpObject<TType>? As_GnrcPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntInpObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntOutp<TType>
   : Schema_+Objects
 {
@@ -3739,22 +4368,26 @@ public interface ICmptGnrcPrntOutp<TType>
   ICmptGnrcPrntOutpObject<TType>? As_GnrcPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntOutpObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntArgDual<TType>
   : ICmptRefGnrcPrntArgDual<TType>
 {
   ICmptGnrcPrntArgDualObject<TType>? As_GnrcPrntArgDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntArgDualObject<TType>
   : ICmptRefGnrcPrntArgDualObject<TType>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntArgDual<TRef>
   : Schema_+Objects
 {
@@ -3762,22 +4395,26 @@ public interface ICmptRefGnrcPrntArgDual<TRef>
   ICmptRefGnrcPrntArgDualObject<TRef>? As_RefGnrcPrntArgDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntArgDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntArgInp<TType>
   : ICmptRefGnrcPrntArgInp<TType>
 {
   ICmptGnrcPrntArgInpObject<TType>? As_GnrcPrntArgInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntArgInpObject<TType>
   : ICmptRefGnrcPrntArgInpObject<TType>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntArgInp<TRef>
   : Schema_+Objects
 {
@@ -3785,22 +4422,26 @@ public interface ICmptRefGnrcPrntArgInp<TRef>
   ICmptRefGnrcPrntArgInpObject<TRef>? As_RefGnrcPrntArgInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntArgInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntArgOutp<TType>
   : ICmptRefGnrcPrntArgOutp<TType>
 {
   ICmptGnrcPrntArgOutpObject<TType>? As_GnrcPrntArgOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntArgOutpObject<TType>
   : ICmptRefGnrcPrntArgOutpObject<TType>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntArgOutp<TRef>
   : Schema_+Objects
 {
@@ -3808,11 +4449,13 @@ public interface ICmptRefGnrcPrntArgOutp<TRef>
   ICmptRefGnrcPrntArgOutpObject<TRef>? As_RefGnrcPrntArgOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntArgOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDescrDual<TType>
   : Schema_+Objects
 {
@@ -3820,11 +4463,13 @@ public interface ICmptGnrcPrntDescrDual<TType>
   ICmptGnrcPrntDescrDualObject<TType>? As_GnrcPrntDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDescrDualObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDescrInp<TType>
   : Schema_+Objects
 {
@@ -3832,11 +4477,13 @@ public interface ICmptGnrcPrntDescrInp<TType>
   ICmptGnrcPrntDescrInpObject<TType>? As_GnrcPrntDescrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDescrInpObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDescrOutp<TType>
   : Schema_+Objects
 {
@@ -3844,22 +4491,26 @@ public interface ICmptGnrcPrntDescrOutp<TType>
   ICmptGnrcPrntDescrOutpObject<TType>? As_GnrcPrntDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDescrOutpObject<TType>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualDual
   : ICmptRefGnrcPrntDualDual<ICmptAltGnrcPrntDualDual>
 {
   ICmptGnrcPrntDualDualObject? As_GnrcPrntDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualDualObject
   : ICmptRefGnrcPrntDualDualObject<ICmptAltGnrcPrntDualDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntDualDual<TRef>
   : Schema_+Objects
 {
@@ -3867,11 +4518,13 @@ public interface ICmptRefGnrcPrntDualDual<TRef>
   ICmptRefGnrcPrntDualDualObject<TRef>? As_RefGnrcPrntDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntDualDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntDualDual
   : Schema_+Objects
 {
@@ -3879,23 +4532,27 @@ public interface ICmptAltGnrcPrntDualDual
   ICmptAltGnrcPrntDualDualObject? As_AltGnrcPrntDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntDualDualObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualInp
   : ICmptRefGnrcPrntDualInp<ICmptAltGnrcPrntDualInp>
 {
   ICmptGnrcPrntDualInpObject? As_GnrcPrntDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualInpObject
   : ICmptRefGnrcPrntDualInpObject<ICmptAltGnrcPrntDualInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntDualInp<TRef>
   : Schema_+Objects
 {
@@ -3903,11 +4560,13 @@ public interface ICmptRefGnrcPrntDualInp<TRef>
   ICmptRefGnrcPrntDualInpObject<TRef>? As_RefGnrcPrntDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntDualInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntDualInp
   : Schema_+Objects
 {
@@ -3915,23 +4574,27 @@ public interface ICmptAltGnrcPrntDualInp
   ICmptAltGnrcPrntDualInpObject? As_AltGnrcPrntDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntDualInpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualOutp
   : ICmptRefGnrcPrntDualOutp<ICmptAltGnrcPrntDualOutp>
 {
   ICmptGnrcPrntDualOutpObject? As_GnrcPrntDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualOutpObject
   : ICmptRefGnrcPrntDualOutpObject<ICmptAltGnrcPrntDualOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntDualOutp<TRef>
   : Schema_+Objects
 {
@@ -3939,11 +4602,13 @@ public interface ICmptRefGnrcPrntDualOutp<TRef>
   ICmptRefGnrcPrntDualOutpObject<TRef>? As_RefGnrcPrntDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntDualOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntDualOutp
   : Schema_+Objects
 {
@@ -3951,23 +4616,27 @@ public interface ICmptAltGnrcPrntDualOutp
   ICmptAltGnrcPrntDualOutpObject? As_AltGnrcPrntDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntDualOutpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualPrntDual
   : ICmptRefGnrcPrntDualPrntDual<ICmptAltGnrcPrntDualPrntDual>
 {
   ICmptGnrcPrntDualPrntDualObject? As_GnrcPrntDualPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualPrntDualObject
   : ICmptRefGnrcPrntDualPrntDualObject<ICmptAltGnrcPrntDualPrntDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntDualPrntDual<TRef>
   : Schema_+Objects
 {
@@ -3975,11 +4644,13 @@ public interface ICmptRefGnrcPrntDualPrntDual<TRef>
   ICmptRefGnrcPrntDualPrntDualObject<TRef>? As_RefGnrcPrntDualPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntDualPrntDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntDualPrntDual
   : Schema_+Objects
 {
@@ -3987,23 +4658,27 @@ public interface ICmptAltGnrcPrntDualPrntDual
   ICmptAltGnrcPrntDualPrntDualObject? As_AltGnrcPrntDualPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntDualPrntDualObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualPrntInp
   : ICmptRefGnrcPrntDualPrntInp<ICmptAltGnrcPrntDualPrntInp>
 {
   ICmptGnrcPrntDualPrntInpObject? As_GnrcPrntDualPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualPrntInpObject
   : ICmptRefGnrcPrntDualPrntInpObject<ICmptAltGnrcPrntDualPrntInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntDualPrntInp<TRef>
   : Schema_+Objects
 {
@@ -4011,11 +4686,13 @@ public interface ICmptRefGnrcPrntDualPrntInp<TRef>
   ICmptRefGnrcPrntDualPrntInpObject<TRef>? As_RefGnrcPrntDualPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntDualPrntInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntDualPrntInp
   : Schema_+Objects
 {
@@ -4023,23 +4700,27 @@ public interface ICmptAltGnrcPrntDualPrntInp
   ICmptAltGnrcPrntDualPrntInpObject? As_AltGnrcPrntDualPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntDualPrntInpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualPrntOutp
   : ICmptRefGnrcPrntDualPrntOutp<ICmptAltGnrcPrntDualPrntOutp>
 {
   ICmptGnrcPrntDualPrntOutpObject? As_GnrcPrntDualPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualPrntOutpObject
   : ICmptRefGnrcPrntDualPrntOutpObject<ICmptAltGnrcPrntDualPrntOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntDualPrntOutp<TRef>
   : Schema_+Objects
 {
@@ -4047,11 +4728,13 @@ public interface ICmptRefGnrcPrntDualPrntOutp<TRef>
   ICmptRefGnrcPrntDualPrntOutpObject<TRef>? As_RefGnrcPrntDualPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntDualPrntOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntDualPrntOutp
   : Schema_+Objects
 {
@@ -4059,332 +4742,390 @@ public interface ICmptAltGnrcPrntDualPrntOutp
   ICmptAltGnrcPrntDualPrntOutpObject? As_AltGnrcPrntDualPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntDualPrntOutpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumChildDual
   : ICmptFieldGnrcPrntEnumChildDual<CmptParentGnrcPrntEnumChildDual>
 {
   ICmptGnrcPrntEnumChildDualObject? As_GnrcPrntEnumChildDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumChildDualObject
   : ICmptFieldGnrcPrntEnumChildDualObject<CmptParentGnrcPrntEnumChildDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumChildDual<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntEnumChildDualObject<TRef>? As_FieldGnrcPrntEnumChildDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumChildDualObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcPrntEnumChildDual
 {
   gnrcPrntEnumChildDualParent = CmptParentGnrcPrntEnumChildDual.gnrcPrntEnumChildDualParent,
   gnrcPrntEnumChildDualLabel,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptParentGnrcPrntEnumChildDual
 {
   gnrcPrntEnumChildDualParent,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumChildInp
   : ICmptFieldGnrcPrntEnumChildInp<CmptParentGnrcPrntEnumChildInp>
 {
   ICmptGnrcPrntEnumChildInpObject? As_GnrcPrntEnumChildInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumChildInpObject
   : ICmptFieldGnrcPrntEnumChildInpObject<CmptParentGnrcPrntEnumChildInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumChildInp<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntEnumChildInpObject<TRef>? As_FieldGnrcPrntEnumChildInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumChildInpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcPrntEnumChildInp
 {
   gnrcPrntEnumChildInpParent = CmptParentGnrcPrntEnumChildInp.gnrcPrntEnumChildInpParent,
   gnrcPrntEnumChildInpLabel,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptParentGnrcPrntEnumChildInp
 {
   gnrcPrntEnumChildInpParent,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumChildOutp
   : ICmptFieldGnrcPrntEnumChildOutp<CmptParentGnrcPrntEnumChildOutp>
 {
   ICmptGnrcPrntEnumChildOutpObject? As_GnrcPrntEnumChildOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumChildOutpObject
   : ICmptFieldGnrcPrntEnumChildOutpObject<CmptParentGnrcPrntEnumChildOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumChildOutp<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntEnumChildOutpObject<TRef>? As_FieldGnrcPrntEnumChildOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumChildOutpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcPrntEnumChildOutp
 {
   gnrcPrntEnumChildOutpParent = CmptParentGnrcPrntEnumChildOutp.gnrcPrntEnumChildOutpParent,
   gnrcPrntEnumChildOutpLabel,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptParentGnrcPrntEnumChildOutp
 {
   gnrcPrntEnumChildOutpParent,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumDomDual
   : ICmptFieldGnrcPrntEnumDomDual<ICmptDomGnrcPrntEnumDomDual>
 {
   ICmptGnrcPrntEnumDomDualObject? As_GnrcPrntEnumDomDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumDomDualObject
   : ICmptFieldGnrcPrntEnumDomDualObject<ICmptDomGnrcPrntEnumDomDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumDomDual<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntEnumDomDualObject<TRef>? As_FieldGnrcPrntEnumDomDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumDomDualObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcPrntEnumDomDual
 {
   gnrcPrntEnumDomDualLabel,
   gnrcPrntEnumDomDualOther,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomGnrcPrntEnumDomDual
   : IGqlpDomainEnum
 {
   new CmptEnumGnrcPrntEnumDomDual? Value { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumDomInp
   : ICmptFieldGnrcPrntEnumDomInp<ICmptDomGnrcPrntEnumDomInp>
 {
   ICmptGnrcPrntEnumDomInpObject? As_GnrcPrntEnumDomInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumDomInpObject
   : ICmptFieldGnrcPrntEnumDomInpObject<ICmptDomGnrcPrntEnumDomInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumDomInp<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntEnumDomInpObject<TRef>? As_FieldGnrcPrntEnumDomInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumDomInpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcPrntEnumDomInp
 {
   gnrcPrntEnumDomInpLabel,
   gnrcPrntEnumDomInpOther,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomGnrcPrntEnumDomInp
   : IGqlpDomainEnum
 {
   new CmptEnumGnrcPrntEnumDomInp? Value { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumDomOutp
   : ICmptFieldGnrcPrntEnumDomOutp<ICmptDomGnrcPrntEnumDomOutp>
 {
   ICmptGnrcPrntEnumDomOutpObject? As_GnrcPrntEnumDomOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumDomOutpObject
   : ICmptFieldGnrcPrntEnumDomOutpObject<ICmptDomGnrcPrntEnumDomOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumDomOutp<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntEnumDomOutpObject<TRef>? As_FieldGnrcPrntEnumDomOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumDomOutpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcPrntEnumDomOutp
 {
   gnrcPrntEnumDomOutpLabel,
   gnrcPrntEnumDomOutpOther,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomGnrcPrntEnumDomOutp
   : IGqlpDomainEnum
 {
   new CmptEnumGnrcPrntEnumDomOutp? Value { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumPrntDual
   : ICmptFieldGnrcPrntEnumPrntDual<CmptEnumGnrcPrntEnumPrntDual>
 {
   ICmptGnrcPrntEnumPrntDualObject? As_GnrcPrntEnumPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumPrntDualObject
   : ICmptFieldGnrcPrntEnumPrntDualObject<CmptEnumGnrcPrntEnumPrntDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumPrntDual<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntEnumPrntDualObject<TRef>? As_FieldGnrcPrntEnumPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumPrntDualObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcPrntEnumPrntDual
 {
   gnrcPrntEnumPrntDualParent = CmptParentGnrcPrntEnumPrntDual.gnrcPrntEnumPrntDualParent,
   gnrcPrntEnumPrntDualLabel,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptParentGnrcPrntEnumPrntDual
 {
   gnrcPrntEnumPrntDualParent,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumPrntInp
   : ICmptFieldGnrcPrntEnumPrntInp<CmptEnumGnrcPrntEnumPrntInp>
 {
   ICmptGnrcPrntEnumPrntInpObject? As_GnrcPrntEnumPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumPrntInpObject
   : ICmptFieldGnrcPrntEnumPrntInpObject<CmptEnumGnrcPrntEnumPrntInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumPrntInp<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntEnumPrntInpObject<TRef>? As_FieldGnrcPrntEnumPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumPrntInpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcPrntEnumPrntInp
 {
   gnrcPrntEnumPrntInpParent = CmptParentGnrcPrntEnumPrntInp.gnrcPrntEnumPrntInpParent,
   gnrcPrntEnumPrntInpLabel,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptParentGnrcPrntEnumPrntInp
 {
   gnrcPrntEnumPrntInpParent,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumPrntOutp
   : ICmptFieldGnrcPrntEnumPrntOutp<CmptEnumGnrcPrntEnumPrntOutp>
 {
   ICmptGnrcPrntEnumPrntOutpObject? As_GnrcPrntEnumPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntEnumPrntOutpObject
   : ICmptFieldGnrcPrntEnumPrntOutpObject<CmptEnumGnrcPrntEnumPrntOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumPrntOutp<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntEnumPrntOutpObject<TRef>? As_FieldGnrcPrntEnumPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntEnumPrntOutpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcPrntEnumPrntOutp
 {
   gnrcPrntEnumPrntOutpParent = CmptParentGnrcPrntEnumPrntOutp.gnrcPrntEnumPrntOutpParent,
   gnrcPrntEnumPrntOutpLabel,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptParentGnrcPrntEnumPrntOutp
 {
   gnrcPrntEnumPrntOutpParent,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntParamDual
   : ICmptRefGnrcPrntParamDual<ICmptAltGnrcPrntParamDual>
 {
   ICmptGnrcPrntParamDualObject? As_GnrcPrntParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntParamDualObject
   : ICmptRefGnrcPrntParamDualObject<ICmptAltGnrcPrntParamDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntParamDual<TRef>
   : Schema_+Objects
 {
@@ -4392,11 +5133,13 @@ public interface ICmptRefGnrcPrntParamDual<TRef>
   ICmptRefGnrcPrntParamDualObject<TRef>? As_RefGnrcPrntParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntParamDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntParamDual
   : Schema_+Objects
 {
@@ -4404,23 +5147,27 @@ public interface ICmptAltGnrcPrntParamDual
   ICmptAltGnrcPrntParamDualObject? As_AltGnrcPrntParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntParamDualObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntParamInp
   : ICmptRefGnrcPrntParamInp<ICmptAltGnrcPrntParamInp>
 {
   ICmptGnrcPrntParamInpObject? As_GnrcPrntParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntParamInpObject
   : ICmptRefGnrcPrntParamInpObject<ICmptAltGnrcPrntParamInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntParamInp<TRef>
   : Schema_+Objects
 {
@@ -4428,11 +5175,13 @@ public interface ICmptRefGnrcPrntParamInp<TRef>
   ICmptRefGnrcPrntParamInpObject<TRef>? As_RefGnrcPrntParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntParamInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntParamInp
   : Schema_+Objects
 {
@@ -4440,23 +5189,27 @@ public interface ICmptAltGnrcPrntParamInp
   ICmptAltGnrcPrntParamInpObject? As_AltGnrcPrntParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntParamInpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntParamOutp
   : ICmptRefGnrcPrntParamOutp<ICmptAltGnrcPrntParamOutp>
 {
   ICmptGnrcPrntParamOutpObject? As_GnrcPrntParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntParamOutpObject
   : ICmptRefGnrcPrntParamOutpObject<ICmptAltGnrcPrntParamOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntParamOutp<TRef>
   : Schema_+Objects
 {
@@ -4464,11 +5217,13 @@ public interface ICmptRefGnrcPrntParamOutp<TRef>
   ICmptRefGnrcPrntParamOutpObject<TRef>? As_RefGnrcPrntParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntParamOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntParamOutp
   : Schema_+Objects
 {
@@ -4476,23 +5231,27 @@ public interface ICmptAltGnrcPrntParamOutp
   ICmptAltGnrcPrntParamOutpObject? As_AltGnrcPrntParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntParamOutpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntParamPrntDual
   : ICmptRefGnrcPrntParamPrntDual<ICmptAltGnrcPrntParamPrntDual>
 {
   ICmptGnrcPrntParamPrntDualObject? As_GnrcPrntParamPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntParamPrntDualObject
   : ICmptRefGnrcPrntParamPrntDualObject<ICmptAltGnrcPrntParamPrntDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntParamPrntDual<TRef>
   : Schema_+Objects
 {
@@ -4500,11 +5259,13 @@ public interface ICmptRefGnrcPrntParamPrntDual<TRef>
   ICmptRefGnrcPrntParamPrntDualObject<TRef>? As_RefGnrcPrntParamPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntParamPrntDualObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntParamPrntDual
   : Schema_+Objects
 {
@@ -4512,23 +5273,27 @@ public interface ICmptAltGnrcPrntParamPrntDual
   ICmptAltGnrcPrntParamPrntDualObject? As_AltGnrcPrntParamPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntParamPrntDualObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntParamPrntInp
   : ICmptRefGnrcPrntParamPrntInp<ICmptAltGnrcPrntParamPrntInp>
 {
   ICmptGnrcPrntParamPrntInpObject? As_GnrcPrntParamPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntParamPrntInpObject
   : ICmptRefGnrcPrntParamPrntInpObject<ICmptAltGnrcPrntParamPrntInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntParamPrntInp<TRef>
   : Schema_+Objects
 {
@@ -4536,11 +5301,13 @@ public interface ICmptRefGnrcPrntParamPrntInp<TRef>
   ICmptRefGnrcPrntParamPrntInpObject<TRef>? As_RefGnrcPrntParamPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntParamPrntInpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntParamPrntInp
   : Schema_+Objects
 {
@@ -4548,23 +5315,27 @@ public interface ICmptAltGnrcPrntParamPrntInp
   ICmptAltGnrcPrntParamPrntInpObject? As_AltGnrcPrntParamPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntParamPrntInpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntParamPrntOutp
   : ICmptRefGnrcPrntParamPrntOutp<ICmptAltGnrcPrntParamPrntOutp>
 {
   ICmptGnrcPrntParamPrntOutpObject? As_GnrcPrntParamPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntParamPrntOutpObject
   : ICmptRefGnrcPrntParamPrntOutpObject<ICmptAltGnrcPrntParamPrntOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntParamPrntOutp<TRef>
   : Schema_+Objects
 {
@@ -4572,11 +5343,13 @@ public interface ICmptRefGnrcPrntParamPrntOutp<TRef>
   ICmptRefGnrcPrntParamPrntOutpObject<TRef>? As_RefGnrcPrntParamPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcPrntParamPrntOutpObject<TRef>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntParamPrntOutp
   : Schema_+Objects
 {
@@ -4584,180 +5357,212 @@ public interface ICmptAltGnrcPrntParamPrntOutp
   ICmptAltGnrcPrntParamPrntOutpObject? As_AltGnrcPrntParamPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcPrntParamPrntOutpObject
   : Schema_+Objects
 {
   decimal Alt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntSmplEnumDual
   : ICmptFieldGnrcPrntSmplEnumDual<CmptEnumGnrcPrntSmplEnumDual>
 {
   ICmptGnrcPrntSmplEnumDualObject? As_GnrcPrntSmplEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntSmplEnumDualObject
   : ICmptFieldGnrcPrntSmplEnumDualObject<CmptEnumGnrcPrntSmplEnumDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntSmplEnumDual<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntSmplEnumDualObject<TRef>? As_FieldGnrcPrntSmplEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntSmplEnumDualObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcPrntSmplEnumDual
 {
   gnrcPrntSmplEnumDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntSmplEnumInp
   : ICmptFieldGnrcPrntSmplEnumInp<CmptEnumGnrcPrntSmplEnumInp>
 {
   ICmptGnrcPrntSmplEnumInpObject? As_GnrcPrntSmplEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntSmplEnumInpObject
   : ICmptFieldGnrcPrntSmplEnumInpObject<CmptEnumGnrcPrntSmplEnumInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntSmplEnumInp<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntSmplEnumInpObject<TRef>? As_FieldGnrcPrntSmplEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntSmplEnumInpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcPrntSmplEnumInp
 {
   gnrcPrntSmplEnumInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntSmplEnumOutp
   : ICmptFieldGnrcPrntSmplEnumOutp<CmptEnumGnrcPrntSmplEnumOutp>
 {
   ICmptGnrcPrntSmplEnumOutpObject? As_GnrcPrntSmplEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntSmplEnumOutpObject
   : ICmptFieldGnrcPrntSmplEnumOutpObject<CmptEnumGnrcPrntSmplEnumOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntSmplEnumOutp<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntSmplEnumOutpObject<TRef>? As_FieldGnrcPrntSmplEnumOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntSmplEnumOutpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcPrntSmplEnumOutp
 {
   gnrcPrntSmplEnumOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntStrDomDual
   : ICmptFieldGnrcPrntStrDomDual<ICmptDomGnrcPrntStrDomDual>
 {
   ICmptGnrcPrntStrDomDualObject? As_GnrcPrntStrDomDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntStrDomDualObject
   : ICmptFieldGnrcPrntStrDomDualObject<ICmptDomGnrcPrntStrDomDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntStrDomDual<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntStrDomDualObject<TRef>? As_FieldGnrcPrntStrDomDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntStrDomDualObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomGnrcPrntStrDomDual
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntStrDomInp
   : ICmptFieldGnrcPrntStrDomInp<ICmptDomGnrcPrntStrDomInp>
 {
   ICmptGnrcPrntStrDomInpObject? As_GnrcPrntStrDomInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntStrDomInpObject
   : ICmptFieldGnrcPrntStrDomInpObject<ICmptDomGnrcPrntStrDomInp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntStrDomInp<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntStrDomInpObject<TRef>? As_FieldGnrcPrntStrDomInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntStrDomInpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomGnrcPrntStrDomInp
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntStrDomOutp
   : ICmptFieldGnrcPrntStrDomOutp<ICmptDomGnrcPrntStrDomOutp>
 {
   ICmptGnrcPrntStrDomOutpObject? As_GnrcPrntStrDomOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntStrDomOutpObject
   : ICmptFieldGnrcPrntStrDomOutpObject<ICmptDomGnrcPrntStrDomOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntStrDomOutp<TRef>
   : Schema_+Objects
 {
   ICmptFieldGnrcPrntStrDomOutpObject<TRef>? As_FieldGnrcPrntStrDomOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntStrDomOutpObject<TRef>
   : Schema_+Objects
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomGnrcPrntStrDomOutp
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcValueDual
   : Schema_+Objects
 {
@@ -4765,28 +5570,33 @@ public interface ICmptGnrcValueDual
   ICmptGnrcValueDualObject? As_GnrcValueDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcValueDualObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcValueDual<TType>
   : Schema_+Objects
 {
   ICmptRefGnrcValueDualObject<TType>? As_RefGnrcValueDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcValueDualObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcValueDual
 {
   gnrcValueDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcValueInp
   : Schema_+Objects
 {
@@ -4794,28 +5604,33 @@ public interface ICmptGnrcValueInp
   ICmptGnrcValueInpObject? As_GnrcValueInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcValueInpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcValueInp<TType>
   : Schema_+Objects
 {
   ICmptRefGnrcValueInpObject<TType>? As_RefGnrcValueInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcValueInpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcValueInp
 {
   gnrcValueInp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcValueOutp
   : Schema_+Objects
 {
@@ -4823,122 +5638,143 @@ public interface ICmptGnrcValueOutp
   ICmptGnrcValueOutpObject? As_GnrcValueOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcValueOutpObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcValueOutp<TType>
   : Schema_+Objects
 {
   ICmptRefGnrcValueOutpObject<TType>? As_RefGnrcValueOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcValueOutpObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcValueOutp
 {
   gnrcValueOutp,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldDescrNmbr
   : Schema_+Objects
 {
   ICmptInpFieldDescrNmbrObject? As_InpFieldDescrNmbr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldDescrNmbrObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldEnum
   : Schema_+Objects
 {
   ICmptInpFieldEnumObject? As_InpFieldEnum { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldEnumObject
   : Schema_+Objects
 {
   CmptEnumInpFieldEnum Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumInpFieldEnum
 {
   inpFieldEnum,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldNull
   : Schema_+Objects
 {
   ICmptInpFieldNullObject? As_InpFieldNull { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldNullObject
   : Schema_+Objects
 {
   ICmptFldInpFieldNull? Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldInpFieldNull
   : Schema_+Objects
 {
   ICmptFldInpFieldNullObject? As_FldInpFieldNull { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldInpFieldNullObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldNmbr
   : Schema_+Objects
 {
   ICmptInpFieldNmbrObject? As_InpFieldNmbr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldNmbrObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldNmbrDescr
   : Schema_+Objects
 {
   ICmptInpFieldNmbrDescrObject? As_InpFieldNmbrDescr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldNmbrDescrObject
   : Schema_+Objects
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldStr
   : Schema_+Objects
 {
   ICmptInpFieldStrObject? As_InpFieldStr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldStrObject
   : Schema_+Objects
 {
   string Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpDescrParam
   : Schema_+Objects
 {
   ICmptOutpDescrParamObject? As_OutpDescrParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpDescrParamObject
   : Schema_+Objects
 {
@@ -4946,17 +5782,20 @@ public interface ICmptOutpDescrParamObject
   ICmptFldOutpDescrParam? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpDescrParam
   : Schema_+Objects
 {
   ICmptFldOutpDescrParamObject? As_FldOutpDescrParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpDescrParamObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpDescrParam
   : Schema_+Objects
 {
@@ -4964,18 +5803,21 @@ public interface ICmptInOutpDescrParam
   ICmptInOutpDescrParamObject? As_InOutpDescrParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpDescrParamObject
   : Schema_+Objects
 {
   decimal Param { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParam
   : Schema_+Objects
 {
   ICmptOutpParamObject? As_OutpParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamObject
   : Schema_+Objects
 {
@@ -4983,17 +5825,20 @@ public interface ICmptOutpParamObject
   ICmptFldOutpParam? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpParam
   : Schema_+Objects
 {
   ICmptFldOutpParamObject? As_FldOutpParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpParamObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParam
   : Schema_+Objects
 {
@@ -5001,18 +5846,21 @@ public interface ICmptInOutpParam
   ICmptInOutpParamObject? As_InOutpParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamObject
   : Schema_+Objects
 {
   decimal Param { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamDescr
   : Schema_+Objects
 {
   ICmptOutpParamDescrObject? As_OutpParamDescr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamDescrObject
   : Schema_+Objects
 {
@@ -5020,17 +5868,20 @@ public interface ICmptOutpParamDescrObject
   ICmptFldOutpParamDescr? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpParamDescr
   : Schema_+Objects
 {
   ICmptFldOutpParamDescrObject? As_FldOutpParamDescr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpParamDescrObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamDescr
   : Schema_+Objects
 {
@@ -5038,18 +5889,21 @@ public interface ICmptInOutpParamDescr
   ICmptInOutpParamDescrObject? As_InOutpParamDescr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamDescrObject
   : Schema_+Objects
 {
   decimal Param { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamModDmn
   : Schema_+Objects
 {
   ICmptOutpParamModDmnObject? As_OutpParamModDmn { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamModDmnObject
   : Schema_+Objects
 {
@@ -5057,6 +5911,7 @@ public interface ICmptOutpParamModDmnObject
   ICmptDomOutpParamModDmn? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamModDmn
   : Schema_+Objects
 {
@@ -5064,23 +5919,27 @@ public interface ICmptInOutpParamModDmn
   ICmptInOutpParamModDmnObject? As_InOutpParamModDmn { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamModDmnObject
   : Schema_+Objects
 {
   decimal Param { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomOutpParamModDmn
   : IGqlpDomainNumber
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamModParam<TMod>
   : Schema_+Objects
 {
   ICmptOutpParamModParamObject<TMod>? As_OutpParamModParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamModParamObject<TMod>
   : Schema_+Objects
 {
@@ -5088,6 +5947,7 @@ public interface ICmptOutpParamModParamObject<TMod>
   ICmptDomOutpParamModParam? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamModParam
   : Schema_+Objects
 {
@@ -5095,23 +5955,27 @@ public interface ICmptInOutpParamModParam
   ICmptInOutpParamModParamObject? As_InOutpParamModParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamModParamObject
   : Schema_+Objects
 {
   decimal Param { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomOutpParamModParam
   : IGqlpDomainNumber
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamTypeDescr
   : Schema_+Objects
 {
   ICmptOutpParamTypeDescrObject? As_OutpParamTypeDescr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamTypeDescrObject
   : Schema_+Objects
 {
@@ -5119,17 +5983,20 @@ public interface ICmptOutpParamTypeDescrObject
   ICmptFldOutpParamTypeDescr? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpParamTypeDescr
   : Schema_+Objects
 {
   ICmptFldOutpParamTypeDescrObject? As_FldOutpParamTypeDescr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpParamTypeDescrObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamTypeDescr
   : Schema_+Objects
 {
@@ -5137,12 +6004,14 @@ public interface ICmptInOutpParamTypeDescr
   ICmptInOutpParamTypeDescrObject? As_InOutpParamTypeDescr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamTypeDescrObject
   : Schema_+Objects
 {
   decimal Param { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpPrntGnrc
   : Schema_+Objects
 {
@@ -5150,40 +6019,47 @@ public interface ICmptOutpPrntGnrc
   ICmptOutpPrntGnrcObject? As_OutpPrntGnrc { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpPrntGnrcObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefOutpPrntGnrc<TType>
   : Schema_+Objects
 {
   ICmptRefOutpPrntGnrcObject<TType>? As_RefOutpPrntGnrc { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefOutpPrntGnrcObject<TType>
   : Schema_+Objects
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumOutpPrntGnrc
 {
   prnt_outpPrntGnrc = CmptPrntOutpPrntGnrc.prnt_outpPrntGnrc,
   outpPrntGnrc,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptPrntOutpPrntGnrc
 {
   prnt_outpPrntGnrc,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpPrntParam
   : ICmptPrntOutpPrntParam
 {
   ICmptOutpPrntParamObject? As_OutpPrntParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpPrntParamObject
   : ICmptPrntOutpPrntParamObject
 {
@@ -5191,12 +6067,14 @@ public interface ICmptOutpPrntParamObject
   ICmptFldOutpPrntParam? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntOutpPrntParam
   : Schema_+Objects
 {
   ICmptPrntOutpPrntParamObject? As_PrntOutpPrntParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntOutpPrntParamObject
   : Schema_+Objects
 {
@@ -5204,17 +6082,20 @@ public interface ICmptPrntOutpPrntParamObject
   ICmptFldOutpPrntParam? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpPrntParam
   : Schema_+Objects
 {
   ICmptFldOutpPrntParamObject? As_FldOutpPrntParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpPrntParamObject
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpPrntParam
   : Schema_+Objects
 {
@@ -5222,12 +6103,14 @@ public interface ICmptInOutpPrntParam
   ICmptInOutpPrntParamObject? As_InOutpPrntParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpPrntParamObject
   : Schema_+Objects
 {
   decimal Param { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntOutpPrntParamIn
   : Schema_+Objects
 {
@@ -5235,23 +6118,27 @@ public interface ICmptPrntOutpPrntParamIn
   ICmptPrntOutpPrntParamInObject? As_PrntOutpPrntParamIn { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntOutpPrntParamInObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDual
   : ICmptRefPrntDual
 {
   ICmptPrntDualObject? As_PrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDualObject
   : ICmptRefPrntDualObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDual
   : Schema_+Objects
 {
@@ -5259,23 +6146,27 @@ public interface ICmptRefPrntDual
   ICmptRefPrntDualObject? As_RefPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDualObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntInp
   : ICmptRefPrntInp
 {
   ICmptPrntInpObject? As_PrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntInpObject
   : ICmptRefPrntInpObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntInp
   : Schema_+Objects
 {
@@ -5283,23 +6174,27 @@ public interface ICmptRefPrntInp
   ICmptRefPrntInpObject? As_RefPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntInpObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntOutp
   : ICmptRefPrntOutp
 {
   ICmptPrntOutpObject? As_PrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntOutpObject
   : ICmptRefPrntOutpObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntOutp
   : Schema_+Objects
 {
@@ -5307,12 +6202,14 @@ public interface ICmptRefPrntOutp
   ICmptRefPrntOutpObject? As_RefPrntOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntOutpObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntAltDual
   : ICmptRefPrntAltDual
 {
@@ -5320,11 +6217,13 @@ public interface ICmptPrntAltDual
   ICmptPrntAltDualObject? As_PrntAltDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntAltDualObject
   : ICmptRefPrntAltDualObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntAltDual
   : Schema_+Objects
 {
@@ -5332,12 +6231,14 @@ public interface ICmptRefPrntAltDual
   ICmptRefPrntAltDualObject? As_RefPrntAltDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntAltDualObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntAltInp
   : ICmptRefPrntAltInp
 {
@@ -5345,11 +6246,13 @@ public interface ICmptPrntAltInp
   ICmptPrntAltInpObject? As_PrntAltInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntAltInpObject
   : ICmptRefPrntAltInpObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntAltInp
   : Schema_+Objects
 {
@@ -5357,12 +6260,14 @@ public interface ICmptRefPrntAltInp
   ICmptRefPrntAltInpObject? As_RefPrntAltInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntAltInpObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntAltOutp
   : ICmptRefPrntAltOutp
 {
@@ -5370,11 +6275,13 @@ public interface ICmptPrntAltOutp
   ICmptPrntAltOutpObject? As_PrntAltOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntAltOutpObject
   : ICmptRefPrntAltOutpObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntAltOutp
   : Schema_+Objects
 {
@@ -5382,23 +6289,27 @@ public interface ICmptRefPrntAltOutp
   ICmptRefPrntAltOutpObject? As_RefPrntAltOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntAltOutpObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDescrDual
   : ICmptRefPrntDescrDual
 {
   ICmptPrntDescrDualObject? As_PrntDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDescrDualObject
   : ICmptRefPrntDescrDualObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDescrDual
   : Schema_+Objects
 {
@@ -5406,23 +6317,27 @@ public interface ICmptRefPrntDescrDual
   ICmptRefPrntDescrDualObject? As_RefPrntDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDescrDualObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDescrInp
   : ICmptRefPrntDescrInp
 {
   ICmptPrntDescrInpObject? As_PrntDescrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDescrInpObject
   : ICmptRefPrntDescrInpObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDescrInp
   : Schema_+Objects
 {
@@ -5430,23 +6345,27 @@ public interface ICmptRefPrntDescrInp
   ICmptRefPrntDescrInpObject? As_RefPrntDescrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDescrInpObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDescrOutp
   : ICmptRefPrntDescrOutp
 {
   ICmptPrntDescrOutpObject? As_PrntDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDescrOutpObject
   : ICmptRefPrntDescrOutpObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDescrOutp
   : Schema_+Objects
 {
@@ -5454,23 +6373,27 @@ public interface ICmptRefPrntDescrOutp
   ICmptRefPrntDescrOutpObject? As_RefPrntDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDescrOutpObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDualDual
   : ICmptRefPrntDualDual
 {
   ICmptPrntDualDualObject? As_PrntDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDualDualObject
   : ICmptRefPrntDualDualObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDualDual
   : Schema_+Objects
 {
@@ -5478,23 +6401,27 @@ public interface ICmptRefPrntDualDual
   ICmptRefPrntDualDualObject? As_RefPrntDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDualDualObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDualInp
   : ICmptRefPrntDualInp
 {
   ICmptPrntDualInpObject? As_PrntDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDualInpObject
   : ICmptRefPrntDualInpObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDualInp
   : Schema_+Objects
 {
@@ -5502,23 +6429,27 @@ public interface ICmptRefPrntDualInp
   ICmptRefPrntDualInpObject? As_RefPrntDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDualInpObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDualOutp
   : ICmptRefPrntDualOutp
 {
   ICmptPrntDualOutpObject? As_PrntDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDualOutpObject
   : ICmptRefPrntDualOutpObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDualOutp
   : Schema_+Objects
 {
@@ -5526,24 +6457,28 @@ public interface ICmptRefPrntDualOutp
   ICmptRefPrntDualOutpObject? As_RefPrntDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntDualOutpObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntFieldDual
   : ICmptRefPrntFieldDual
 {
   ICmptPrntFieldDualObject? As_PrntFieldDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntFieldDualObject
   : ICmptRefPrntFieldDualObject
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntFieldDual
   : Schema_+Objects
 {
@@ -5551,24 +6486,28 @@ public interface ICmptRefPrntFieldDual
   ICmptRefPrntFieldDualObject? As_RefPrntFieldDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntFieldDualObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntFieldInp
   : ICmptRefPrntFieldInp
 {
   ICmptPrntFieldInpObject? As_PrntFieldInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntFieldInpObject
   : ICmptRefPrntFieldInpObject
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntFieldInp
   : Schema_+Objects
 {
@@ -5576,24 +6515,28 @@ public interface ICmptRefPrntFieldInp
   ICmptRefPrntFieldInpObject? As_RefPrntFieldInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntFieldInpObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntFieldOutp
   : ICmptRefPrntFieldOutp
 {
   ICmptPrntFieldOutpObject? As_PrntFieldOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntFieldOutpObject
   : ICmptRefPrntFieldOutpObject
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntFieldOutp
   : Schema_+Objects
 {
@@ -5601,24 +6544,28 @@ public interface ICmptRefPrntFieldOutp
   ICmptRefPrntFieldOutpObject? As_RefPrntFieldOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntFieldOutpObject
   : Schema_+Objects
 {
   decimal Parent { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntParamDiffDual<TA>
   : ICmptRefPrntParamDiffDual<TA>
 {
   ICmptPrntParamDiffDualObject<TA>? As_PrntParamDiffDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntParamDiffDualObject<TA>
   : ICmptRefPrntParamDiffDualObject<TA>
 {
   TA Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntParamDiffDual<TB>
   : Schema_+Objects
 {
@@ -5626,23 +6573,27 @@ public interface ICmptRefPrntParamDiffDual<TB>
   ICmptRefPrntParamDiffDualObject<TB>? As_RefPrntParamDiffDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntParamDiffDualObject<TB>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntParamDiffInp<TA>
   : ICmptRefPrntParamDiffInp<TA>
 {
   ICmptPrntParamDiffInpObject<TA>? As_PrntParamDiffInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntParamDiffInpObject<TA>
   : ICmptRefPrntParamDiffInpObject<TA>
 {
   TA Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntParamDiffInp<TB>
   : Schema_+Objects
 {
@@ -5650,23 +6601,27 @@ public interface ICmptRefPrntParamDiffInp<TB>
   ICmptRefPrntParamDiffInpObject<TB>? As_RefPrntParamDiffInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntParamDiffInpObject<TB>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntParamDiffOutp<TA>
   : ICmptRefPrntParamDiffOutp<TA>
 {
   ICmptPrntParamDiffOutpObject<TA>? As_PrntParamDiffOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntParamDiffOutpObject<TA>
   : ICmptRefPrntParamDiffOutpObject<TA>
 {
   TA Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntParamDiffOutp<TB>
   : Schema_+Objects
 {
@@ -5674,23 +6629,27 @@ public interface ICmptRefPrntParamDiffOutp<TB>
   ICmptRefPrntParamDiffOutpObject<TB>? As_RefPrntParamDiffOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntParamDiffOutpObject<TB>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntParamSameDual<TA>
   : ICmptRefPrntParamSameDual<TA>
 {
   ICmptPrntParamSameDualObject<TA>? As_PrntParamSameDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntParamSameDualObject<TA>
   : ICmptRefPrntParamSameDualObject<TA>
 {
   TA Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntParamSameDual<TA>
   : Schema_+Objects
 {
@@ -5698,23 +6657,27 @@ public interface ICmptRefPrntParamSameDual<TA>
   ICmptRefPrntParamSameDualObject<TA>? As_RefPrntParamSameDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntParamSameDualObject<TA>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntParamSameInp<TA>
   : ICmptRefPrntParamSameInp<TA>
 {
   ICmptPrntParamSameInpObject<TA>? As_PrntParamSameInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntParamSameInpObject<TA>
   : ICmptRefPrntParamSameInpObject<TA>
 {
   TA Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntParamSameInp<TA>
   : Schema_+Objects
 {
@@ -5722,23 +6685,27 @@ public interface ICmptRefPrntParamSameInp<TA>
   ICmptRefPrntParamSameInpObject<TA>? As_RefPrntParamSameInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntParamSameInpObject<TA>
   : Schema_+Objects
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntParamSameOutp<TA>
   : ICmptRefPrntParamSameOutp<TA>
 {
   ICmptPrntParamSameOutpObject<TA>? As_PrntParamSameOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntParamSameOutpObject<TA>
   : ICmptRefPrntParamSameOutpObject<TA>
 {
   TA Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntParamSameOutp<TA>
   : Schema_+Objects
 {
@@ -5746,6 +6713,7 @@ public interface ICmptRefPrntParamSameOutp<TA>
   ICmptRefPrntParamSameOutpObject<TA>? As_RefPrntParamSameOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntParamSameOutpObject<TA>
   : Schema_+Objects
 {

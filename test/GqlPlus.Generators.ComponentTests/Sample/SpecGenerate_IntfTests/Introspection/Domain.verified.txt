@@ -75,11 +75,15 @@ output _DomainItemRegex {
 // Generated from Spec Domain
 //   with GeneratorOption: BaseType: Interface, BaseName: Spec_Domain, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Domain;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum Cmpt_DomainKind
 {
   Boolean,
@@ -88,42 +92,49 @@ public enum Cmpt_DomainKind
   String,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainRef<TDomainKind>
   : ICmpt_TypeRef<ICmpt_TypeKind>
 {
   ICmpt_DomainRefObject<TDomainKind>? As__DomainRef { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainRefObject<TDomainKind>
   : ICmpt_TypeRefObject<ICmpt_TypeKind>
 {
   TDomainKind DomainKind { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_BaseDomain<TDomainKind,TItem,TDomainItem>
   : ICmpt_ParentType<ICmpt_TypeKind, TItem, TDomainItem>
 {
   ICmpt_BaseDomainObject<TDomainKind,TItem,TDomainItem>? As__BaseDomain { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_BaseDomainObject<TDomainKind,TItem,TDomainItem>
   : ICmpt_ParentTypeObject<ICmpt_TypeKind, TItem, TDomainItem>
 {
   TDomainKind DomainKind { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_BaseDomainItem
   : ICmpt_Described
 {
   ICmpt_BaseDomainItemObject? As__BaseDomainItem { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_BaseDomainItemObject
   : ICmpt_DescribedObject
 {
   bool Exclude { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainItem<TItem>
   : Spec_Domain
 {
@@ -131,12 +142,14 @@ public interface ICmpt_DomainItem<TItem>
   ICmpt_DomainItemObject<TItem>? As__DomainItem { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainItemObject<TItem>
   : Spec_Domain
 {
   ICmpt_Name Domain { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainValue<TDomainKind,TValue>
   : ICmpt_DomainRef<TDomainKind>
 {
@@ -144,12 +157,14 @@ public interface ICmpt_DomainValue<TDomainKind,TValue>
   ICmpt_DomainValueObject<TDomainKind,TValue>? As__DomainValue { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainValueObject<TDomainKind,TValue>
   : ICmpt_DomainRefObject<TDomainKind>
 {
   TValue Value { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_BasicValue
   : Spec_Domain
 {
@@ -160,63 +175,74 @@ public interface ICmpt_BasicValue
   ICmpt_BasicValueObject? As__BasicValue { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_BasicValueObject
   : Spec_Domain
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainTrueFalse
   : ICmpt_BaseDomainItem
 {
   ICmpt_DomainTrueFalseObject? As__DomainTrueFalse { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainTrueFalseObject
   : ICmpt_BaseDomainItemObject
 {
   bool Value { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainItemTrueFalse
   : ICmpt_DomainItem<ICmpt_DomainTrueFalse>
 {
   ICmpt_DomainItemTrueFalseObject? As__DomainItemTrueFalse { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainItemTrueFalseObject
   : ICmpt_DomainItemObject<ICmpt_DomainTrueFalse>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainLabel
   : ICmpt_BaseDomainItem
 {
   ICmpt_DomainLabelObject? As__DomainLabel { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainLabelObject
   : ICmpt_BaseDomainItemObject
 {
   ICmpt_EnumValue Label { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainItemLabel
   : ICmpt_DomainItem<ICmpt_DomainLabel>
 {
   ICmpt_DomainItemLabelObject? As__DomainItemLabel { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainItemLabelObject
   : ICmpt_DomainItemObject<ICmpt_DomainLabel>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainRange
   : ICmpt_BaseDomainItem
 {
   ICmpt_DomainRangeObject? As__DomainRange { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainRangeObject
   : ICmpt_BaseDomainItemObject
 {
@@ -224,35 +250,41 @@ public interface ICmpt_DomainRangeObject
   decimal? Upper { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainItemRange
   : ICmpt_DomainItem<ICmpt_DomainRange>
 {
   ICmpt_DomainItemRangeObject? As__DomainItemRange { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainItemRangeObject
   : ICmpt_DomainItemObject<ICmpt_DomainRange>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainRegex
   : ICmpt_BaseDomainItem
 {
   ICmpt_DomainRegexObject? As__DomainRegex { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainRegexObject
   : ICmpt_BaseDomainItemObject
 {
   string Pattern { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainItemRegex
   : ICmpt_DomainItem<ICmpt_DomainRegex>
 {
   ICmpt_DomainItemRegexObject? As__DomainItemRegex { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DomainItemRegexObject
   : ICmpt_DomainItemObject<ICmpt_DomainRegex>
 {

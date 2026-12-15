@@ -2,23 +2,29 @@
 // Generated from {CurrentDirectory}generic-field-param+Input.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_field_param_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestGnrcFieldParamInp
   : IGqlpInterfaceBase
 {
   ItestGnrcFieldParamInpObject? As_GnrcFieldParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestGnrcFieldParamInpObject
   : IGqlpInterfaceBase
 {
   ItestRefGnrcFieldParamInp<ItestAltGnrcFieldParamInp> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefGnrcFieldParamInp<TRef>
   : IGqlpInterfaceBase
 {
@@ -26,11 +32,13 @@ public interface ItestRefGnrcFieldParamInp<TRef>
   ItestRefGnrcFieldParamInpObject<TRef>? As_RefGnrcFieldParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefGnrcFieldParamInpObject<TRef>
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltGnrcFieldParamInp
   : IGqlpInterfaceBase
 {
@@ -38,6 +46,7 @@ public interface ItestAltGnrcFieldParamInp
   ItestAltGnrcFieldParamInpObject? As_AltGnrcFieldParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltGnrcFieldParamInpObject
   : IGqlpInterfaceBase
 {

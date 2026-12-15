@@ -8,11 +8,15 @@ output Op { }
 // Generated from Schema operation
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_operation, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptOpEncoder : IEncoder<ICmptOpObject>
 {
   public IGqlpValue Encode(ICmptOpObject input)
@@ -21,9 +25,10 @@ internal class CmptOpEncoder : IEncoder<ICmptOpObject>
   internal static CmptOpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_operationEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_operationEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_operationEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_operationEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptOpObject>(CmptOpEncoder.Factory);
 }

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-string-non-empty.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_string_non_empty;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnStrNonEmptyEncoder : IEncoder<ItestDmnStrNonEmpty>
 {
   public IGqlpValue Encode(ItestDmnStrNonEmpty input)
@@ -15,6 +19,7 @@ internal class testDmnStrNonEmptyEncoder : IEncoder<ItestDmnStrNonEmpty>
   internal static testDmnStrNonEmptyEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRegexDmnStrNonEmptyEncoder : IEncoder<ItestRegexDmnStrNonEmpty>
 {
   public IGqlpValue Encode(ItestRegexDmnStrNonEmpty input)
@@ -23,10 +28,11 @@ internal class testRegexDmnStrNonEmptyEncoder : IEncoder<ItestRegexDmnStrNonEmpt
   internal static testRegexDmnStrNonEmptyEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_string_non_emptyEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_string_non_emptyEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_string_non_emptyEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_string_non_emptyEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnStrNonEmpty>(testDmnStrNonEmptyEncoder.Factory)
       .AddEncoder<ItestRegexDmnStrNonEmpty>(testRegexDmnStrNonEmptyEncoder.Factory);
 }

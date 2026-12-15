@@ -2,23 +2,29 @@
 // Generated from {CurrentDirectory}parent-field+Input.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_field_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestPrntFieldInp
   : ItestRefPrntFieldInp
 {
   ItestPrntFieldInpObject? As_PrntFieldInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestPrntFieldInpObject
   : ItestRefPrntFieldInpObject
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefPrntFieldInp
   : IGqlpInterfaceBase
 {
@@ -26,6 +32,7 @@ public interface ItestRefPrntFieldInp
   ItestRefPrntFieldInpObject? As_RefPrntFieldInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefPrntFieldInpObject
   : IGqlpInterfaceBase
 {

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}union-descr.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_union_descr;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testUnionDescrDecoder : NullDecoder<ItestUnionDescr>
 {
   public Number AsNumber { get; set; } = default!;
@@ -14,9 +18,10 @@ internal class testUnionDescrDecoder : NullDecoder<ItestUnionDescr>
   internal static testUnionDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_union_descrDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_union_descrDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_union_descrDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_union_descrDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestUnionDescr>(testUnionDescrDecoder.Factory);
 }

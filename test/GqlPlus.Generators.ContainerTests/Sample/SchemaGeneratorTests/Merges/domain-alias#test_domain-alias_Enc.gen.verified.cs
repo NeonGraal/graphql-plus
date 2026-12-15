@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-alias.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_alias;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnAliasEncoder : IEncoder<ItestDmnAlias>
 {
   public IGqlpValue Encode(ItestDmnAlias input)
@@ -15,9 +19,10 @@ internal class testDmnAliasEncoder : IEncoder<ItestDmnAlias>
   internal static testDmnAliasEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_aliasEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_aliasEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_aliasEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_aliasEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnAlias>(testDmnAliasEncoder.Factory);
 }

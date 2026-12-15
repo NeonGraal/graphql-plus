@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}object+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testObjDualEncoder : IEncoder<ItestObjDualObject>
 {
   public IGqlpValue Encode(ItestObjDualObject input)
@@ -15,9 +19,10 @@ internal class testObjDualEncoder : IEncoder<ItestObjDualObject>
   internal static testObjDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_object_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_object_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_object_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_object_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestObjDualObject>(testObjDualEncoder.Factory);
 }

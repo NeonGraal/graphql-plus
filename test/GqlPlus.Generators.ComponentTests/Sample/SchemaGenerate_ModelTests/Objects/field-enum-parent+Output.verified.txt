@@ -7,11 +7,15 @@ enum PrntFieldEnumPrntOutp { prnt_fieldEnumPrntOutp }
 // Generated from Schema field-enum-parent+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-enum-parent+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_enum_parent_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldEnumPrntOutp
   : Schema_field-enum-parent+Output
   , ICmptFieldEnumPrntOutp
@@ -19,6 +23,7 @@ public class CmptFieldEnumPrntOutp
   public ICmptFieldEnumPrntOutpObject? As_FieldEnumPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldEnumPrntOutpObject
   : Schema_field-enum-parent+Output
   , ICmptFieldEnumPrntOutpObject

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field-mod-param+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_mod_param_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFieldModParamDual<TMod>
   : GqlpModelBase
   , ItestFieldModParamDual<TMod>
@@ -14,6 +18,7 @@ public class testFieldModParamDual<TMod>
   public ItestFieldModParamDualObject<TMod>? As_FieldModParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFieldModParamDualObject<TMod>
   : GqlpModelBase
   , ItestFieldModParamDualObject<TMod>
@@ -28,6 +33,7 @@ public class testFieldModParamDualObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFldFieldModParamDual
   : GqlpModelBase
   , ItestFldFieldModParamDual
@@ -36,6 +42,7 @@ public class testFldFieldModParamDual
   public ItestFldFieldModParamDualObject? As_FldFieldModParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFldFieldModParamDualObject
   : GqlpModelBase
   , ItestFldFieldModParamDualObject

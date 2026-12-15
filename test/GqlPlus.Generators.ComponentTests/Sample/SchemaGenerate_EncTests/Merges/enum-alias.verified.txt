@@ -6,11 +6,15 @@ enum EnumAlias [En2] { enumAlias }
 // Generated from Schema enum-alias
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_enum-alias, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_enum_alias;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumAliasEncoder : IEncoder<CmptEnumAlias>
 {
   public IGqlpValue Encode(CmptEnumAlias input)
@@ -19,9 +23,10 @@ internal class CmptEnumAliasEncoder : IEncoder<CmptEnumAlias>
   internal static CmptEnumAliasEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_enum_aliasEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_enum_aliasEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_enum_aliasEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_enum_aliasEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<CmptEnumAlias>(CmptEnumAliasEncoder.Factory);
 }

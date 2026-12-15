@@ -7,11 +7,15 @@ enum EnumGnrcValueOutp { gnrcValueOutp }
 // Generated from Schema generic-value+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-value+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_value_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcValueOutp
   : Schema_generic-value+Output
   , ICmptGnrcValueOutp
@@ -20,6 +24,7 @@ public class CmptGnrcValueOutp
   public ICmptGnrcValueOutpObject? As_GnrcValueOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcValueOutpObject
   : Schema_generic-value+Output
   , ICmptGnrcValueOutpObject
@@ -31,6 +36,7 @@ public class CmptGnrcValueOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcValueOutp<TType>
   : Schema_generic-value+Output
   , ICmptRefGnrcValueOutp<TType>
@@ -38,6 +44,7 @@ public class CmptRefGnrcValueOutp<TType>
   public ICmptRefGnrcValueOutpObject<TType>? As_RefGnrcValueOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcValueOutpObject<TType>
   : Schema_generic-value+Output
   , ICmptRefGnrcValueOutpObject<TType>

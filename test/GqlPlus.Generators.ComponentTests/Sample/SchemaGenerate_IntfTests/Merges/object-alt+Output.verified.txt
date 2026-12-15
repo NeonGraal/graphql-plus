@@ -7,11 +7,15 @@ output ObjAltOutpType { }
 // Generated from Schema object-alt+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-alt+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_alt_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjAltOutp
   : Schema_object-alt+Output
 {
@@ -19,17 +23,20 @@ public interface ICmptObjAltOutp
   ICmptObjAltOutpObject? As_ObjAltOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjAltOutpObject
   : Schema_object-alt+Output
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjAltOutpType
   : Schema_object-alt+Output
 {
   ICmptObjAltOutpTypeObject? As_ObjAltOutpType { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjAltOutpTypeObject
   : Schema_object-alt+Output
 {

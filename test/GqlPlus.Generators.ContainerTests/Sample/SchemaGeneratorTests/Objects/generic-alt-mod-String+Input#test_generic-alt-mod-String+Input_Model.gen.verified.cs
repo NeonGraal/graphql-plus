@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-alt-mod-String+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_mod_String_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcAltModStrInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltModStrInp<TRef>
@@ -15,6 +19,7 @@ public class testRefGnrcAltModStrInp<TRef>
   public ItestRefGnrcAltModStrInpObject<TRef>? As_RefGnrcAltModStrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcAltModStrInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltModStrInpObject<TRef>

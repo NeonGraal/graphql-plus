@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltInp
   : GqlpModelBase
   , ItestAltInp
@@ -15,6 +19,7 @@ public class testAltInp
   public ItestAltInpObject? As_AltInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltInpObject
   : GqlpModelBase
   , ItestAltInpObject
@@ -26,6 +31,7 @@ public class testAltInpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltAltInp
   : GqlpModelBase
   , ItestAltAltInp
@@ -34,6 +40,7 @@ public class testAltAltInp
   public ItestAltAltInpObject? As_AltAltInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltAltInpObject
   : GqlpModelBase
   , ItestAltAltInpObject

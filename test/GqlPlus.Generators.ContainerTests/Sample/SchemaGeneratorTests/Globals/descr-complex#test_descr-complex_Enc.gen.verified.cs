@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}descr-complex.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_descr_complex;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDescrCmplEncoder : IEncoder<ItestDescrCmplObject>
 {
   public IGqlpValue Encode(ItestDescrCmplObject input)
@@ -15,9 +19,10 @@ internal class testDescrCmplEncoder : IEncoder<ItestDescrCmplObject>
   internal static testDescrCmplEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_descr_complexEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_descr_complexEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_descr_complexEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_descr_complexEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDescrCmplObject>(testDescrCmplEncoder.Factory);
 }

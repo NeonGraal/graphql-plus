@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field-object+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_object_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFieldObjInp
   : GqlpModelBase
   , ItestFieldObjInp
@@ -14,6 +18,7 @@ public class testFieldObjInp
   public ItestFieldObjInpObject? As_FieldObjInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFieldObjInpObject
   : GqlpModelBase
   , ItestFieldObjInpObject
@@ -28,6 +33,7 @@ public class testFieldObjInpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFldFieldObjInp
   : GqlpModelBase
   , ItestFldFieldObjInp
@@ -36,6 +42,7 @@ public class testFldFieldObjInp
   public ItestFldFieldObjInpObject? As_FldFieldObjInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFldFieldObjInpObject
   : GqlpModelBase
   , ItestFldFieldObjInpObject

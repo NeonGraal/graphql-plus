@@ -7,11 +7,15 @@ domain DmnStr { string /z+/ }
 // Generated from Schema domain-string
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-string, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_string;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDmnStr
   : GqlpDomainString
   , ICmptDmnStr

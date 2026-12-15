@@ -6,17 +6,22 @@ enum EnumAltEnumInp { altEnumInp }
 // Generated from Schema alt-enum+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-enum+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_enum_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltEnumInpDecoder : NullDecoder<ICmptAltEnumInpObject>
 {
 
   internal static CmptAltEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumAltEnumInpDecoder : NullDecoder<CmptEnumAltEnumInp>
 {
   public string altEnumInp { get; set; } = default!;
@@ -24,10 +29,11 @@ internal class CmptEnumAltEnumInpDecoder : NullDecoder<CmptEnumAltEnumInp>
   internal static CmptEnumAltEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_alt_enum_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_alt_enum_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_alt_enum_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_alt_enum_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptAltEnumInpObject>(CmptAltEnumInpDecoder.Factory)
       .AddDecoder<CmptEnumAltEnumInp>(CmptEnumAltEnumInpDecoder.Factory);
 }

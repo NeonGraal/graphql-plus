@@ -12,28 +12,35 @@ output _InputFieldType {
 // Generated from Spec Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Spec_Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_InputField
   : ICmpt_ObjField<ICmpt_InputFieldType>
 {
   ICmpt_InputFieldObject? As__InputField { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_InputFieldObject
   : ICmpt_ObjFieldObject<ICmpt_InputFieldType>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_InputFieldType
   : ICmpt_ObjFieldType
 {
   ICmpt_InputFieldTypeObject? As__InputFieldType { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_InputFieldTypeObject
   : ICmpt_ObjFieldTypeObject
 {

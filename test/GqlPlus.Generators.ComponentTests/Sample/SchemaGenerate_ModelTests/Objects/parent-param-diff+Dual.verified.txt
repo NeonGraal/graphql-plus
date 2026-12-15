@@ -6,11 +6,15 @@ dual RefPrntParamDiffDual<$b:String> { | $b }
 // Generated from Schema parent-param-diff+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent-param-diff+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_param_diff_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntParamDiffDual<TA>
   : CmptRefPrntParamDiffDual<TA>
   , ICmptPrntParamDiffDual<TA>
@@ -18,6 +22,7 @@ public class CmptPrntParamDiffDual<TA>
   public ICmptPrntParamDiffDualObject<TA>? As_PrntParamDiffDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntParamDiffDualObject<TA>
   : CmptRefPrntParamDiffDualObject<TA>
   , ICmptPrntParamDiffDualObject<TA>
@@ -32,6 +37,7 @@ public class CmptPrntParamDiffDualObject<TA>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefPrntParamDiffDual<TB>
   : Schema_parent-param-diff+Dual
   , ICmptRefPrntParamDiffDual<TB>
@@ -40,6 +46,7 @@ public class CmptRefPrntParamDiffDual<TB>
   public ICmptRefPrntParamDiffDualObject<TB>? As_RefPrntParamDiffDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefPrntParamDiffDualObject<TB>
   : Schema_parent-param-diff+Dual
   , ICmptRefPrntParamDiffDualObject<TB>

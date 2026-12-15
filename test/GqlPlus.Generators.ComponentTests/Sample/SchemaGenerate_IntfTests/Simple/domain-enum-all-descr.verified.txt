@@ -6,17 +6,22 @@ enum EnumDmnEnumAllDescr { dmnEnumAllDescr enum_dmnEnumAllDescr dmnEnumAllDescrV
 // Generated from Schema domain-enum-all-descr
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_domain-enum-all-descr, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_all_descr;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDmnEnumAllDescr
   : IGqlpDomainEnum
 {
   new CmptEnumDmnEnumAllDescr? Value { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumDmnEnumAllDescr
 {
   dmnEnumAllDescr,

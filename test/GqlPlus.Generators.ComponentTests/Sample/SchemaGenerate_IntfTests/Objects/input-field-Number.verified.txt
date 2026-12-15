@@ -5,17 +5,22 @@ input InpFieldNmbr { field: Number = 42 }
 // Generated from Schema input-field-Number
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_input-field-Number, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_input_field_Number;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldNmbr
   : Schema_input-field-Number
 {
   ICmptInpFieldNmbrObject? As_InpFieldNmbr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldNmbrObject
   : Schema_input-field-Number
 {

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-dom-enum+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_dom_enum_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCnstDomEnumDual
   : GqlpModelBase
   , ItestCnstDomEnumDual
@@ -15,6 +19,7 @@ public class testCnstDomEnumDual
   public ItestCnstDomEnumDualObject? As_CnstDomEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCnstDomEnumDualObject
   : GqlpModelBase
   , ItestCnstDomEnumDualObject
@@ -26,6 +31,7 @@ public class testCnstDomEnumDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefCnstDomEnumDual<TType>
   : GqlpModelBase
   , ItestRefCnstDomEnumDual<TType>
@@ -33,6 +39,7 @@ public class testRefCnstDomEnumDual<TType>
   public ItestRefCnstDomEnumDualObject<TType>? As_RefCnstDomEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefCnstDomEnumDualObject<TType>
   : GqlpModelBase
   , ItestRefCnstDomEnumDualObject<TType>
@@ -47,6 +54,7 @@ public class testRefCnstDomEnumDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testJustCnstDomEnumDual
   : GqlpDomainEnum
   , ItestJustCnstDomEnumDual

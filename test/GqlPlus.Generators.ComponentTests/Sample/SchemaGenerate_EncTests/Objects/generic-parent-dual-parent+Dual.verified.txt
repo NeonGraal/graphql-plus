@@ -7,11 +7,15 @@ dual AltGnrcPrntDualPrntDual { alt: Number | String }
 // Generated from Schema generic-parent-dual-parent+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-dual-parent+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_dual_parent_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptGnrcPrntDualPrntDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptGnrcPrntDualPrntDualObject>
@@ -23,12 +27,14 @@ internal class CmptGnrcPrntDualPrntDualEncoder(
   internal static CmptGnrcPrntDualPrntDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefGnrcPrntDualPrntDualEncoder<TRef> : IEncoder<ICmptRefGnrcPrntDualPrntDualObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefGnrcPrntDualPrntDualObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltGnrcPrntDualPrntDualEncoder : IEncoder<ICmptAltGnrcPrntDualPrntDualObject>
 {
   public IGqlpValue Encode(ICmptAltGnrcPrntDualPrntDualObject input)
@@ -38,10 +44,11 @@ internal class CmptAltGnrcPrntDualPrntDualEncoder : IEncoder<ICmptAltGnrcPrntDua
   internal static CmptAltGnrcPrntDualPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_parent_dual_parent_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_generic_parent_dual_parent_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_generic_parent_dual_parent_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_generic_parent_dual_parent_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptGnrcPrntDualPrntDualObject>(CmptGnrcPrntDualPrntDualEncoder.Factory)
       .AddEncoder<ICmptAltGnrcPrntDualPrntDualObject>(CmptAltGnrcPrntDualPrntDualEncoder.Factory);
 }

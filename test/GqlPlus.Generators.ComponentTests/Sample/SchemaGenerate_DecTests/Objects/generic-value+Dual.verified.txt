@@ -7,22 +7,28 @@ enum EnumGnrcValueDual { gnrcValueDual }
 // Generated from Schema generic-value+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-value+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_value_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptGnrcValueDualDecoder : NullDecoder<ICmptGnrcValueDualObject>
 {
 
   internal static CmptGnrcValueDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefGnrcValueDualDecoder<TType>
 {
   public TType Field { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumGnrcValueDualDecoder : NullDecoder<CmptEnumGnrcValueDual>
 {
   public string gnrcValueDual { get; set; } = default!;
@@ -30,10 +36,11 @@ internal class CmptEnumGnrcValueDualDecoder : NullDecoder<CmptEnumGnrcValueDual>
   internal static CmptEnumGnrcValueDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_value_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_generic_value_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_generic_value_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_generic_value_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptGnrcValueDualObject>(CmptGnrcValueDualDecoder.Factory)
       .AddDecoder<CmptEnumGnrcValueDual>(CmptEnumGnrcValueDualDecoder.Factory);
 }

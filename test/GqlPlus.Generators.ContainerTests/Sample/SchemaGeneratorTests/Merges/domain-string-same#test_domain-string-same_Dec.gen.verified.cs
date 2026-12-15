@@ -2,20 +2,25 @@
 // Generated from {CurrentDirectory}domain-string-same.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_string_same;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnStrSameDecoder : NullDecoder<ItestDmnStrSame>
 {
 
   internal static testDmnStrSameDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_domain_string_sameDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_string_sameDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_domain_string_sameDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_domain_string_sameDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestDmnStrSame>(testDmnStrSameDecoder.Factory);
 }

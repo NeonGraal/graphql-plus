@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-alt-mod-param+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_mod_param_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefGnrcAltModParamOutpEncoder<TRef,TMod> : IEncoder<ItestRefGnrcAltModParamOutpObject<TRef,TMod>>
 {
   public IGqlpValue Encode(ItestRefGnrcAltModParamOutpObject<TRef,TMod> input)

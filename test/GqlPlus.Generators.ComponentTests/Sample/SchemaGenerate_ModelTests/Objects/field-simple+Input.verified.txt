@@ -5,11 +5,15 @@ input FieldSmplInp { field: Number }
 // Generated from Schema field-simple+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-simple+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_simple_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldSmplInp
   : Schema_field-simple+Input
   , ICmptFieldSmplInp
@@ -17,6 +21,7 @@ public class CmptFieldSmplInp
   public ICmptFieldSmplInpObject? As_FieldSmplInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldSmplInpObject
   : Schema_field-simple+Input
   , ICmptFieldSmplInpObject

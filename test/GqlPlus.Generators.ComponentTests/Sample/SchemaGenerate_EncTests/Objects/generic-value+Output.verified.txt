@@ -7,11 +7,15 @@ enum EnumGnrcValueOutp { gnrcValueOutp }
 // Generated from Schema generic-value+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-value+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_value_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptGnrcValueOutpEncoder : IEncoder<ICmptGnrcValueOutpObject>
 {
   public IGqlpValue Encode(ICmptGnrcValueOutpObject input)
@@ -20,6 +24,7 @@ internal class CmptGnrcValueOutpEncoder : IEncoder<ICmptGnrcValueOutpObject>
   internal static CmptGnrcValueOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefGnrcValueOutpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefGnrcValueOutpObject<TType>>
@@ -30,6 +35,7 @@ internal class CmptRefGnrcValueOutpEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumGnrcValueOutpEncoder : IEncoder<CmptEnumGnrcValueOutp>
 {
   public IGqlpValue Encode(CmptEnumGnrcValueOutp input)
@@ -38,10 +44,11 @@ internal class CmptEnumGnrcValueOutpEncoder : IEncoder<CmptEnumGnrcValueOutp>
   internal static CmptEnumGnrcValueOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_value_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_generic_value_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_generic_value_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_generic_value_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptGnrcValueOutpObject>(CmptGnrcValueOutpEncoder.Factory)
       .AddEncoder<CmptEnumGnrcValueOutp>(CmptEnumGnrcValueOutpEncoder.Factory);
 }

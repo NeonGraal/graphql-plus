@@ -44,11 +44,15 @@ output Character {
 // Generated from StarWars StarWars
 //   with GeneratorOption: BaseType: Class, BaseName: StarWars_StarWars, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_StarWars_StarWars;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptQueryEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptQueryObject>
@@ -66,6 +70,7 @@ internal class CmptQueryEncoder(
   internal static CmptQueryEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEpisodeEncoder : IEncoder<CmptEpisode>
 {
   public IGqlpValue Encode(CmptEpisode input)
@@ -74,6 +79,7 @@ internal class CmptEpisodeEncoder : IEncoder<CmptEpisode>
   internal static CmptEpisodeEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptIdEncoder : IEncoder<ICmptId>
 {
   public IGqlpValue Encode(ICmptId input)
@@ -82,6 +88,7 @@ internal class CmptIdEncoder : IEncoder<ICmptId>
   internal static CmptIdEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRoleEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRoleObject>
@@ -96,6 +103,7 @@ internal class CmptRoleEncoder(
   internal static CmptRoleEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAssociateEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptAssociateObject>
@@ -109,6 +117,7 @@ internal class CmptAssociateEncoder(
   internal static CmptAssociateEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptHumanEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptHumanObject>
@@ -121,6 +130,7 @@ internal class CmptHumanEncoder(
   internal static CmptHumanEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDroidEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptDroidObject>
@@ -133,6 +143,7 @@ internal class CmptDroidEncoder(
   internal static CmptDroidEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCharacterEncoder : IEncoder<ICmptCharacterObject>
 {
   public IGqlpValue Encode(ICmptCharacterObject input)
@@ -141,10 +152,11 @@ internal class CmptCharacterEncoder : IEncoder<ICmptCharacterObject>
   internal static CmptCharacterEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_StarWars_StarWarsEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_StarWars_StarWarsEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_StarWars_StarWarsEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_StarWars_StarWarsEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptQueryObject>(CmptQueryEncoder.Factory)
       .AddEncoder<CmptEpisode>(CmptEpisodeEncoder.Factory)
       .AddEncoder<ICmptId>(CmptIdEncoder.Factory)

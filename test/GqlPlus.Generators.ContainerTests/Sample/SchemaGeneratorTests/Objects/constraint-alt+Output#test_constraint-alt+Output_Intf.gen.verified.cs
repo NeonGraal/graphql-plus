@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-alt+Output.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstAltOutp<TType>
   : IGqlpInterfaceBase
 {
@@ -14,6 +18,7 @@ public interface ItestCnstAltOutp<TType>
   ItestCnstAltOutpObject<TType>? As_CnstAltOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstAltOutpObject<TType>
   : IGqlpInterfaceBase
 {

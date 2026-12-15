@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-alt-obj+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_obj_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCnstAltObjInpEncoder : IEncoder<ItestCnstAltObjInpObject>
 {
   public IGqlpValue Encode(ItestCnstAltObjInpObject input)
@@ -15,12 +19,14 @@ internal class testCnstAltObjInpEncoder : IEncoder<ItestCnstAltObjInpObject>
   internal static testCnstAltObjInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefCnstAltObjInpEncoder<TRef> : IEncoder<ItestRefCnstAltObjInpObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefCnstAltObjInpObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntCnstAltObjInpEncoder : IEncoder<ItestPrntCnstAltObjInpObject>
 {
   public IGqlpValue Encode(ItestPrntCnstAltObjInpObject input)
@@ -29,6 +35,7 @@ internal class testPrntCnstAltObjInpEncoder : IEncoder<ItestPrntCnstAltObjInpObj
   internal static testPrntCnstAltObjInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltCnstAltObjInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestAltCnstAltObjInpObject>
@@ -41,10 +48,11 @@ internal class testAltCnstAltObjInpEncoder(
   internal static testAltCnstAltObjInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_constraint_alt_obj_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_constraint_alt_obj_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_constraint_alt_obj_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_constraint_alt_obj_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCnstAltObjInpObject>(testCnstAltObjInpEncoder.Factory)
       .AddEncoder<ItestPrntCnstAltObjInpObject>(testPrntCnstAltObjInpEncoder.Factory)
       .AddEncoder<ItestAltCnstAltObjInpObject>(testAltCnstAltObjInpEncoder.Factory);

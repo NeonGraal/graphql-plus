@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Schema.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Schema;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_Req<TT>
   : GqlpModelBase
   , Itest_Req<TT>
@@ -15,6 +19,7 @@ public class test_Req<TT>
   public Itest_ReqObject<TT>? As__Req { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_ReqObject<TT>
   : GqlpModelBase
   , Itest_ReqObject<TT>
@@ -26,6 +31,7 @@ public class test_ReqObject<TT>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_Opt<TT>
   : GqlpModelBase
   , Itest_Opt<TT>
@@ -35,6 +41,7 @@ public class test_Opt<TT>
   public Itest_OptObject<TT>? As__Opt { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_OptObject<TT>
   : GqlpModelBase
   , Itest_OptObject<TT>
@@ -46,6 +53,7 @@ public class test_OptObject<TT>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_List<TT>
   : GqlpModelBase
   , Itest_List<TT>
@@ -54,6 +62,7 @@ public class test_List<TT>
   public Itest_ListObject<TT>? As__List { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_ListObject<TT>
   : GqlpModelBase
   , Itest_ListObject<TT>
@@ -65,6 +74,7 @@ public class test_ListObject<TT>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_Dict<TK,TT>
   : GqlpModelBase
   , Itest_Dict<TK,TT>
@@ -73,6 +83,7 @@ public class test_Dict<TK,TT>
   public Itest_DictObject<TK,TT>? As__Dict { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_DictObject<TK,TT>
   : GqlpModelBase
   , Itest_DictObject<TK,TT>
@@ -84,6 +95,7 @@ public class test_DictObject<TK,TT>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_Map<TT>
   : GqlpModelBase
   , Itest_Map<TT>
@@ -92,6 +104,7 @@ public class test_Map<TT>
   public Itest_MapObject<TT>? As__Map { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_MapObject<TT>
   : GqlpModelBase
   , Itest_MapObject<TT>
@@ -103,6 +116,7 @@ public class test_MapObject<TT>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_Array<TT>
   : GqlpModelBase
   , Itest_Array<TT>
@@ -111,6 +125,7 @@ public class test_Array<TT>
   public Itest_ArrayObject<TT>? As__Array { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_ArrayObject<TT>
   : GqlpModelBase
   , Itest_ArrayObject<TT>
@@ -122,6 +137,7 @@ public class test_ArrayObject<TT>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_IfElse<TT>
   : GqlpModelBase
   , Itest_IfElse<TT>
@@ -130,6 +146,7 @@ public class test_IfElse<TT>
   public Itest_IfElseObject<TT>? As__IfElse { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_IfElseObject<TT>
   : GqlpModelBase
   , Itest_IfElseObject<TT>
@@ -141,6 +158,7 @@ public class test_IfElseObject<TT>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_Set<TK>
   : GqlpModelBase
   , Itest_Set<TK>
@@ -149,6 +167,7 @@ public class test_Set<TK>
   public Itest_SetObject<TK>? As__Set { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_SetObject<TK>
   : GqlpModelBase
   , Itest_SetObject<TK>
@@ -160,6 +179,7 @@ public class test_SetObject<TK>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_Mask<TK>
   : GqlpModelBase
   , Itest_Mask<TK>
@@ -168,6 +188,7 @@ public class test_Mask<TK>
   public Itest_MaskObject<TK>? As__Mask { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_MaskObject<TK>
   : GqlpModelBase
   , Itest_MaskObject<TK>
@@ -188,6 +209,7 @@ public class test_Key
   public T AsA<T>() => (T)_value!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class object
   : GqlpModelBase
   , object
@@ -195,6 +217,7 @@ public class object
   public objectObject? As__Any { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class objectObject
   : GqlpModelBase
   , objectObject

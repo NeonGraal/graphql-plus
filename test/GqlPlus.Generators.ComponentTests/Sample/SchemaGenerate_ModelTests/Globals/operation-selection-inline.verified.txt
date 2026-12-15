@@ -20,11 +20,15 @@ output FullOprSlctInln {
 // Generated from Schema operation-selection-inline
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_operation-selection-inline, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_selection_inline;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprSlctInln
   : Schema_operation-selection-inline
   , ICmptCatOprSlctInln
@@ -32,6 +36,7 @@ public class CmptCatOprSlctInln
   public ICmptCatOprSlctInlnObject? As_CatOprSlctInln { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprSlctInlnObject
   : Schema_operation-selection-inline
   , ICmptCatOprSlctInlnObject
@@ -52,6 +57,7 @@ public class CmptCatOprSlctInlnObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAddrOprSlctInln
   : Schema_operation-selection-inline
   , ICmptAddrOprSlctInln
@@ -61,6 +67,7 @@ public class CmptAddrOprSlctInln
   public ICmptAddrOprSlctInlnObject? As_AddrOprSlctInln { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAddrOprSlctInlnObject
   : Schema_operation-selection-inline
   , ICmptAddrOprSlctInlnObject
@@ -72,6 +79,7 @@ public class CmptAddrOprSlctInlnObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFullOprSlctInln
   : Schema_operation-selection-inline
   , ICmptFullOprSlctInln
@@ -79,6 +87,7 @@ public class CmptFullOprSlctInln
   public ICmptFullOprSlctInlnObject? As_FullOprSlctInln { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFullOprSlctInlnObject
   : Schema_operation-selection-inline
   , ICmptFullOprSlctInlnObject

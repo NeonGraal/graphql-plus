@@ -6,11 +6,15 @@ dual ObjDual { }
 // Generated from Schema object+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjDualEncoder : IEncoder<ICmptObjDualObject>
 {
   public IGqlpValue Encode(ICmptObjDualObject input)
@@ -19,9 +23,10 @@ internal class CmptObjDualEncoder : IEncoder<ICmptObjDualObject>
   internal static CmptObjDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_object_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_object_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_object_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_object_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptObjDualObject>(CmptObjDualEncoder.Factory);
 }

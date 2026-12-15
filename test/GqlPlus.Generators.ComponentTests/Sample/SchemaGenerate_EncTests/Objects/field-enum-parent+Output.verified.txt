@@ -7,11 +7,15 @@ enum PrntFieldEnumPrntOutp { prnt_fieldEnumPrntOutp }
 // Generated from Schema field-enum-parent+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-enum-parent+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_enum_parent_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFieldEnumPrntOutpEncoder : IEncoder<ICmptFieldEnumPrntOutpObject>
 {
   public IGqlpValue Encode(ICmptFieldEnumPrntOutpObject input)
@@ -21,6 +25,7 @@ internal class CmptFieldEnumPrntOutpEncoder : IEncoder<ICmptFieldEnumPrntOutpObj
   internal static CmptFieldEnumPrntOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumFieldEnumPrntOutpEncoder : IEncoder<CmptEnumFieldEnumPrntOutp>
 {
   public IGqlpValue Encode(CmptEnumFieldEnumPrntOutp input)
@@ -29,6 +34,7 @@ internal class CmptEnumFieldEnumPrntOutpEncoder : IEncoder<CmptEnumFieldEnumPrnt
   internal static CmptEnumFieldEnumPrntOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntFieldEnumPrntOutpEncoder : IEncoder<CmptPrntFieldEnumPrntOutp>
 {
   public IGqlpValue Encode(CmptPrntFieldEnumPrntOutp input)
@@ -37,10 +43,11 @@ internal class CmptPrntFieldEnumPrntOutpEncoder : IEncoder<CmptPrntFieldEnumPrnt
   internal static CmptPrntFieldEnumPrntOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_enum_parent_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_field_enum_parent_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_field_enum_parent_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_field_enum_parent_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptFieldEnumPrntOutpObject>(CmptFieldEnumPrntOutpEncoder.Factory)
       .AddEncoder<CmptEnumFieldEnumPrntOutp>(CmptEnumFieldEnumPrntOutpEncoder.Factory)
       .AddEncoder<CmptPrntFieldEnumPrntOutp>(CmptPrntFieldEnumPrntOutpEncoder.Factory);

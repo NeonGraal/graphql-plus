@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-parent-enum+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_parent_enum_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCnstPrntEnumInpEncoder : IEncoder<ItestCnstPrntEnumInpObject>
 {
   public IGqlpValue Encode(ItestCnstPrntEnumInpObject input)
@@ -15,6 +19,7 @@ internal class testCnstPrntEnumInpEncoder : IEncoder<ItestCnstPrntEnumInpObject>
   internal static testCnstPrntEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefCnstPrntEnumInpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefCnstPrntEnumInpObject<TType>>
@@ -25,6 +30,7 @@ internal class testRefCnstPrntEnumInpEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumCnstPrntEnumInpEncoder : IEncoder<testEnumCnstPrntEnumInp>
 {
   public IGqlpValue Encode(testEnumCnstPrntEnumInp input)
@@ -33,6 +39,7 @@ internal class testEnumCnstPrntEnumInpEncoder : IEncoder<testEnumCnstPrntEnumInp
   internal static testEnumCnstPrntEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testParentCnstPrntEnumInpEncoder : IEncoder<testParentCnstPrntEnumInp>
 {
   public IGqlpValue Encode(testParentCnstPrntEnumInp input)
@@ -41,10 +48,11 @@ internal class testParentCnstPrntEnumInpEncoder : IEncoder<testParentCnstPrntEnu
   internal static testParentCnstPrntEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_constraint_parent_enum_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_constraint_parent_enum_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_constraint_parent_enum_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_constraint_parent_enum_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCnstPrntEnumInpObject>(testCnstPrntEnumInpEncoder.Factory)
       .AddEncoder<testEnumCnstPrntEnumInp>(testEnumCnstPrntEnumInpEncoder.Factory)
       .AddEncoder<testParentCnstPrntEnumInp>(testParentCnstPrntEnumInpEncoder.Factory);

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Union.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Union;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_UnionRef
   : test_TypeRef<Itest_SimpleKind>
   , Itest_UnionRef
@@ -14,6 +18,7 @@ public class test_UnionRef
   public Itest_UnionRefObject? As__UnionRef { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_UnionRefObject
   : test_TypeRefObject<Itest_SimpleKind>
   , Itest_UnionRefObject
@@ -25,6 +30,7 @@ public class test_UnionRefObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_UnionMember
   : test_UnionRef
   , Itest_UnionMember
@@ -32,6 +38,7 @@ public class test_UnionMember
   public Itest_UnionMemberObject? As__UnionMember { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class test_UnionMemberObject
   : test_UnionRefObject
   , Itest_UnionMemberObject

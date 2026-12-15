@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}parent-descr+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_descr_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntDescrInp
   : testRefPrntDescrInp
   , ItestPrntDescrInp
@@ -14,6 +18,7 @@ public class testPrntDescrInp
   public ItestPrntDescrInpObject? As_PrntDescrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntDescrInpObject
   : testRefPrntDescrInpObject
   , ItestPrntDescrInpObject
@@ -26,6 +31,7 @@ public class testPrntDescrInpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefPrntDescrInp
   : GqlpModelBase
   , ItestRefPrntDescrInp
@@ -34,6 +40,7 @@ public class testRefPrntDescrInp
   public ItestRefPrntDescrInpObject? As_RefPrntDescrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefPrntDescrInpObject
   : GqlpModelBase
   , ItestRefPrntDescrInpObject

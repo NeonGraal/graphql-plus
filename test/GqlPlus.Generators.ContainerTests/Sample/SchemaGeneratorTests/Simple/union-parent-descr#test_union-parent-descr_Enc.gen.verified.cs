@@ -2,6 +2,9 @@
 // Generated from {CurrentDirectory}union-parent-descr.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
@@ -31,10 +34,11 @@ internal class testPrntUnionPrntDescrEncoder(
   internal static testPrntUnionPrntDescrEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_union_parent_descrEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_union_parent_descrEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_union_parent_descrEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_union_parent_descrEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestUnionPrntDescr>(testUnionPrntDescrEncoder.Factory)
       .AddEncoder<ItestPrntUnionPrntDescr>(testPrntUnionPrntDescrEncoder.Factory);
 }

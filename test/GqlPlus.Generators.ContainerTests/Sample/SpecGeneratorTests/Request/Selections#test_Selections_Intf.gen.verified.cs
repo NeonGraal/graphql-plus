@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Selections.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Selections;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_OpSelection
   : IGqlpInterfaceBase
 {
@@ -16,17 +20,20 @@ public interface Itest_OpSelection
   Itest_OpSelectionObject? As__OpSelection { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_OpSelectionObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_OpField
   : Itest_OpDirectives
 {
   Itest_OpFieldObject? As__OpField { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_OpFieldObject
   : Itest_OpDirectivesObject
 {
@@ -35,12 +42,14 @@ public interface Itest_OpFieldObject
   ICollection<Itest_Modifiers> Modifiers { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_OpInline
   : IGqlpInterfaceBase
 {
   Itest_OpInlineObject? As__OpInline { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_OpInlineObject
   : IGqlpInterfaceBase
 {
@@ -48,12 +57,14 @@ public interface Itest_OpInlineObject
   ICollection<Itest_OpDirective> Directives { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_OpSpread
   : IGqlpInterfaceBase
 {
   Itest_OpSpreadObject? As__OpSpread { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_OpSpreadObject
   : IGqlpInterfaceBase
 {

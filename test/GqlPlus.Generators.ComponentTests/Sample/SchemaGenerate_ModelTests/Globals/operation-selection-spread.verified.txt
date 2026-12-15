@@ -16,11 +16,15 @@ output AddrOprSlctSprd {
 // Generated from Schema operation-selection-spread
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_operation-selection-spread, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_selection_spread;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprSlctSprd
   : Schema_operation-selection-spread
   , ICmptCatOprSlctSprd
@@ -28,6 +32,7 @@ public class CmptCatOprSlctSprd
   public ICmptCatOprSlctSprdObject? As_CatOprSlctSprd { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprSlctSprdObject
   : Schema_operation-selection-spread
   , ICmptCatOprSlctSprdObject
@@ -48,6 +53,7 @@ public class CmptCatOprSlctSprdObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAddrOprSlctSprd
   : Schema_operation-selection-spread
   , ICmptAddrOprSlctSprd
@@ -55,6 +61,7 @@ public class CmptAddrOprSlctSprd
   public ICmptAddrOprSlctSprdObject? As_AddrOprSlctSprd { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAddrOprSlctSprdObject
   : Schema_operation-selection-spread
   , ICmptAddrOprSlctSprdObject

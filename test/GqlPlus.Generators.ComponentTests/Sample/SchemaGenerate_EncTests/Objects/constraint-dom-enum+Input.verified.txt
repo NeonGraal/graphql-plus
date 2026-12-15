@@ -8,11 +8,15 @@ domain JustCnstDomEnumInp { enum EnumCnstDomEnumInp.cnstDomEnumInp }
 // Generated from Schema constraint-dom-enum+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-dom-enum+Input, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_dom_enum_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstDomEnumInpEncoder : IEncoder<ICmptCnstDomEnumInpObject>
 {
   public IGqlpValue Encode(ICmptCnstDomEnumInpObject input)
@@ -21,6 +25,7 @@ internal class CmptCnstDomEnumInpEncoder : IEncoder<ICmptCnstDomEnumInpObject>
   internal static CmptCnstDomEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstDomEnumInpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefCnstDomEnumInpObject<TType>>
@@ -31,6 +36,7 @@ internal class CmptRefCnstDomEnumInpEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumCnstDomEnumInpEncoder : IEncoder<CmptEnumCnstDomEnumInp>
 {
   public IGqlpValue Encode(CmptEnumCnstDomEnumInp input)
@@ -39,6 +45,7 @@ internal class CmptEnumCnstDomEnumInpEncoder : IEncoder<CmptEnumCnstDomEnumInp>
   internal static CmptEnumCnstDomEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptJustCnstDomEnumInpEncoder : IEncoder<ICmptJustCnstDomEnumInp>
 {
   public IGqlpValue Encode(ICmptJustCnstDomEnumInp input)
@@ -47,10 +54,11 @@ internal class CmptJustCnstDomEnumInpEncoder : IEncoder<ICmptJustCnstDomEnumInp>
   internal static CmptJustCnstDomEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_dom_enum_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_dom_enum_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_dom_enum_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_dom_enum_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstDomEnumInpObject>(CmptCnstDomEnumInpEncoder.Factory)
       .AddEncoder<CmptEnumCnstDomEnumInp>(CmptEnumCnstDomEnumInpEncoder.Factory)
       .AddEncoder<ICmptJustCnstDomEnumInp>(CmptJustCnstDomEnumInpEncoder.Factory);

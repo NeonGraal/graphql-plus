@@ -6,11 +6,15 @@ output ObjParamOutp<$type:String> { type: $type }
 // Generated from Schema object-param+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-param+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_param_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjParamOutpEncoder<TTest,TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjParamOutpObject<TTest,TType>>

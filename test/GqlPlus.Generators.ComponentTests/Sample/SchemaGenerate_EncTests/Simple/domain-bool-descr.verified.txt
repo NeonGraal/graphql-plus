@@ -5,11 +5,15 @@ domain DmnBoolDescr { Boolean "DomBool" "Descr" true }
 // Generated from Schema domain-bool-descr
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-bool-descr, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_bool_descr;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnBoolDescrEncoder : IEncoder<ICmptDmnBoolDescr>
 {
   public IGqlpValue Encode(ICmptDmnBoolDescr input)
@@ -18,9 +22,10 @@ internal class CmptDmnBoolDescrEncoder : IEncoder<ICmptDmnBoolDescr>
   internal static CmptDmnBoolDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_bool_descrEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_domain_bool_descrEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_domain_bool_descrEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_domain_bool_descrEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptDmnBoolDescr>(CmptDmnBoolDescrEncoder.Factory);
 }

@@ -6,11 +6,15 @@ output AltAltModParamOutp { alt: Number | String }
 // Generated from Schema alt-mod-param+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-mod-param+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_mod_param_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltModParamOutp<TMod>
   : Schema_alt-mod-param+Output
   , ICmptAltModParamOutp<TMod>
@@ -19,6 +23,7 @@ public class CmptAltModParamOutp<TMod>
   public ICmptAltModParamOutpObject<TMod>? As_AltModParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltModParamOutpObject<TMod>
   : Schema_alt-mod-param+Output
   , ICmptAltModParamOutpObject<TMod>
@@ -30,6 +35,7 @@ public class CmptAltModParamOutpObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltAltModParamOutp
   : Schema_alt-mod-param+Output
   , ICmptAltAltModParamOutp
@@ -38,6 +44,7 @@ public class CmptAltAltModParamOutp
   public ICmptAltAltModParamOutpObject? As_AltAltModParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltAltModParamOutpObject
   : Schema_alt-mod-param+Output
   , ICmptAltAltModParamOutpObject

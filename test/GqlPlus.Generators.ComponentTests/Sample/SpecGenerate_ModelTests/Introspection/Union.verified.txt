@@ -12,11 +12,15 @@ output _UnionMember {
 // Generated from Spec Union
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Union, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Union;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_UnionRef
   : Cmpt_TypeRef<ICmpt_SimpleKind>
   , ICmpt_UnionRef
@@ -24,6 +28,7 @@ public class Cmpt_UnionRef
   public ICmpt_UnionRefObject? As__UnionRef { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_UnionRefObject
   : Cmpt_TypeRefObject<ICmpt_SimpleKind>
   , ICmpt_UnionRefObject
@@ -35,6 +40,7 @@ public class Cmpt_UnionRefObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_UnionMember
   : Cmpt_UnionRef
   , ICmpt_UnionMember
@@ -42,6 +48,7 @@ public class Cmpt_UnionMember
   public ICmpt_UnionMemberObject? As__UnionMember { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_UnionMemberObject
   : Cmpt_UnionRefObject
   , ICmpt_UnionMemberObject

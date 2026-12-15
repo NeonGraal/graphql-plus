@@ -6,17 +6,22 @@ input AltAltModBoolInp { alt: Number | String }
 // Generated from Schema alt-mod-Boolean+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-mod-Boolean+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_mod_Boolean_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltModBoolInpDecoder : NullDecoder<ICmptAltModBoolInpObject>
 {
 
   internal static CmptAltModBoolInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltAltModBoolInpDecoder : NullDecoder<ICmptAltAltModBoolInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -24,10 +29,11 @@ internal class CmptAltAltModBoolInpDecoder : NullDecoder<ICmptAltAltModBoolInpOb
   internal static CmptAltAltModBoolInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_alt_mod_Boolean_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_alt_mod_Boolean_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_alt_mod_Boolean_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_alt_mod_Boolean_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptAltModBoolInpObject>(CmptAltModBoolInpDecoder.Factory)
       .AddDecoder<ICmptAltAltModBoolInpObject>(CmptAltAltModBoolInpDecoder.Factory);
 }

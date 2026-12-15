@@ -7,11 +7,15 @@ enum EnumGnrcValueDual { gnrcValueDual }
 // Generated from Schema generic-value+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-value+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_value_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcValueDual
   : Schema_generic-value+Dual
   , ICmptGnrcValueDual
@@ -20,6 +24,7 @@ public class CmptGnrcValueDual
   public ICmptGnrcValueDualObject? As_GnrcValueDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcValueDualObject
   : Schema_generic-value+Dual
   , ICmptGnrcValueDualObject
@@ -31,6 +36,7 @@ public class CmptGnrcValueDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcValueDual<TType>
   : Schema_generic-value+Dual
   , ICmptRefGnrcValueDual<TType>
@@ -38,6 +44,7 @@ public class CmptRefGnrcValueDual<TType>
   public ICmptRefGnrcValueDualObject<TType>? As_RefGnrcValueDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcValueDualObject<TType>
   : Schema_generic-value+Dual
   , ICmptRefGnrcValueDualObject<TType>

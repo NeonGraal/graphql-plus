@@ -14,50 +14,61 @@ output _Schema { }
 // Generated from Schema default
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_default, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_default;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptQuery
   : Schema_default
 {
   ICmptQueryObject? As_Query { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptQueryObject
   : Schema_default
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptMutation
   : Schema_default
 {
   ICmptMutationObject? As_Mutation { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptMutationObject
   : Schema_default
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptSubscription
   : Schema_default
 {
   ICmptSubscriptionObject? As_Subscription { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptSubscriptionObject
   : Schema_default
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_Schema
   : Schema_default
 {
   ICmpt_SchemaObject? As__Schema { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_SchemaObject
   : Schema_default
 {

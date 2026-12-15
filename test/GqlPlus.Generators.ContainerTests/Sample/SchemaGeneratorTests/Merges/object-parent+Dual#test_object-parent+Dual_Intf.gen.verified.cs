@@ -2,28 +2,35 @@
 // Generated from {CurrentDirectory}object-parent+Dual.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_parent_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestObjPrntDual
   : ItestRefObjPrntDual
 {
   ItestObjPrntDualObject? As_ObjPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestObjPrntDualObject
   : ItestRefObjPrntDualObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefObjPrntDual
   : IGqlpInterfaceBase
 {
   ItestRefObjPrntDualObject? As_RefObjPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefObjPrntDualObject
   : IGqlpInterfaceBase
 {

@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}field-type-descr+Dual.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_type_descr_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFieldTypeDescrDual
   : IGqlpInterfaceBase
 {
   ItestFieldTypeDescrDualObject? As_FieldTypeDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFieldTypeDescrDualObject
   : IGqlpInterfaceBase
 {

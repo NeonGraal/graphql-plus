@@ -94,11 +94,15 @@ output _UnionMember {
 // Generated from Spec -Simple
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_-Simple, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Simple;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainKindEncoder : IEncoder<Cmpt_DomainKind>
 {
   public IGqlpValue Encode(Cmpt_DomainKind input)
@@ -107,6 +111,7 @@ internal class Cmpt_DomainKindEncoder : IEncoder<Cmpt_DomainKind>
   internal static Cmpt_DomainKindEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainRefEncoder<TDomainKind>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainRefObject<TDomainKind>>
@@ -118,6 +123,7 @@ internal class Cmpt_DomainRefEncoder<TDomainKind>(
       .AddEncoded("domainKind", input.DomainKind, _domainKind);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_BaseDomainEncoder<TDomainKind,TItem,TDomainItem>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_BaseDomainObject<TDomainKind,TItem,TDomainItem>>
@@ -129,6 +135,7 @@ internal class Cmpt_BaseDomainEncoder<TDomainKind,TItem,TDomainItem>(
       .AddEncoded("domainKind", input.DomainKind, _domainKind);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_BaseDomainItemEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_BaseDomainItemObject>
@@ -141,6 +148,7 @@ internal class Cmpt_BaseDomainItemEncoder(
   internal static Cmpt_BaseDomainItemEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainItemEncoder<TItem>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainItemObject<TItem>>
@@ -151,6 +159,7 @@ internal class Cmpt_DomainItemEncoder<TItem>(
       .AddEncoded("domain", input.Domain, _name);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainValueEncoder<TDomainKind,TValue>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainValueObject<TDomainKind,TValue>>
@@ -162,6 +171,7 @@ internal class Cmpt_DomainValueEncoder<TDomainKind,TValue>(
       .AddEncoded("value", input.Value, _value);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_BasicValueEncoder : IEncoder<ICmpt_BasicValueObject>
 {
   public IGqlpValue Encode(ICmpt_BasicValueObject input)
@@ -170,6 +180,7 @@ internal class Cmpt_BasicValueEncoder : IEncoder<ICmpt_BasicValueObject>
   internal static Cmpt_BasicValueEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainTrueFalseEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainTrueFalseObject>
@@ -182,6 +193,7 @@ internal class Cmpt_DomainTrueFalseEncoder(
   internal static Cmpt_DomainTrueFalseEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainItemTrueFalseEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainItemTrueFalseObject>
@@ -193,6 +205,7 @@ internal class Cmpt_DomainItemTrueFalseEncoder(
   internal static Cmpt_DomainItemTrueFalseEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainLabelEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainLabelObject>
@@ -206,6 +219,7 @@ internal class Cmpt_DomainLabelEncoder(
   internal static Cmpt_DomainLabelEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainItemLabelEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainItemLabelObject>
@@ -217,6 +231,7 @@ internal class Cmpt_DomainItemLabelEncoder(
   internal static Cmpt_DomainItemLabelEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainRangeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainRangeObject>
@@ -230,6 +245,7 @@ internal class Cmpt_DomainRangeEncoder(
   internal static Cmpt_DomainRangeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainItemRangeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainItemRangeObject>
@@ -241,6 +257,7 @@ internal class Cmpt_DomainItemRangeEncoder(
   internal static Cmpt_DomainItemRangeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainRegexEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainRegexObject>
@@ -253,6 +270,7 @@ internal class Cmpt_DomainRegexEncoder(
   internal static Cmpt_DomainRegexEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainItemRegexEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainItemRegexObject>
@@ -264,6 +282,7 @@ internal class Cmpt_DomainItemRegexEncoder(
   internal static Cmpt_DomainItemRegexEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_EnumLabelEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_EnumLabelObject>
@@ -277,6 +296,7 @@ internal class Cmpt_EnumLabelEncoder(
   internal static Cmpt_EnumLabelEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_EnumValueEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_EnumValueObject>
@@ -290,6 +310,7 @@ internal class Cmpt_EnumValueEncoder(
   internal static Cmpt_EnumValueEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_UnionRefEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_UnionRefObject>
@@ -301,6 +322,7 @@ internal class Cmpt_UnionRefEncoder(
   internal static Cmpt_UnionRefEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_UnionMemberEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_UnionMemberObject>
@@ -314,10 +336,11 @@ internal class Cmpt_UnionMemberEncoder(
   internal static Cmpt_UnionMemberEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Spec_SimpleEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Spec_SimpleEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Spec_SimpleEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Spec_SimpleEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<Cmpt_DomainKind>(Cmpt_DomainKindEncoder.Factory)
       .AddEncoder<ICmpt_BaseDomainItemObject>(Cmpt_BaseDomainItemEncoder.Factory)
       .AddEncoder<ICmpt_BasicValueObject>(Cmpt_BasicValueEncoder.Factory)

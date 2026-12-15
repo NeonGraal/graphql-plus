@@ -2,28 +2,35 @@
 // Generated from {CurrentDirectory}constraint-field-obj+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_obj_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCnstFieldObjInpDecoder : NullDecoder<ItestCnstFieldObjInpObject>
 {
 
   internal static testCnstFieldObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefCnstFieldObjInpDecoder<TRef>
 {
   public TRef Field { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntCnstFieldObjInpDecoder : NullDecoder<ItestPrntCnstFieldObjInpObject>
 {
 
   internal static testPrntCnstFieldObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltCnstFieldObjInpDecoder : NullDecoder<ItestAltCnstFieldObjInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -31,10 +38,11 @@ internal class testAltCnstFieldObjInpDecoder : NullDecoder<ItestAltCnstFieldObjI
   internal static testAltCnstFieldObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_constraint_field_obj_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_constraint_field_obj_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_constraint_field_obj_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_constraint_field_obj_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestCnstFieldObjInpObject>(testCnstFieldObjInpDecoder.Factory)
       .AddDecoder<ItestPrntCnstFieldObjInpObject>(testPrntCnstFieldObjInpDecoder.Factory)
       .AddDecoder<ItestAltCnstFieldObjInpObject>(testAltCnstFieldObjInpDecoder.Factory);

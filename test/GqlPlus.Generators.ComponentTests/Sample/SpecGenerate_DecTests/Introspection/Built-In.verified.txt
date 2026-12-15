@@ -27,29 +27,36 @@ dual _Modifier<$modifierKind:_ModifierKind> {
 // Generated from Spec Built-In
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Built-In, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Built_In;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_CollectionsDecoder : NullDecoder<ICmpt_CollectionsObject>
 {
 
   internal static Cmpt_CollectionsDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ModifierKeyedDecoder<TModifierKind>
 {
   public ICmpt_TypeSimple By { get; set; } = default!;
   public bool IsOptional { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ModifiersDecoder : NullDecoder<ICmpt_ModifiersObject>
 {
 
   internal static Cmpt_ModifiersDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ModifierKindDecoder : NullDecoder<Cmpt_ModifierKind>
 {
   public string Req { get; set; } = default!;
@@ -65,15 +72,17 @@ internal class Cmpt_ModifierKindDecoder : NullDecoder<Cmpt_ModifierKind>
   internal static Cmpt_ModifierKindDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ModifierDecoder<TModifierKind>
 {
   public TModifierKind ModifierKind { get; set; } = default!;
 }
 
-internal static class Cmpt_Spec_Built_InDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Spec_Built_InDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Spec_Built_InDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Spec_Built_InDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmpt_CollectionsObject>(Cmpt_CollectionsDecoder.Factory)
       .AddDecoder<ICmpt_ModifiersObject>(Cmpt_ModifiersDecoder.Factory)
       .AddDecoder<Cmpt_ModifierKind>(Cmpt_ModifierKindDecoder.Factory);

@@ -8,11 +8,15 @@ input AltCnstPrntDualPrntInp { :PrntCnstPrntDualPrntInp alt: Number }
 // Generated from Schema constraint-parent-dual-parent+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-parent-dual-parent+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_dual_parent_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCnstPrntDualPrntInp
   : CmptRefCnstPrntDualPrntInp<ICmptAltCnstPrntDualPrntInp>
   , ICmptCnstPrntDualPrntInp
@@ -20,6 +24,7 @@ public class CmptCnstPrntDualPrntInp
   public ICmptCnstPrntDualPrntInpObject? As_CnstPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCnstPrntDualPrntInpObject
   : CmptRefCnstPrntDualPrntInpObject<ICmptAltCnstPrntDualPrntInp>
   , ICmptCnstPrntDualPrntInpObject
@@ -31,6 +36,7 @@ public class CmptCnstPrntDualPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefCnstPrntDualPrntInp<TRef>
   : Schema_constraint-parent-dual-parent+Input
   , ICmptRefCnstPrntDualPrntInp<TRef>
@@ -39,6 +45,7 @@ public class CmptRefCnstPrntDualPrntInp<TRef>
   public ICmptRefCnstPrntDualPrntInpObject<TRef>? As_RefCnstPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefCnstPrntDualPrntInpObject<TRef>
   : Schema_constraint-parent-dual-parent+Input
   , ICmptRefCnstPrntDualPrntInpObject<TRef>
@@ -50,6 +57,7 @@ public class CmptRefCnstPrntDualPrntInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntCnstPrntDualPrntInp
   : Schema_constraint-parent-dual-parent+Input
   , ICmptPrntCnstPrntDualPrntInp
@@ -58,6 +66,7 @@ public class CmptPrntCnstPrntDualPrntInp
   public ICmptPrntCnstPrntDualPrntInpObject? As_PrntCnstPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntCnstPrntDualPrntInpObject
   : Schema_constraint-parent-dual-parent+Input
   , ICmptPrntCnstPrntDualPrntInpObject
@@ -69,6 +78,7 @@ public class CmptPrntCnstPrntDualPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltCnstPrntDualPrntInp
   : CmptPrntCnstPrntDualPrntInp
   , ICmptAltCnstPrntDualPrntInp
@@ -76,6 +86,7 @@ public class CmptAltCnstPrntDualPrntInp
   public ICmptAltCnstPrntDualPrntInpObject? As_AltCnstPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltCnstPrntDualPrntInpObject
   : CmptPrntCnstPrntDualPrntInpObject
   , ICmptAltCnstPrntDualPrntInpObject

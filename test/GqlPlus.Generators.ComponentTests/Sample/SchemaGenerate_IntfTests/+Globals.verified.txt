@@ -1,259 +1,308 @@
 ﻿// Generated from Schema +Globals
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_+Globals, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_Globals;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrDscrs
   : Schema_+Globals
 {
   ICmptCtgrDscrsObject? As_CtgrDscrs { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrDscrsObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrOutp
   : Schema_+Globals
 {
   ICmptCtgrOutpObject? As_CtgrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrOutpObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrOutpDescr
   : Schema_+Globals
 {
   ICmptCtgrOutpDescrObject? As_CtgrOutpDescr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrOutpDescrObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrOutpDict
   : Schema_+Globals
 {
   ICmptCtgrOutpDictObject? As_CtgrOutpDict { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrOutpDictObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrOutpList
   : Schema_+Globals
 {
   ICmptCtgrOutpListObject? As_CtgrOutpList { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrOutpListObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrOutpOptl
   : Schema_+Globals
 {
   ICmptCtgrOutpOptlObject? As_CtgrOutpOptl { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrOutpOptlObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescr
   : Schema_+Globals
 {
   ICmptDescrObject? As_Descr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescrObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescrBcks
   : Schema_+Globals
 {
   ICmptDescrBcksObject? As_DescrBcks { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescrBcksObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescrBtwn
   : Schema_+Globals
 {
   ICmptDescrBtwnObject? As_DescrBtwn { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescrBtwnObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescrCmpl
   : Schema_+Globals
 {
   ICmptDescrCmplObject? As_DescrCmpl { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescrCmplObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescrDbl
   : Schema_+Globals
 {
   ICmptDescrDblObject? As_DescrDbl { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescrDblObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescrSngl
   : Schema_+Globals
 {
   ICmptDescrSnglObject? As_DescrSngl { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescrSnglObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDscrs
   : Schema_+Globals
 {
   ICmptDscrsObject? As_Dscrs { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDscrsObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInDrctParamDict
   : Schema_+Globals
 {
   ICmptInDrctParamDictObject? As_InDrctParamDict { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInDrctParamDictObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInDrctParamIn
   : Schema_+Globals
 {
   ICmptInDrctParamInObject? As_InDrctParamIn { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInDrctParamInObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInDrctParamList
   : Schema_+Globals
 {
   ICmptInDrctParamListObject? As_InDrctParamList { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInDrctParamListObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInDrctParamOpt
   : Schema_+Globals
 {
   ICmptInDrctParamOptObject? As_InDrctParamOpt { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInDrctParamOptObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprCtgr
   : Schema_+Globals
 {
   ICmptCatOprCtgrObject? As_CatOprCtgr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprCtgrObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprDmn
   : Schema_+Globals
 {
   ICmptCatOprDmnObject? As_CatOprDmn { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprDmnObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprDmnArg
   : Schema_+Globals
 {
   ICmptCatOprDmnArgObject? As_CatOprDmnArg { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprDmnArgObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprDmnMods
   : Schema_+Globals
 {
   ICmptCatOprDmnModsObject? As_CatOprDmnMods { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprDmnModsObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprDmnVar
   : Schema_+Globals
 {
   ICmptCatOprDmnVarObject? As_CatOprDmnVar { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprDmnVarObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprSlct
   : Schema_+Globals
 {
   ICmptCatOprSlctObject? As_CatOprSlct { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprSlctObject
   : Schema_+Globals
 {
@@ -262,12 +311,14 @@ public interface ICmptCatOprSlctObject
   ICmptAddrOprSlct Address { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAddrOprSlct
   : Schema_+Globals
 {
   ICmptAddrOprSlctObject? As_AddrOprSlct { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAddrOprSlctObject
   : Schema_+Globals
 {
@@ -276,12 +327,14 @@ public interface ICmptAddrOprSlctObject
   string Country { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprSlctInln
   : Schema_+Globals
 {
   ICmptCatOprSlctInlnObject? As_CatOprSlctInln { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprSlctInlnObject
   : Schema_+Globals
 {
@@ -290,6 +343,7 @@ public interface ICmptCatOprSlctInlnObject
   ICmptAddrOprSlctInln Address { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAddrOprSlctInln
   : Schema_+Globals
 {
@@ -298,17 +352,20 @@ public interface ICmptAddrOprSlctInln
   ICmptAddrOprSlctInlnObject? As_AddrOprSlctInln { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAddrOprSlctInlnObject
   : Schema_+Globals
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFullOprSlctInln
   : Schema_+Globals
 {
   ICmptFullOprSlctInlnObject? As_FullOprSlctInln { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFullOprSlctInlnObject
   : Schema_+Globals
 {
@@ -317,12 +374,14 @@ public interface ICmptFullOprSlctInlnObject
   string Country { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprSlctMods
   : Schema_+Globals
 {
   ICmptCatOprSlctModsObject? As_CatOprSlctMods { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprSlctModsObject
   : Schema_+Globals
 {
@@ -331,12 +390,14 @@ public interface ICmptCatOprSlctModsObject
   ICmptAddrOprSlctMods Address { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAddrOprSlctMods
   : Schema_+Globals
 {
   ICmptAddrOprSlctModsObject? As_AddrOprSlctMods { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAddrOprSlctModsObject
   : Schema_+Globals
 {
@@ -345,12 +406,14 @@ public interface ICmptAddrOprSlctModsObject
   string Country { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprSlctSprd
   : Schema_+Globals
 {
   ICmptCatOprSlctSprdObject? As_CatOprSlctSprd { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprSlctSprdObject
   : Schema_+Globals
 {
@@ -359,12 +422,14 @@ public interface ICmptCatOprSlctSprdObject
   ICmptAddrOprSlctSprd Address { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAddrOprSlctSprd
   : Schema_+Globals
 {
   ICmptAddrOprSlctSprdObject? As_AddrOprSlctSprd { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAddrOprSlctSprdObject
   : Schema_+Globals
 {

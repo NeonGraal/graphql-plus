@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt-mod-Boolean+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_mod_Boolean_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltModBoolInp
   : GqlpModelBase
   , ItestAltModBoolInp
@@ -15,6 +19,7 @@ public class testAltModBoolInp
   public ItestAltModBoolInpObject? As_AltModBoolInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltModBoolInpObject
   : GqlpModelBase
   , ItestAltModBoolInpObject
@@ -26,6 +31,7 @@ public class testAltModBoolInpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltAltModBoolInp
   : GqlpModelBase
   , ItestAltAltModBoolInp
@@ -34,6 +40,7 @@ public class testAltAltModBoolInp
   public ItestAltAltModBoolInpObject? As_AltAltModBoolInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltAltModBoolInpObject
   : GqlpModelBase
   , ItestAltAltModBoolInpObject

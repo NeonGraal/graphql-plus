@@ -7,11 +7,15 @@ domain DomOutpParamModDmn { number 1 < 10 }
 // Generated from Schema output-param-mod-Domain
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_output-param-mod-Domain, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_param_mod_Domain;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptOutpParamModDmnEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptOutpParamModDmnObject>
@@ -24,6 +28,7 @@ internal class CmptOutpParamModDmnEncoder(
   internal static CmptOutpParamModDmnEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptInOutpParamModDmnEncoder : IEncoder<ICmptInOutpParamModDmnObject>
 {
   public IGqlpValue Encode(ICmptInOutpParamModDmnObject input)
@@ -33,6 +38,7 @@ internal class CmptInOutpParamModDmnEncoder : IEncoder<ICmptInOutpParamModDmnObj
   internal static CmptInOutpParamModDmnEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDomOutpParamModDmnEncoder : IEncoder<ICmptDomOutpParamModDmn>
 {
   public IGqlpValue Encode(ICmptDomOutpParamModDmn input)
@@ -41,10 +47,11 @@ internal class CmptDomOutpParamModDmnEncoder : IEncoder<ICmptDomOutpParamModDmn>
   internal static CmptDomOutpParamModDmnEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_output_param_mod_DomainEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_output_param_mod_DomainEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_output_param_mod_DomainEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_output_param_mod_DomainEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptOutpParamModDmnObject>(CmptOutpParamModDmnEncoder.Factory)
       .AddEncoder<ICmptInOutpParamModDmnObject>(CmptInOutpParamModDmnEncoder.Factory)
       .AddEncoder<ICmptDomOutpParamModDmn>(CmptDomOutpParamModDmnEncoder.Factory);

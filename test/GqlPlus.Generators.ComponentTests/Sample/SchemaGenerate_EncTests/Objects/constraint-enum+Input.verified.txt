@@ -7,11 +7,15 @@ enum EnumCnstEnumInp { cnstEnumInp }
 // Generated from Schema constraint-enum+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-enum+Input, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_enum_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstEnumInpEncoder : IEncoder<ICmptCnstEnumInpObject>
 {
   public IGqlpValue Encode(ICmptCnstEnumInpObject input)
@@ -20,6 +24,7 @@ internal class CmptCnstEnumInpEncoder : IEncoder<ICmptCnstEnumInpObject>
   internal static CmptCnstEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstEnumInpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefCnstEnumInpObject<TType>>
@@ -30,6 +35,7 @@ internal class CmptRefCnstEnumInpEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumCnstEnumInpEncoder : IEncoder<CmptEnumCnstEnumInp>
 {
   public IGqlpValue Encode(CmptEnumCnstEnumInp input)
@@ -38,10 +44,11 @@ internal class CmptEnumCnstEnumInpEncoder : IEncoder<CmptEnumCnstEnumInp>
   internal static CmptEnumCnstEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_enum_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_enum_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_enum_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_enum_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstEnumInpObject>(CmptCnstEnumInpEncoder.Factory)
       .AddEncoder<CmptEnumCnstEnumInp>(CmptEnumCnstEnumInpEncoder.Factory);
 }

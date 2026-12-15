@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-enum-diff.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_diff;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumDiffEncoder : IEncoder<ItestDmnEnumDiff>
 {
   public IGqlpValue Encode(ItestDmnEnumDiff input)
@@ -15,9 +19,10 @@ internal class testDmnEnumDiffEncoder : IEncoder<ItestDmnEnumDiff>
   internal static testDmnEnumDiffEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_enum_diffEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_enum_diffEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_enum_diffEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_enum_diffEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnEnumDiff>(testDmnEnumDiffEncoder.Factory);
 }

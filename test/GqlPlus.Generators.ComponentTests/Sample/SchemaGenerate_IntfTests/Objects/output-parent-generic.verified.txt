@@ -8,11 +8,15 @@ enum PrntOutpPrntGnrc { prnt_outpPrntGnrc }
 // Generated from Schema output-parent-generic
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_output-parent-generic, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_parent_generic;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpPrntGnrc
   : Schema_output-parent-generic
 {
@@ -20,29 +24,34 @@ public interface ICmptOutpPrntGnrc
   ICmptOutpPrntGnrcObject? As_OutpPrntGnrc { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpPrntGnrcObject
   : Schema_output-parent-generic
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefOutpPrntGnrc<TType>
   : Schema_output-parent-generic
 {
   ICmptRefOutpPrntGnrcObject<TType>? As_RefOutpPrntGnrc { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefOutpPrntGnrcObject<TType>
   : Schema_output-parent-generic
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumOutpPrntGnrc
 {
   prnt_outpPrntGnrc = CmptPrntOutpPrntGnrc.prnt_outpPrntGnrc,
   outpPrntGnrc,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptPrntOutpPrntGnrc
 {
   prnt_outpPrntGnrc,

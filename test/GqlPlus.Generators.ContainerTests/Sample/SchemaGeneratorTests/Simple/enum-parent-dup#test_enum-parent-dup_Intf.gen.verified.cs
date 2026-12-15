@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}enum-parent-dup.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_enum_parent_dup;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum testEnumPrntDup
 {
   prnt_enumPrntDup = testPrntEnumPrntDup.prnt_enumPrntDup,
@@ -14,6 +18,7 @@ public enum testEnumPrntDup
   enumPrntDup,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum testPrntEnumPrntDup
 {
   prnt_enumPrntDup,

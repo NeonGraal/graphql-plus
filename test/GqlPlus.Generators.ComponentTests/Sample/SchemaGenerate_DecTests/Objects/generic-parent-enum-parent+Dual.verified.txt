@@ -8,22 +8,28 @@ enum ParentGnrcPrntEnumPrntDual { gnrcPrntEnumPrntDualParent }
 // Generated from Schema generic-parent-enum-parent+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-enum-parent+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_enum_parent_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptGnrcPrntEnumPrntDualDecoder : NullDecoder<ICmptGnrcPrntEnumPrntDualObject>
 {
 
   internal static CmptGnrcPrntEnumPrntDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFieldGnrcPrntEnumPrntDualDecoder<TRef>
 {
   public TRef Field { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumGnrcPrntEnumPrntDualDecoder : NullDecoder<CmptEnumGnrcPrntEnumPrntDual>
 {
   public string gnrcPrntEnumPrntDualParent { get; set; } = default!;
@@ -32,6 +38,7 @@ internal class CmptEnumGnrcPrntEnumPrntDualDecoder : NullDecoder<CmptEnumGnrcPrn
   internal static CmptEnumGnrcPrntEnumPrntDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptParentGnrcPrntEnumPrntDualDecoder : NullDecoder<CmptParentGnrcPrntEnumPrntDual>
 {
   public string gnrcPrntEnumPrntDualParent { get; set; } = default!;
@@ -39,10 +46,11 @@ internal class CmptParentGnrcPrntEnumPrntDualDecoder : NullDecoder<CmptParentGnr
   internal static CmptParentGnrcPrntEnumPrntDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_parent_enum_parent_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_generic_parent_enum_parent_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_generic_parent_enum_parent_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_generic_parent_enum_parent_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptGnrcPrntEnumPrntDualObject>(CmptGnrcPrntEnumPrntDualDecoder.Factory)
       .AddDecoder<CmptEnumGnrcPrntEnumPrntDual>(CmptEnumGnrcPrntEnumPrntDualDecoder.Factory)
       .AddDecoder<CmptParentGnrcPrntEnumPrntDual>(CmptParentGnrcPrntEnumPrntDualDecoder.Factory);

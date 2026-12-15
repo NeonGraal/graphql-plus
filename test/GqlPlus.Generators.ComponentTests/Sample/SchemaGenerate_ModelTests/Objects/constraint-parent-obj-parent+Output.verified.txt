@@ -8,11 +8,15 @@ output AltCnstPrntObjPrntOutp { :PrntCnstPrntObjPrntOutp alt: Number }
 // Generated from Schema constraint-parent-obj-parent+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-parent-obj-parent+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_obj_parent_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCnstPrntObjPrntOutp
   : CmptRefCnstPrntObjPrntOutp<ICmptAltCnstPrntObjPrntOutp>
   , ICmptCnstPrntObjPrntOutp
@@ -20,6 +24,7 @@ public class CmptCnstPrntObjPrntOutp
   public ICmptCnstPrntObjPrntOutpObject? As_CnstPrntObjPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCnstPrntObjPrntOutpObject
   : CmptRefCnstPrntObjPrntOutpObject<ICmptAltCnstPrntObjPrntOutp>
   , ICmptCnstPrntObjPrntOutpObject
@@ -31,6 +36,7 @@ public class CmptCnstPrntObjPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefCnstPrntObjPrntOutp<TRef>
   : Schema_constraint-parent-obj-parent+Output
   , ICmptRefCnstPrntObjPrntOutp<TRef>
@@ -39,6 +45,7 @@ public class CmptRefCnstPrntObjPrntOutp<TRef>
   public ICmptRefCnstPrntObjPrntOutpObject<TRef>? As_RefCnstPrntObjPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefCnstPrntObjPrntOutpObject<TRef>
   : Schema_constraint-parent-obj-parent+Output
   , ICmptRefCnstPrntObjPrntOutpObject<TRef>
@@ -50,6 +57,7 @@ public class CmptRefCnstPrntObjPrntOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntCnstPrntObjPrntOutp
   : Schema_constraint-parent-obj-parent+Output
   , ICmptPrntCnstPrntObjPrntOutp
@@ -58,6 +66,7 @@ public class CmptPrntCnstPrntObjPrntOutp
   public ICmptPrntCnstPrntObjPrntOutpObject? As_PrntCnstPrntObjPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntCnstPrntObjPrntOutpObject
   : Schema_constraint-parent-obj-parent+Output
   , ICmptPrntCnstPrntObjPrntOutpObject
@@ -69,6 +78,7 @@ public class CmptPrntCnstPrntObjPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltCnstPrntObjPrntOutp
   : CmptPrntCnstPrntObjPrntOutp
   , ICmptAltCnstPrntObjPrntOutp
@@ -76,6 +86,7 @@ public class CmptAltCnstPrntObjPrntOutp
   public ICmptAltCnstPrntObjPrntOutpObject? As_AltCnstPrntObjPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltCnstPrntObjPrntOutpObject
   : CmptPrntCnstPrntObjPrntOutpObject
   , ICmptAltCnstPrntObjPrntOutpObject

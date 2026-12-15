@@ -6,17 +6,22 @@ output ObjAliasOutp [Output2] { }
 // Generated from Schema object-alias+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-alias+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_alias_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjAliasOutp
   : Schema_object-alias+Output
 {
   ICmptObjAliasOutpObject? As_ObjAliasOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjAliasOutpObject
   : Schema_object-alias+Output
 {

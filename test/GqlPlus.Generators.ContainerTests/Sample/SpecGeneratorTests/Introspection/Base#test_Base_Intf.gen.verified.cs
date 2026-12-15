@@ -2,23 +2,29 @@
 // Generated from {CurrentDirectory}Base.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Base;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjectKind
   : IGqlpDomainEnum
 {
   new test_TypeKind? Value { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_TypeObject<TObjectKind,TField>
   : Itest_ChildType<TObjectKind, Itest_ObjBase>
 {
   Itest_TypeObjectObject<TObjectKind,TField>? As__TypeObject { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_TypeObjectObject<TObjectKind,TField>
   : Itest_ChildTypeObject<TObjectKind, Itest_ObjBase>
 {
@@ -29,18 +35,21 @@ public interface Itest_TypeObjectObject<TObjectKind,TField>
   ICollection<Itest_ObjectFor<Itest_ObjAlternate>> AllAlternates { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjTypeParam
   : Itest_Named
 {
   Itest_ObjTypeParamObject? As__ObjTypeParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjTypeParamObject
   : Itest_NamedObject
 {
   Itest_TypeRef<Itest_TypeKind> Constraint { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjBase
   : Itest_Named
 {
@@ -48,12 +57,14 @@ public interface Itest_ObjBase
   Itest_ObjBaseObject? As__ObjBase { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjBaseObject
   : Itest_NamedObject
 {
   ICollection<Itest_ObjTypeArg> TypeArgs { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjTypeArg
   : Itest_TypeRef<Itest_TypeKind>
 {
@@ -61,24 +72,28 @@ public interface Itest_ObjTypeArg
   Itest_ObjTypeArgObject? As__ObjTypeArg { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjTypeArgObject
   : Itest_TypeRefObject<Itest_TypeKind>
 {
   Itest_Name? Label { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_TypeParam
   : Itest_Described
 {
   Itest_TypeParamObject? As__TypeParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_TypeParamObject
   : Itest_DescribedObject
 {
   Itest_Name TypeParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjAlternate
   : IGqlpInterfaceBase
 {
@@ -86,6 +101,7 @@ public interface Itest_ObjAlternate
   Itest_ObjAlternateObject? As__ObjAlternate { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjAlternateObject
   : IGqlpInterfaceBase
 {
@@ -93,18 +109,21 @@ public interface Itest_ObjAlternateObject
   ICollection<Itest_Collections> Collections { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjAlternateEnum
   : Itest_TypeRef<Itest_TypeKind>
 {
   Itest_ObjAlternateEnumObject? As__ObjAlternateEnum { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjAlternateEnumObject
   : Itest_TypeRefObject<Itest_TypeKind>
 {
   Itest_Name Label { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjectFor<TFor>
   : IGqlpInterfaceBase
 {
@@ -112,24 +131,28 @@ public interface Itest_ObjectFor<TFor>
   Itest_ObjectForObject<TFor>? As__ObjectFor { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjectForObject<TFor>
   : IGqlpInterfaceBase
 {
   Itest_Name ObjectType { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjField<TType>
   : Itest_Aliased
 {
   Itest_ObjFieldObject<TType>? As__ObjField { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjFieldObject<TType>
   : Itest_AliasedObject
 {
   TType Type { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjFieldType
   : Itest_ObjBase
 {
@@ -137,24 +160,28 @@ public interface Itest_ObjFieldType
   Itest_ObjFieldTypeObject? As__ObjFieldType { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjFieldTypeObject
   : Itest_ObjBaseObject
 {
   ICollection<Itest_Modifiers> Modifiers { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjFieldEnum
   : Itest_TypeRef<Itest_TypeKind>
 {
   Itest_ObjFieldEnumObject? As__ObjFieldEnum { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ObjFieldEnumObject
   : Itest_TypeRefObject<Itest_TypeKind>
 {
   Itest_Name Label { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ForParam<TType>
   : IGqlpInterfaceBase
 {
@@ -163,6 +190,7 @@ public interface Itest_ForParam<TType>
   Itest_ForParamObject<TType>? As__ForParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ForParamObject<TType>
   : IGqlpInterfaceBase
 {

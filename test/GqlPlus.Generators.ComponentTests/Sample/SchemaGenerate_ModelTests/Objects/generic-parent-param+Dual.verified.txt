@@ -7,11 +7,15 @@ dual AltGnrcPrntParamDual { alt: Number | String }
 // Generated from Schema generic-parent-param+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-param+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_param_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcPrntParamDual
   : CmptRefGnrcPrntParamDual<ICmptAltGnrcPrntParamDual>
   , ICmptGnrcPrntParamDual
@@ -19,6 +23,7 @@ public class CmptGnrcPrntParamDual
   public ICmptGnrcPrntParamDualObject? As_GnrcPrntParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcPrntParamDualObject
   : CmptRefGnrcPrntParamDualObject<ICmptAltGnrcPrntParamDual>
   , ICmptGnrcPrntParamDualObject
@@ -30,6 +35,7 @@ public class CmptGnrcPrntParamDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcPrntParamDual<TRef>
   : Schema_generic-parent-param+Dual
   , ICmptRefGnrcPrntParamDual<TRef>
@@ -38,6 +44,7 @@ public class CmptRefGnrcPrntParamDual<TRef>
   public ICmptRefGnrcPrntParamDualObject<TRef>? As_RefGnrcPrntParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcPrntParamDualObject<TRef>
   : Schema_generic-parent-param+Dual
   , ICmptRefGnrcPrntParamDualObject<TRef>
@@ -49,6 +56,7 @@ public class CmptRefGnrcPrntParamDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltGnrcPrntParamDual
   : Schema_generic-parent-param+Dual
   , ICmptAltGnrcPrntParamDual
@@ -57,6 +65,7 @@ public class CmptAltGnrcPrntParamDual
   public ICmptAltGnrcPrntParamDualObject? As_AltGnrcPrntParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltGnrcPrntParamDualObject
   : Schema_generic-parent-param+Dual
   , ICmptAltGnrcPrntParamDualObject

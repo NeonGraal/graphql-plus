@@ -7,11 +7,15 @@ domain DomCnstAltDmnDual { String /\w+/ }
 // Generated from Schema constraint-alt-domain+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-alt-domain+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_domain_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDmnDual
   : Schema_constraint-alt-domain+Dual
 {
@@ -19,11 +23,13 @@ public interface ICmptCnstAltDmnDual
   ICmptCnstAltDmnDualObject? As_CnstAltDmnDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDmnDualObject
   : Schema_constraint-alt-domain+Dual
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDmnDual<TRef>
   : Schema_constraint-alt-domain+Dual
 {
@@ -31,11 +37,13 @@ public interface ICmptRefCnstAltDmnDual<TRef>
   ICmptRefCnstAltDmnDualObject<TRef>? As_RefCnstAltDmnDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstAltDmnDualObject<TRef>
   : Schema_constraint-alt-domain+Dual
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomCnstAltDmnDual
   : IGqlpDomainString
 {

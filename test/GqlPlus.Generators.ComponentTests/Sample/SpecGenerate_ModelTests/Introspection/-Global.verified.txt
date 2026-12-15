@@ -140,11 +140,15 @@ output _Setting {
 // Generated from Spec -Global
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_-Global, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Global;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_AndType
   : Cmpt_Named
   , ICmpt_AndType
@@ -153,6 +157,7 @@ public class Cmpt_AndType
   public ICmpt_AndTypeObject? As__AndType { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_AndTypeObject
   : Cmpt_NamedObject
   , ICmpt_AndTypeObject
@@ -167,6 +172,7 @@ public class Cmpt_AndTypeObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Categories
   : Cmpt_AndType
   , ICmpt_Categories
@@ -175,6 +181,7 @@ public class Cmpt_Categories
   public ICmpt_CategoriesObject? As__Categories { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_CategoriesObject
   : Cmpt_AndTypeObject
   , ICmpt_CategoriesObject
@@ -190,6 +197,7 @@ public class Cmpt_CategoriesObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Category
   : Cmpt_Aliased
   , ICmpt_Category
@@ -197,6 +205,7 @@ public class Cmpt_Category
   public ICmpt_CategoryObject? As__Category { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_CategoryObject
   : Cmpt_AliasedObject
   , ICmpt_CategoryObject
@@ -217,6 +226,7 @@ public class Cmpt_CategoryObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Directives
   : Cmpt_AndType
   , ICmpt_Directives
@@ -225,6 +235,7 @@ public class Cmpt_Directives
   public ICmpt_DirectivesObject? As__Directives { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DirectivesObject
   : Cmpt_AndTypeObject
   , ICmpt_DirectivesObject
@@ -240,6 +251,7 @@ public class Cmpt_DirectivesObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Directive
   : Cmpt_Aliased
   , ICmpt_Directive
@@ -247,6 +259,7 @@ public class Cmpt_Directive
   public ICmpt_DirectiveObject? As__Directive { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DirectiveObject
   : Cmpt_AliasedObject
   , ICmpt_DirectiveObject
@@ -265,6 +278,7 @@ public class Cmpt_DirectiveObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Operations
   : Cmpt_AndType
   , ICmpt_Operations
@@ -273,6 +287,7 @@ public class Cmpt_Operations
   public ICmpt_OperationsObject? As__Operations { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OperationsObject
   : Cmpt_AndTypeObject
   , ICmpt_OperationsObject
@@ -288,6 +303,7 @@ public class Cmpt_OperationsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpDirectives
   : Cmpt_Named
   , ICmpt_OpDirectives
@@ -295,6 +311,7 @@ public class Cmpt_OpDirectives
   public ICmpt_OpDirectivesObject? As__OpDirectives { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpDirectivesObject
   : Cmpt_NamedObject
   , ICmpt_OpDirectivesObject
@@ -309,6 +326,7 @@ public class Cmpt_OpDirectivesObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Operation
   : Cmpt_Aliased
   , ICmpt_Operation
@@ -316,6 +334,7 @@ public class Cmpt_Operation
   public ICmpt_OperationObject? As__Operation { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OperationObject
   : Cmpt_AliasedObject
   , ICmpt_OperationObject
@@ -346,6 +365,7 @@ public class Cmpt_OperationObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpVariable
   : Cmpt_OpDirectives
   , ICmpt_OpVariable
@@ -353,6 +373,7 @@ public class Cmpt_OpVariable
   public ICmpt_OpVariableObject? As__OpVariable { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpVariableObject
   : Cmpt_OpDirectivesObject
   , ICmpt_OpVariableObject
@@ -372,6 +393,7 @@ public class Cmpt_OpVariableObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpDirective
   : Cmpt_Named
   , ICmpt_OpDirective
@@ -379,6 +401,7 @@ public class Cmpt_OpDirective
   public ICmpt_OpDirectiveObject? As__OpDirective { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpDirectiveObject
   : Cmpt_NamedObject
   , ICmpt_OpDirectiveObject
@@ -391,6 +414,7 @@ public class Cmpt_OpDirectiveObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpFragment
   : Cmpt_OpDirectives
   , ICmpt_OpFragment
@@ -398,6 +422,7 @@ public class Cmpt_OpFragment
   public ICmpt_OpFragmentObject? As__OpFragment { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpFragmentObject
   : Cmpt_OpDirectivesObject
   , ICmpt_OpFragmentObject
@@ -413,6 +438,7 @@ public class Cmpt_OpFragmentObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpArgument
   : Spec_-Global
   , ICmpt_OpArgument
@@ -423,6 +449,7 @@ public class Cmpt_OpArgument
   public ICmpt_OpArgumentObject? As__OpArgument { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpArgumentObject
   : Spec_-Global
   , ICmpt_OpArgumentObject
@@ -434,6 +461,7 @@ public class Cmpt_OpArgumentObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpArgValue
   : Spec_-Global
   , ICmpt_OpArgValue
@@ -442,6 +470,7 @@ public class Cmpt_OpArgValue
   public ICmpt_OpArgValueObject? As__OpArgValue { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpArgValueObject
   : Spec_-Global
   , ICmpt_OpArgValueObject
@@ -456,6 +485,7 @@ public class Cmpt_OpArgValueObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpArgList
   : Spec_-Global
   , ICmpt_OpArgList
@@ -464,6 +494,7 @@ public class Cmpt_OpArgList
   public ICmpt_OpArgListObject? As__OpArgList { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpArgListObject
   : Spec_-Global
   , ICmpt_OpArgListObject
@@ -475,6 +506,7 @@ public class Cmpt_OpArgListObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpArgMap
   : Spec_-Global
   , ICmpt_OpArgMap
@@ -483,6 +515,7 @@ public class Cmpt_OpArgMap
   public ICmpt_OpArgMapObject? As__OpArgMap { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpArgMapObject
   : Spec_-Global
   , ICmpt_OpArgMapObject
@@ -500,6 +533,7 @@ public class Cmpt_OpArgMapObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpResult
   : Spec_-Global
   , ICmpt_OpResult
@@ -507,6 +541,7 @@ public class Cmpt_OpResult
   public ICmpt_OpResultObject? As__OpResult { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpResultObject
   : Spec_-Global
   , ICmpt_OpResultObject
@@ -522,12 +557,14 @@ public class Cmpt_OpResultObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Path
   : GqlpDomainString
   , ICmpt_Path
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpSelection
   : Spec_-Global
   , ICmpt_OpSelection
@@ -538,6 +575,7 @@ public class Cmpt_OpSelection
   public ICmpt_OpSelectionObject? As__OpSelection { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpSelectionObject
   : Spec_-Global
   , ICmpt_OpSelectionObject
@@ -549,6 +587,7 @@ public class Cmpt_OpSelectionObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptOpSelectionBase
   : Spec_-Global
   , ICmptOpSelectionBase
@@ -556,6 +595,7 @@ public class CmptOpSelectionBase
   public ICmptOpSelectionBaseObject? As_OpSelectionBase { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptOpSelectionBaseObject
   : Spec_-Global
   , ICmptOpSelectionBaseObject
@@ -573,6 +613,7 @@ public class CmptOpSelectionBaseObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpField
   : CmptOpSelectionBase
   , ICmpt_OpField
@@ -580,6 +621,7 @@ public class Cmpt_OpField
   public ICmpt_OpFieldObject? As__OpField { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpFieldObject
   : CmptOpSelectionBaseObject
   , ICmpt_OpFieldObject
@@ -598,6 +640,7 @@ public class Cmpt_OpFieldObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpInline
   : CmptOpSelectionBase
   , ICmpt_OpInline
@@ -605,6 +648,7 @@ public class Cmpt_OpInline
   public ICmpt_OpInlineObject? As__OpInline { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpInlineObject
   : CmptOpSelectionBaseObject
   , ICmpt_OpInlineObject
@@ -619,6 +663,7 @@ public class Cmpt_OpInlineObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpSpread
   : CmptOpSelectionBase
   , ICmpt_OpSpread
@@ -626,6 +671,7 @@ public class Cmpt_OpSpread
   public ICmpt_OpSpreadObject? As__OpSpread { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_OpSpreadObject
   : CmptOpSelectionBaseObject
   , ICmpt_OpSpreadObject
@@ -642,6 +688,7 @@ public class Cmpt_OpSpreadObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Setting
   : Cmpt_Named
   , ICmpt_Setting
@@ -649,6 +696,7 @@ public class Cmpt_Setting
   public ICmpt_SettingObject? As__Setting { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_SettingObject
   : Cmpt_NamedObject
   , ICmpt_SettingObject

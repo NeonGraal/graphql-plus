@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-parent-param+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_param_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testGnrcPrntParamDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestGnrcPrntParamDualObject>
@@ -18,12 +22,14 @@ internal class testGnrcPrntParamDualEncoder(
   internal static testGnrcPrntParamDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefGnrcPrntParamDualEncoder<TRef> : IEncoder<ItestRefGnrcPrntParamDualObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefGnrcPrntParamDualObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltGnrcPrntParamDualEncoder : IEncoder<ItestAltGnrcPrntParamDualObject>
 {
   public IGqlpValue Encode(ItestAltGnrcPrntParamDualObject input)
@@ -33,10 +39,11 @@ internal class testAltGnrcPrntParamDualEncoder : IEncoder<ItestAltGnrcPrntParamD
   internal static testAltGnrcPrntParamDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_generic_parent_param_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_generic_parent_param_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_generic_parent_param_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_generic_parent_param_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestGnrcPrntParamDualObject>(testGnrcPrntParamDualEncoder.Factory)
       .AddEncoder<ItestAltGnrcPrntParamDualObject>(testAltGnrcPrntParamDualEncoder.Factory);
 }

@@ -16,11 +16,15 @@ output AddrOprSlct {
 // Generated from Schema operation-selection
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_operation-selection, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_selection;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCatOprSlctEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptCatOprSlctObject>
@@ -35,6 +39,7 @@ internal class CmptCatOprSlctEncoder(
   internal static CmptCatOprSlctEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAddrOprSlctEncoder : IEncoder<ICmptAddrOprSlctObject>
 {
   public IGqlpValue Encode(ICmptAddrOprSlctObject input)
@@ -46,10 +51,11 @@ internal class CmptAddrOprSlctEncoder : IEncoder<ICmptAddrOprSlctObject>
   internal static CmptAddrOprSlctEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_operation_selectionEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_operation_selectionEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_operation_selectionEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_operation_selectionEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCatOprSlctObject>(CmptCatOprSlctEncoder.Factory)
       .AddEncoder<ICmptAddrOprSlctObject>(CmptAddrOprSlctEncoder.Factory);
 }

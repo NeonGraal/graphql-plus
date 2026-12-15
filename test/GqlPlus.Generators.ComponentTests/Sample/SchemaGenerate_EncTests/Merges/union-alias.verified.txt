@@ -6,6 +6,9 @@ union UnionAlias [UnA2] { Number }
 // Generated from Schema union-alias
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_union-alias, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
@@ -25,9 +28,10 @@ internal class CmptUnionAliasEncoder(
   internal static CmptUnionAliasEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Schema_union_aliasEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_union_aliasEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_union_aliasEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_union_aliasEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptUnionAlias>(CmptUnionAliasEncoder.Factory);
 }

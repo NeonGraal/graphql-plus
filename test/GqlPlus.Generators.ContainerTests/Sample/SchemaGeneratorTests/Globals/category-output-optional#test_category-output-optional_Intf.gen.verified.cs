@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}category-output-optional.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_category_output_optional;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCtgrOutpOptl
   : IGqlpInterfaceBase
 {
   ItestCtgrOutpOptlObject? As_CtgrOutpOptl { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCtgrOutpOptlObject
   : IGqlpInterfaceBase
 {

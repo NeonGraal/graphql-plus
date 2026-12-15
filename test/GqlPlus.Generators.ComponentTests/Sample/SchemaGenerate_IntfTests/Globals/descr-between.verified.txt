@@ -7,17 +7,22 @@ output DescrBtwn { }
 // Generated from Schema descr-between
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_descr-between, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_descr_between;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescrBtwn
   : Schema_descr-between
 {
   ICmptDescrBtwnObject? As_DescrBtwn { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDescrBtwnObject
   : Schema_descr-between
 {

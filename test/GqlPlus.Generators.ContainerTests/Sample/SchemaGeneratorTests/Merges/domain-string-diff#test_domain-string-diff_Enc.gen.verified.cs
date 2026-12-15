@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-string-diff.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_string_diff;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnStrDiffEncoder : IEncoder<ItestDmnStrDiff>
 {
   public IGqlpValue Encode(ItestDmnStrDiff input)
@@ -15,9 +19,10 @@ internal class testDmnStrDiffEncoder : IEncoder<ItestDmnStrDiff>
   internal static testDmnStrDiffEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_string_diffEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_string_diffEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_string_diffEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_string_diffEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnStrDiff>(testDmnStrDiffEncoder.Factory);
 }

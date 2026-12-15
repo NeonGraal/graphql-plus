@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}descr-backslash.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_descr_backslash;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDescrBcksEncoder : IEncoder<ItestDescrBcksObject>
 {
   public IGqlpValue Encode(ItestDescrBcksObject input)
@@ -15,9 +19,10 @@ internal class testDescrBcksEncoder : IEncoder<ItestDescrBcksObject>
   internal static testDescrBcksEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_descr_backslashEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_descr_backslashEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_descr_backslashEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_descr_backslashEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDescrBcksObject>(testDescrBcksEncoder.Factory);
 }

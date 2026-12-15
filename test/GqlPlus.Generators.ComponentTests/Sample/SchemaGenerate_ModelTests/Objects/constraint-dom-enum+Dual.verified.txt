@@ -8,11 +8,15 @@ domain JustCnstDomEnumDual { enum EnumCnstDomEnumDual.cnstDomEnumDual }
 // Generated from Schema constraint-dom-enum+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-dom-enum+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_dom_enum_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCnstDomEnumDual
   : Schema_constraint-dom-enum+Dual
   , ICmptCnstDomEnumDual
@@ -21,6 +25,7 @@ public class CmptCnstDomEnumDual
   public ICmptCnstDomEnumDualObject? As_CnstDomEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCnstDomEnumDualObject
   : Schema_constraint-dom-enum+Dual
   , ICmptCnstDomEnumDualObject
@@ -32,6 +37,7 @@ public class CmptCnstDomEnumDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefCnstDomEnumDual<TType>
   : Schema_constraint-dom-enum+Dual
   , ICmptRefCnstDomEnumDual<TType>
@@ -39,6 +45,7 @@ public class CmptRefCnstDomEnumDual<TType>
   public ICmptRefCnstDomEnumDualObject<TType>? As_RefCnstDomEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefCnstDomEnumDualObject<TType>
   : Schema_constraint-dom-enum+Dual
   , ICmptRefCnstDomEnumDualObject<TType>
@@ -53,6 +60,7 @@ public class CmptRefCnstDomEnumDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptJustCnstDomEnumDual
   : GqlpDomainEnum
   , ICmptJustCnstDomEnumDual

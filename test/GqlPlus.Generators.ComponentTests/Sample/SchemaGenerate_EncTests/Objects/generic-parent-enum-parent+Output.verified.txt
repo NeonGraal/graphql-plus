@@ -8,11 +8,15 @@ enum ParentGnrcPrntEnumPrntOutp { gnrcPrntEnumPrntOutpParent }
 // Generated from Schema generic-parent-enum-parent+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-enum-parent+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_enum_parent_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptGnrcPrntEnumPrntOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptGnrcPrntEnumPrntOutpObject>
@@ -24,6 +28,7 @@ internal class CmptGnrcPrntEnumPrntOutpEncoder(
   internal static CmptGnrcPrntEnumPrntOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFieldGnrcPrntEnumPrntOutpEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptFieldGnrcPrntEnumPrntOutpObject<TRef>>
@@ -34,6 +39,7 @@ internal class CmptFieldGnrcPrntEnumPrntOutpEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumGnrcPrntEnumPrntOutpEncoder : IEncoder<CmptEnumGnrcPrntEnumPrntOutp>
 {
   public IGqlpValue Encode(CmptEnumGnrcPrntEnumPrntOutp input)
@@ -42,6 +48,7 @@ internal class CmptEnumGnrcPrntEnumPrntOutpEncoder : IEncoder<CmptEnumGnrcPrntEn
   internal static CmptEnumGnrcPrntEnumPrntOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptParentGnrcPrntEnumPrntOutpEncoder : IEncoder<CmptParentGnrcPrntEnumPrntOutp>
 {
   public IGqlpValue Encode(CmptParentGnrcPrntEnumPrntOutp input)
@@ -50,10 +57,11 @@ internal class CmptParentGnrcPrntEnumPrntOutpEncoder : IEncoder<CmptParentGnrcPr
   internal static CmptParentGnrcPrntEnumPrntOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_parent_enum_parent_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_generic_parent_enum_parent_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_generic_parent_enum_parent_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_generic_parent_enum_parent_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptGnrcPrntEnumPrntOutpObject>(CmptGnrcPrntEnumPrntOutpEncoder.Factory)
       .AddEncoder<CmptEnumGnrcPrntEnumPrntOutp>(CmptEnumGnrcPrntEnumPrntOutpEncoder.Factory)
       .AddEncoder<CmptParentGnrcPrntEnumPrntOutp>(CmptParentGnrcPrntEnumPrntOutpEncoder.Factory);

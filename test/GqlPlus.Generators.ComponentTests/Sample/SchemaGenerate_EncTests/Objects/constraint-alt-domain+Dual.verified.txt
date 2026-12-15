@@ -7,11 +7,15 @@ domain DomCnstAltDmnDual { String /\w+/ }
 // Generated from Schema constraint-alt-domain+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-alt-domain+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_domain_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstAltDmnDualEncoder : IEncoder<ICmptCnstAltDmnDualObject>
 {
   public IGqlpValue Encode(ICmptCnstAltDmnDualObject input)
@@ -20,12 +24,14 @@ internal class CmptCnstAltDmnDualEncoder : IEncoder<ICmptCnstAltDmnDualObject>
   internal static CmptCnstAltDmnDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstAltDmnDualEncoder<TRef> : IEncoder<ICmptRefCnstAltDmnDualObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefCnstAltDmnDualObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDomCnstAltDmnDualEncoder : IEncoder<ICmptDomCnstAltDmnDual>
 {
   public IGqlpValue Encode(ICmptDomCnstAltDmnDual input)
@@ -34,10 +40,11 @@ internal class CmptDomCnstAltDmnDualEncoder : IEncoder<ICmptDomCnstAltDmnDual>
   internal static CmptDomCnstAltDmnDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_alt_domain_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_alt_domain_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_alt_domain_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_alt_domain_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstAltDmnDualObject>(CmptCnstAltDmnDualEncoder.Factory)
       .AddEncoder<ICmptDomCnstAltDmnDual>(CmptDomCnstAltDmnDualEncoder.Factory);
 }

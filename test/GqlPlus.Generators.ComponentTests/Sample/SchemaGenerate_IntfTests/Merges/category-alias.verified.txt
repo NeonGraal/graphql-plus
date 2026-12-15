@@ -7,17 +7,22 @@ output CtgrAlias { }
 // Generated from Schema category-alias
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_category-alias, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_category_alias;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrAlias
   : Schema_category-alias
 {
   ICmptCtgrAliasObject? As_CtgrAlias { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrAliasObject
   : Schema_category-alias
 {

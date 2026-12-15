@@ -8,11 +8,15 @@ enum ParentCnstEnumPrntDual { parentCnstEnumPrntDual }
 // Generated from Schema constraint-enum-parent+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-enum-parent+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_enum_parent_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstEnumPrntDualEncoder : IEncoder<ICmptCnstEnumPrntDualObject>
 {
   public IGqlpValue Encode(ICmptCnstEnumPrntDualObject input)
@@ -21,6 +25,7 @@ internal class CmptCnstEnumPrntDualEncoder : IEncoder<ICmptCnstEnumPrntDualObjec
   internal static CmptCnstEnumPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstEnumPrntDualEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefCnstEnumPrntDualObject<TType>>
@@ -31,6 +36,7 @@ internal class CmptRefCnstEnumPrntDualEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumCnstEnumPrntDualEncoder : IEncoder<CmptEnumCnstEnumPrntDual>
 {
   public IGqlpValue Encode(CmptEnumCnstEnumPrntDual input)
@@ -39,6 +45,7 @@ internal class CmptEnumCnstEnumPrntDualEncoder : IEncoder<CmptEnumCnstEnumPrntDu
   internal static CmptEnumCnstEnumPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptParentCnstEnumPrntDualEncoder : IEncoder<CmptParentCnstEnumPrntDual>
 {
   public IGqlpValue Encode(CmptParentCnstEnumPrntDual input)
@@ -47,10 +54,11 @@ internal class CmptParentCnstEnumPrntDualEncoder : IEncoder<CmptParentCnstEnumPr
   internal static CmptParentCnstEnumPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_enum_parent_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_enum_parent_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_enum_parent_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_enum_parent_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstEnumPrntDualObject>(CmptCnstEnumPrntDualEncoder.Factory)
       .AddEncoder<CmptEnumCnstEnumPrntDual>(CmptEnumCnstEnumPrntDualEncoder.Factory)
       .AddEncoder<CmptParentCnstEnumPrntDual>(CmptParentCnstEnumPrntDualEncoder.Factory);

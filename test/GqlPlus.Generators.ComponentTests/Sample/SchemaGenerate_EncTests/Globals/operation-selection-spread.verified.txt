@@ -16,11 +16,15 @@ output AddrOprSlctSprd {
 // Generated from Schema operation-selection-spread
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_operation-selection-spread, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_selection_spread;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCatOprSlctSprdEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptCatOprSlctSprdObject>
@@ -35,6 +39,7 @@ internal class CmptCatOprSlctSprdEncoder(
   internal static CmptCatOprSlctSprdEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAddrOprSlctSprdEncoder : IEncoder<ICmptAddrOprSlctSprdObject>
 {
   public IGqlpValue Encode(ICmptAddrOprSlctSprdObject input)
@@ -46,10 +51,11 @@ internal class CmptAddrOprSlctSprdEncoder : IEncoder<ICmptAddrOprSlctSprdObject>
   internal static CmptAddrOprSlctSprdEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_operation_selection_spreadEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_operation_selection_spreadEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_operation_selection_spreadEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_operation_selection_spreadEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCatOprSlctSprdObject>(CmptCatOprSlctSprdEncoder.Factory)
       .AddEncoder<ICmptAddrOprSlctSprdObject>(CmptAddrOprSlctSprdEncoder.Factory);
 }

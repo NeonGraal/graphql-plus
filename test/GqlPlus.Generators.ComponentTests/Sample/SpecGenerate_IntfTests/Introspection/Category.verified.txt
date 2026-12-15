@@ -18,11 +18,15 @@ enum _Resolution { Parallel Sequential Single }
 // Generated from Spec Category
 //   with GeneratorOption: BaseType: Interface, BaseName: Spec_Category, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Category;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_Categories
   : ICmpt_AndType
 {
@@ -30,18 +34,21 @@ public interface ICmpt_Categories
   ICmpt_CategoriesObject? As__Categories { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_CategoriesObject
   : ICmpt_AndTypeObject
 {
   ICmpt_Category Category { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_Category
   : ICmpt_Aliased
 {
   ICmpt_CategoryObject? As__Category { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_CategoryObject
   : ICmpt_AliasedObject
 {
@@ -50,6 +57,7 @@ public interface ICmpt_CategoryObject
   ICollection<ICmpt_Modifiers> Modifiers { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum Cmpt_Resolution
 {
   Parallel,

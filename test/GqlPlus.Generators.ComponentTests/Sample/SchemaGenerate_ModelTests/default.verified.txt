@@ -14,11 +14,15 @@ output _Schema { }
 // Generated from Schema default
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_default, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_default;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptQuery
   : Schema_default
   , ICmptQuery
@@ -26,6 +30,7 @@ public class CmptQuery
   public ICmptQueryObject? As_Query { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptQueryObject
   : Schema_default
   , ICmptQueryObject
@@ -37,6 +42,7 @@ public class CmptQueryObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptMutation
   : Schema_default
   , ICmptMutation
@@ -44,6 +50,7 @@ public class CmptMutation
   public ICmptMutationObject? As_Mutation { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptMutationObject
   : Schema_default
   , ICmptMutationObject
@@ -55,6 +62,7 @@ public class CmptMutationObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptSubscription
   : Schema_default
   , ICmptSubscription
@@ -62,6 +70,7 @@ public class CmptSubscription
   public ICmptSubscriptionObject? As_Subscription { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptSubscriptionObject
   : Schema_default
   , ICmptSubscriptionObject
@@ -73,6 +82,7 @@ public class CmptSubscriptionObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Schema
   : Schema_default
   , ICmpt_Schema
@@ -80,6 +90,7 @@ public class Cmpt_Schema
   public ICmpt_SchemaObject? As__Schema { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_SchemaObject
   : Schema_default
   , ICmpt_SchemaObject

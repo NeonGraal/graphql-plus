@@ -6,11 +6,15 @@ dual AltAltModParamDual { alt: Number | String }
 // Generated from Schema alt-mod-param+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-mod-param+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_mod_param_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltModParamDual<TMod>
   : Schema_alt-mod-param+Dual
   , ICmptAltModParamDual<TMod>
@@ -19,6 +23,7 @@ public class CmptAltModParamDual<TMod>
   public ICmptAltModParamDualObject<TMod>? As_AltModParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltModParamDualObject<TMod>
   : Schema_alt-mod-param+Dual
   , ICmptAltModParamDualObject<TMod>
@@ -30,6 +35,7 @@ public class CmptAltModParamDualObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltAltModParamDual
   : Schema_alt-mod-param+Dual
   , ICmptAltAltModParamDual
@@ -38,6 +44,7 @@ public class CmptAltAltModParamDual
   public ICmptAltAltModParamDualObject? As_AltAltModParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltAltModParamDualObject
   : Schema_alt-mod-param+Dual
   , ICmptAltAltModParamDualObject

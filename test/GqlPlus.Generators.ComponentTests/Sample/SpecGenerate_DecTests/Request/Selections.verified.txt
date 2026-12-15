@@ -26,17 +26,22 @@ dual _OpSpread {
 // Generated from Spec Selections
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Selections, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Selections;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OpSelectionDecoder : NullDecoder<ICmpt_OpSelectionObject>
 {
 
   internal static Cmpt_OpSelectionDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OpFieldDecoder : NullDecoder<ICmpt_OpFieldObject>
 {
   public ICmpt_Identifier? FieldAlias { get; set; } = default!;
@@ -46,6 +51,7 @@ internal class Cmpt_OpFieldDecoder : NullDecoder<ICmpt_OpFieldObject>
   internal static Cmpt_OpFieldDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OpInlineDecoder : NullDecoder<ICmpt_OpInlineObject>
 {
   public ICmpt_Identifier? Type { get; set; } = default!;
@@ -54,6 +60,7 @@ internal class Cmpt_OpInlineDecoder : NullDecoder<ICmpt_OpInlineObject>
   internal static Cmpt_OpInlineDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OpSpreadDecoder : NullDecoder<ICmpt_OpSpreadObject>
 {
   public ICmpt_Identifier Fragment { get; set; } = default!;
@@ -62,10 +69,11 @@ internal class Cmpt_OpSpreadDecoder : NullDecoder<ICmpt_OpSpreadObject>
   internal static Cmpt_OpSpreadDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Spec_SelectionsDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Spec_SelectionsDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Spec_SelectionsDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Spec_SelectionsDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmpt_OpSelectionObject>(Cmpt_OpSelectionDecoder.Factory)
       .AddDecoder<ICmpt_OpFieldObject>(Cmpt_OpFieldDecoder.Factory)
       .AddDecoder<ICmpt_OpInlineObject>(Cmpt_OpInlineDecoder.Factory)

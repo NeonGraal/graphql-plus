@@ -6,11 +6,15 @@ output DescrBcks { }
 // Generated from Schema descr-backslash
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_descr-backslash, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_descr_backslash;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDescrBcksEncoder : IEncoder<ICmptDescrBcksObject>
 {
   public IGqlpValue Encode(ICmptDescrBcksObject input)
@@ -19,9 +23,10 @@ internal class CmptDescrBcksEncoder : IEncoder<ICmptDescrBcksObject>
   internal static CmptDescrBcksEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_descr_backslashEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_descr_backslashEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_descr_backslashEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_descr_backslashEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptDescrBcksObject>(CmptDescrBcksEncoder.Factory);
 }

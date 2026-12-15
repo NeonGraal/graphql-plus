@@ -5,11 +5,15 @@ dual FieldDual { field: String }
 // Generated from Schema field+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldDual
   : Schema_field+Dual
   , ICmptFieldDual
@@ -17,6 +21,7 @@ public class CmptFieldDual
   public ICmptFieldDualObject? As_FieldDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldDualObject
   : Schema_field+Dual
   , ICmptFieldDualObject

@@ -2,27 +2,34 @@
 // Generated from {CurrentDirectory}constraint-parent-dual-parent+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_parent_dual_parent_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCnstPrntDualPrntInpDecoder : NullDecoder<ItestCnstPrntDualPrntInpObject>
 {
 
   internal static testCnstPrntDualPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefCnstPrntDualPrntInpDecoder<TRef>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntCnstPrntDualPrntInpDecoder : NullDecoder<ItestPrntCnstPrntDualPrntInpObject>
 {
 
   internal static testPrntCnstPrntDualPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltCnstPrntDualPrntInpDecoder : NullDecoder<ItestAltCnstPrntDualPrntInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -30,10 +37,11 @@ internal class testAltCnstPrntDualPrntInpDecoder : NullDecoder<ItestAltCnstPrntD
   internal static testAltCnstPrntDualPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_constraint_parent_dual_parent_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_constraint_parent_dual_parent_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_constraint_parent_dual_parent_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_constraint_parent_dual_parent_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestCnstPrntDualPrntInpObject>(testCnstPrntDualPrntInpDecoder.Factory)
       .AddDecoder<ItestPrntCnstPrntDualPrntInpObject>(testPrntCnstPrntDualPrntInpDecoder.Factory)
       .AddDecoder<ItestAltCnstPrntDualPrntInpObject>(testAltCnstPrntDualPrntInpDecoder.Factory);

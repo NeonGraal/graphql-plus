@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-value+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_value_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcValueDual
   : GqlpModelBase
   , ItestGnrcValueDual
@@ -15,6 +19,7 @@ public class testGnrcValueDual
   public ItestGnrcValueDualObject? As_GnrcValueDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcValueDualObject
   : GqlpModelBase
   , ItestGnrcValueDualObject
@@ -26,6 +31,7 @@ public class testGnrcValueDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcValueDual<TType>
   : GqlpModelBase
   , ItestRefGnrcValueDual<TType>
@@ -33,6 +39,7 @@ public class testRefGnrcValueDual<TType>
   public ItestRefGnrcValueDualObject<TType>? As_RefGnrcValueDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcValueDualObject<TType>
   : GqlpModelBase
   , ItestRefGnrcValueDualObject<TType>

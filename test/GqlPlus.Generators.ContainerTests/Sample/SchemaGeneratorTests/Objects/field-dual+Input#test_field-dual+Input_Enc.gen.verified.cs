@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field-dual+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_dual_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFieldDualInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestFieldDualInpObject>
@@ -19,6 +23,7 @@ internal class testFieldDualInpEncoder(
   internal static testFieldDualInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFldFieldDualInpEncoder : IEncoder<ItestFldFieldDualInpObject>
 {
   public IGqlpValue Encode(ItestFldFieldDualInpObject input)
@@ -28,10 +33,11 @@ internal class testFldFieldDualInpEncoder : IEncoder<ItestFldFieldDualInpObject>
   internal static testFldFieldDualInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_field_dual_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_field_dual_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_field_dual_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_field_dual_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestFieldDualInpObject>(testFieldDualInpEncoder.Factory)
       .AddEncoder<ItestFldFieldDualInpObject>(testFldFieldDualInpEncoder.Factory);
 }

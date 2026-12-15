@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}default.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_default;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testQueryEncoder : IEncoder<ItestQueryObject>
 {
   public IGqlpValue Encode(ItestQueryObject input)
@@ -15,6 +19,7 @@ internal class testQueryEncoder : IEncoder<ItestQueryObject>
   internal static testQueryEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testMutationEncoder : IEncoder<ItestMutationObject>
 {
   public IGqlpValue Encode(ItestMutationObject input)
@@ -23,6 +28,7 @@ internal class testMutationEncoder : IEncoder<ItestMutationObject>
   internal static testMutationEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testSubscriptionEncoder : IEncoder<ItestSubscriptionObject>
 {
   public IGqlpValue Encode(ItestSubscriptionObject input)
@@ -31,6 +37,7 @@ internal class testSubscriptionEncoder : IEncoder<ItestSubscriptionObject>
   internal static testSubscriptionEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_SchemaEncoder : IEncoder<Itest_SchemaObject>
 {
   public IGqlpValue Encode(Itest_SchemaObject input)
@@ -39,10 +46,11 @@ internal class test_SchemaEncoder : IEncoder<Itest_SchemaObject>
   internal static test_SchemaEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_defaultEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_defaultEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_defaultEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_defaultEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestQueryObject>(testQueryEncoder.Factory)
       .AddEncoder<ItestMutationObject>(testMutationEncoder.Factory)
       .AddEncoder<ItestSubscriptionObject>(testSubscriptionEncoder.Factory)

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field-enum+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_enum_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFieldEnumInpEncoder : IEncoder<ItestFieldEnumInpObject>
 {
   public IGqlpValue Encode(ItestFieldEnumInpObject input)
@@ -16,6 +20,7 @@ internal class testFieldEnumInpEncoder : IEncoder<ItestFieldEnumInpObject>
   internal static testFieldEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumFieldEnumInpEncoder : IEncoder<testEnumFieldEnumInp>
 {
   public IGqlpValue Encode(testEnumFieldEnumInp input)
@@ -24,10 +29,11 @@ internal class testEnumFieldEnumInpEncoder : IEncoder<testEnumFieldEnumInp>
   internal static testEnumFieldEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_field_enum_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_field_enum_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_field_enum_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_field_enum_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestFieldEnumInpObject>(testFieldEnumInpEncoder.Factory)
       .AddEncoder<testEnumFieldEnumInp>(testEnumFieldEnumInpEncoder.Factory);
 }

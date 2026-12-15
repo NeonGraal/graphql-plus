@@ -6,11 +6,15 @@ dual AltAltModBoolDual { alt: Number | String }
 // Generated from Schema alt-mod-Boolean+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-mod-Boolean+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_mod_Boolean_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltModBoolDual
   : Schema_alt-mod-Boolean+Dual
   , ICmptAltModBoolDual
@@ -19,6 +23,7 @@ public class CmptAltModBoolDual
   public ICmptAltModBoolDualObject? As_AltModBoolDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltModBoolDualObject
   : Schema_alt-mod-Boolean+Dual
   , ICmptAltModBoolDualObject
@@ -30,6 +35,7 @@ public class CmptAltModBoolDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltAltModBoolDual
   : Schema_alt-mod-Boolean+Dual
   , ICmptAltAltModBoolDual
@@ -38,6 +44,7 @@ public class CmptAltAltModBoolDual
   public ICmptAltAltModBoolDualObject? As_AltAltModBoolDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltAltModBoolDualObject
   : Schema_alt-mod-Boolean+Dual
   , ICmptAltAltModBoolDualObject

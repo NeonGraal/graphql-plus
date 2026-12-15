@@ -6,23 +6,29 @@ enum EnumInpFieldEnum { inpFieldEnum }
 // Generated from Schema input-field-Enum
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_input-field-Enum, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_input_field_Enum;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldEnum
   : Schema_input-field-Enum
 {
   ICmptInpFieldEnumObject? As_InpFieldEnum { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldEnumObject
   : Schema_input-field-Enum
 {
   CmptEnumInpFieldEnum Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumInpFieldEnum
 {
   inpFieldEnum,

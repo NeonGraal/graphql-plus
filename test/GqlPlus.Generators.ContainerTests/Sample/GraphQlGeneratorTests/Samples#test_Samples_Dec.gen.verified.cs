@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Samples.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Samples;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testUserFilterDecoder : NullDecoder<ItestUserFilterObject>
 {
   public decimal Id { get; set; } = default!;
@@ -14,6 +18,7 @@ internal class testUserFilterDecoder : NullDecoder<ItestUserFilterObject>
   internal static testUserFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testUserDecoder : NullDecoder<ItestUserObject>
 {
   public decimal Id { get; set; } = default!;
@@ -25,6 +30,7 @@ internal class testUserDecoder : NullDecoder<ItestUserObject>
   internal static testUserDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testStoryFilterDecoder : NullDecoder<ItestStoryFilterObject>
 {
   public decimal StoryID { get; set; } = default!;
@@ -32,6 +38,7 @@ internal class testStoryFilterDecoder : NullDecoder<ItestStoryFilterObject>
   internal static testStoryFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testStoryDecoder : NullDecoder<ItestStoryObject>
 {
   public decimal LikeCount { get; set; } = default!;
@@ -39,6 +46,7 @@ internal class testStoryDecoder : NullDecoder<ItestStoryObject>
   internal static testStoryDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFieldFilterDecoder : NullDecoder<ItestFieldFilterObject>
 {
   public string? Arg { get; set; } = default!;
@@ -46,6 +54,7 @@ internal class testFieldFilterDecoder : NullDecoder<ItestFieldFilterObject>
   internal static testFieldFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPicFilterDecoder : NullDecoder<ItestPicFilterObject>
 {
   public decimal Size { get; set; } = default!;
@@ -55,6 +64,7 @@ internal class testPicFilterDecoder : NullDecoder<ItestPicFilterObject>
   internal static testPicFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFriendsFilterDecoder : NullDecoder<ItestFriendsFilterObject>
 {
   public decimal First { get; set; } = default!;
@@ -62,6 +72,7 @@ internal class testFriendsFilterDecoder : NullDecoder<ItestFriendsFilterObject>
   internal static testFriendsFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testProfileFilterDecoder : NullDecoder<ItestProfileFilterObject>
 {
   public ICollection<string> Handles { get; set; } = default!;
@@ -69,6 +80,7 @@ internal class testProfileFilterDecoder : NullDecoder<ItestProfileFilterObject>
   internal static testProfileFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testIncludeParamsDecoder : NullDecoder<ItestIncludeParamsObject>
 {
   public bool If { get; set; } = default!;
@@ -76,6 +88,7 @@ internal class testIncludeParamsDecoder : NullDecoder<ItestIncludeParamsObject>
   internal static testIncludeParamsDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEmailDecoder : NullDecoder<ItestEmailObject>
 {
   public string Message { get; set; } = default!;
@@ -83,6 +96,7 @@ internal class testEmailDecoder : NullDecoder<ItestEmailObject>
   internal static testEmailDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testThingFilterDecoder : NullDecoder<ItestThingFilterObject>
 {
   public ItestLocation Location { get; set; } = default!;
@@ -90,6 +104,7 @@ internal class testThingFilterDecoder : NullDecoder<ItestThingFilterObject>
   internal static testThingFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testLocationDecoder : NullDecoder<ItestLocationObject>
 {
   public decimal Lat { get; set; } = default!;
@@ -98,22 +113,25 @@ internal class testLocationDecoder : NullDecoder<ItestLocationObject>
   internal static testLocationDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testIntDecoder : NullDecoder<ItestInt>
 {
 
   internal static testIntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDateDecoder : NullDecoder<ItestDate>
 {
 
   internal static testDateDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_SamplesDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_SamplesDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_SamplesDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_SamplesDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestUserFilterObject>(testUserFilterDecoder.Factory)
       .AddDecoder<ItestUserObject>(testUserDecoder.Factory)
       .AddDecoder<ItestStoryFilterObject>(testStoryFilterDecoder.Factory)

@@ -7,11 +7,15 @@ enum EnumGnrcEnumInp { gnrcEnumInp }
 // Generated from Schema generic-enum+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-enum+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_enum_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcEnumInp
   : Schema_generic-enum+Input
 {
@@ -19,23 +23,27 @@ public interface ICmptGnrcEnumInp
   ICmptGnrcEnumInpObject? As_GnrcEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcEnumInpObject
   : Schema_generic-enum+Input
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcEnumInp<TType>
   : Schema_generic-enum+Input
 {
   ICmptRefGnrcEnumInpObject<TType>? As_RefGnrcEnumInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcEnumInpObject<TType>
   : Schema_generic-enum+Input
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcEnumInp
 {
   gnrcEnumInp,

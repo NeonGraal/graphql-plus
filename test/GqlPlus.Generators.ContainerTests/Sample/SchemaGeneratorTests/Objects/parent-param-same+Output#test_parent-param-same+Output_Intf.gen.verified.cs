@@ -2,23 +2,29 @@
 // Generated from {CurrentDirectory}parent-param-same+Output.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_param_same_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestPrntParamSameOutp<TA>
   : ItestRefPrntParamSameOutp<TA>
 {
   ItestPrntParamSameOutpObject<TA>? As_PrntParamSameOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestPrntParamSameOutpObject<TA>
   : ItestRefPrntParamSameOutpObject<TA>
 {
   TA Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefPrntParamSameOutp<TA>
   : IGqlpInterfaceBase
 {
@@ -26,6 +32,7 @@ public interface ItestRefPrntParamSameOutp<TA>
   ItestRefPrntParamSameOutpObject<TA>? As_RefPrntParamSameOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefPrntParamSameOutpObject<TA>
   : IGqlpInterfaceBase
 {

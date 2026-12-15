@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt-simple+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_simple_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltSmplInpEncoder : IEncoder<ItestAltSmplInpObject>
 {
   public IGqlpValue Encode(ItestAltSmplInpObject input)
@@ -15,9 +19,10 @@ internal class testAltSmplInpEncoder : IEncoder<ItestAltSmplInpObject>
   internal static testAltSmplInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_alt_simple_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_alt_simple_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_alt_simple_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_alt_simple_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestAltSmplInpObject>(testAltSmplInpEncoder.Factory);
 }

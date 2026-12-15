@@ -6,11 +6,15 @@ input RefPrntFieldInp { parent: Number | String }
 // Generated from Schema parent-field+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent-field+Input, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_field_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntFieldInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptPrntFieldInpObject>
@@ -23,6 +27,7 @@ internal class CmptPrntFieldInpEncoder(
   internal static CmptPrntFieldInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefPrntFieldInpEncoder : IEncoder<ICmptRefPrntFieldInpObject>
 {
   public IGqlpValue Encode(ICmptRefPrntFieldInpObject input)
@@ -32,10 +37,11 @@ internal class CmptRefPrntFieldInpEncoder : IEncoder<ICmptRefPrntFieldInpObject>
   internal static CmptRefPrntFieldInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_parent_field_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_parent_field_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_parent_field_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_parent_field_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptPrntFieldInpObject>(CmptPrntFieldInpEncoder.Factory)
       .AddEncoder<ICmptRefPrntFieldInpObject>(CmptRefPrntFieldInpEncoder.Factory);
 }

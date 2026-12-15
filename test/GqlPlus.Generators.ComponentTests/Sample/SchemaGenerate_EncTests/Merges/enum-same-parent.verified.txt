@@ -7,11 +7,15 @@ enum PrntEnumSamePrnt { prnt_enumSamePrnt }
 // Generated from Schema enum-same-parent
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_enum-same-parent, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_enum_same_parent;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumSamePrntEncoder : IEncoder<CmptEnumSamePrnt>
 {
   public IGqlpValue Encode(CmptEnumSamePrnt input)
@@ -20,6 +24,7 @@ internal class CmptEnumSamePrntEncoder : IEncoder<CmptEnumSamePrnt>
   internal static CmptEnumSamePrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntEnumSamePrntEncoder : IEncoder<CmptPrntEnumSamePrnt>
 {
   public IGqlpValue Encode(CmptPrntEnumSamePrnt input)
@@ -28,10 +33,11 @@ internal class CmptPrntEnumSamePrntEncoder : IEncoder<CmptPrntEnumSamePrnt>
   internal static CmptPrntEnumSamePrntEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_enum_same_parentEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_enum_same_parentEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_enum_same_parentEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_enum_same_parentEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<CmptEnumSamePrnt>(CmptEnumSamePrntEncoder.Factory)
       .AddEncoder<CmptPrntEnumSamePrnt>(CmptPrntEnumSamePrntEncoder.Factory);
 }

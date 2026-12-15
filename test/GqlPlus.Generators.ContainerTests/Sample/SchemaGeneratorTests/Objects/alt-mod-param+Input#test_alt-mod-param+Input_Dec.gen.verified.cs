@@ -2,15 +2,20 @@
 // Generated from {CurrentDirectory}alt-mod-param+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_mod_param_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltModParamInpDecoder<TMod>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltAltModParamInpDecoder : NullDecoder<ItestAltAltModParamInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -18,9 +23,10 @@ internal class testAltAltModParamInpDecoder : NullDecoder<ItestAltAltModParamInp
   internal static testAltAltModParamInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_alt_mod_param_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_alt_mod_param_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_alt_mod_param_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_alt_mod_param_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestAltAltModParamInpObject>(testAltAltModParamInpDecoder.Factory);
 }

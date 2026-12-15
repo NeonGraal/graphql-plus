@@ -9,17 +9,22 @@ input PrntOutpPrntParamIn { parent: Number | String }
 // Generated from Schema output-parent-param
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_output-parent-param, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_parent_param;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpPrntParam
   : ICmptPrntOutpPrntParam
 {
   ICmptOutpPrntParamObject? As_OutpPrntParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpPrntParamObject
   : ICmptPrntOutpPrntParamObject
 {
@@ -27,12 +32,14 @@ public interface ICmptOutpPrntParamObject
   ICmptFldOutpPrntParam? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntOutpPrntParam
   : Schema_output-parent-param
 {
   ICmptPrntOutpPrntParamObject? As_PrntOutpPrntParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntOutpPrntParamObject
   : Schema_output-parent-param
 {
@@ -40,17 +47,20 @@ public interface ICmptPrntOutpPrntParamObject
   ICmptFldOutpPrntParam? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpPrntParam
   : Schema_output-parent-param
 {
   ICmptFldOutpPrntParamObject? As_FldOutpPrntParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpPrntParamObject
   : Schema_output-parent-param
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpPrntParam
   : Schema_output-parent-param
 {
@@ -58,12 +68,14 @@ public interface ICmptInOutpPrntParam
   ICmptInOutpPrntParamObject? As_InOutpPrntParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpPrntParamObject
   : Schema_output-parent-param
 {
   decimal Param { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntOutpPrntParamIn
   : Schema_output-parent-param
 {
@@ -71,6 +83,7 @@ public interface ICmptPrntOutpPrntParamIn
   ICmptPrntOutpPrntParamInObject? As_PrntOutpPrntParamIn { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntOutpPrntParamInObject
   : Schema_output-parent-param
 {

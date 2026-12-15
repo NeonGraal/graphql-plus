@@ -9,27 +9,33 @@ output AltCnstPrntDualGrndOutp { :PrntCnstPrntDualGrndOutp alt: Number }
 // Generated from Schema constraint-parent-dual-grandparent+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-parent-dual-grandparent+Output, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_dual_grandparent_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptGrndCnstPrntDualGrndOutpDecoder : NullDecoder<ICmptGrndCnstPrntDualGrndOutpObject>
 {
 
   internal static CmptGrndCnstPrntDualGrndOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntCnstPrntDualGrndOutpDecoder : NullDecoder<ICmptPrntCnstPrntDualGrndOutpObject>
 {
 
   internal static CmptPrntCnstPrntDualGrndOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_parent_dual_grandparent_OutputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_parent_dual_grandparent_OutputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_parent_dual_grandparent_OutputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_parent_dual_grandparent_OutputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptGrndCnstPrntDualGrndOutpObject>(CmptGrndCnstPrntDualGrndOutpDecoder.Factory)
       .AddDecoder<ICmptPrntCnstPrntDualGrndOutpObject>(CmptPrntCnstPrntDualGrndOutpDecoder.Factory);
 }

@@ -6,17 +6,22 @@ input ObjParamInp<$type:String> { type: $type }
 // Generated from Schema object-param+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-param+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_param_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjParamInp<TTest,TType>
   : Schema_object-param+Input
 {
   ICmptObjParamInpObject<TTest,TType>? As_ObjParamInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjParamInpObject<TTest,TType>
   : Schema_object-param+Input
 {

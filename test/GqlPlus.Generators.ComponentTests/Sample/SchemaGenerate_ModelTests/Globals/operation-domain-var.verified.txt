@@ -7,11 +7,15 @@ output CatOprDmnVar { }
 // Generated from Schema operation-domain-var
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_operation-domain-var, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_domain_var;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprDmnVar
   : Schema_operation-domain-var
   , ICmptCatOprDmnVar
@@ -19,6 +23,7 @@ public class CmptCatOprDmnVar
   public ICmptCatOprDmnVarObject? As_CatOprDmnVar { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprDmnVarObject
   : Schema_operation-domain-var
   , ICmptCatOprDmnVarObject

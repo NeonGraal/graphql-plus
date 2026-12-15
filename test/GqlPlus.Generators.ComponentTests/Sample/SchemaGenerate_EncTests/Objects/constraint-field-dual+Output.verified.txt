@@ -8,11 +8,15 @@ output AltCnstFieldDualOutp { :PrntCnstFieldDualOutp alt: Number }
 // Generated from Schema constraint-field-dual+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-field-dual+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_dual_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstFieldDualOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptCnstFieldDualOutpObject>
@@ -24,6 +28,7 @@ internal class CmptCnstFieldDualOutpEncoder(
   internal static CmptCnstFieldDualOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstFieldDualOutpEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefCnstFieldDualOutpObject<TRef>>
@@ -34,6 +39,7 @@ internal class CmptRefCnstFieldDualOutpEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntCnstFieldDualOutpEncoder : IEncoder<ICmptPrntCnstFieldDualOutpObject>
 {
   public IGqlpValue Encode(ICmptPrntCnstFieldDualOutpObject input)
@@ -42,6 +48,7 @@ internal class CmptPrntCnstFieldDualOutpEncoder : IEncoder<ICmptPrntCnstFieldDua
   internal static CmptPrntCnstFieldDualOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltCnstFieldDualOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptAltCnstFieldDualOutpObject>
@@ -54,10 +61,11 @@ internal class CmptAltCnstFieldDualOutpEncoder(
   internal static CmptAltCnstFieldDualOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Schema_constraint_field_dual_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_field_dual_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_field_dual_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_field_dual_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstFieldDualOutpObject>(CmptCnstFieldDualOutpEncoder.Factory)
       .AddEncoder<ICmptPrntCnstFieldDualOutpObject>(CmptPrntCnstFieldDualOutpEncoder.Factory)
       .AddEncoder<ICmptAltCnstFieldDualOutpObject>(CmptAltCnstFieldDualOutpEncoder.Factory);

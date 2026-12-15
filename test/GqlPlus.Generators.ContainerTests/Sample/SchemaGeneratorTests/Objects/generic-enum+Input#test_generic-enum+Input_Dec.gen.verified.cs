@@ -2,22 +2,28 @@
 // Generated from {CurrentDirectory}generic-enum+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_enum_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testGnrcEnumInpDecoder : NullDecoder<ItestGnrcEnumInpObject>
 {
 
   internal static testGnrcEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefGnrcEnumInpDecoder<TType>
 {
   public TType Field { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumGnrcEnumInpDecoder : NullDecoder<testEnumGnrcEnumInp>
 {
   public string gnrcEnumInp { get; set; } = default!;
@@ -25,10 +31,11 @@ internal class testEnumGnrcEnumInpDecoder : NullDecoder<testEnumGnrcEnumInp>
   internal static testEnumGnrcEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_generic_enum_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_generic_enum_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_generic_enum_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_generic_enum_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestGnrcEnumInpObject>(testGnrcEnumInpDecoder.Factory)
       .AddDecoder<testEnumGnrcEnumInp>(testEnumGnrcEnumInpDecoder.Factory);
 }

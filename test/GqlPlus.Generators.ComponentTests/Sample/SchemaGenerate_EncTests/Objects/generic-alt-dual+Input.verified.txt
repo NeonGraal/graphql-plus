@@ -7,11 +7,15 @@ dual AltGnrcAltDualInp { alt: Number | String }
 // Generated from Schema generic-alt-dual+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-alt-dual+Input, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_dual_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptGnrcAltDualInpEncoder : IEncoder<ICmptGnrcAltDualInpObject>
 {
   public IGqlpValue Encode(ICmptGnrcAltDualInpObject input)
@@ -20,12 +24,14 @@ internal class CmptGnrcAltDualInpEncoder : IEncoder<ICmptGnrcAltDualInpObject>
   internal static CmptGnrcAltDualInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefGnrcAltDualInpEncoder<TRef> : IEncoder<ICmptRefGnrcAltDualInpObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefGnrcAltDualInpObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltGnrcAltDualInpEncoder : IEncoder<ICmptAltGnrcAltDualInpObject>
 {
   public IGqlpValue Encode(ICmptAltGnrcAltDualInpObject input)
@@ -35,10 +41,11 @@ internal class CmptAltGnrcAltDualInpEncoder : IEncoder<ICmptAltGnrcAltDualInpObj
   internal static CmptAltGnrcAltDualInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_alt_dual_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_generic_alt_dual_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_generic_alt_dual_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_generic_alt_dual_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptGnrcAltDualInpObject>(CmptGnrcAltDualInpEncoder.Factory)
       .AddEncoder<ICmptAltGnrcAltDualInpObject>(CmptAltGnrcAltDualInpEncoder.Factory);
 }

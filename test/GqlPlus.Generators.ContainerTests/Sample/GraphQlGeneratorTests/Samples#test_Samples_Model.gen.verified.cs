@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Samples.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Samples;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testQuery
   : GqlpModelBase
   , ItestQuery
@@ -15,6 +19,7 @@ public class testQuery
   public ItestQueryObject? As_Query { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testQueryObject
   : GqlpModelBase
   , ItestQueryObject
@@ -53,6 +58,7 @@ public class testQueryObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testMutation
   : GqlpModelBase
   , ItestMutation
@@ -60,6 +66,7 @@ public class testMutation
   public ItestMutationObject? As_Mutation { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testMutationObject
   : GqlpModelBase
   , ItestMutationObject
@@ -75,6 +82,7 @@ public class testMutationObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testUserFilter
   : GqlpModelBase
   , ItestUserFilter
@@ -82,6 +90,7 @@ public class testUserFilter
   public ItestUserFilterObject? As_UserFilter { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testUserFilterObject
   : GqlpModelBase
   , ItestUserFilterObject
@@ -96,6 +105,7 @@ public class testUserFilterObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testUser
   : GqlpModelBase
   , ItestUser
@@ -103,6 +113,7 @@ public class testUser
   public ItestUserObject? As_User { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testUserObject
   : GqlpModelBase
   , ItestUserObject
@@ -129,6 +140,7 @@ public class testUserObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFullUser
   : testUser
   , ItestFullUser
@@ -136,6 +148,7 @@ public class testFullUser
   public ItestFullUserObject? As_FullUser { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFullUserObject
   : testUserObject
   , ItestFullUserObject
@@ -164,6 +177,7 @@ public class testFullUserObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testUserList
   : GqlpModelBase
   , ItestUserList
@@ -172,6 +186,7 @@ public class testUserList
   public ItestUserListObject? As_UserList { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testUserListObject
   : GqlpModelBase
   , ItestUserListObject
@@ -189,6 +204,7 @@ public class testUserListObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testStoryFilter
   : GqlpModelBase
   , ItestStoryFilter
@@ -196,6 +212,7 @@ public class testStoryFilter
   public ItestStoryFilterObject? As_StoryFilter { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testStoryFilterObject
   : GqlpModelBase
   , ItestStoryFilterObject
@@ -210,6 +227,7 @@ public class testStoryFilterObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testStory
   : GqlpModelBase
   , ItestStory
@@ -217,6 +235,7 @@ public class testStory
   public ItestStoryObject? As_Story { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testStoryObject
   : GqlpModelBase
   , ItestStoryObject
@@ -231,6 +250,7 @@ public class testStoryObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFieldFilter
   : GqlpModelBase
   , ItestFieldFilter
@@ -238,6 +258,7 @@ public class testFieldFilter
   public ItestFieldFilterObject? As_FieldFilter { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFieldFilterObject
   : GqlpModelBase
   , ItestFieldFilterObject
@@ -250,6 +271,7 @@ public class testFieldFilterObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPicFilter
   : GqlpModelBase
   , ItestPicFilter
@@ -257,6 +279,7 @@ public class testPicFilter
   public ItestPicFilterObject? As_PicFilter { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPicFilterObject
   : GqlpModelBase
   , ItestPicFilterObject
@@ -277,6 +300,7 @@ public class testPicFilterObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFriendsFilter
   : GqlpModelBase
   , ItestFriendsFilter
@@ -284,6 +308,7 @@ public class testFriendsFilter
   public ItestFriendsFilterObject? As_FriendsFilter { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFriendsFilterObject
   : GqlpModelBase
   , ItestFriendsFilterObject
@@ -298,6 +323,7 @@ public class testFriendsFilterObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testProfile
   : testUser
   , ItestProfile
@@ -306,6 +332,7 @@ public class testProfile
   public ItestProfileObject? As_Profile { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testProfileObject
   : testUserObject
   , ItestProfileObject
@@ -325,6 +352,7 @@ public class testProfileObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testProfileFilter
   : GqlpModelBase
   , ItestProfileFilter
@@ -332,6 +360,7 @@ public class testProfileFilter
   public ItestProfileFilterObject? As_ProfileFilter { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testProfileFilterObject
   : GqlpModelBase
   , ItestProfileFilterObject
@@ -346,6 +375,7 @@ public class testProfileFilterObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPage
   : GqlpModelBase
   , ItestPage
@@ -353,6 +383,7 @@ public class testPage
   public ItestPageObject? As_Page { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPageObject
   : GqlpModelBase
   , ItestPageObject
@@ -370,6 +401,7 @@ public class testPageObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testIncludeParams
   : GqlpModelBase
   , ItestIncludeParams
@@ -377,6 +409,7 @@ public class testIncludeParams
   public ItestIncludeParamsObject? As_IncludeParams { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testIncludeParamsObject
   : GqlpModelBase
   , ItestIncludeParamsObject
@@ -391,6 +424,7 @@ public class testIncludeParamsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testEmail
   : GqlpModelBase
   , ItestEmail
@@ -398,6 +432,7 @@ public class testEmail
   public ItestEmailObject? As_Email { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testEmailObject
   : GqlpModelBase
   , ItestEmailObject
@@ -412,6 +447,7 @@ public class testEmailObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testThingFilter
   : GqlpModelBase
   , ItestThingFilter
@@ -419,6 +455,7 @@ public class testThingFilter
   public ItestThingFilterObject? As_ThingFilter { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testThingFilterObject
   : GqlpModelBase
   , ItestThingFilterObject
@@ -433,6 +470,7 @@ public class testThingFilterObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testLocation
   : GqlpModelBase
   , ItestLocation
@@ -440,6 +478,7 @@ public class testLocation
   public ItestLocationObject? As_Location { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testLocationObject
   : GqlpModelBase
   , ItestLocationObject
@@ -457,12 +496,14 @@ public class testLocationObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testInt
   : GqlpDomainNumber
   , ItestInt
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDate
   : GqlpDomainString
   , ItestDate

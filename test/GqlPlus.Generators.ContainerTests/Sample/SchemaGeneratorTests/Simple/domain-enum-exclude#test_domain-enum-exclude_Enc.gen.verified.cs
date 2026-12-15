@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-enum-exclude.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_exclude;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumExclEncoder : IEncoder<ItestDmnEnumExcl>
 {
   public IGqlpValue Encode(ItestDmnEnumExcl input)
@@ -15,6 +19,7 @@ internal class testDmnEnumExclEncoder : IEncoder<ItestDmnEnumExcl>
   internal static testDmnEnumExclEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumDmnEnumExclEncoder : IEncoder<testEnumDmnEnumExcl>
 {
   public IGqlpValue Encode(testEnumDmnEnumExcl input)
@@ -23,10 +28,11 @@ internal class testEnumDmnEnumExclEncoder : IEncoder<testEnumDmnEnumExcl>
   internal static testEnumDmnEnumExclEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_enum_excludeEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_enum_excludeEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_enum_excludeEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_enum_excludeEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnEnumExcl>(testDmnEnumExclEncoder.Factory)
       .AddEncoder<testEnumDmnEnumExcl>(testEnumDmnEnumExclEncoder.Factory);
 }

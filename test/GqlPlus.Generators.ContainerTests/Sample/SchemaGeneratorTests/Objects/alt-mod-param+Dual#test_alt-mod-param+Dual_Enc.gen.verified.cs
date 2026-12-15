@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}alt-mod-param+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_mod_param_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltModParamDualEncoder<TMod> : IEncoder<ItestAltModParamDualObject<TMod>>
 {
   public IGqlpValue Encode(ItestAltModParamDualObject<TMod> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltAltModParamDualEncoder : IEncoder<ItestAltAltModParamDualObject>
 {
   public IGqlpValue Encode(ItestAltAltModParamDualObject input)
@@ -22,9 +27,10 @@ internal class testAltAltModParamDualEncoder : IEncoder<ItestAltAltModParamDualO
   internal static testAltAltModParamDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_alt_mod_param_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_alt_mod_param_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_alt_mod_param_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_alt_mod_param_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestAltAltModParamDualObject>(testAltAltModParamDualEncoder.Factory);
 }

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-field-obj+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_obj_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCnstFieldObjInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCnstFieldObjInpObject>
@@ -18,6 +22,7 @@ internal class testCnstFieldObjInpEncoder(
   internal static testCnstFieldObjInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefCnstFieldObjInpEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefCnstFieldObjInpObject<TRef>>
@@ -28,6 +33,7 @@ internal class testRefCnstFieldObjInpEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntCnstFieldObjInpEncoder : IEncoder<ItestPrntCnstFieldObjInpObject>
 {
   public IGqlpValue Encode(ItestPrntCnstFieldObjInpObject input)
@@ -36,6 +42,7 @@ internal class testPrntCnstFieldObjInpEncoder : IEncoder<ItestPrntCnstFieldObjIn
   internal static testPrntCnstFieldObjInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltCnstFieldObjInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestAltCnstFieldObjInpObject>
@@ -48,10 +55,11 @@ internal class testAltCnstFieldObjInpEncoder(
   internal static testAltCnstFieldObjInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_constraint_field_obj_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_constraint_field_obj_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_constraint_field_obj_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_constraint_field_obj_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCnstFieldObjInpObject>(testCnstFieldObjInpEncoder.Factory)
       .AddEncoder<ItestPrntCnstFieldObjInpObject>(testPrntCnstFieldObjInpEncoder.Factory)
       .AddEncoder<ItestAltCnstFieldObjInpObject>(testAltCnstFieldObjInpEncoder.Factory);

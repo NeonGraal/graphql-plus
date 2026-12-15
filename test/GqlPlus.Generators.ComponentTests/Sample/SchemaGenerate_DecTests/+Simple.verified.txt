@@ -1,47 +1,57 @@
 ﻿// Generated from Schema +Simple
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_+Simple, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_Simple;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnBoolDescrDecoder : NullDecoder<ICmptDmnBoolDescr>
 {
 
   internal static CmptDmnBoolDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnBoolPrntDecoder : NullDecoder<ICmptDmnBoolPrnt>
 {
 
   internal static CmptDmnBoolPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnBoolPrntDecoder : NullDecoder<ICmptPrntDmnBoolPrnt>
 {
 
   internal static CmptPrntDmnBoolPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnBoolPrntDescrDecoder : NullDecoder<ICmptDmnBoolPrntDescr>
 {
 
   internal static CmptDmnBoolPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnBoolPrntDescrDecoder : NullDecoder<ICmptPrntDmnBoolPrntDescr>
 {
 
   internal static CmptPrntDmnBoolPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumAllDecoder : NullDecoder<ICmptDmnEnumAll>
 {
 
   internal static CmptDmnEnumAllDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumAllDecoder : NullDecoder<CmptEnumDmnEnumAll>
 {
   public string dmnEnumAll { get; set; } = default!;
@@ -51,12 +61,14 @@ internal class CmptEnumDmnEnumAllDecoder : NullDecoder<CmptEnumDmnEnumAll>
   internal static CmptEnumDmnEnumAllDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumAllDescrDecoder : NullDecoder<ICmptDmnEnumAllDescr>
 {
 
   internal static CmptDmnEnumAllDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumAllDescrDecoder : NullDecoder<CmptEnumDmnEnumAllDescr>
 {
   public string dmnEnumAllDescr { get; set; } = default!;
@@ -66,12 +78,14 @@ internal class CmptEnumDmnEnumAllDescrDecoder : NullDecoder<CmptEnumDmnEnumAllDe
   internal static CmptEnumDmnEnumAllDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumAllPrntDecoder : NullDecoder<ICmptDmnEnumAllPrnt>
 {
 
   internal static CmptDmnEnumAllPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumAllPrntDecoder : NullDecoder<CmptEnumDmnEnumAllPrnt>
 {
   public string prnt_dmnEnumAllPrnt { get; set; } = default!;
@@ -82,6 +96,7 @@ internal class CmptEnumDmnEnumAllPrntDecoder : NullDecoder<CmptEnumDmnEnumAllPrn
   internal static CmptEnumDmnEnumAllPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnEnumAllPrntDecoder : NullDecoder<CmptPrntDmnEnumAllPrnt>
 {
   public string prnt_dmnEnumAllPrnt { get; set; } = default!;
@@ -90,12 +105,14 @@ internal class CmptPrntDmnEnumAllPrntDecoder : NullDecoder<CmptPrntDmnEnumAllPrn
   internal static CmptPrntDmnEnumAllPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumDescrDecoder : NullDecoder<ICmptDmnEnumDescr>
 {
 
   internal static CmptDmnEnumDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumDescrDecoder : NullDecoder<CmptEnumDmnEnumDescr>
 {
   public string dmnEnumDescr { get; set; } = default!;
@@ -103,12 +120,14 @@ internal class CmptEnumDmnEnumDescrDecoder : NullDecoder<CmptEnumDmnEnumDescr>
   internal static CmptEnumDmnEnumDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumExclDecoder : NullDecoder<ICmptDmnEnumExcl>
 {
 
   internal static CmptDmnEnumExclDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumExclDecoder : NullDecoder<CmptEnumDmnEnumExcl>
 {
   public string dmnEnumExcl { get; set; } = default!;
@@ -118,12 +137,14 @@ internal class CmptEnumDmnEnumExclDecoder : NullDecoder<CmptEnumDmnEnumExcl>
   internal static CmptEnumDmnEnumExclDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumExclPrntDecoder : NullDecoder<ICmptDmnEnumExclPrnt>
 {
 
   internal static CmptDmnEnumExclPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumExclPrntDecoder : NullDecoder<CmptEnumDmnEnumExclPrnt>
 {
   public string prnt_dmnEnumExclPrnt { get; set; } = default!;
@@ -134,6 +155,7 @@ internal class CmptEnumDmnEnumExclPrntDecoder : NullDecoder<CmptEnumDmnEnumExclP
   internal static CmptEnumDmnEnumExclPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnEnumExclPrntDecoder : NullDecoder<CmptPrntDmnEnumExclPrnt>
 {
   public string prnt_dmnEnumExclPrnt { get; set; } = default!;
@@ -142,12 +164,14 @@ internal class CmptPrntDmnEnumExclPrntDecoder : NullDecoder<CmptPrntDmnEnumExclP
   internal static CmptPrntDmnEnumExclPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumLabelDecoder : NullDecoder<ICmptDmnEnumLabel>
 {
 
   internal static CmptDmnEnumLabelDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumLabelDecoder : NullDecoder<CmptEnumDmnEnumLabel>
 {
   public string dmnEnumLabel { get; set; } = default!;
@@ -155,18 +179,21 @@ internal class CmptEnumDmnEnumLabelDecoder : NullDecoder<CmptEnumDmnEnumLabel>
   internal static CmptEnumDmnEnumLabelDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumPrntDecoder : NullDecoder<ICmptDmnEnumPrnt>
 {
 
   internal static CmptDmnEnumPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnEnumPrntDecoder : NullDecoder<ICmptPrntDmnEnumPrnt>
 {
 
   internal static CmptPrntDmnEnumPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumPrntDecoder : NullDecoder<CmptEnumDmnEnumPrnt>
 {
   public string enum_dmnEnumPrnt { get; set; } = default!;
@@ -175,18 +202,21 @@ internal class CmptEnumDmnEnumPrntDecoder : NullDecoder<CmptEnumDmnEnumPrnt>
   internal static CmptEnumDmnEnumPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumPrntDescrDecoder : NullDecoder<ICmptDmnEnumPrntDescr>
 {
 
   internal static CmptDmnEnumPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnEnumPrntDescrDecoder : NullDecoder<ICmptPrntDmnEnumPrntDescr>
 {
 
   internal static CmptPrntDmnEnumPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumPrntDescrDecoder : NullDecoder<CmptEnumDmnEnumPrntDescr>
 {
   public string enum_dmnEnumPrntDescr { get; set; } = default!;
@@ -195,12 +225,14 @@ internal class CmptEnumDmnEnumPrntDescrDecoder : NullDecoder<CmptEnumDmnEnumPrnt
   internal static CmptEnumDmnEnumPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumUnqDecoder : NullDecoder<ICmptDmnEnumUnq>
 {
 
   internal static CmptDmnEnumUnqDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumUnqDecoder : NullDecoder<CmptEnumDmnEnumUnq>
 {
   public string enum_dmnEnumUnq { get; set; } = default!;
@@ -210,6 +242,7 @@ internal class CmptEnumDmnEnumUnqDecoder : NullDecoder<CmptEnumDmnEnumUnq>
   internal static CmptEnumDmnEnumUnqDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDupDmnEnumUnqDecoder : NullDecoder<CmptDupDmnEnumUnq>
 {
   public string dmnEnumUnq { get; set; } = default!;
@@ -219,12 +252,14 @@ internal class CmptDupDmnEnumUnqDecoder : NullDecoder<CmptDupDmnEnumUnq>
   internal static CmptDupDmnEnumUnqDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumUnqPrntDecoder : NullDecoder<ICmptDmnEnumUnqPrnt>
 {
 
   internal static CmptDmnEnumUnqPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumUnqPrntDecoder : NullDecoder<CmptEnumDmnEnumUnqPrnt>
 {
   public string dmnEnumUnqPrnt { get; set; } = default!;
@@ -236,6 +271,7 @@ internal class CmptEnumDmnEnumUnqPrntDecoder : NullDecoder<CmptEnumDmnEnumUnqPrn
   internal static CmptEnumDmnEnumUnqPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnEnumUnqPrntDecoder : NullDecoder<CmptPrntDmnEnumUnqPrnt>
 {
   public string dmnEnumUnqPrnt { get; set; } = default!;
@@ -245,6 +281,7 @@ internal class CmptPrntDmnEnumUnqPrntDecoder : NullDecoder<CmptPrntDmnEnumUnqPrn
   internal static CmptPrntDmnEnumUnqPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDupDmnEnumUnqPrntDecoder : NullDecoder<CmptDupDmnEnumUnqPrnt>
 {
   public string dmnEnumUnqPrnt { get; set; } = default!;
@@ -254,12 +291,14 @@ internal class CmptDupDmnEnumUnqPrntDecoder : NullDecoder<CmptDupDmnEnumUnqPrnt>
   internal static CmptDupDmnEnumUnqPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumValueDecoder : NullDecoder<ICmptDmnEnumValue>
 {
 
   internal static CmptDmnEnumValueDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumValueDecoder : NullDecoder<CmptEnumDmnEnumValue>
 {
   public string dmnEnumValue { get; set; } = default!;
@@ -267,12 +306,14 @@ internal class CmptEnumDmnEnumValueDecoder : NullDecoder<CmptEnumDmnEnumValue>
   internal static CmptEnumDmnEnumValueDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumValuePrntDecoder : NullDecoder<ICmptDmnEnumValuePrnt>
 {
 
   internal static CmptDmnEnumValuePrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumValuePrntDecoder : NullDecoder<CmptEnumDmnEnumValuePrnt>
 {
   public string prnt_dmnEnumValuePrnt { get; set; } = default!;
@@ -281,6 +322,7 @@ internal class CmptEnumDmnEnumValuePrntDecoder : NullDecoder<CmptEnumDmnEnumValu
   internal static CmptEnumDmnEnumValuePrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnEnumValuePrntDecoder : NullDecoder<CmptPrntDmnEnumValuePrnt>
 {
   public string prnt_dmnEnumValuePrnt { get; set; } = default!;
@@ -288,108 +330,126 @@ internal class CmptPrntDmnEnumValuePrntDecoder : NullDecoder<CmptPrntDmnEnumValu
   internal static CmptPrntDmnEnumValuePrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnNmbrDescrDecoder : NullDecoder<ICmptDmnNmbrDescr>
 {
 
   internal static CmptDmnNmbrDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnNmbrPrntDecoder : NullDecoder<ICmptDmnNmbrPrnt>
 {
 
   internal static CmptDmnNmbrPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnNmbrPrntDecoder : NullDecoder<ICmptPrntDmnNmbrPrnt>
 {
 
   internal static CmptPrntDmnNmbrPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRegexDmnNmbrPrntDecoder : NullDecoder<ICmptRegexDmnNmbrPrnt>
 {
 
   internal static CmptRegexDmnNmbrPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnNmbrPrntDescrDecoder : NullDecoder<ICmptDmnNmbrPrntDescr>
 {
 
   internal static CmptDmnNmbrPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnNmbrPrntDescrDecoder : NullDecoder<ICmptPrntDmnNmbrPrntDescr>
 {
 
   internal static CmptPrntDmnNmbrPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnNmbrPstvDecoder : NullDecoder<ICmptDmnNmbrPstv>
 {
 
   internal static CmptDmnNmbrPstvDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnNmbrRangeDecoder : NullDecoder<ICmptDmnNmbrRange>
 {
 
   internal static CmptDmnNmbrRangeDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRegexDmnNmbrRangeDecoder : NullDecoder<ICmptRegexDmnNmbrRange>
 {
 
   internal static CmptRegexDmnNmbrRangeDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnStrDescrDecoder : NullDecoder<ICmptDmnStrDescr>
 {
 
   internal static CmptDmnStrDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnStrNonEmptyDecoder : NullDecoder<ICmptDmnStrNonEmpty>
 {
 
   internal static CmptDmnStrNonEmptyDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRegexDmnStrNonEmptyDecoder : NullDecoder<ICmptRegexDmnStrNonEmpty>
 {
 
   internal static CmptRegexDmnStrNonEmptyDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnStrPrntDecoder : NullDecoder<ICmptDmnStrPrnt>
 {
 
   internal static CmptDmnStrPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnStrPrntDecoder : NullDecoder<ICmptPrntDmnStrPrnt>
 {
 
   internal static CmptPrntDmnStrPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRegexDmnStrPrntDecoder : NullDecoder<ICmptRegexDmnStrPrnt>
 {
 
   internal static CmptRegexDmnStrPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnStrPrntDescrDecoder : NullDecoder<ICmptDmnStrPrntDescr>
 {
 
   internal static CmptDmnStrPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnStrPrntDescrDecoder : NullDecoder<ICmptPrntDmnStrPrntDescr>
 {
 
   internal static CmptPrntDmnStrPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDescrDecoder : NullDecoder<CmptEnumDescr>
 {
   public string enumDescr { get; set; } = default!;
@@ -397,6 +457,7 @@ internal class CmptEnumDescrDecoder : NullDecoder<CmptEnumDescr>
   internal static CmptEnumDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumPrntDecoder : NullDecoder<CmptEnumPrnt>
 {
   public string prnt_enumPrnt { get; set; } = default!;
@@ -405,6 +466,7 @@ internal class CmptEnumPrntDecoder : NullDecoder<CmptEnumPrnt>
   internal static CmptEnumPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntEnumPrntDecoder : NullDecoder<CmptPrntEnumPrnt>
 {
   public string prnt_enumPrnt { get; set; } = default!;
@@ -412,6 +474,7 @@ internal class CmptPrntEnumPrntDecoder : NullDecoder<CmptPrntEnumPrnt>
   internal static CmptPrntEnumPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumPrntAliasDecoder : NullDecoder<CmptEnumPrntAlias>
 {
   public string prnt_enumPrntAlias { get; set; } = default!;
@@ -422,6 +485,7 @@ internal class CmptEnumPrntAliasDecoder : NullDecoder<CmptEnumPrntAlias>
   internal static CmptEnumPrntAliasDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntEnumPrntAliasDecoder : NullDecoder<CmptPrntEnumPrntAlias>
 {
   public string prnt_enumPrntAlias { get; set; } = default!;
@@ -429,6 +493,7 @@ internal class CmptPrntEnumPrntAliasDecoder : NullDecoder<CmptPrntEnumPrntAlias>
   internal static CmptPrntEnumPrntAliasDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumPrntDescrDecoder : NullDecoder<CmptEnumPrntDescr>
 {
   public string prnt_enumPrntDescr { get; set; } = default!;
@@ -437,6 +502,7 @@ internal class CmptEnumPrntDescrDecoder : NullDecoder<CmptEnumPrntDescr>
   internal static CmptEnumPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntEnumPrntDescrDecoder : NullDecoder<CmptPrntEnumPrntDescr>
 {
   public string prnt_enumPrntDescr { get; set; } = default!;
@@ -444,6 +510,7 @@ internal class CmptPrntEnumPrntDescrDecoder : NullDecoder<CmptPrntEnumPrntDescr>
   internal static CmptPrntEnumPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumPrntDupDecoder : NullDecoder<CmptEnumPrntDup>
 {
   public string prnt_enumPrntDup { get; set; } = default!;
@@ -453,6 +520,7 @@ internal class CmptEnumPrntDupDecoder : NullDecoder<CmptEnumPrntDup>
   internal static CmptEnumPrntDupDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntEnumPrntDupDecoder : NullDecoder<CmptPrntEnumPrntDup>
 {
   public string prnt_enumPrntDup { get; set; } = default!;
@@ -461,6 +529,7 @@ internal class CmptPrntEnumPrntDupDecoder : NullDecoder<CmptPrntEnumPrntDup>
   internal static CmptPrntEnumPrntDupDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptUnionDescrDecoder : NullDecoder<ICmptUnionDescr>
 {
   public Number AsNumber { get; set; } = default!;
@@ -468,6 +537,7 @@ internal class CmptUnionDescrDecoder : NullDecoder<ICmptUnionDescr>
   internal static CmptUnionDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptUnionPrntDecoder : NullDecoder<ICmptUnionPrnt>
 {
   public String AsString { get; set; } = default!;
@@ -475,6 +545,7 @@ internal class CmptUnionPrntDecoder : NullDecoder<ICmptUnionPrnt>
   internal static CmptUnionPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntUnionPrntDecoder : NullDecoder<ICmptPrntUnionPrnt>
 {
   public Number AsNumber { get; set; } = default!;
@@ -482,6 +553,7 @@ internal class CmptPrntUnionPrntDecoder : NullDecoder<ICmptPrntUnionPrnt>
   internal static CmptPrntUnionPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptUnionPrntDescrDecoder : NullDecoder<ICmptUnionPrntDescr>
 {
   public Number AsNumber { get; set; } = default!;
@@ -489,6 +561,7 @@ internal class CmptUnionPrntDescrDecoder : NullDecoder<ICmptUnionPrntDescr>
   internal static CmptUnionPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntUnionPrntDescrDecoder : NullDecoder<ICmptPrntUnionPrntDescr>
 {
   public Number AsNumber { get; set; } = default!;
@@ -496,6 +569,7 @@ internal class CmptPrntUnionPrntDescrDecoder : NullDecoder<ICmptPrntUnionPrntDes
   internal static CmptPrntUnionPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptUnionPrntDupDecoder : NullDecoder<ICmptUnionPrntDup>
 {
   public Number AsNumber { get; set; } = default!;
@@ -503,6 +577,7 @@ internal class CmptUnionPrntDupDecoder : NullDecoder<ICmptUnionPrntDup>
   internal static CmptUnionPrntDupDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntUnionPrntDupDecoder : NullDecoder<ICmptPrntUnionPrntDup>
 {
   public Number AsNumber { get; set; } = default!;
@@ -510,10 +585,11 @@ internal class CmptPrntUnionPrntDupDecoder : NullDecoder<ICmptPrntUnionPrntDup>
   internal static CmptPrntUnionPrntDupDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_SimpleDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_SimpleDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_SimpleDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_SimpleDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptDmnBoolDescr>(CmptDmnBoolDescrDecoder.Factory)
       .AddDecoder<ICmptDmnBoolPrnt>(CmptDmnBoolPrntDecoder.Factory)
       .AddDecoder<ICmptPrntDmnBoolPrnt>(CmptPrntDmnBoolPrntDecoder.Factory)

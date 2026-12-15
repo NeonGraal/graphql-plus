@@ -6,23 +6,29 @@ input FldFieldObjInp { field: Number | String }
 // Generated from Schema field-object+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_field-object+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_object_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldObjInp
   : Schema_field-object+Input
 {
   ICmptFieldObjInpObject? As_FieldObjInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldObjInpObject
   : Schema_field-object+Input
 {
   ICmptFldFieldObjInp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldObjInp
   : Schema_field-object+Input
 {
@@ -30,6 +36,7 @@ public interface ICmptFldFieldObjInp
   ICmptFldFieldObjInpObject? As_FldFieldObjInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldObjInpObject
   : Schema_field-object+Input
 {

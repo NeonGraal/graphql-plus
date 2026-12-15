@@ -5,11 +5,15 @@ input CnstAltInp<$type:Number> { | $type }
 // Generated from Schema constraint-alt+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-alt+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltInp<TType>
   : Schema_constraint-alt+Input
 {
@@ -17,6 +21,7 @@ public interface ICmptCnstAltInp<TType>
   ICmptCnstAltInpObject<TType>? As_CnstAltInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltInpObject<TType>
   : Schema_constraint-alt+Input
 {

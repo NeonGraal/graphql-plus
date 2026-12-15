@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}object-param+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_param_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testObjParamOutp<TTest,TType>
   : GqlpModelBase
   , ItestObjParamOutp<TTest,TType>
@@ -14,6 +18,7 @@ public class testObjParamOutp<TTest,TType>
   public ItestObjParamOutpObject<TTest,TType>? As_ObjParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testObjParamOutpObject<TTest,TType>
   : GqlpModelBase
   , ItestObjParamOutpObject<TTest,TType>

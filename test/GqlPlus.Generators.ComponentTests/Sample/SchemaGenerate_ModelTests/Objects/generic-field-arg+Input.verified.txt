@@ -6,11 +6,15 @@ input RefGnrcFieldArgInp<$ref:String> { | $ref }
 // Generated from Schema generic-field-arg+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-field-arg+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_field_arg_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcFieldArgInp<TType>
   : Schema_generic-field-arg+Input
   , ICmptGnrcFieldArgInp<TType>
@@ -18,6 +22,7 @@ public class CmptGnrcFieldArgInp<TType>
   public ICmptGnrcFieldArgInpObject<TType>? As_GnrcFieldArgInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcFieldArgInpObject<TType>
   : Schema_generic-field-arg+Input
   , ICmptGnrcFieldArgInpObject<TType>
@@ -32,6 +37,7 @@ public class CmptGnrcFieldArgInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcFieldArgInp<TRef>
   : Schema_generic-field-arg+Input
   , ICmptRefGnrcFieldArgInp<TRef>
@@ -40,6 +46,7 @@ public class CmptRefGnrcFieldArgInp<TRef>
   public ICmptRefGnrcFieldArgInpObject<TRef>? As_RefGnrcFieldArgInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcFieldArgInpObject<TRef>
   : Schema_generic-field-arg+Input
   , ICmptRefGnrcFieldArgInpObject<TRef>

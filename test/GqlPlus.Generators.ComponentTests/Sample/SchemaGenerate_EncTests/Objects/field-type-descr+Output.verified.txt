@@ -5,11 +5,15 @@ output FieldTypeDescrOutp { field: "Test" "Descr" Number }
 // Generated from Schema field-type-descr+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-type-descr+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_type_descr_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFieldTypeDescrOutpEncoder : IEncoder<ICmptFieldTypeDescrOutpObject>
 {
   public IGqlpValue Encode(ICmptFieldTypeDescrOutpObject input)
@@ -19,9 +23,10 @@ internal class CmptFieldTypeDescrOutpEncoder : IEncoder<ICmptFieldTypeDescrOutpO
   internal static CmptFieldTypeDescrOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_type_descr_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_field_type_descr_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_field_type_descr_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_field_type_descr_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptFieldTypeDescrOutpObject>(CmptFieldTypeDescrOutpEncoder.Factory);
 }

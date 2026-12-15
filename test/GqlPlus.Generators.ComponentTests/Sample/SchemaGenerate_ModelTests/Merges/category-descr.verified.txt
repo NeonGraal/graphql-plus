@@ -9,11 +9,15 @@ output CtgrDescr { }
 // Generated from Schema category-descr
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_category-descr, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_category_descr;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrDescr
   : Schema_category-descr
   , ICmptCtgrDescr
@@ -21,6 +25,7 @@ public class CmptCtgrDescr
   public ICmptCtgrDescrObject? As_CtgrDescr { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrDescrObject
   : Schema_category-descr
   , ICmptCtgrDescrObject

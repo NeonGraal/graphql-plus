@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-alt-arg+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_arg_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcAltArgOutp<TType>
   : GqlpModelBase
   , ItestGnrcAltArgOutp<TType>
@@ -15,6 +19,7 @@ public class testGnrcAltArgOutp<TType>
   public ItestGnrcAltArgOutpObject<TType>? As_GnrcAltArgOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcAltArgOutpObject<TType>
   : GqlpModelBase
   , ItestGnrcAltArgOutpObject<TType>
@@ -26,6 +31,7 @@ public class testGnrcAltArgOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcAltArgOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgOutp<TRef>
@@ -34,6 +40,7 @@ public class testRefGnrcAltArgOutp<TRef>
   public ItestRefGnrcAltArgOutpObject<TRef>? As_RefGnrcAltArgOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcAltArgOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgOutpObject<TRef>

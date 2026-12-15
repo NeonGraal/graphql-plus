@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Common.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Common;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_SimpleKindDecoder : NullDecoder<test_SimpleKind>
 {
   public string Basic { get; set; } = default!;
@@ -18,6 +22,7 @@ internal class test_SimpleKindDecoder : NullDecoder<test_SimpleKind>
   internal static test_SimpleKindDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_TypeKindDecoder : NullDecoder<test_TypeKind>
 {
   public string Basic { get; set; } = default!;
@@ -32,21 +37,24 @@ internal class test_TypeKindDecoder : NullDecoder<test_TypeKind>
   internal static test_TypeKindDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_TypeRefDecoder<TTypeKind>
 {
   public TTypeKind TypeKind { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_TypeSimpleDecoder : NullDecoder<Itest_TypeSimpleObject>
 {
 
   internal static test_TypeSimpleDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_CommonDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_CommonDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_CommonDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_CommonDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<test_SimpleKind>(test_SimpleKindDecoder.Factory)
       .AddDecoder<test_TypeKind>(test_TypeKindDecoder.Factory)
       .AddDecoder<Itest_TypeSimpleObject>(test_TypeSimpleDecoder.Factory);

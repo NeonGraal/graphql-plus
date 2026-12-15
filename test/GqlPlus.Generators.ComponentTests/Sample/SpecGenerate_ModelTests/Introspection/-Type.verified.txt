@@ -73,11 +73,15 @@ dual _Modifier<$modifierKind:_ModifierKind> {
 // Generated from Spec -Type
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_-Type, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Type;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Type
   : Spec_-Type
   , ICmpt_Type
@@ -96,6 +100,7 @@ public class Cmpt_Type
   public ICmpt_TypeObject? As__Type { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_TypeObject
   : Spec_-Type
   , ICmpt_TypeObject
@@ -107,6 +112,7 @@ public class Cmpt_TypeObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_BaseType<TTypeKind>
   : Cmpt_Aliased
   , ICmpt_BaseType<TTypeKind>
@@ -114,6 +120,7 @@ public class Cmpt_BaseType<TTypeKind>
   public ICmpt_BaseTypeObject<TTypeKind>? As__BaseType { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_BaseTypeObject<TTypeKind>
   : Cmpt_AliasedObject
   , ICmpt_BaseTypeObject<TTypeKind>
@@ -128,6 +135,7 @@ public class Cmpt_BaseTypeObject<TTypeKind>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ChildType<TTypeKind,TParent>
   : Cmpt_BaseType<TTypeKind>
   , ICmpt_ChildType<TTypeKind,TParent>
@@ -135,6 +143,7 @@ public class Cmpt_ChildType<TTypeKind,TParent>
   public ICmpt_ChildTypeObject<TTypeKind,TParent>? As__ChildType { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ChildTypeObject<TTypeKind,TParent>
   : Cmpt_BaseTypeObject<TTypeKind>
   , ICmpt_ChildTypeObject<TTypeKind,TParent>
@@ -150,6 +159,7 @@ public class Cmpt_ChildTypeObject<TTypeKind,TParent>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ParentType<TTypeKind,TItem,TAllItem>
   : Cmpt_ChildType<TTypeKind, ICmpt_Named>
   , ICmpt_ParentType<TTypeKind,TItem,TAllItem>
@@ -157,6 +167,7 @@ public class Cmpt_ParentType<TTypeKind,TItem,TAllItem>
   public ICmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>? As__ParentType { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>
   : Cmpt_ChildTypeObject<TTypeKind, ICmpt_Named>
   , ICmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>
@@ -176,6 +187,7 @@ public class Cmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_TypeRef<TTypeKind>
   : Cmpt_Named
   , ICmpt_TypeRef<TTypeKind>
@@ -183,6 +195,7 @@ public class Cmpt_TypeRef<TTypeKind>
   public ICmpt_TypeRefObject<TTypeKind>? As__TypeRef { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_TypeRefObject<TTypeKind>
   : Cmpt_NamedObject
   , ICmpt_TypeRefObject<TTypeKind>
@@ -197,6 +210,7 @@ public class Cmpt_TypeRefObject<TTypeKind>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_TypeSimple
   : Spec_-Type
   , ICmpt_TypeSimple
@@ -208,6 +222,7 @@ public class Cmpt_TypeSimple
   public ICmpt_TypeSimpleObject? As__TypeSimple { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_TypeSimpleObject
   : Spec_-Type
   , ICmpt_TypeSimpleObject
@@ -219,6 +234,7 @@ public class Cmpt_TypeSimpleObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Collections
   : Spec_-Type
   , ICmpt_Collections
@@ -229,6 +245,7 @@ public class Cmpt_Collections
   public ICmpt_CollectionsObject? As__Collections { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_CollectionsObject
   : Spec_-Type
   , ICmpt_CollectionsObject
@@ -240,6 +257,7 @@ public class Cmpt_CollectionsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ModifierKeyed<TModifierKind>
   : Cmpt_Modifier<TModifierKind>
   , ICmpt_ModifierKeyed<TModifierKind>
@@ -247,6 +265,7 @@ public class Cmpt_ModifierKeyed<TModifierKind>
   public ICmpt_ModifierKeyedObject<TModifierKind>? As__ModifierKeyed { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ModifierKeyedObject<TModifierKind>
   : Cmpt_ModifierObject<TModifierKind>
   , ICmpt_ModifierKeyedObject<TModifierKind>
@@ -265,6 +284,7 @@ public class Cmpt_ModifierKeyedObject<TModifierKind>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Modifiers
   : Spec_-Type
   , ICmpt_Modifiers
@@ -275,6 +295,7 @@ public class Cmpt_Modifiers
   public ICmpt_ModifiersObject? As__Modifiers { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ModifiersObject
   : Spec_-Type
   , ICmpt_ModifiersObject
@@ -286,6 +307,7 @@ public class Cmpt_ModifiersObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Modifier<TModifierKind>
   : Spec_-Type
   , ICmpt_Modifier<TModifierKind>
@@ -293,6 +315,7 @@ public class Cmpt_Modifier<TModifierKind>
   public ICmpt_ModifierObject<TModifierKind>? As__Modifier { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ModifierObject<TModifierKind>
   : Spec_-Type
   , ICmpt_ModifierObject<TModifierKind>

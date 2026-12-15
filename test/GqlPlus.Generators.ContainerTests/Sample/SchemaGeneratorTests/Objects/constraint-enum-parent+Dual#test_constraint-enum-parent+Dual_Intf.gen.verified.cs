@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-enum-parent+Dual.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_enum_parent_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstEnumPrntDual
   : IGqlpInterfaceBase
 {
@@ -14,29 +18,34 @@ public interface ItestCnstEnumPrntDual
   ItestCnstEnumPrntDualObject? As_CnstEnumPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstEnumPrntDualObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefCnstEnumPrntDual<TType>
   : IGqlpInterfaceBase
 {
   ItestRefCnstEnumPrntDualObject<TType>? As_RefCnstEnumPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefCnstEnumPrntDualObject<TType>
   : IGqlpInterfaceBase
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum testEnumCnstEnumPrntDual
 {
   parentCnstEnumPrntDual = testParentCnstEnumPrntDual.parentCnstEnumPrntDual,
   cnstEnumPrntDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum testParentCnstEnumPrntDual
 {
   parentCnstEnumPrntDual,

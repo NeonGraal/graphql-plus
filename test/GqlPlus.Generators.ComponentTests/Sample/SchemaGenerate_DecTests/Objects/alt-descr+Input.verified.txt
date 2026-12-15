@@ -5,20 +5,25 @@ input AltDescrInp { | "Test" "Descr" String }
 // Generated from Schema alt-descr+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-descr+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_descr_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltDescrInpDecoder : NullDecoder<ICmptAltDescrInpObject>
 {
 
   internal static CmptAltDescrInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_alt_descr_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_alt_descr_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_alt_descr_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_alt_descr_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptAltDescrInpObject>(CmptAltDescrInpDecoder.Factory);
 }

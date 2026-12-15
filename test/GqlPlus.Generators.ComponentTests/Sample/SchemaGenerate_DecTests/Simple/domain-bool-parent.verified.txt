@@ -6,27 +6,33 @@ domain PrntDmnBoolPrnt { Boolean true }
 // Generated from Schema domain-bool-parent
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-bool-parent, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_bool_parent;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnBoolPrntDecoder : NullDecoder<ICmptDmnBoolPrnt>
 {
 
   internal static CmptDmnBoolPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnBoolPrntDecoder : NullDecoder<ICmptPrntDmnBoolPrnt>
 {
 
   internal static CmptPrntDmnBoolPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_bool_parentDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_domain_bool_parentDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_domain_bool_parentDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_domain_bool_parentDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptDmnBoolPrnt>(CmptDmnBoolPrntDecoder.Factory)
       .AddDecoder<ICmptPrntDmnBoolPrnt>(CmptPrntDmnBoolPrntDecoder.Factory);
 }

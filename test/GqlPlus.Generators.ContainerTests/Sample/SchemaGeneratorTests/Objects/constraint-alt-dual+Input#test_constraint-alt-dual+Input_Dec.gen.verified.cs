@@ -2,27 +2,34 @@
 // Generated from {CurrentDirectory}constraint-alt-dual+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_dual_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCnstAltDualInpDecoder : NullDecoder<ItestCnstAltDualInpObject>
 {
 
   internal static testCnstAltDualInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefCnstAltDualInpDecoder<TRef>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntCnstAltDualInpDecoder : NullDecoder<ItestPrntCnstAltDualInpObject>
 {
 
   internal static testPrntCnstAltDualInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltCnstAltDualInpDecoder : NullDecoder<ItestAltCnstAltDualInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -30,10 +37,11 @@ internal class testAltCnstAltDualInpDecoder : NullDecoder<ItestAltCnstAltDualInp
   internal static testAltCnstAltDualInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_constraint_alt_dual_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_constraint_alt_dual_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_constraint_alt_dual_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_constraint_alt_dual_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestCnstAltDualInpObject>(testCnstAltDualInpDecoder.Factory)
       .AddDecoder<ItestPrntCnstAltDualInpObject>(testPrntCnstAltDualInpDecoder.Factory)
       .AddDecoder<ItestAltCnstAltDualInpObject>(testAltCnstAltDualInpDecoder.Factory);

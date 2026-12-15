@@ -9,17 +9,22 @@ dual FldOutpFieldParam { }
 // Generated from Schema output-field-param
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_output-field-param, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_field_param;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpFieldParam
   : Schema_output-field-param
 {
   ICmptOutpFieldParamObject? As_OutpFieldParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpFieldParamObject
   : Schema_output-field-param
 {
@@ -27,34 +32,40 @@ public interface ICmptOutpFieldParamObject
   ICmptFldOutpFieldParam? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpFieldParam1
   : Schema_output-field-param
 {
   ICmptOutpFieldParam1Object? As_OutpFieldParam1 { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpFieldParam1Object
   : Schema_output-field-param
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpFieldParam2
   : Schema_output-field-param
 {
   ICmptOutpFieldParam2Object? As_OutpFieldParam2 { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpFieldParam2Object
   : Schema_output-field-param
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpFieldParam
   : Schema_output-field-param
 {
   ICmptFldOutpFieldParamObject? As_FldOutpFieldParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpFieldParamObject
   : Schema_output-field-param
 {

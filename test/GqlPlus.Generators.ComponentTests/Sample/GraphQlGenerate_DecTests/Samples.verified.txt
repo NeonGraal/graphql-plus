@@ -103,11 +103,15 @@ domain Date { String /\d{4}-\d{2}-\d{2}/ }
 // Generated from GraphQl Samples
 //   with GeneratorOption: BaseType: Class, BaseName: GraphQl_Samples, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_GraphQl_Samples;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptUserFilterDecoder : NullDecoder<ICmptUserFilterObject>
 {
   public decimal Id { get; set; } = default!;
@@ -115,6 +119,7 @@ internal class CmptUserFilterDecoder : NullDecoder<ICmptUserFilterObject>
   internal static CmptUserFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptUserDecoder : NullDecoder<ICmptUserObject>
 {
   public decimal Id { get; set; } = default!;
@@ -126,6 +131,7 @@ internal class CmptUserDecoder : NullDecoder<ICmptUserObject>
   internal static CmptUserDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptStoryFilterDecoder : NullDecoder<ICmptStoryFilterObject>
 {
   public decimal StoryID { get; set; } = default!;
@@ -133,6 +139,7 @@ internal class CmptStoryFilterDecoder : NullDecoder<ICmptStoryFilterObject>
   internal static CmptStoryFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptStoryDecoder : NullDecoder<ICmptStoryObject>
 {
   public decimal LikeCount { get; set; } = default!;
@@ -140,6 +147,7 @@ internal class CmptStoryDecoder : NullDecoder<ICmptStoryObject>
   internal static CmptStoryDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFieldFilterDecoder : NullDecoder<ICmptFieldFilterObject>
 {
   public string? Arg { get; set; } = default!;
@@ -147,6 +155,7 @@ internal class CmptFieldFilterDecoder : NullDecoder<ICmptFieldFilterObject>
   internal static CmptFieldFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPicFilterDecoder : NullDecoder<ICmptPicFilterObject>
 {
   public decimal Size { get; set; } = default!;
@@ -156,6 +165,7 @@ internal class CmptPicFilterDecoder : NullDecoder<ICmptPicFilterObject>
   internal static CmptPicFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFriendsFilterDecoder : NullDecoder<ICmptFriendsFilterObject>
 {
   public decimal First { get; set; } = default!;
@@ -163,6 +173,7 @@ internal class CmptFriendsFilterDecoder : NullDecoder<ICmptFriendsFilterObject>
   internal static CmptFriendsFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptProfileFilterDecoder : NullDecoder<ICmptProfileFilterObject>
 {
   public ICollection<string> Handles { get; set; } = default!;
@@ -170,6 +181,7 @@ internal class CmptProfileFilterDecoder : NullDecoder<ICmptProfileFilterObject>
   internal static CmptProfileFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptIncludeParamsDecoder : NullDecoder<ICmptIncludeParamsObject>
 {
   public bool If { get; set; } = default!;
@@ -177,6 +189,7 @@ internal class CmptIncludeParamsDecoder : NullDecoder<ICmptIncludeParamsObject>
   internal static CmptIncludeParamsDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEmailDecoder : NullDecoder<ICmptEmailObject>
 {
   public string Message { get; set; } = default!;
@@ -184,6 +197,7 @@ internal class CmptEmailDecoder : NullDecoder<ICmptEmailObject>
   internal static CmptEmailDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptThingFilterDecoder : NullDecoder<ICmptThingFilterObject>
 {
   public ICmptLocation Location { get; set; } = default!;
@@ -191,6 +205,7 @@ internal class CmptThingFilterDecoder : NullDecoder<ICmptThingFilterObject>
   internal static CmptThingFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptLocationDecoder : NullDecoder<ICmptLocationObject>
 {
   public decimal Lat { get; set; } = default!;
@@ -199,22 +214,25 @@ internal class CmptLocationDecoder : NullDecoder<ICmptLocationObject>
   internal static CmptLocationDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptIntDecoder : NullDecoder<ICmptInt>
 {
 
   internal static CmptIntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDateDecoder : NullDecoder<ICmptDate>
 {
 
   internal static CmptDateDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_GraphQl_SamplesDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_GraphQl_SamplesDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_GraphQl_SamplesDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_GraphQl_SamplesDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptUserFilterObject>(CmptUserFilterDecoder.Factory)
       .AddDecoder<ICmptUserObject>(CmptUserDecoder.Factory)
       .AddDecoder<ICmptStoryFilterObject>(CmptStoryFilterDecoder.Factory)

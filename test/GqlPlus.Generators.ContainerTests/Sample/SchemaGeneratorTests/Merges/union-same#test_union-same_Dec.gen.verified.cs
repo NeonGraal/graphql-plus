@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}union-same.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_union_same;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testUnionSameDecoder : NullDecoder<ItestUnionSame>
 {
   public Boolean AsBoolean { get; set; } = default!;
@@ -14,9 +18,10 @@ internal class testUnionSameDecoder : NullDecoder<ItestUnionSame>
   internal static testUnionSameDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_union_sameDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_union_sameDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_union_sameDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_union_sameDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestUnionSame>(testUnionSameDecoder.Factory);
 }

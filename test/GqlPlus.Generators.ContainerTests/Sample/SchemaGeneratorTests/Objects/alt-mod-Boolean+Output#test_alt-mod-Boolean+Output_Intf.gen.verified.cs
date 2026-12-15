@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt-mod-Boolean+Output.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_mod_Boolean_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltModBoolOutp
   : IGqlpInterfaceBase
 {
@@ -14,11 +18,13 @@ public interface ItestAltModBoolOutp
   ItestAltModBoolOutpObject? As_AltModBoolOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltModBoolOutpObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltAltModBoolOutp
   : IGqlpInterfaceBase
 {
@@ -26,6 +32,7 @@ public interface ItestAltAltModBoolOutp
   ItestAltAltModBoolOutpObject? As_AltAltModBoolOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltAltModBoolOutpObject
   : IGqlpInterfaceBase
 {

@@ -2,21 +2,27 @@
 // Generated from {CurrentDirectory}generic-alt-param+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_param_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testGnrcAltParamDualDecoder : NullDecoder<ItestGnrcAltParamDualObject>
 {
 
   internal static testGnrcAltParamDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefGnrcAltParamDualDecoder<TRef>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltGnrcAltParamDualDecoder : NullDecoder<ItestAltGnrcAltParamDualObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -24,10 +30,11 @@ internal class testAltGnrcAltParamDualDecoder : NullDecoder<ItestAltGnrcAltParam
   internal static testAltGnrcAltParamDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_generic_alt_param_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_generic_alt_param_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_generic_alt_param_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_generic_alt_param_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestGnrcAltParamDualObject>(testGnrcAltParamDualDecoder.Factory)
       .AddDecoder<ItestAltGnrcAltParamDualObject>(testAltGnrcAltParamDualDecoder.Factory);
 }

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}parent-dual+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_dual_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDualDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestPrntDualDualObject>
@@ -18,6 +22,7 @@ internal class testPrntDualDualEncoder(
   internal static testPrntDualDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefPrntDualDualEncoder : IEncoder<ItestRefPrntDualDualObject>
 {
   public IGqlpValue Encode(ItestRefPrntDualDualObject input)
@@ -27,10 +32,11 @@ internal class testRefPrntDualDualEncoder : IEncoder<ItestRefPrntDualDualObject>
   internal static testRefPrntDualDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_parent_dual_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_parent_dual_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_parent_dual_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_parent_dual_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestPrntDualDualObject>(testPrntDualDualEncoder.Factory)
       .AddEncoder<ItestRefPrntDualDualObject>(testRefPrntDualDualEncoder.Factory);
 }

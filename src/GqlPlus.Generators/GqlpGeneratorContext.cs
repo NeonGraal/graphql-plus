@@ -20,6 +20,9 @@ internal sealed class GqlpGeneratorContext
     _prefix.AppendLine($"// Generated from {path}");
     _prefix.AppendLine($"//   with GeneratorOption: {GeneratorOptions}");
     _prefix.AppendLine($"//   and ModelOption: {ModelOptions}");
+    _prefix.AppendLine("");
+    _prefix.AppendLine("using GqlPlus.Structures;");
+    _prefix.AppendLine("using System.CodeDom.Compiler;");
 
     AddTypes(BuiltIn.Internal);
     AddTypes(BuiltIn.Basic);
@@ -50,6 +53,12 @@ internal sealed class GqlpGeneratorContext
 
   public void WritePrefixLine(string text)
     => (_prefixWritten ? _builder : _prefix).AppendLine(text);
+
+  public GqlpGeneratorContext WriteAttribute()
+  {
+    Write("[GeneratedCode(\"GqlPlus Generator\", \"0.4.1\")]");
+    return this;
+  }
 
   public void Write(string text)
   {

@@ -5,11 +5,15 @@ dual FieldTypeDescrDual { field: "Test" "Descr" Number }
 // Generated from Schema field-type-descr+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-type-descr+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_type_descr_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFieldTypeDescrDualDecoder : NullDecoder<ICmptFieldTypeDescrDualObject>
 {
   public decimal Field { get; set; } = default!;
@@ -17,9 +21,10 @@ internal class CmptFieldTypeDescrDualDecoder : NullDecoder<ICmptFieldTypeDescrDu
   internal static CmptFieldTypeDescrDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_type_descr_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_field_type_descr_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_field_type_descr_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_field_type_descr_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptFieldTypeDescrDualObject>(CmptFieldTypeDescrDualDecoder.Factory);
 }

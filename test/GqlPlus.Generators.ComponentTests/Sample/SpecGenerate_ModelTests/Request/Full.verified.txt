@@ -36,11 +36,15 @@ dual _Modifier<$modifierKind:_ModifierKind> {
 // Generated from Spec Full
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Full, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Full;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Request
   : Spec_Full
   , ICmpt_Request
@@ -49,6 +53,7 @@ public class Cmpt_Request
   public ICmpt_RequestObject? As__Request { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_RequestObject
   : Spec_Full
   , ICmpt_RequestObject
@@ -66,12 +71,14 @@ public class Cmpt_RequestObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Identifier
   : GqlpDomainString
   , ICmpt_Identifier
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Collections
   : Spec_Full
   , ICmpt_Collections
@@ -82,6 +89,7 @@ public class Cmpt_Collections
   public ICmpt_CollectionsObject? As__Collections { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_CollectionsObject
   : Spec_Full
   , ICmpt_CollectionsObject
@@ -93,6 +101,7 @@ public class Cmpt_CollectionsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ModifierKeyed<TModifierKind>
   : Cmpt_Modifier<TModifierKind>
   , ICmpt_ModifierKeyed<TModifierKind>
@@ -100,6 +109,7 @@ public class Cmpt_ModifierKeyed<TModifierKind>
   public ICmpt_ModifierKeyedObject<TModifierKind>? As__ModifierKeyed { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ModifierKeyedObject<TModifierKind>
   : Cmpt_ModifierObject<TModifierKind>
   , ICmpt_ModifierKeyedObject<TModifierKind>
@@ -118,6 +128,7 @@ public class Cmpt_ModifierKeyedObject<TModifierKind>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Modifiers
   : Spec_Full
   , ICmpt_Modifiers
@@ -127,6 +138,7 @@ public class Cmpt_Modifiers
   public ICmpt_ModifiersObject? As__Modifiers { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ModifiersObject
   : Spec_Full
   , ICmpt_ModifiersObject
@@ -138,6 +150,7 @@ public class Cmpt_ModifiersObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Modifier<TModifierKind>
   : Spec_Full
   , ICmpt_Modifier<TModifierKind>
@@ -145,6 +158,7 @@ public class Cmpt_Modifier<TModifierKind>
   public ICmpt_ModifierObject<TModifierKind>? As__Modifier { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ModifierObject<TModifierKind>
   : Spec_Full
   , ICmpt_ModifierObject<TModifierKind>

@@ -5,11 +5,15 @@ input GnrcPrntInp<$type:_Dual> { :$type }
 // Generated from Schema generic-parent+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-parent+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntInp<TType>
   : Schema_generic-parent+Input
 {
@@ -17,6 +21,7 @@ public interface ICmptGnrcPrntInp<TType>
   ICmptGnrcPrntInpObject<TType>? As_GnrcPrntInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntInpObject<TType>
   : Schema_generic-parent+Input
 {

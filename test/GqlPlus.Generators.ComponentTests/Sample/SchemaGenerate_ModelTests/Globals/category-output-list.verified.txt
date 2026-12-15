@@ -6,11 +6,15 @@ output CtgrOutpList { }
 // Generated from Schema category-output-list
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_category-output-list, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_category_output_list;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrOutpList
   : Schema_category-output-list
   , ICmptCtgrOutpList
@@ -18,6 +22,7 @@ public class CmptCtgrOutpList
   public ICmptCtgrOutpListObject? As_CtgrOutpList { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrOutpListObject
   : Schema_category-output-list
   , ICmptCtgrOutpListObject

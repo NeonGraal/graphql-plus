@@ -8,17 +8,22 @@ output _Setting {
 // Generated from Spec Option
 //   with GeneratorOption: BaseType: Interface, BaseName: Spec_Option, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Option;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_Setting
   : ICmpt_Named
 {
   ICmpt_SettingObject? As__Setting { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_SettingObject
   : ICmpt_NamedObject
 {

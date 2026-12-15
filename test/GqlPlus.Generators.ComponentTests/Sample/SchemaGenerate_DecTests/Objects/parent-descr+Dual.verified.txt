@@ -6,17 +6,22 @@ dual RefPrntDescrDual { parent: Number | String }
 // Generated from Schema parent-descr+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent-descr+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_descr_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDescrDualDecoder : NullDecoder<ICmptPrntDescrDualObject>
 {
 
   internal static CmptPrntDescrDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefPrntDescrDualDecoder : NullDecoder<ICmptRefPrntDescrDualObject>
 {
   public decimal Parent { get; set; } = default!;
@@ -24,10 +29,11 @@ internal class CmptRefPrntDescrDualDecoder : NullDecoder<ICmptRefPrntDescrDualOb
   internal static CmptRefPrntDescrDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_parent_descr_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_parent_descr_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_parent_descr_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_parent_descr_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptPrntDescrDualObject>(CmptPrntDescrDualDecoder.Factory)
       .AddDecoder<ICmptRefPrntDescrDualObject>(CmptRefPrntDescrDualDecoder.Factory);
 }

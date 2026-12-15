@@ -6,11 +6,15 @@ output RefGnrcFieldArgOutp<$ref:String> { | $ref }
 // Generated from Schema generic-field-arg+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-field-arg+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_field_arg_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptGnrcFieldArgOutpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptGnrcFieldArgOutpObject<TType>>
@@ -21,6 +25,7 @@ internal class CmptGnrcFieldArgOutpEncoder<TType>(
       .AddEncoded("field", input.Field, _refGnrcFieldArgOutp);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefGnrcFieldArgOutpEncoder<TRef> : IEncoder<ICmptRefGnrcFieldArgOutpObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefGnrcFieldArgOutpObject<TRef> input)

@@ -5,17 +5,22 @@ input GnrcDescrInp<"Test" "Descr" $type:String> { field: $type }
 // Generated from Schema generic-descr+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-descr+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_descr_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcDescrInp<TType>
   : Schema_generic-descr+Input
 {
   ICmptGnrcDescrInpObject<TType>? As_GnrcDescrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcDescrInpObject<TType>
   : Schema_generic-descr+Input
 {

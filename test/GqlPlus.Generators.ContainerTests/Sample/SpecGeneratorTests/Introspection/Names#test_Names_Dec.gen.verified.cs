@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Names.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Names;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_AliasedDecoder : NullDecoder<Itest_AliasedObject>
 {
   public ICollection<Itest_Name> Aliases { get; set; } = default!;
@@ -14,6 +18,7 @@ internal class test_AliasedDecoder : NullDecoder<Itest_AliasedObject>
   internal static test_AliasedDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_NamedDecoder : NullDecoder<Itest_NamedObject>
 {
   public Itest_Name Name { get; set; } = default!;
@@ -21,6 +26,7 @@ internal class test_NamedDecoder : NullDecoder<Itest_NamedObject>
   internal static test_NamedDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_DescribedDecoder : NullDecoder<Itest_DescribedObject>
 {
   public ICollection<string> Description { get; set; } = default!;
@@ -28,10 +34,11 @@ internal class test_DescribedDecoder : NullDecoder<Itest_DescribedObject>
   internal static test_DescribedDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_NamesDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_NamesDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_NamesDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_NamesDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<Itest_AliasedObject>(test_AliasedDecoder.Factory)
       .AddDecoder<Itest_NamedObject>(test_NamedDecoder.Factory)
       .AddDecoder<Itest_DescribedObject>(test_DescribedDecoder.Factory);

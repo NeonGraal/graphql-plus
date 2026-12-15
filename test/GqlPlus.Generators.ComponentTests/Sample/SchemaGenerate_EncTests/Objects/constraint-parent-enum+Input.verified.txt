@@ -8,11 +8,15 @@ enum ParentCnstPrntEnumInp { parentCnstPrntEnumInp }
 // Generated from Schema constraint-parent-enum+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-parent-enum+Input, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_enum_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstPrntEnumInpEncoder : IEncoder<ICmptCnstPrntEnumInpObject>
 {
   public IGqlpValue Encode(ICmptCnstPrntEnumInpObject input)
@@ -21,6 +25,7 @@ internal class CmptCnstPrntEnumInpEncoder : IEncoder<ICmptCnstPrntEnumInpObject>
   internal static CmptCnstPrntEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstPrntEnumInpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefCnstPrntEnumInpObject<TType>>
@@ -31,6 +36,7 @@ internal class CmptRefCnstPrntEnumInpEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumCnstPrntEnumInpEncoder : IEncoder<CmptEnumCnstPrntEnumInp>
 {
   public IGqlpValue Encode(CmptEnumCnstPrntEnumInp input)
@@ -39,6 +45,7 @@ internal class CmptEnumCnstPrntEnumInpEncoder : IEncoder<CmptEnumCnstPrntEnumInp
   internal static CmptEnumCnstPrntEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptParentCnstPrntEnumInpEncoder : IEncoder<CmptParentCnstPrntEnumInp>
 {
   public IGqlpValue Encode(CmptParentCnstPrntEnumInp input)
@@ -47,10 +54,11 @@ internal class CmptParentCnstPrntEnumInpEncoder : IEncoder<CmptParentCnstPrntEnu
   internal static CmptParentCnstPrntEnumInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_parent_enum_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_parent_enum_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_parent_enum_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_parent_enum_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstPrntEnumInpObject>(CmptCnstPrntEnumInpEncoder.Factory)
       .AddEncoder<CmptEnumCnstPrntEnumInp>(CmptEnumCnstPrntEnumInpEncoder.Factory)
       .AddEncoder<CmptParentCnstPrntEnumInp>(CmptParentCnstPrntEnumInpEncoder.Factory);

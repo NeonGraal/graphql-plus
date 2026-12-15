@@ -6,11 +6,15 @@ enum EnumAlias [En2] { enumAlias }
 // Generated from Schema enum-alias
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_enum-alias, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_enum_alias;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumAlias
 {
   enumAlias,

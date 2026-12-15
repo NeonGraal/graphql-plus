@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}output-param-mod-param.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_output_param_mod_param;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestOutpParamModParam<TMod>
   : IGqlpInterfaceBase
 {
   ItestOutpParamModParamObject<TMod>? As_OutpParamModParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestOutpParamModParamObject<TMod>
   : IGqlpInterfaceBase
 {
@@ -20,6 +25,7 @@ public interface ItestOutpParamModParamObject<TMod>
   ItestDomOutpParamModParam? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestInOutpParamModParam
   : IGqlpInterfaceBase
 {
@@ -27,12 +33,14 @@ public interface ItestInOutpParamModParam
   ItestInOutpParamModParamObject? As_InOutpParamModParam { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestInOutpParamModParamObject
   : IGqlpInterfaceBase
 {
   decimal Param { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestDomOutpParamModParam
   : IGqlpDomainNumber
 {

@@ -6,23 +6,29 @@ dual FldFieldObjDual { field: Number | String }
 // Generated from Schema field-object+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_field-object+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_object_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldObjDual
   : Schema_field-object+Dual
 {
   ICmptFieldObjDualObject? As_FieldObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldObjDualObject
   : Schema_field-object+Dual
 {
   ICmptFldFieldObjDual Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldObjDual
   : Schema_field-object+Dual
 {
@@ -30,6 +36,7 @@ public interface ICmptFldFieldObjDual
   ICmptFldFieldObjDualObject? As_FldFieldObjDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldFieldObjDualObject
   : Schema_field-object+Dual
 {

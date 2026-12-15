@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}object-alt-enum+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_alt_enum_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testObjAltEnumDualEncoder : IEncoder<ItestObjAltEnumDualObject>
 {
   public IGqlpValue Encode(ItestObjAltEnumDualObject input)
@@ -15,9 +19,10 @@ internal class testObjAltEnumDualEncoder : IEncoder<ItestObjAltEnumDualObject>
   internal static testObjAltEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_object_alt_enum_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_object_alt_enum_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_object_alt_enum_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_object_alt_enum_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestObjAltEnumDualObject>(testObjAltEnumDualEncoder.Factory);
 }

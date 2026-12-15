@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field-value+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_value_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFieldValueDualDecoder : NullDecoder<ItestFieldValueDualObject>
 {
   public testEnumFieldValueDual Field { get; set; } = default!;
@@ -14,6 +18,7 @@ internal class testFieldValueDualDecoder : NullDecoder<ItestFieldValueDualObject
   internal static testFieldValueDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumFieldValueDualDecoder : NullDecoder<testEnumFieldValueDual>
 {
   public string fieldValueDual { get; set; } = default!;
@@ -21,10 +26,11 @@ internal class testEnumFieldValueDualDecoder : NullDecoder<testEnumFieldValueDua
   internal static testEnumFieldValueDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_field_value_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_field_value_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_field_value_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_field_value_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestFieldValueDualObject>(testFieldValueDualDecoder.Factory)
       .AddDecoder<testEnumFieldValueDual>(testEnumFieldValueDualDecoder.Factory);
 }

@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}output-param-descr.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_output_param_descr;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFldOutpParamDescrDecoder : NullDecoder<ItestFldOutpParamDescrObject>
 {
 
   internal static testFldOutpParamDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testInOutpParamDescrDecoder : NullDecoder<ItestInOutpParamDescrObject>
 {
   public decimal Param { get; set; } = default!;
@@ -20,10 +25,11 @@ internal class testInOutpParamDescrDecoder : NullDecoder<ItestInOutpParamDescrOb
   internal static testInOutpParamDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_output_param_descrDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_output_param_descrDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_output_param_descrDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_output_param_descrDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestFldOutpParamDescrObject>(testFldOutpParamDescrDecoder.Factory)
       .AddDecoder<ItestInOutpParamDescrObject>(testInOutpParamDescrDecoder.Factory);
 }

@@ -7,29 +7,36 @@ dual FldObjFieldAliasDual { }
 // Generated from Schema object-field-alias+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-field-alias+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_field_alias_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjFieldAliasDual
   : Schema_object-field-alias+Dual
 {
   ICmptObjFieldAliasDualObject? As_ObjFieldAliasDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjFieldAliasDualObject
   : Schema_object-field-alias+Dual
 {
   ICmptFldObjFieldAliasDual Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldObjFieldAliasDual
   : Schema_object-field-alias+Dual
 {
   ICmptFldObjFieldAliasDualObject? As_FldObjFieldAliasDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldObjFieldAliasDualObject
   : Schema_object-field-alias+Dual
 {

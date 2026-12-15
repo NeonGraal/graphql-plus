@@ -9,11 +9,15 @@ dual FldOutpFieldParam { }
 // Generated from Schema output-field-param
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_output-field-param, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_field_param;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptOutpFieldParam
   : Schema_output-field-param
   , ICmptOutpFieldParam
@@ -21,6 +25,7 @@ public class CmptOutpFieldParam
   public ICmptOutpFieldParamObject? As_OutpFieldParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptOutpFieldParamObject
   : Schema_output-field-param
   , ICmptOutpFieldParamObject
@@ -36,6 +41,7 @@ public class CmptOutpFieldParamObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptOutpFieldParam1
   : Schema_output-field-param
   , ICmptOutpFieldParam1
@@ -43,6 +49,7 @@ public class CmptOutpFieldParam1
   public ICmptOutpFieldParam1Object? As_OutpFieldParam1 { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptOutpFieldParam1Object
   : Schema_output-field-param
   , ICmptOutpFieldParam1Object
@@ -54,6 +61,7 @@ public class CmptOutpFieldParam1Object
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptOutpFieldParam2
   : Schema_output-field-param
   , ICmptOutpFieldParam2
@@ -61,6 +69,7 @@ public class CmptOutpFieldParam2
   public ICmptOutpFieldParam2Object? As_OutpFieldParam2 { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptOutpFieldParam2Object
   : Schema_output-field-param
   , ICmptOutpFieldParam2Object
@@ -72,6 +81,7 @@ public class CmptOutpFieldParam2Object
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFldOutpFieldParam
   : Schema_output-field-param
   , ICmptFldOutpFieldParam
@@ -79,6 +89,7 @@ public class CmptFldOutpFieldParam
   public ICmptFldOutpFieldParamObject? As_FldOutpFieldParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFldOutpFieldParamObject
   : Schema_output-field-param
   , ICmptFldOutpFieldParamObject

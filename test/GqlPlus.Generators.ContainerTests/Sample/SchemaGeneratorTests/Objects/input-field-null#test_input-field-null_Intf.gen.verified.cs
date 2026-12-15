@@ -2,29 +2,36 @@
 // Generated from {CurrentDirectory}input-field-null.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_input_field_null;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestInpFieldNull
   : IGqlpInterfaceBase
 {
   ItestInpFieldNullObject? As_InpFieldNull { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestInpFieldNullObject
   : IGqlpInterfaceBase
 {
   ItestFldInpFieldNull? Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFldInpFieldNull
   : IGqlpInterfaceBase
 {
   ItestFldInpFieldNullObject? As_FldInpFieldNull { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFldInpFieldNullObject
   : IGqlpInterfaceBase
 {

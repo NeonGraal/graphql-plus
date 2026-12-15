@@ -2,21 +2,27 @@
 // Generated from {CurrentDirectory}generic-parent-param+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_param_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testGnrcPrntParamInpDecoder : NullDecoder<ItestGnrcPrntParamInpObject>
 {
 
   internal static testGnrcPrntParamInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefGnrcPrntParamInpDecoder<TRef>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltGnrcPrntParamInpDecoder : NullDecoder<ItestAltGnrcPrntParamInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -24,10 +30,11 @@ internal class testAltGnrcPrntParamInpDecoder : NullDecoder<ItestAltGnrcPrntPara
   internal static testAltGnrcPrntParamInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_generic_parent_param_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_generic_parent_param_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_generic_parent_param_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_generic_parent_param_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestGnrcPrntParamInpObject>(testGnrcPrntParamInpDecoder.Factory)
       .AddDecoder<ItestAltGnrcPrntParamInpObject>(testAltGnrcPrntParamInpDecoder.Factory);
 }

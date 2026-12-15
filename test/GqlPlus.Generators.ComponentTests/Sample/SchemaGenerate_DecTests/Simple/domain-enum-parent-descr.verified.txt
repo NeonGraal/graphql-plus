@@ -7,23 +7,29 @@ enum EnumDmnEnumPrntDescr { enum_dmnEnumPrntDescr prnt_dmnEnumPrntDescr }
 // Generated from Schema domain-enum-parent-descr
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-enum-parent-descr, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_parent_descr;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumPrntDescrDecoder : NullDecoder<ICmptDmnEnumPrntDescr>
 {
 
   internal static CmptDmnEnumPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnEnumPrntDescrDecoder : NullDecoder<ICmptPrntDmnEnumPrntDescr>
 {
 
   internal static CmptPrntDmnEnumPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumPrntDescrDecoder : NullDecoder<CmptEnumDmnEnumPrntDescr>
 {
   public string enum_dmnEnumPrntDescr { get; set; } = default!;
@@ -32,10 +38,11 @@ internal class CmptEnumDmnEnumPrntDescrDecoder : NullDecoder<CmptEnumDmnEnumPrnt
   internal static CmptEnumDmnEnumPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_enum_parent_descrDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_domain_enum_parent_descrDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_parent_descrDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_parent_descrDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptDmnEnumPrntDescr>(CmptDmnEnumPrntDescrDecoder.Factory)
       .AddDecoder<ICmptPrntDmnEnumPrntDescr>(CmptPrntDmnEnumPrntDescrDecoder.Factory)
       .AddDecoder<CmptEnumDmnEnumPrntDescr>(CmptEnumDmnEnumPrntDescrDecoder.Factory);

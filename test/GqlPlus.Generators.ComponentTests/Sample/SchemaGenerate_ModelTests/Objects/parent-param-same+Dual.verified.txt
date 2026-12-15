@@ -6,11 +6,15 @@ dual RefPrntParamSameDual<$a:String> { | $a }
 // Generated from Schema parent-param-same+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent-param-same+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_param_same_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntParamSameDual<TA>
   : CmptRefPrntParamSameDual<TA>
   , ICmptPrntParamSameDual<TA>
@@ -18,6 +22,7 @@ public class CmptPrntParamSameDual<TA>
   public ICmptPrntParamSameDualObject<TA>? As_PrntParamSameDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntParamSameDualObject<TA>
   : CmptRefPrntParamSameDualObject<TA>
   , ICmptPrntParamSameDualObject<TA>
@@ -32,6 +37,7 @@ public class CmptPrntParamSameDualObject<TA>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefPrntParamSameDual<TA>
   : Schema_parent-param-same+Dual
   , ICmptRefPrntParamSameDual<TA>
@@ -40,6 +46,7 @@ public class CmptRefPrntParamSameDual<TA>
   public ICmptRefPrntParamSameDualObject<TA>? As_RefPrntParamSameDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefPrntParamSameDualObject<TA>
   : Schema_parent-param-same+Dual
   , ICmptRefPrntParamSameDualObject<TA>

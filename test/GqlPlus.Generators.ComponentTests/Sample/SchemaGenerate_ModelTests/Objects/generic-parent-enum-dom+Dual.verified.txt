@@ -8,11 +8,15 @@ domain DomGnrcPrntEnumDomDual { enum gnrcPrntEnumDomDualLabel }
 // Generated from Schema generic-parent-enum-dom+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-enum-dom+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_enum_dom_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcPrntEnumDomDual
   : CmptFieldGnrcPrntEnumDomDual<ICmptDomGnrcPrntEnumDomDual>
   , ICmptGnrcPrntEnumDomDual
@@ -20,6 +24,7 @@ public class CmptGnrcPrntEnumDomDual
   public ICmptGnrcPrntEnumDomDualObject? As_GnrcPrntEnumDomDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcPrntEnumDomDualObject
   : CmptFieldGnrcPrntEnumDomDualObject<ICmptDomGnrcPrntEnumDomDual>
   , ICmptGnrcPrntEnumDomDualObject
@@ -32,6 +37,7 @@ public class CmptGnrcPrntEnumDomDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldGnrcPrntEnumDomDual<TRef>
   : Schema_generic-parent-enum-dom+Dual
   , ICmptFieldGnrcPrntEnumDomDual<TRef>
@@ -39,6 +45,7 @@ public class CmptFieldGnrcPrntEnumDomDual<TRef>
   public ICmptFieldGnrcPrntEnumDomDualObject<TRef>? As_FieldGnrcPrntEnumDomDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldGnrcPrntEnumDomDualObject<TRef>
   : Schema_generic-parent-enum-dom+Dual
   , ICmptFieldGnrcPrntEnumDomDualObject<TRef>
@@ -53,6 +60,7 @@ public class CmptFieldGnrcPrntEnumDomDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDomGnrcPrntEnumDomDual
   : GqlpDomainEnum
   , ICmptDomGnrcPrntEnumDomDual

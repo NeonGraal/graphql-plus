@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}all.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_all;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testGuidEncoder : IEncoder<ItestGuid>
 {
   public IGqlpValue Encode(ItestGuid input)
@@ -15,6 +19,7 @@ internal class testGuidEncoder : IEncoder<ItestGuid>
   internal static testGuidEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testOneEncoder : IEncoder<testOne>
 {
   public IGqlpValue Encode(testOne input)
@@ -37,6 +42,7 @@ internal class testManyEncoder(
   internal static testManyEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFieldEncoder : IEncoder<ItestFieldObject>
 {
   public IGqlpValue Encode(ItestFieldObject input)
@@ -46,6 +52,7 @@ internal class testFieldEncoder : IEncoder<ItestFieldObject>
   internal static testFieldEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestParamObject>
@@ -59,6 +66,7 @@ internal class testParamEncoder(
   internal static testParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAllEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestAllObject>
@@ -71,10 +79,11 @@ internal class testAllEncoder(
   internal static testAllEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_allEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_allEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_allEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_allEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestGuid>(testGuidEncoder.Factory)
       .AddEncoder<testOne>(testOneEncoder.Factory)
       .AddEncoder<ItestMany>(testManyEncoder.Factory)

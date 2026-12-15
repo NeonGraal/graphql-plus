@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field-enum-parent+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_enum_parent_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFieldEnumPrntInpDecoder : NullDecoder<ItestFieldEnumPrntInpObject>
 {
   public testEnumFieldEnumPrntInp Field { get; set; } = default!;
@@ -14,6 +18,7 @@ internal class testFieldEnumPrntInpDecoder : NullDecoder<ItestFieldEnumPrntInpOb
   internal static testFieldEnumPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumFieldEnumPrntInpDecoder : NullDecoder<testEnumFieldEnumPrntInp>
 {
   public string prnt_fieldEnumPrntInp { get; set; } = default!;
@@ -22,6 +27,7 @@ internal class testEnumFieldEnumPrntInpDecoder : NullDecoder<testEnumFieldEnumPr
   internal static testEnumFieldEnumPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntFieldEnumPrntInpDecoder : NullDecoder<testPrntFieldEnumPrntInp>
 {
   public string prnt_fieldEnumPrntInp { get; set; } = default!;
@@ -29,10 +35,11 @@ internal class testPrntFieldEnumPrntInpDecoder : NullDecoder<testPrntFieldEnumPr
   internal static testPrntFieldEnumPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_field_enum_parent_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_field_enum_parent_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_field_enum_parent_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_field_enum_parent_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestFieldEnumPrntInpObject>(testFieldEnumPrntInpDecoder.Factory)
       .AddDecoder<testEnumFieldEnumPrntInp>(testEnumFieldEnumPrntInpDecoder.Factory)
       .AddDecoder<testPrntFieldEnumPrntInp>(testPrntFieldEnumPrntInpDecoder.Factory);

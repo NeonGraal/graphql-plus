@@ -6,11 +6,15 @@ enum PrntEnumPrntDup { prnt_enumPrntDup[enumPrntDup] }
 // Generated from Schema enum-parent-dup
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_enum-parent-dup, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_enum_parent_dup;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumPrntDup
 {
   prnt_enumPrntDup = CmptPrntEnumPrntDup.prnt_enumPrntDup,
@@ -18,6 +22,7 @@ public enum CmptEnumPrntDup
   enumPrntDup,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptPrntEnumPrntDup
 {
   prnt_enumPrntDup,

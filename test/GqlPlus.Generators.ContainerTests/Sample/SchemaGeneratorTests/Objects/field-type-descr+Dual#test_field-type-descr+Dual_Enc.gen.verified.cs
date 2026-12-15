@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field-type-descr+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_type_descr_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFieldTypeDescrDualEncoder : IEncoder<ItestFieldTypeDescrDualObject>
 {
   public IGqlpValue Encode(ItestFieldTypeDescrDualObject input)
@@ -16,9 +20,10 @@ internal class testFieldTypeDescrDualEncoder : IEncoder<ItestFieldTypeDescrDualO
   internal static testFieldTypeDescrDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_field_type_descr_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_field_type_descr_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_field_type_descr_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_field_type_descr_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestFieldTypeDescrDualObject>(testFieldTypeDescrDualEncoder.Factory);
 }

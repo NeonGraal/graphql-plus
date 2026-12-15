@@ -2,20 +2,25 @@
 // Generated from {CurrentDirectory}domain-boolean-same.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_boolean_same;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnBoolSameDecoder : NullDecoder<ItestDmnBoolSame>
 {
 
   internal static testDmnBoolSameDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_domain_boolean_sameDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_boolean_sameDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_domain_boolean_sameDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_domain_boolean_sameDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestDmnBoolSame>(testDmnBoolSameDecoder.Factory);
 }

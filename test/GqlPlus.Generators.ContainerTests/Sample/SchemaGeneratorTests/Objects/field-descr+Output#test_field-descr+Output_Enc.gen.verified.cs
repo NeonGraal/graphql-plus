@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field-descr+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_descr_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFieldDescrOutpEncoder : IEncoder<ItestFieldDescrOutpObject>
 {
   public IGqlpValue Encode(ItestFieldDescrOutpObject input)
@@ -16,9 +20,10 @@ internal class testFieldDescrOutpEncoder : IEncoder<ItestFieldDescrOutpObject>
   internal static testFieldDescrOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_field_descr_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_field_descr_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_field_descr_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_field_descr_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestFieldDescrOutpObject>(testFieldDescrOutpEncoder.Factory);
 }

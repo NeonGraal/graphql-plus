@@ -69,10 +69,11 @@ internal sealed class SchemaGenerator(
     string methodName = $"Add{typePrefix}_{safeFile}Decoders";
 
     context.Write("");
-    context.Write($"internal static class {className}");
+    context.WriteAttribute();
+    context.Write($"public static class {className}");
     context.Write("{");
-    context.Write($"  internal static IDecoderRepositoryBuilder {methodName}(this IDecoderRepositoryBuilder builder)");
-    context.Write("    => builder");
+    context.Write($"  public static IDecoderRepositoryBuilder {methodName}(this IDecoderRepositoryBuilder builder)");
+    context.Write("    => builder.ThrowIfNull()");
 
     IReadOnlyList<CodecRegistration> registrations = context.DecoderRegistrations;
     for (int i = 0; i < registrations.Count; i++) {
@@ -92,10 +93,11 @@ internal sealed class SchemaGenerator(
     string methodName = $"Add{typePrefix}_{safeFile}Encoders";
 
     context.Write("");
-    context.Write($"internal static class {className}");
+    context.WriteAttribute();
+    context.Write($"public static class {className}");
     context.Write("{");
-    context.Write($"  internal static IEncoderRepositoryBuilder {methodName}(this IEncoderRepositoryBuilder builder)");
-    context.Write("    => builder");
+    context.Write($"  public static IEncoderRepositoryBuilder {methodName}(this IEncoderRepositoryBuilder builder)");
+    context.Write("    => builder.ThrowIfNull()");
 
     IReadOnlyList<CodecRegistration> registrations = context.EncoderRegistrations;
     for (int i = 0; i < registrations.Count; i++) {

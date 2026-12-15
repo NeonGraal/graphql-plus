@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}parent-param-same+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_param_same_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntParamSameInp<TA>
   : testRefPrntParamSameInp<TA>
   , ItestPrntParamSameInp<TA>
@@ -14,6 +18,7 @@ public class testPrntParamSameInp<TA>
   public ItestPrntParamSameInpObject<TA>? As_PrntParamSameInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntParamSameInpObject<TA>
   : testRefPrntParamSameInpObject<TA>
   , ItestPrntParamSameInpObject<TA>
@@ -28,6 +33,7 @@ public class testPrntParamSameInpObject<TA>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefPrntParamSameInp<TA>
   : GqlpModelBase
   , ItestRefPrntParamSameInp<TA>
@@ -36,6 +42,7 @@ public class testRefPrntParamSameInp<TA>
   public ItestRefPrntParamSameInpObject<TA>? As_RefPrntParamSameInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefPrntParamSameInpObject<TA>
   : GqlpModelBase
   , ItestRefPrntParamSameInpObject<TA>

@@ -7,11 +7,15 @@ domain DmnNmbr { number 5<8 }
 // Generated from Schema domain-number
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-number, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_number;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDmnNmbr
   : GqlpDomainNumber
   , ICmptDmnNmbr

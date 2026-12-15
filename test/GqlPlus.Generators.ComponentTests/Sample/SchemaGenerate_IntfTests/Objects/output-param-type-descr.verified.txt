@@ -7,17 +7,22 @@ input InOutpParamTypeDescr { param: Number | String }
 // Generated from Schema output-param-type-descr
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_output-param-type-descr, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_param_type_descr;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamTypeDescr
   : Schema_output-param-type-descr
 {
   ICmptOutpParamTypeDescrObject? As_OutpParamTypeDescr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamTypeDescrObject
   : Schema_output-param-type-descr
 {
@@ -25,17 +30,20 @@ public interface ICmptOutpParamTypeDescrObject
   ICmptFldOutpParamTypeDescr? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpParamTypeDescr
   : Schema_output-param-type-descr
 {
   ICmptFldOutpParamTypeDescrObject? As_FldOutpParamTypeDescr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldOutpParamTypeDescrObject
   : Schema_output-param-type-descr
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamTypeDescr
   : Schema_output-param-type-descr
 {
@@ -43,6 +51,7 @@ public interface ICmptInOutpParamTypeDescr
   ICmptInOutpParamTypeDescrObject? As_InOutpParamTypeDescr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamTypeDescrObject
   : Schema_output-param-type-descr
 {

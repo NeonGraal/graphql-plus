@@ -6,11 +6,15 @@ output RefGnrcAltArgOutp<$ref:String> { | $ref }
 // Generated from Schema generic-alt-arg+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-alt-arg+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_arg_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgOutp<TType>
   : Schema_generic-alt-arg+Output
 {
@@ -18,11 +22,13 @@ public interface ICmptGnrcAltArgOutp<TType>
   ICmptGnrcAltArgOutpObject<TType>? As_GnrcAltArgOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltArgOutpObject<TType>
   : Schema_generic-alt-arg+Output
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgOutp<TRef>
   : Schema_generic-alt-arg+Output
 {
@@ -30,6 +36,7 @@ public interface ICmptRefGnrcAltArgOutp<TRef>
   ICmptRefGnrcAltArgOutpObject<TRef>? As_RefGnrcAltArgOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltArgOutpObject<TRef>
   : Schema_generic-alt-arg+Output
 {

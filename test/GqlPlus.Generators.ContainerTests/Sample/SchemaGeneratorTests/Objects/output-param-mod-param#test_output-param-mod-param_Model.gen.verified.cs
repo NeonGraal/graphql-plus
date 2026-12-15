@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}output-param-mod-param.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_output_param_mod_param;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testOutpParamModParam<TMod>
   : GqlpModelBase
   , ItestOutpParamModParam<TMod>
@@ -14,6 +18,7 @@ public class testOutpParamModParam<TMod>
   public ItestOutpParamModParamObject<TMod>? As_OutpParamModParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testOutpParamModParamObject<TMod>
   : GqlpModelBase
   , ItestOutpParamModParamObject<TMod>
@@ -29,6 +34,7 @@ public class testOutpParamModParamObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testInOutpParamModParam
   : GqlpModelBase
   , ItestInOutpParamModParam
@@ -37,6 +43,7 @@ public class testInOutpParamModParam
   public ItestInOutpParamModParamObject? As_InOutpParamModParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testInOutpParamModParamObject
   : GqlpModelBase
   , ItestInOutpParamModParamObject
@@ -51,6 +58,7 @@ public class testInOutpParamModParamObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDomOutpParamModParam
   : GqlpDomainNumber
   , ItestDomOutpParamModParam

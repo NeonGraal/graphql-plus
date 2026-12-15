@@ -94,20 +94,25 @@ output _OutputFieldType {
 // Generated from Spec -Object
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_-Object, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Object;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ObjectKindDecoder : NullDecoder<ICmpt_ObjectKind>
 {
 
   internal static Cmpt_ObjectKindDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Spec_ObjectDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Spec_ObjectDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Spec_ObjectDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Spec_ObjectDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmpt_ObjectKind>(Cmpt_ObjectKindDecoder.Factory);
 }

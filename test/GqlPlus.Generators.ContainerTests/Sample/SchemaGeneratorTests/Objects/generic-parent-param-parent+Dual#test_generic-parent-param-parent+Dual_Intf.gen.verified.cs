@@ -2,22 +2,28 @@
 // Generated from {CurrentDirectory}generic-parent-param-parent+Dual.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_param_parent_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestGnrcPrntParamPrntDual
   : ItestRefGnrcPrntParamPrntDual<ItestAltGnrcPrntParamPrntDual>
 {
   ItestGnrcPrntParamPrntDualObject? As_GnrcPrntParamPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestGnrcPrntParamPrntDualObject
   : ItestRefGnrcPrntParamPrntDualObject<ItestAltGnrcPrntParamPrntDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefGnrcPrntParamPrntDual<TRef>
   : IGqlpInterfaceBase
 {
@@ -25,11 +31,13 @@ public interface ItestRefGnrcPrntParamPrntDual<TRef>
   ItestRefGnrcPrntParamPrntDualObject<TRef>? As_RefGnrcPrntParamPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefGnrcPrntParamPrntDualObject<TRef>
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltGnrcPrntParamPrntDual
   : IGqlpInterfaceBase
 {
@@ -37,6 +45,7 @@ public interface ItestAltGnrcPrntParamPrntDual
   ItestAltGnrcPrntParamPrntDualObject? As_AltGnrcPrntParamPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltGnrcPrntParamPrntDualObject
   : IGqlpInterfaceBase
 {

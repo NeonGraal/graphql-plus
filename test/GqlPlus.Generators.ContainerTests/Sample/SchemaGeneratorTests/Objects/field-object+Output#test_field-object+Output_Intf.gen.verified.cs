@@ -2,23 +2,29 @@
 // Generated from {CurrentDirectory}field-object+Output.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_object_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFieldObjOutp
   : IGqlpInterfaceBase
 {
   ItestFieldObjOutpObject? As_FieldObjOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFieldObjOutpObject
   : IGqlpInterfaceBase
 {
   ItestFldFieldObjOutp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFldFieldObjOutp
   : IGqlpInterfaceBase
 {
@@ -26,6 +32,7 @@ public interface ItestFldFieldObjOutp
   ItestFldFieldObjOutpObject? As_FldFieldObjOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFldFieldObjOutpObject
   : IGqlpInterfaceBase
 {

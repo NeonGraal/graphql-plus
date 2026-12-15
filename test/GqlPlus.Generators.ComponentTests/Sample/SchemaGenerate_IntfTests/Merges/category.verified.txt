@@ -7,17 +7,22 @@ output Ctgr { }
 // Generated from Schema category
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_category, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_category;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgr
   : Schema_category
 {
   ICmptCtgrObject? As_Ctgr { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCtgrObject
   : Schema_category
 {

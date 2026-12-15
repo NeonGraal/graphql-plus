@@ -20,11 +20,15 @@ output FullOprSlctInln {
 // Generated from Schema operation-selection-inline
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_operation-selection-inline, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_selection_inline;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCatOprSlctInlnEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptCatOprSlctInlnObject>
@@ -39,6 +43,7 @@ internal class CmptCatOprSlctInlnEncoder(
   internal static CmptCatOprSlctInlnEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAddrOprSlctInlnEncoder : IEncoder<ICmptAddrOprSlctInlnObject>
 {
   public IGqlpValue Encode(ICmptAddrOprSlctInlnObject input)
@@ -47,6 +52,7 @@ internal class CmptAddrOprSlctInlnEncoder : IEncoder<ICmptAddrOprSlctInlnObject>
   internal static CmptAddrOprSlctInlnEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFullOprSlctInlnEncoder : IEncoder<ICmptFullOprSlctInlnObject>
 {
   public IGqlpValue Encode(ICmptFullOprSlctInlnObject input)
@@ -58,10 +64,11 @@ internal class CmptFullOprSlctInlnEncoder : IEncoder<ICmptFullOprSlctInlnObject>
   internal static CmptFullOprSlctInlnEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_operation_selection_inlineEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_operation_selection_inlineEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_operation_selection_inlineEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_operation_selection_inlineEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCatOprSlctInlnObject>(CmptCatOprSlctInlnEncoder.Factory)
       .AddEncoder<ICmptAddrOprSlctInlnObject>(CmptAddrOprSlctInlnEncoder.Factory)
       .AddEncoder<ICmptFullOprSlctInlnObject>(CmptFullOprSlctInlnEncoder.Factory);

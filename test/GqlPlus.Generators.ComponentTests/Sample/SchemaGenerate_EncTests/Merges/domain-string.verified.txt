@@ -7,11 +7,15 @@ domain DmnStr { string /z+/ }
 // Generated from Schema domain-string
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-string, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_string;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnStrEncoder : IEncoder<ICmptDmnStr>
 {
   public IGqlpValue Encode(ICmptDmnStr input)
@@ -20,9 +24,10 @@ internal class CmptDmnStrEncoder : IEncoder<ICmptDmnStr>
   internal static CmptDmnStrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_stringEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_domain_stringEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_domain_stringEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_domain_stringEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptDmnStr>(CmptDmnStrEncoder.Factory);
 }

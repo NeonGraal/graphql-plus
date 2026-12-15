@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt-enum+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_enum_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltEnumInp
   : GqlpModelBase
   , ItestAltEnumInp
@@ -15,6 +19,7 @@ public class testAltEnumInp
   public ItestAltEnumInpObject? As_AltEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltEnumInpObject
   : GqlpModelBase
   , ItestAltEnumInpObject

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}object-field-enum-alias+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_field_enum_alias_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testObjFieldEnumAliasInpEncoder : IEncoder<ItestObjFieldEnumAliasInpObject>
 {
   public IGqlpValue Encode(ItestObjFieldEnumAliasInpObject input)
@@ -16,9 +20,10 @@ internal class testObjFieldEnumAliasInpEncoder : IEncoder<ItestObjFieldEnumAlias
   internal static testObjFieldEnumAliasInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_object_field_enum_alias_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_object_field_enum_alias_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_object_field_enum_alias_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_object_field_enum_alias_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestObjFieldEnumAliasInpObject>(testObjFieldEnumAliasInpEncoder.Factory);
 }

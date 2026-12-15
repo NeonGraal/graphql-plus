@@ -6,29 +6,36 @@ dual FldInpFieldNull { }
 // Generated from Schema input-field-null
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_input-field-null, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_input_field_null;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldNull
   : Schema_input-field-null
 {
   ICmptInpFieldNullObject? As_InpFieldNull { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInpFieldNullObject
   : Schema_input-field-null
 {
   ICmptFldInpFieldNull? Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldInpFieldNull
   : Schema_input-field-null
 {
   ICmptFldInpFieldNullObject? As_FldInpFieldNull { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFldInpFieldNullObject
   : Schema_input-field-null
 {

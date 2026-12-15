@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Samples.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Samples;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestQuery
   : IGqlpInterfaceBase
 {
@@ -14,6 +18,7 @@ public interface ItestQuery
   ItestQueryObject? As_Query { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestQueryObject
   : IGqlpInterfaceBase
 {
@@ -32,12 +37,14 @@ public interface ItestQueryObject
   string? NearestThing();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestMutation
   : IGqlpInterfaceBase
 {
   ItestMutationObject? As_Mutation { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestMutationObject
   : IGqlpInterfaceBase
 {
@@ -45,24 +52,28 @@ public interface ItestMutationObject
   bool? SendEmail();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestUserFilter
   : IGqlpInterfaceBase
 {
   ItestUserFilterObject? As_UserFilter { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestUserFilterObject
   : IGqlpInterfaceBase
 {
   decimal Id { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestUser
   : IGqlpInterfaceBase
 {
   ItestUserObject? As_User { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestUserObject
   : IGqlpInterfaceBase
 {
@@ -73,12 +84,14 @@ public interface ItestUserObject
   ItestDate Birthday { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFullUser
   : ItestUser
 {
   ItestFullUserObject? As_FullUser { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFullUserObject
   : ItestUserObject
 {
@@ -90,6 +103,7 @@ public interface ItestFullUserObject
   ItestUserList? MutualFriends();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestUserList
   : IGqlpInterfaceBase
 {
@@ -97,6 +111,7 @@ public interface ItestUserList
   ItestUserListObject? As_UserList { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestUserListObject
   : IGqlpInterfaceBase
 {
@@ -104,48 +119,56 @@ public interface ItestUserListObject
   ICollection<ItestUser> Users { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestStoryFilter
   : IGqlpInterfaceBase
 {
   ItestStoryFilterObject? As_StoryFilter { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestStoryFilterObject
   : IGqlpInterfaceBase
 {
   decimal StoryID { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestStory
   : IGqlpInterfaceBase
 {
   ItestStoryObject? As_Story { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestStoryObject
   : IGqlpInterfaceBase
 {
   decimal LikeCount { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFieldFilter
   : IGqlpInterfaceBase
 {
   ItestFieldFilterObject? As_FieldFilter { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFieldFilterObject
   : IGqlpInterfaceBase
 {
   string? Arg { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestPicFilter
   : IGqlpInterfaceBase
 {
   ItestPicFilterObject? As_PicFilter { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestPicFilterObject
   : IGqlpInterfaceBase
 {
@@ -154,18 +177,21 @@ public interface ItestPicFilterObject
   decimal Height { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFriendsFilter
   : IGqlpInterfaceBase
 {
   ItestFriendsFilterObject? As_FriendsFilter { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFriendsFilterObject
   : IGqlpInterfaceBase
 {
   decimal First { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestProfile
   : ItestUser
 {
@@ -173,30 +199,35 @@ public interface ItestProfile
   ItestProfileObject? As_Profile { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestProfileObject
   : ItestUserObject
 {
   string Handle { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestProfileFilter
   : IGqlpInterfaceBase
 {
   ItestProfileFilterObject? As_ProfileFilter { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestProfileFilterObject
   : IGqlpInterfaceBase
 {
   ICollection<string> Handles { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestPage
   : IGqlpInterfaceBase
 {
   ItestPageObject? As_Page { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestPageObject
   : IGqlpInterfaceBase
 {
@@ -204,48 +235,56 @@ public interface ItestPageObject
   ItestUserList Likers { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestIncludeParams
   : IGqlpInterfaceBase
 {
   ItestIncludeParamsObject? As_IncludeParams { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestIncludeParamsObject
   : IGqlpInterfaceBase
 {
   bool If { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestEmail
   : IGqlpInterfaceBase
 {
   ItestEmailObject? As_Email { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestEmailObject
   : IGqlpInterfaceBase
 {
   string Message { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestThingFilter
   : IGqlpInterfaceBase
 {
   ItestThingFilterObject? As_ThingFilter { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestThingFilterObject
   : IGqlpInterfaceBase
 {
   ItestLocation Location { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestLocation
   : IGqlpInterfaceBase
 {
   ItestLocationObject? As_Location { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestLocationObject
   : IGqlpInterfaceBase
 {
@@ -253,11 +292,13 @@ public interface ItestLocationObject
   decimal Lon { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestInt
   : IGqlpDomainNumber
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestDate
   : IGqlpDomainString
 {

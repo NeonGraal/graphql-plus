@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Directive.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Directive;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_DirectivesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DirectivesObject>
@@ -20,6 +24,7 @@ internal class test_DirectivesEncoder(
   internal static test_DirectivesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_DirectiveEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DirectiveObject>
@@ -34,6 +39,7 @@ internal class test_DirectiveEncoder(
   internal static test_DirectiveEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_LocationEncoder : IEncoder<test_Location>
 {
   public IGqlpValue Encode(test_Location input)
@@ -42,10 +48,11 @@ internal class test_LocationEncoder : IEncoder<test_Location>
   internal static test_LocationEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_DirectiveEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_DirectiveEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_DirectiveEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_DirectiveEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<Itest_DirectivesObject>(test_DirectivesEncoder.Factory)
       .AddEncoder<Itest_DirectiveObject>(test_DirectiveEncoder.Factory)
       .AddEncoder<test_Location>(test_LocationEncoder.Factory);

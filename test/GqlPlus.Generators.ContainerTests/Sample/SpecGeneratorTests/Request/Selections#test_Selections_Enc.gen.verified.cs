@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Selections.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Selections;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpSelectionEncoder : IEncoder<Itest_OpSelectionObject>
 {
   public IGqlpValue Encode(Itest_OpSelectionObject input)
@@ -15,6 +19,7 @@ internal class test_OpSelectionEncoder : IEncoder<Itest_OpSelectionObject>
   internal static test_OpSelectionEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpFieldEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpFieldObject>
@@ -32,6 +37,7 @@ internal class test_OpFieldEncoder(
   internal static test_OpFieldEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpInlineEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpInlineObject>
@@ -46,6 +52,7 @@ internal class test_OpInlineEncoder(
   internal static test_OpInlineEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpSpreadEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpSpreadObject>
@@ -60,10 +67,11 @@ internal class test_OpSpreadEncoder(
   internal static test_OpSpreadEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_SelectionsEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_SelectionsEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_SelectionsEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_SelectionsEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<Itest_OpSelectionObject>(test_OpSelectionEncoder.Factory)
       .AddEncoder<Itest_OpFieldObject>(test_OpFieldEncoder.Factory)
       .AddEncoder<Itest_OpInlineObject>(test_OpInlineEncoder.Factory)

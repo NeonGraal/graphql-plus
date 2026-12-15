@@ -7,11 +7,15 @@ output AltGnrcFieldParamOutp { alt: Number | String }
 // Generated from Schema generic-field-param+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-field-param+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_field_param_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcFieldParamOutp
   : Schema_generic-field-param+Output
   , ICmptGnrcFieldParamOutp
@@ -19,6 +23,7 @@ public class CmptGnrcFieldParamOutp
   public ICmptGnrcFieldParamOutpObject? As_GnrcFieldParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcFieldParamOutpObject
   : Schema_generic-field-param+Output
   , ICmptGnrcFieldParamOutpObject
@@ -33,6 +38,7 @@ public class CmptGnrcFieldParamOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcFieldParamOutp<TRef>
   : Schema_generic-field-param+Output
   , ICmptRefGnrcFieldParamOutp<TRef>
@@ -41,6 +47,7 @@ public class CmptRefGnrcFieldParamOutp<TRef>
   public ICmptRefGnrcFieldParamOutpObject<TRef>? As_RefGnrcFieldParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcFieldParamOutpObject<TRef>
   : Schema_generic-field-param+Output
   , ICmptRefGnrcFieldParamOutpObject<TRef>
@@ -52,6 +59,7 @@ public class CmptRefGnrcFieldParamOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltGnrcFieldParamOutp
   : Schema_generic-field-param+Output
   , ICmptAltGnrcFieldParamOutp
@@ -60,6 +68,7 @@ public class CmptAltGnrcFieldParamOutp
   public ICmptAltGnrcFieldParamOutpObject? As_AltGnrcFieldParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltGnrcFieldParamOutpObject
   : Schema_generic-field-param+Output
   , ICmptAltGnrcFieldParamOutpObject

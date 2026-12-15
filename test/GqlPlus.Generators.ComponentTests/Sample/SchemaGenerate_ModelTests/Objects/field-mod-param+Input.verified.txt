@@ -6,11 +6,15 @@ input FldFieldModParamInp { field: Number | String }
 // Generated from Schema field-mod-param+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-mod-param+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_mod_param_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldModParamInp<TMod>
   : Schema_field-mod-param+Input
   , ICmptFieldModParamInp<TMod>
@@ -18,6 +22,7 @@ public class CmptFieldModParamInp<TMod>
   public ICmptFieldModParamInpObject<TMod>? As_FieldModParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldModParamInpObject<TMod>
   : Schema_field-mod-param+Input
   , ICmptFieldModParamInpObject<TMod>
@@ -32,6 +37,7 @@ public class CmptFieldModParamInpObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFldFieldModParamInp
   : Schema_field-mod-param+Input
   , ICmptFldFieldModParamInp
@@ -40,6 +46,7 @@ public class CmptFldFieldModParamInp
   public ICmptFldFieldModParamInpObject? As_FldFieldModParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFldFieldModParamInpObject
   : Schema_field-mod-param+Input
   , ICmptFldFieldModParamInpObject

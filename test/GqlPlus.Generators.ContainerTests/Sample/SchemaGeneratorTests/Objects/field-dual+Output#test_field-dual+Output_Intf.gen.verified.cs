@@ -2,23 +2,29 @@
 // Generated from {CurrentDirectory}field-dual+Output.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_dual_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFieldDualOutp
   : IGqlpInterfaceBase
 {
   ItestFieldDualOutpObject? As_FieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFieldDualOutpObject
   : IGqlpInterfaceBase
 {
   ItestFldFieldDualOutp Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFldFieldDualOutp
   : IGqlpInterfaceBase
 {
@@ -26,6 +32,7 @@ public interface ItestFldFieldDualOutp
   ItestFldFieldDualOutpObject? As_FldFieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFldFieldDualOutpObject
   : IGqlpInterfaceBase
 {

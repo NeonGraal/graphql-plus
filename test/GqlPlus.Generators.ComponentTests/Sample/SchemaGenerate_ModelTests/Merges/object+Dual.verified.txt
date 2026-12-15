@@ -6,11 +6,15 @@ dual ObjDual { }
 // Generated from Schema object+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptObjDual
   : Schema_object+Dual
   , ICmptObjDual
@@ -18,6 +22,7 @@ public class CmptObjDual
   public ICmptObjDualObject? As_ObjDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptObjDualObject
   : Schema_object+Dual
   , ICmptObjDualObject

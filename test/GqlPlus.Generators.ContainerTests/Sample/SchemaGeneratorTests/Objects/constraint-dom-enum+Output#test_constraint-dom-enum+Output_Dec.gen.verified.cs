@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-dom-enum+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_dom_enum_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumCnstDomEnumOutpDecoder : NullDecoder<testEnumCnstDomEnumOutp>
 {
   public string cnstDomEnumOutp { get; set; } = default!;
@@ -15,16 +19,18 @@ internal class testEnumCnstDomEnumOutpDecoder : NullDecoder<testEnumCnstDomEnumO
   internal static testEnumCnstDomEnumOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testJustCnstDomEnumOutpDecoder : NullDecoder<ItestJustCnstDomEnumOutp>
 {
 
   internal static testJustCnstDomEnumOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_constraint_dom_enum_OutputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_constraint_dom_enum_OutputDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_constraint_dom_enum_OutputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_constraint_dom_enum_OutputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<testEnumCnstDomEnumOutp>(testEnumCnstDomEnumOutpDecoder.Factory)
       .AddDecoder<ItestJustCnstDomEnumOutp>(testJustCnstDomEnumOutpDecoder.Factory);
 }

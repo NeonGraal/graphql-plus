@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}input-field-String.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_input_field_String;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testInpFieldStrEncoder : IEncoder<ItestInpFieldStrObject>
 {
   public IGqlpValue Encode(ItestInpFieldStrObject input)
@@ -16,9 +20,10 @@ internal class testInpFieldStrEncoder : IEncoder<ItestInpFieldStrObject>
   internal static testInpFieldStrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_input_field_StringEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_input_field_StringEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_input_field_StringEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_input_field_StringEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestInpFieldStrObject>(testInpFieldStrEncoder.Factory);
 }

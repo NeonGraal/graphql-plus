@@ -2,27 +2,33 @@
 // Generated from {CurrentDirectory}domain-string-parent-descr.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_string_parent_descr;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnStrPrntDescrDecoder : NullDecoder<ItestDmnStrPrntDescr>
 {
 
   internal static testDmnStrPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnStrPrntDescrDecoder : NullDecoder<ItestPrntDmnStrPrntDescr>
 {
 
   internal static testPrntDmnStrPrntDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_domain_string_parent_descrDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_string_parent_descrDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_domain_string_parent_descrDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_domain_string_parent_descrDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestDmnStrPrntDescr>(testDmnStrPrntDescrDecoder.Factory)
       .AddDecoder<ItestPrntDmnStrPrntDescr>(testPrntDmnStrPrntDescrDecoder.Factory);
 }

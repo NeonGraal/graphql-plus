@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-alt-domain+Dual.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_domain_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstAltDmnDual
   : IGqlpInterfaceBase
 {
@@ -14,11 +18,13 @@ public interface ItestCnstAltDmnDual
   ItestCnstAltDmnDualObject? As_CnstAltDmnDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstAltDmnDualObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefCnstAltDmnDual<TRef>
   : IGqlpInterfaceBase
 {
@@ -26,11 +32,13 @@ public interface ItestRefCnstAltDmnDual<TRef>
   ItestRefCnstAltDmnDualObject<TRef>? As_RefCnstAltDmnDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefCnstAltDmnDualObject<TRef>
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestDomCnstAltDmnDual
   : IGqlpDomainString
 {

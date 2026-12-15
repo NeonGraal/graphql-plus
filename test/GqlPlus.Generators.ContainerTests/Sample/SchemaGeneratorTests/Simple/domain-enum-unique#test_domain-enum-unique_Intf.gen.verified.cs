@@ -2,16 +2,21 @@
 // Generated from {CurrentDirectory}domain-enum-unique.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_unique;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestDmnEnumUnq
   : IGqlpDomainEnum
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum testEnumDmnEnumUnq
 {
   enum_dmnEnumUnq,
@@ -19,6 +24,7 @@ public enum testEnumDmnEnumUnq
   dmnEnumUnqValue,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum testDupDmnEnumUnq
 {
   dmnEnumUnq,

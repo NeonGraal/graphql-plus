@@ -8,22 +8,28 @@ domain JustCnstDomEnumDual { enum EnumCnstDomEnumDual.cnstDomEnumDual }
 // Generated from Schema constraint-dom-enum+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-dom-enum+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_dom_enum_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstDomEnumDualDecoder : NullDecoder<ICmptCnstDomEnumDualObject>
 {
 
   internal static CmptCnstDomEnumDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstDomEnumDualDecoder<TType>
 {
   public TType Field { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumCnstDomEnumDualDecoder : NullDecoder<CmptEnumCnstDomEnumDual>
 {
   public string cnstDomEnumDual { get; set; } = default!;
@@ -32,16 +38,18 @@ internal class CmptEnumCnstDomEnumDualDecoder : NullDecoder<CmptEnumCnstDomEnumD
   internal static CmptEnumCnstDomEnumDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptJustCnstDomEnumDualDecoder : NullDecoder<ICmptJustCnstDomEnumDual>
 {
 
   internal static CmptJustCnstDomEnumDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_dom_enum_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_dom_enum_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_dom_enum_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_dom_enum_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptCnstDomEnumDualObject>(CmptCnstDomEnumDualDecoder.Factory)
       .AddDecoder<CmptEnumCnstDomEnumDual>(CmptEnumCnstDomEnumDualDecoder.Factory)
       .AddDecoder<ICmptJustCnstDomEnumDual>(CmptJustCnstDomEnumDualDecoder.Factory);

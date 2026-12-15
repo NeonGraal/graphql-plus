@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field-enum+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_enum_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumFieldEnumOutpDecoder : NullDecoder<testEnumFieldEnumOutp>
 {
   public string fieldEnumOutp { get; set; } = default!;
@@ -14,9 +18,10 @@ internal class testEnumFieldEnumOutpDecoder : NullDecoder<testEnumFieldEnumOutp>
   internal static testEnumFieldEnumOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_field_enum_OutputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_field_enum_OutputDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_field_enum_OutputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_field_enum_OutputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<testEnumFieldEnumOutp>(testEnumFieldEnumOutpDecoder.Factory);
 }

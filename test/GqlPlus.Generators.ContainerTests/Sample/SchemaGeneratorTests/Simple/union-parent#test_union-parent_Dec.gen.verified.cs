@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}union-parent.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_union_parent;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testUnionPrntDecoder : NullDecoder<ItestUnionPrnt>
 {
   public String AsString { get; set; } = default!;
@@ -14,6 +18,7 @@ internal class testUnionPrntDecoder : NullDecoder<ItestUnionPrnt>
   internal static testUnionPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntUnionPrntDecoder : NullDecoder<ItestPrntUnionPrnt>
 {
   public Number AsNumber { get; set; } = default!;
@@ -21,10 +26,11 @@ internal class testPrntUnionPrntDecoder : NullDecoder<ItestPrntUnionPrnt>
   internal static testPrntUnionPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_union_parentDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_union_parentDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_union_parentDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_union_parentDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestUnionPrnt>(testUnionPrntDecoder.Factory)
       .AddDecoder<ItestPrntUnionPrnt>(testPrntUnionPrntDecoder.Factory);
 }

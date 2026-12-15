@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}parent-alt+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_alt_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntAltInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestPrntAltInpObject>
@@ -18,6 +22,7 @@ internal class testPrntAltInpEncoder(
   internal static testPrntAltInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefPrntAltInpEncoder : IEncoder<ItestRefPrntAltInpObject>
 {
   public IGqlpValue Encode(ItestRefPrntAltInpObject input)
@@ -27,10 +32,11 @@ internal class testRefPrntAltInpEncoder : IEncoder<ItestRefPrntAltInpObject>
   internal static testRefPrntAltInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_parent_alt_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_parent_alt_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_parent_alt_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_parent_alt_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestPrntAltInpObject>(testPrntAltInpEncoder.Factory)
       .AddEncoder<ItestRefPrntAltInpObject>(testRefPrntAltInpEncoder.Factory);
 }

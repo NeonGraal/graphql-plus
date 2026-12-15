@@ -7,11 +7,15 @@ dual AltGnrcPrntDualOutp { alt: Number | String }
 // Generated from Schema generic-parent-dual+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-dual+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_dual_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcPrntDualOutp
   : CmptRefGnrcPrntDualOutp<ICmptAltGnrcPrntDualOutp>
   , ICmptGnrcPrntDualOutp
@@ -19,6 +23,7 @@ public class CmptGnrcPrntDualOutp
   public ICmptGnrcPrntDualOutpObject? As_GnrcPrntDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcPrntDualOutpObject
   : CmptRefGnrcPrntDualOutpObject<ICmptAltGnrcPrntDualOutp>
   , ICmptGnrcPrntDualOutpObject
@@ -30,6 +35,7 @@ public class CmptGnrcPrntDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcPrntDualOutp<TRef>
   : Schema_generic-parent-dual+Output
   , ICmptRefGnrcPrntDualOutp<TRef>
@@ -38,6 +44,7 @@ public class CmptRefGnrcPrntDualOutp<TRef>
   public ICmptRefGnrcPrntDualOutpObject<TRef>? As_RefGnrcPrntDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcPrntDualOutpObject<TRef>
   : Schema_generic-parent-dual+Output
   , ICmptRefGnrcPrntDualOutpObject<TRef>
@@ -49,6 +56,7 @@ public class CmptRefGnrcPrntDualOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltGnrcPrntDualOutp
   : Schema_generic-parent-dual+Output
   , ICmptAltGnrcPrntDualOutp
@@ -57,6 +65,7 @@ public class CmptAltGnrcPrntDualOutp
   public ICmptAltGnrcPrntDualOutpObject? As_AltGnrcPrntDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltGnrcPrntDualOutpObject
   : Schema_generic-parent-dual+Output
   , ICmptAltGnrcPrntDualOutpObject

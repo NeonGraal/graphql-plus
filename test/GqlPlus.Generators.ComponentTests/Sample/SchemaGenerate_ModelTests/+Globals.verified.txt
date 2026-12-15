@@ -1,11 +1,15 @@
 ﻿// Generated from Schema +Globals
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_+Globals, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_Globals;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrDscrs
   : Schema_+Globals
   , ICmptCtgrDscrs
@@ -13,6 +17,7 @@ public class CmptCtgrDscrs
   public ICmptCtgrDscrsObject? As_CtgrDscrs { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrDscrsObject
   : Schema_+Globals
   , ICmptCtgrDscrsObject
@@ -24,6 +29,7 @@ public class CmptCtgrDscrsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrOutp
   : Schema_+Globals
   , ICmptCtgrOutp
@@ -31,6 +37,7 @@ public class CmptCtgrOutp
   public ICmptCtgrOutpObject? As_CtgrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrOutpObject
   : Schema_+Globals
   , ICmptCtgrOutpObject
@@ -42,6 +49,7 @@ public class CmptCtgrOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrOutpDescr
   : Schema_+Globals
   , ICmptCtgrOutpDescr
@@ -49,6 +57,7 @@ public class CmptCtgrOutpDescr
   public ICmptCtgrOutpDescrObject? As_CtgrOutpDescr { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrOutpDescrObject
   : Schema_+Globals
   , ICmptCtgrOutpDescrObject
@@ -60,6 +69,7 @@ public class CmptCtgrOutpDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrOutpDict
   : Schema_+Globals
   , ICmptCtgrOutpDict
@@ -67,6 +77,7 @@ public class CmptCtgrOutpDict
   public ICmptCtgrOutpDictObject? As_CtgrOutpDict { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrOutpDictObject
   : Schema_+Globals
   , ICmptCtgrOutpDictObject
@@ -78,6 +89,7 @@ public class CmptCtgrOutpDictObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrOutpList
   : Schema_+Globals
   , ICmptCtgrOutpList
@@ -85,6 +97,7 @@ public class CmptCtgrOutpList
   public ICmptCtgrOutpListObject? As_CtgrOutpList { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrOutpListObject
   : Schema_+Globals
   , ICmptCtgrOutpListObject
@@ -96,6 +109,7 @@ public class CmptCtgrOutpListObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrOutpOptl
   : Schema_+Globals
   , ICmptCtgrOutpOptl
@@ -103,6 +117,7 @@ public class CmptCtgrOutpOptl
   public ICmptCtgrOutpOptlObject? As_CtgrOutpOptl { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCtgrOutpOptlObject
   : Schema_+Globals
   , ICmptCtgrOutpOptlObject
@@ -114,6 +129,7 @@ public class CmptCtgrOutpOptlObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescr
   : Schema_+Globals
   , ICmptDescr
@@ -121,6 +137,7 @@ public class CmptDescr
   public ICmptDescrObject? As_Descr { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescrObject
   : Schema_+Globals
   , ICmptDescrObject
@@ -132,6 +149,7 @@ public class CmptDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescrBcks
   : Schema_+Globals
   , ICmptDescrBcks
@@ -139,6 +157,7 @@ public class CmptDescrBcks
   public ICmptDescrBcksObject? As_DescrBcks { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescrBcksObject
   : Schema_+Globals
   , ICmptDescrBcksObject
@@ -150,6 +169,7 @@ public class CmptDescrBcksObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescrBtwn
   : Schema_+Globals
   , ICmptDescrBtwn
@@ -157,6 +177,7 @@ public class CmptDescrBtwn
   public ICmptDescrBtwnObject? As_DescrBtwn { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescrBtwnObject
   : Schema_+Globals
   , ICmptDescrBtwnObject
@@ -168,6 +189,7 @@ public class CmptDescrBtwnObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescrCmpl
   : Schema_+Globals
   , ICmptDescrCmpl
@@ -175,6 +197,7 @@ public class CmptDescrCmpl
   public ICmptDescrCmplObject? As_DescrCmpl { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescrCmplObject
   : Schema_+Globals
   , ICmptDescrCmplObject
@@ -186,6 +209,7 @@ public class CmptDescrCmplObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescrDbl
   : Schema_+Globals
   , ICmptDescrDbl
@@ -193,6 +217,7 @@ public class CmptDescrDbl
   public ICmptDescrDblObject? As_DescrDbl { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescrDblObject
   : Schema_+Globals
   , ICmptDescrDblObject
@@ -204,6 +229,7 @@ public class CmptDescrDblObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescrSngl
   : Schema_+Globals
   , ICmptDescrSngl
@@ -211,6 +237,7 @@ public class CmptDescrSngl
   public ICmptDescrSnglObject? As_DescrSngl { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescrSnglObject
   : Schema_+Globals
   , ICmptDescrSnglObject
@@ -222,6 +249,7 @@ public class CmptDescrSnglObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDscrs
   : Schema_+Globals
   , ICmptDscrs
@@ -229,6 +257,7 @@ public class CmptDscrs
   public ICmptDscrsObject? As_Dscrs { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDscrsObject
   : Schema_+Globals
   , ICmptDscrsObject
@@ -240,6 +269,7 @@ public class CmptDscrsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptInDrctParamDict
   : Schema_+Globals
   , ICmptInDrctParamDict
@@ -247,6 +277,7 @@ public class CmptInDrctParamDict
   public ICmptInDrctParamDictObject? As_InDrctParamDict { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptInDrctParamDictObject
   : Schema_+Globals
   , ICmptInDrctParamDictObject
@@ -258,6 +289,7 @@ public class CmptInDrctParamDictObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptInDrctParamIn
   : Schema_+Globals
   , ICmptInDrctParamIn
@@ -265,6 +297,7 @@ public class CmptInDrctParamIn
   public ICmptInDrctParamInObject? As_InDrctParamIn { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptInDrctParamInObject
   : Schema_+Globals
   , ICmptInDrctParamInObject
@@ -276,6 +309,7 @@ public class CmptInDrctParamInObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptInDrctParamList
   : Schema_+Globals
   , ICmptInDrctParamList
@@ -283,6 +317,7 @@ public class CmptInDrctParamList
   public ICmptInDrctParamListObject? As_InDrctParamList { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptInDrctParamListObject
   : Schema_+Globals
   , ICmptInDrctParamListObject
@@ -294,6 +329,7 @@ public class CmptInDrctParamListObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptInDrctParamOpt
   : Schema_+Globals
   , ICmptInDrctParamOpt
@@ -301,6 +337,7 @@ public class CmptInDrctParamOpt
   public ICmptInDrctParamOptObject? As_InDrctParamOpt { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptInDrctParamOptObject
   : Schema_+Globals
   , ICmptInDrctParamOptObject
@@ -312,6 +349,7 @@ public class CmptInDrctParamOptObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprCtgr
   : Schema_+Globals
   , ICmptCatOprCtgr
@@ -319,6 +357,7 @@ public class CmptCatOprCtgr
   public ICmptCatOprCtgrObject? As_CatOprCtgr { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprCtgrObject
   : Schema_+Globals
   , ICmptCatOprCtgrObject
@@ -330,6 +369,7 @@ public class CmptCatOprCtgrObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprDmn
   : Schema_+Globals
   , ICmptCatOprDmn
@@ -337,6 +377,7 @@ public class CmptCatOprDmn
   public ICmptCatOprDmnObject? As_CatOprDmn { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprDmnObject
   : Schema_+Globals
   , ICmptCatOprDmnObject
@@ -348,6 +389,7 @@ public class CmptCatOprDmnObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprDmnArg
   : Schema_+Globals
   , ICmptCatOprDmnArg
@@ -355,6 +397,7 @@ public class CmptCatOprDmnArg
   public ICmptCatOprDmnArgObject? As_CatOprDmnArg { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprDmnArgObject
   : Schema_+Globals
   , ICmptCatOprDmnArgObject
@@ -366,6 +409,7 @@ public class CmptCatOprDmnArgObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprDmnMods
   : Schema_+Globals
   , ICmptCatOprDmnMods
@@ -373,6 +417,7 @@ public class CmptCatOprDmnMods
   public ICmptCatOprDmnModsObject? As_CatOprDmnMods { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprDmnModsObject
   : Schema_+Globals
   , ICmptCatOprDmnModsObject
@@ -384,6 +429,7 @@ public class CmptCatOprDmnModsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprDmnVar
   : Schema_+Globals
   , ICmptCatOprDmnVar
@@ -391,6 +437,7 @@ public class CmptCatOprDmnVar
   public ICmptCatOprDmnVarObject? As_CatOprDmnVar { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprDmnVarObject
   : Schema_+Globals
   , ICmptCatOprDmnVarObject
@@ -402,6 +449,7 @@ public class CmptCatOprDmnVarObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprSlct
   : Schema_+Globals
   , ICmptCatOprSlct
@@ -409,6 +457,7 @@ public class CmptCatOprSlct
   public ICmptCatOprSlctObject? As_CatOprSlct { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprSlctObject
   : Schema_+Globals
   , ICmptCatOprSlctObject
@@ -429,6 +478,7 @@ public class CmptCatOprSlctObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAddrOprSlct
   : Schema_+Globals
   , ICmptAddrOprSlct
@@ -436,6 +486,7 @@ public class CmptAddrOprSlct
   public ICmptAddrOprSlctObject? As_AddrOprSlct { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAddrOprSlctObject
   : Schema_+Globals
   , ICmptAddrOprSlctObject
@@ -456,6 +507,7 @@ public class CmptAddrOprSlctObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprSlctInln
   : Schema_+Globals
   , ICmptCatOprSlctInln
@@ -463,6 +515,7 @@ public class CmptCatOprSlctInln
   public ICmptCatOprSlctInlnObject? As_CatOprSlctInln { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprSlctInlnObject
   : Schema_+Globals
   , ICmptCatOprSlctInlnObject
@@ -483,6 +536,7 @@ public class CmptCatOprSlctInlnObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAddrOprSlctInln
   : Schema_+Globals
   , ICmptAddrOprSlctInln
@@ -492,6 +546,7 @@ public class CmptAddrOprSlctInln
   public ICmptAddrOprSlctInlnObject? As_AddrOprSlctInln { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAddrOprSlctInlnObject
   : Schema_+Globals
   , ICmptAddrOprSlctInlnObject
@@ -503,6 +558,7 @@ public class CmptAddrOprSlctInlnObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFullOprSlctInln
   : Schema_+Globals
   , ICmptFullOprSlctInln
@@ -510,6 +566,7 @@ public class CmptFullOprSlctInln
   public ICmptFullOprSlctInlnObject? As_FullOprSlctInln { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFullOprSlctInlnObject
   : Schema_+Globals
   , ICmptFullOprSlctInlnObject
@@ -530,6 +587,7 @@ public class CmptFullOprSlctInlnObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprSlctMods
   : Schema_+Globals
   , ICmptCatOprSlctMods
@@ -537,6 +595,7 @@ public class CmptCatOprSlctMods
   public ICmptCatOprSlctModsObject? As_CatOprSlctMods { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprSlctModsObject
   : Schema_+Globals
   , ICmptCatOprSlctModsObject
@@ -557,6 +616,7 @@ public class CmptCatOprSlctModsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAddrOprSlctMods
   : Schema_+Globals
   , ICmptAddrOprSlctMods
@@ -564,6 +624,7 @@ public class CmptAddrOprSlctMods
   public ICmptAddrOprSlctModsObject? As_AddrOprSlctMods { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAddrOprSlctModsObject
   : Schema_+Globals
   , ICmptAddrOprSlctModsObject
@@ -584,6 +645,7 @@ public class CmptAddrOprSlctModsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprSlctSprd
   : Schema_+Globals
   , ICmptCatOprSlctSprd
@@ -591,6 +653,7 @@ public class CmptCatOprSlctSprd
   public ICmptCatOprSlctSprdObject? As_CatOprSlctSprd { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprSlctSprdObject
   : Schema_+Globals
   , ICmptCatOprSlctSprdObject
@@ -611,6 +674,7 @@ public class CmptCatOprSlctSprdObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAddrOprSlctSprd
   : Schema_+Globals
   , ICmptAddrOprSlctSprd
@@ -618,6 +682,7 @@ public class CmptAddrOprSlctSprd
   public ICmptAddrOprSlctSprdObject? As_AddrOprSlctSprd { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAddrOprSlctSprdObject
   : Schema_+Globals
   , ICmptAddrOprSlctSprdObject

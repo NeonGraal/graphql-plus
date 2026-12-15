@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}category-output-dict.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_category_output_dict;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCtgrOutpDictEncoder : IEncoder<ItestCtgrOutpDictObject>
 {
   public IGqlpValue Encode(ItestCtgrOutpDictObject input)
@@ -15,9 +19,10 @@ internal class testCtgrOutpDictEncoder : IEncoder<ItestCtgrOutpDictObject>
   internal static testCtgrOutpDictEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_category_output_dictEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_category_output_dictEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_category_output_dictEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_category_output_dictEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCtgrOutpDictObject>(testCtgrOutpDictEncoder.Factory);
 }

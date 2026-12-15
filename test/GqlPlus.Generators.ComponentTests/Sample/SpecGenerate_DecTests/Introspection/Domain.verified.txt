@@ -75,11 +75,15 @@ output _DomainItemRegex {
 // Generated from Spec Domain
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Domain, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Domain;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainKindDecoder : NullDecoder<Cmpt_DomainKind>
 {
   public string Boolean { get; set; } = default!;
@@ -90,6 +94,7 @@ internal class Cmpt_DomainKindDecoder : NullDecoder<Cmpt_DomainKind>
   internal static Cmpt_DomainKindDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_BaseDomainItemDecoder : NullDecoder<ICmpt_BaseDomainItemObject>
 {
   public bool Exclude { get; set; } = default!;
@@ -97,6 +102,7 @@ internal class Cmpt_BaseDomainItemDecoder : NullDecoder<ICmpt_BaseDomainItemObje
   internal static Cmpt_BaseDomainItemDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainTrueFalseDecoder : NullDecoder<ICmpt_DomainTrueFalseObject>
 {
   public bool Value { get; set; } = default!;
@@ -104,6 +110,7 @@ internal class Cmpt_DomainTrueFalseDecoder : NullDecoder<ICmpt_DomainTrueFalseOb
   internal static Cmpt_DomainTrueFalseDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainRangeDecoder : NullDecoder<ICmpt_DomainRangeObject>
 {
   public decimal? Lower { get; set; } = default!;
@@ -112,6 +119,7 @@ internal class Cmpt_DomainRangeDecoder : NullDecoder<ICmpt_DomainRangeObject>
   internal static Cmpt_DomainRangeDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DomainRegexDecoder : NullDecoder<ICmpt_DomainRegexObject>
 {
   public string Pattern { get; set; } = default!;
@@ -119,10 +127,11 @@ internal class Cmpt_DomainRegexDecoder : NullDecoder<ICmpt_DomainRegexObject>
   internal static Cmpt_DomainRegexDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Spec_DomainDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Spec_DomainDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Spec_DomainDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Spec_DomainDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<Cmpt_DomainKind>(Cmpt_DomainKindDecoder.Factory)
       .AddDecoder<ICmpt_BaseDomainItemObject>(Cmpt_BaseDomainItemDecoder.Factory)
       .AddDecoder<ICmpt_DomainTrueFalseObject>(Cmpt_DomainTrueFalseDecoder.Factory)

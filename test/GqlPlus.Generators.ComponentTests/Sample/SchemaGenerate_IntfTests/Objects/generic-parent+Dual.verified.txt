@@ -5,11 +5,15 @@ dual GnrcPrntDual<$type:_Dual> { :$type }
 // Generated from Schema generic-parent+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-parent+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDual<TType>
   : Schema_generic-parent+Dual
 {
@@ -17,6 +21,7 @@ public interface ICmptGnrcPrntDual<TType>
   ICmptGnrcPrntDualObject<TType>? As_GnrcPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDualObject<TType>
   : Schema_generic-parent+Dual
 {

@@ -6,11 +6,15 @@ input RefPrntParamSameInp<$a:String> { | $a }
 // Generated from Schema parent-param-same+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent-param-same+Input, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_param_same_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntParamSameInpEncoder<TA>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptPrntParamSameInpObject<TA>>
@@ -22,6 +26,7 @@ internal class CmptPrntParamSameInpEncoder<TA>(
       .AddEncoded("field", input.Field, _a);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefPrntParamSameInpEncoder<TA> : IEncoder<ICmptRefPrntParamSameInpObject<TA>>
 {
   public IGqlpValue Encode(ICmptRefPrntParamSameInpObject<TA> input)

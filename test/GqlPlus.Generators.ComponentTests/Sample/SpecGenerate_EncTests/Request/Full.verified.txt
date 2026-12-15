@@ -36,11 +36,15 @@ dual _Modifier<$modifierKind:_ModifierKind> {
 // Generated from Spec Full
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Full, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Full;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_RequestEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_RequestObject>
@@ -58,6 +62,7 @@ internal class Cmpt_RequestEncoder(
   internal static Cmpt_RequestEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_IdentifierEncoder : IEncoder<ICmpt_Identifier>
 {
   public IGqlpValue Encode(ICmpt_Identifier input)
@@ -66,6 +71,7 @@ internal class Cmpt_IdentifierEncoder : IEncoder<ICmpt_Identifier>
   internal static Cmpt_IdentifierEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_CollectionsEncoder : IEncoder<ICmpt_CollectionsObject>
 {
   public IGqlpValue Encode(ICmpt_CollectionsObject input)
@@ -74,6 +80,7 @@ internal class Cmpt_CollectionsEncoder : IEncoder<ICmpt_CollectionsObject>
   internal static Cmpt_CollectionsEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ModifierKeyedEncoder<TModifierKind>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ModifierKeyedObject<TModifierKind>>
@@ -86,6 +93,7 @@ internal class Cmpt_ModifierKeyedEncoder<TModifierKind>(
       .Add("isOptional", input.IsOptional.Encode());
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ModifiersEncoder : IEncoder<ICmpt_ModifiersObject>
 {
   public IGqlpValue Encode(ICmpt_ModifiersObject input)
@@ -94,6 +102,7 @@ internal class Cmpt_ModifiersEncoder : IEncoder<ICmpt_ModifiersObject>
   internal static Cmpt_ModifiersEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ModifierKindEncoder : IEncoder<Cmpt_ModifierKind>
 {
   public IGqlpValue Encode(Cmpt_ModifierKind input)
@@ -102,6 +111,7 @@ internal class Cmpt_ModifierKindEncoder : IEncoder<Cmpt_ModifierKind>
   internal static Cmpt_ModifierKindEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ModifierEncoder<TModifierKind>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ModifierObject<TModifierKind>>
@@ -112,10 +122,11 @@ internal class Cmpt_ModifierEncoder<TModifierKind>(
       .AddEncoded("modifierKind", input.ModifierKind, _modifierKind);
 }
 
-internal static class Cmpt_Spec_FullEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Spec_FullEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Spec_FullEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Spec_FullEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmpt_RequestObject>(Cmpt_RequestEncoder.Factory)
       .AddEncoder<ICmpt_Identifier>(Cmpt_IdentifierEncoder.Factory)
       .AddEncoder<ICmpt_CollectionsObject>(Cmpt_CollectionsEncoder.Factory)

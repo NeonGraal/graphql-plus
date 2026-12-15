@@ -8,34 +8,42 @@ dual AltCnstFieldDualDual { :PrntCnstFieldDualDual alt: Number }
 // Generated from Schema constraint-field-dual+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-field-dual+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_dual_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDualDual
   : ICmptRefCnstFieldDualDual<ICmptAltCnstFieldDualDual>
 {
   ICmptCnstFieldDualDualObject? As_CnstFieldDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstFieldDualDualObject
   : ICmptRefCnstFieldDualDualObject<ICmptAltCnstFieldDualDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDualDual<TRef>
   : Schema_constraint-field-dual+Dual
 {
   ICmptRefCnstFieldDualDualObject<TRef>? As_RefCnstFieldDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstFieldDualDualObject<TRef>
   : Schema_constraint-field-dual+Dual
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldDualDual
   : Schema_constraint-field-dual+Dual
 {
@@ -43,17 +51,20 @@ public interface ICmptPrntCnstFieldDualDual
   ICmptPrntCnstFieldDualDualObject? As_PrntCnstFieldDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstFieldDualDualObject
   : Schema_constraint-field-dual+Dual
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldDualDual
   : ICmptPrntCnstFieldDualDual
 {
   ICmptAltCnstFieldDualDualObject? As_AltCnstFieldDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstFieldDualDualObject
   : ICmptPrntCnstFieldDualDualObject
 {

@@ -8,11 +8,15 @@ output AltCnstPrntObjPrntOutp { :PrntCnstPrntObjPrntOutp alt: Number }
 // Generated from Schema constraint-parent-obj-parent+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-parent-obj-parent+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_obj_parent_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstPrntObjPrntOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptCnstPrntObjPrntOutpObject>
@@ -24,12 +28,14 @@ internal class CmptCnstPrntObjPrntOutpEncoder(
   internal static CmptCnstPrntObjPrntOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstPrntObjPrntOutpEncoder<TRef> : IEncoder<ICmptRefCnstPrntObjPrntOutpObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefCnstPrntObjPrntOutpObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntCnstPrntObjPrntOutpEncoder : IEncoder<ICmptPrntCnstPrntObjPrntOutpObject>
 {
   public IGqlpValue Encode(ICmptPrntCnstPrntObjPrntOutpObject input)
@@ -38,6 +44,7 @@ internal class CmptPrntCnstPrntObjPrntOutpEncoder : IEncoder<ICmptPrntCnstPrntOb
   internal static CmptPrntCnstPrntObjPrntOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltCnstPrntObjPrntOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptAltCnstPrntObjPrntOutpObject>
@@ -50,10 +57,11 @@ internal class CmptAltCnstPrntObjPrntOutpEncoder(
   internal static CmptAltCnstPrntObjPrntOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Schema_constraint_parent_obj_parent_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_parent_obj_parent_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_parent_obj_parent_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_parent_obj_parent_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstPrntObjPrntOutpObject>(CmptCnstPrntObjPrntOutpEncoder.Factory)
       .AddEncoder<ICmptPrntCnstPrntObjPrntOutpObject>(CmptPrntCnstPrntObjPrntOutpEncoder.Factory)
       .AddEncoder<ICmptAltCnstPrntObjPrntOutpObject>(CmptAltCnstPrntObjPrntOutpEncoder.Factory);

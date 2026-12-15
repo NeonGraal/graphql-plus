@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}union-parent-dup.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_union_parent_dup;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testUnionPrntDupDecoder : NullDecoder<ItestUnionPrntDup>
 {
   public Number AsNumber { get; set; } = default!;
@@ -14,6 +18,7 @@ internal class testUnionPrntDupDecoder : NullDecoder<ItestUnionPrntDup>
   internal static testUnionPrntDupDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntUnionPrntDupDecoder : NullDecoder<ItestPrntUnionPrntDup>
 {
   public Number AsNumber { get; set; } = default!;
@@ -21,10 +26,11 @@ internal class testPrntUnionPrntDupDecoder : NullDecoder<ItestPrntUnionPrntDup>
   internal static testPrntUnionPrntDupDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_union_parent_dupDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_union_parent_dupDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_union_parent_dupDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_union_parent_dupDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestUnionPrntDup>(testUnionPrntDupDecoder.Factory)
       .AddDecoder<ItestPrntUnionPrntDup>(testPrntUnionPrntDupDecoder.Factory);
 }

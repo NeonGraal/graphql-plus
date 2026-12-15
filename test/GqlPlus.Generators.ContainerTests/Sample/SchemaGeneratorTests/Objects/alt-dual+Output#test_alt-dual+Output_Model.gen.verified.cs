@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt-dual+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_dual_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltDualOutp
   : GqlpModelBase
   , ItestAltDualOutp
@@ -15,6 +19,7 @@ public class testAltDualOutp
   public ItestAltDualOutpObject? As_AltDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltDualOutpObject
   : GqlpModelBase
   , ItestAltDualOutpObject
@@ -26,6 +31,7 @@ public class testAltDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testObjDualAltDualOutp
   : GqlpModelBase
   , ItestObjDualAltDualOutp
@@ -34,6 +40,7 @@ public class testObjDualAltDualOutp
   public ItestObjDualAltDualOutpObject? As_ObjDualAltDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testObjDualAltDualOutpObject
   : GqlpModelBase
   , ItestObjDualAltDualOutpObject

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-alt-arg-descr+Output.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_arg_descr_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestGnrcAltArgDescrOutp<TType>
   : IGqlpInterfaceBase
 {
@@ -14,11 +18,13 @@ public interface ItestGnrcAltArgDescrOutp<TType>
   ItestGnrcAltArgDescrOutpObject<TType>? As_GnrcAltArgDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestGnrcAltArgDescrOutpObject<TType>
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefGnrcAltArgDescrOutp<TRef>
   : IGqlpInterfaceBase
 {
@@ -26,6 +32,7 @@ public interface ItestRefGnrcAltArgDescrOutp<TRef>
   ItestRefGnrcAltArgDescrOutpObject<TRef>? As_RefGnrcAltArgDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefGnrcAltArgDescrOutpObject<TRef>
   : IGqlpInterfaceBase
 {

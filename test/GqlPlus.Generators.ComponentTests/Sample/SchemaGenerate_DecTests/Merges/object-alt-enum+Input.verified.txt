@@ -6,20 +6,25 @@ input ObjAltEnumInp { ! false }
 // Generated from Schema object-alt-enum+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-alt-enum+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_alt_enum_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjAltEnumInpDecoder : NullDecoder<ICmptObjAltEnumInpObject>
 {
 
   internal static CmptObjAltEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_object_alt_enum_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_object_alt_enum_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_object_alt_enum_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_object_alt_enum_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptObjAltEnumInpObject>(CmptObjAltEnumInpDecoder.Factory);
 }

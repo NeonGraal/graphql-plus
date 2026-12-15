@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-enum+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_enum_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCnstEnumOutpEncoder : IEncoder<ItestCnstEnumOutpObject>
 {
   public IGqlpValue Encode(ItestCnstEnumOutpObject input)
@@ -15,6 +19,7 @@ internal class testCnstEnumOutpEncoder : IEncoder<ItestCnstEnumOutpObject>
   internal static testCnstEnumOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefCnstEnumOutpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefCnstEnumOutpObject<TType>>
@@ -25,6 +30,7 @@ internal class testRefCnstEnumOutpEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumCnstEnumOutpEncoder : IEncoder<testEnumCnstEnumOutp>
 {
   public IGqlpValue Encode(testEnumCnstEnumOutp input)
@@ -33,10 +39,11 @@ internal class testEnumCnstEnumOutpEncoder : IEncoder<testEnumCnstEnumOutp>
   internal static testEnumCnstEnumOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_constraint_enum_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_constraint_enum_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_constraint_enum_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_constraint_enum_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCnstEnumOutpObject>(testCnstEnumOutpEncoder.Factory)
       .AddEncoder<testEnumCnstEnumOutp>(testEnumCnstEnumOutpEncoder.Factory);
 }

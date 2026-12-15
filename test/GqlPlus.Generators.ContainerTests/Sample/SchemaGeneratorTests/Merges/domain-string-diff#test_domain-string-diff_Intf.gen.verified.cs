@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-string-diff.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_string_diff;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestDmnStrDiff
   : IGqlpDomainString
 {

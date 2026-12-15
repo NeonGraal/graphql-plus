@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-enum+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_enum_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcEnumOutp
   : GqlpModelBase
   , ItestGnrcEnumOutp
@@ -15,6 +19,7 @@ public class testGnrcEnumOutp
   public ItestGnrcEnumOutpObject? As_GnrcEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcEnumOutpObject
   : GqlpModelBase
   , ItestGnrcEnumOutpObject
@@ -26,6 +31,7 @@ public class testGnrcEnumOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcEnumOutp<TType>
   : GqlpModelBase
   , ItestRefGnrcEnumOutp<TType>
@@ -33,6 +39,7 @@ public class testRefGnrcEnumOutp<TType>
   public ItestRefGnrcEnumOutpObject<TType>? As_RefGnrcEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcEnumOutpObject<TType>
   : GqlpModelBase
   , ItestRefGnrcEnumOutpObject<TType>

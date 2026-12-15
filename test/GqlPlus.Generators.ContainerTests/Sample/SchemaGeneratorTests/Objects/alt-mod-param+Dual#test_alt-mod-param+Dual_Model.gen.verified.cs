@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt-mod-param+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_mod_param_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltModParamDual<TMod>
   : GqlpModelBase
   , ItestAltModParamDual<TMod>
@@ -15,6 +19,7 @@ public class testAltModParamDual<TMod>
   public ItestAltModParamDualObject<TMod>? As_AltModParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltModParamDualObject<TMod>
   : GqlpModelBase
   , ItestAltModParamDualObject<TMod>
@@ -26,6 +31,7 @@ public class testAltModParamDualObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltAltModParamDual
   : GqlpModelBase
   , ItestAltAltModParamDual
@@ -34,6 +40,7 @@ public class testAltAltModParamDual
   public ItestAltAltModParamDualObject? As_AltAltModParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltAltModParamDualObject
   : GqlpModelBase
   , ItestAltAltModParamDualObject

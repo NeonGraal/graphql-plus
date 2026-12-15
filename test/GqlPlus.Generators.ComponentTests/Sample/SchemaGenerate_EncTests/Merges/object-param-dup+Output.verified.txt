@@ -6,11 +6,15 @@ output ObjParamDupOutp<$test:String> { type: $test }
 // Generated from Schema object-param-dup+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-param-dup+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_param_dup_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjParamDupOutpEncoder<TTest>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjParamDupOutpObject<TTest>>

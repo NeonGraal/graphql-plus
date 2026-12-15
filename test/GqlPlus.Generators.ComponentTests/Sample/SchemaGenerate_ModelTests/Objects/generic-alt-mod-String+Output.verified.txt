@@ -5,11 +5,15 @@ output RefGnrcAltModStrOutp<$ref:String> { | $ref[*] }
 // Generated from Schema generic-alt-mod-String+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-alt-mod-String+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_mod_String_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcAltModStrOutp<TRef>
   : Schema_generic-alt-mod-String+Output
   , ICmptRefGnrcAltModStrOutp<TRef>
@@ -18,6 +22,7 @@ public class CmptRefGnrcAltModStrOutp<TRef>
   public ICmptRefGnrcAltModStrOutpObject<TRef>? As_RefGnrcAltModStrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcAltModStrOutpObject<TRef>
   : Schema_generic-alt-mod-String+Output
   , ICmptRefGnrcAltModStrOutpObject<TRef>

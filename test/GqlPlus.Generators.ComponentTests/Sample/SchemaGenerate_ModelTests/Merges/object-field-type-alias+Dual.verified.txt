@@ -6,11 +6,15 @@ dual ObjFieldTypeAliasDual { field: String }
 // Generated from Schema object-field-type-alias+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-field-type-alias+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_field_type_alias_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptObjFieldTypeAliasDual
   : Schema_object-field-type-alias+Dual
   , ICmptObjFieldTypeAliasDual
@@ -18,6 +22,7 @@ public class CmptObjFieldTypeAliasDual
   public ICmptObjFieldTypeAliasDualObject? As_ObjFieldTypeAliasDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptObjFieldTypeAliasDualObject
   : Schema_object-field-type-alias+Dual
   , ICmptObjFieldTypeAliasDualObject

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-alt-dual+Output.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_dual_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstAltDualOutp
   : IGqlpInterfaceBase
 {
@@ -14,11 +18,13 @@ public interface ItestCnstAltDualOutp
   ItestCnstAltDualOutpObject? As_CnstAltDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstAltDualOutpObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefCnstAltDualOutp<TRef>
   : IGqlpInterfaceBase
 {
@@ -26,11 +32,13 @@ public interface ItestRefCnstAltDualOutp<TRef>
   ItestRefCnstAltDualOutpObject<TRef>? As_RefCnstAltDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefCnstAltDualOutpObject<TRef>
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestPrntCnstAltDualOutp
   : IGqlpInterfaceBase
 {
@@ -38,17 +46,20 @@ public interface ItestPrntCnstAltDualOutp
   ItestPrntCnstAltDualOutpObject? As_PrntCnstAltDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestPrntCnstAltDualOutpObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltCnstAltDualOutp
   : ItestPrntCnstAltDualOutp
 {
   ItestAltCnstAltDualOutpObject? As_AltCnstAltDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltCnstAltDualOutpObject
   : ItestPrntCnstAltDualOutpObject
 {

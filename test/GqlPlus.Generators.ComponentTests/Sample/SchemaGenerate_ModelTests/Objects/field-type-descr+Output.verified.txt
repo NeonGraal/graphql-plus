@@ -5,11 +5,15 @@ output FieldTypeDescrOutp { field: "Test" "Descr" Number }
 // Generated from Schema field-type-descr+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-type-descr+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_type_descr_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldTypeDescrOutp
   : Schema_field-type-descr+Output
   , ICmptFieldTypeDescrOutp
@@ -17,6 +21,7 @@ public class CmptFieldTypeDescrOutp
   public ICmptFieldTypeDescrOutpObject? As_FieldTypeDescrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldTypeDescrOutpObject
   : Schema_field-type-descr+Output
   , ICmptFieldTypeDescrOutpObject

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}+Globals.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp__Globals;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCtgrDscrs
   : GqlpModelBase
   , ItestCtgrDscrs
@@ -14,6 +18,7 @@ public class testCtgrDscrs
   public ItestCtgrDscrsObject? As_CtgrDscrs { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCtgrDscrsObject
   : GqlpModelBase
   , ItestCtgrDscrsObject
@@ -25,6 +30,7 @@ public class testCtgrDscrsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCtgrOutp
   : GqlpModelBase
   , ItestCtgrOutp
@@ -32,6 +38,7 @@ public class testCtgrOutp
   public ItestCtgrOutpObject? As_CtgrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCtgrOutpObject
   : GqlpModelBase
   , ItestCtgrOutpObject
@@ -43,6 +50,7 @@ public class testCtgrOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCtgrOutpDescr
   : GqlpModelBase
   , ItestCtgrOutpDescr
@@ -50,6 +58,7 @@ public class testCtgrOutpDescr
   public ItestCtgrOutpDescrObject? As_CtgrOutpDescr { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCtgrOutpDescrObject
   : GqlpModelBase
   , ItestCtgrOutpDescrObject
@@ -61,6 +70,7 @@ public class testCtgrOutpDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCtgrOutpDict
   : GqlpModelBase
   , ItestCtgrOutpDict
@@ -68,6 +78,7 @@ public class testCtgrOutpDict
   public ItestCtgrOutpDictObject? As_CtgrOutpDict { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCtgrOutpDictObject
   : GqlpModelBase
   , ItestCtgrOutpDictObject
@@ -79,6 +90,7 @@ public class testCtgrOutpDictObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCtgrOutpList
   : GqlpModelBase
   , ItestCtgrOutpList
@@ -86,6 +98,7 @@ public class testCtgrOutpList
   public ItestCtgrOutpListObject? As_CtgrOutpList { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCtgrOutpListObject
   : GqlpModelBase
   , ItestCtgrOutpListObject
@@ -97,6 +110,7 @@ public class testCtgrOutpListObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCtgrOutpOptl
   : GqlpModelBase
   , ItestCtgrOutpOptl
@@ -104,6 +118,7 @@ public class testCtgrOutpOptl
   public ItestCtgrOutpOptlObject? As_CtgrOutpOptl { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCtgrOutpOptlObject
   : GqlpModelBase
   , ItestCtgrOutpOptlObject
@@ -115,6 +130,7 @@ public class testCtgrOutpOptlObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDescr
   : GqlpModelBase
   , ItestDescr
@@ -122,6 +138,7 @@ public class testDescr
   public ItestDescrObject? As_Descr { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDescrObject
   : GqlpModelBase
   , ItestDescrObject
@@ -133,6 +150,7 @@ public class testDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDescrBcks
   : GqlpModelBase
   , ItestDescrBcks
@@ -140,6 +158,7 @@ public class testDescrBcks
   public ItestDescrBcksObject? As_DescrBcks { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDescrBcksObject
   : GqlpModelBase
   , ItestDescrBcksObject
@@ -151,6 +170,7 @@ public class testDescrBcksObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDescrBtwn
   : GqlpModelBase
   , ItestDescrBtwn
@@ -158,6 +178,7 @@ public class testDescrBtwn
   public ItestDescrBtwnObject? As_DescrBtwn { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDescrBtwnObject
   : GqlpModelBase
   , ItestDescrBtwnObject
@@ -169,6 +190,7 @@ public class testDescrBtwnObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDescrCmpl
   : GqlpModelBase
   , ItestDescrCmpl
@@ -176,6 +198,7 @@ public class testDescrCmpl
   public ItestDescrCmplObject? As_DescrCmpl { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDescrCmplObject
   : GqlpModelBase
   , ItestDescrCmplObject
@@ -187,6 +210,7 @@ public class testDescrCmplObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDescrDbl
   : GqlpModelBase
   , ItestDescrDbl
@@ -194,6 +218,7 @@ public class testDescrDbl
   public ItestDescrDblObject? As_DescrDbl { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDescrDblObject
   : GqlpModelBase
   , ItestDescrDblObject
@@ -205,6 +230,7 @@ public class testDescrDblObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDescrSngl
   : GqlpModelBase
   , ItestDescrSngl
@@ -212,6 +238,7 @@ public class testDescrSngl
   public ItestDescrSnglObject? As_DescrSngl { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDescrSnglObject
   : GqlpModelBase
   , ItestDescrSnglObject
@@ -223,6 +250,7 @@ public class testDescrSnglObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDscrs
   : GqlpModelBase
   , ItestDscrs
@@ -230,6 +258,7 @@ public class testDscrs
   public ItestDscrsObject? As_Dscrs { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDscrsObject
   : GqlpModelBase
   , ItestDscrsObject
@@ -241,6 +270,7 @@ public class testDscrsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testInDrctParamDict
   : GqlpModelBase
   , ItestInDrctParamDict
@@ -248,6 +278,7 @@ public class testInDrctParamDict
   public ItestInDrctParamDictObject? As_InDrctParamDict { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testInDrctParamDictObject
   : GqlpModelBase
   , ItestInDrctParamDictObject
@@ -259,6 +290,7 @@ public class testInDrctParamDictObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testInDrctParamIn
   : GqlpModelBase
   , ItestInDrctParamIn
@@ -266,6 +298,7 @@ public class testInDrctParamIn
   public ItestInDrctParamInObject? As_InDrctParamIn { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testInDrctParamInObject
   : GqlpModelBase
   , ItestInDrctParamInObject
@@ -277,6 +310,7 @@ public class testInDrctParamInObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testInDrctParamList
   : GqlpModelBase
   , ItestInDrctParamList
@@ -284,6 +318,7 @@ public class testInDrctParamList
   public ItestInDrctParamListObject? As_InDrctParamList { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testInDrctParamListObject
   : GqlpModelBase
   , ItestInDrctParamListObject
@@ -295,6 +330,7 @@ public class testInDrctParamListObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testInDrctParamOpt
   : GqlpModelBase
   , ItestInDrctParamOpt
@@ -302,6 +338,7 @@ public class testInDrctParamOpt
   public ItestInDrctParamOptObject? As_InDrctParamOpt { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testInDrctParamOptObject
   : GqlpModelBase
   , ItestInDrctParamOptObject
@@ -313,6 +350,7 @@ public class testInDrctParamOptObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprCtgr
   : GqlpModelBase
   , ItestCatOprCtgr
@@ -320,6 +358,7 @@ public class testCatOprCtgr
   public ItestCatOprCtgrObject? As_CatOprCtgr { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprCtgrObject
   : GqlpModelBase
   , ItestCatOprCtgrObject
@@ -331,6 +370,7 @@ public class testCatOprCtgrObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprDmn
   : GqlpModelBase
   , ItestCatOprDmn
@@ -338,6 +378,7 @@ public class testCatOprDmn
   public ItestCatOprDmnObject? As_CatOprDmn { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprDmnObject
   : GqlpModelBase
   , ItestCatOprDmnObject
@@ -349,6 +390,7 @@ public class testCatOprDmnObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprDmnArg
   : GqlpModelBase
   , ItestCatOprDmnArg
@@ -356,6 +398,7 @@ public class testCatOprDmnArg
   public ItestCatOprDmnArgObject? As_CatOprDmnArg { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprDmnArgObject
   : GqlpModelBase
   , ItestCatOprDmnArgObject
@@ -367,6 +410,7 @@ public class testCatOprDmnArgObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprDmnMods
   : GqlpModelBase
   , ItestCatOprDmnMods
@@ -374,6 +418,7 @@ public class testCatOprDmnMods
   public ItestCatOprDmnModsObject? As_CatOprDmnMods { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprDmnModsObject
   : GqlpModelBase
   , ItestCatOprDmnModsObject
@@ -385,6 +430,7 @@ public class testCatOprDmnModsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprDmnVar
   : GqlpModelBase
   , ItestCatOprDmnVar
@@ -392,6 +438,7 @@ public class testCatOprDmnVar
   public ItestCatOprDmnVarObject? As_CatOprDmnVar { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprDmnVarObject
   : GqlpModelBase
   , ItestCatOprDmnVarObject
@@ -403,6 +450,7 @@ public class testCatOprDmnVarObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprSlct
   : GqlpModelBase
   , ItestCatOprSlct
@@ -410,6 +458,7 @@ public class testCatOprSlct
   public ItestCatOprSlctObject? As_CatOprSlct { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprSlctObject
   : GqlpModelBase
   , ItestCatOprSlctObject
@@ -430,6 +479,7 @@ public class testCatOprSlctObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAddrOprSlct
   : GqlpModelBase
   , ItestAddrOprSlct
@@ -437,6 +487,7 @@ public class testAddrOprSlct
   public ItestAddrOprSlctObject? As_AddrOprSlct { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAddrOprSlctObject
   : GqlpModelBase
   , ItestAddrOprSlctObject
@@ -457,6 +508,7 @@ public class testAddrOprSlctObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprSlctInln
   : GqlpModelBase
   , ItestCatOprSlctInln
@@ -464,6 +516,7 @@ public class testCatOprSlctInln
   public ItestCatOprSlctInlnObject? As_CatOprSlctInln { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprSlctInlnObject
   : GqlpModelBase
   , ItestCatOprSlctInlnObject
@@ -484,6 +537,7 @@ public class testCatOprSlctInlnObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAddrOprSlctInln
   : GqlpModelBase
   , ItestAddrOprSlctInln
@@ -493,6 +547,7 @@ public class testAddrOprSlctInln
   public ItestAddrOprSlctInlnObject? As_AddrOprSlctInln { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAddrOprSlctInlnObject
   : GqlpModelBase
   , ItestAddrOprSlctInlnObject
@@ -504,6 +559,7 @@ public class testAddrOprSlctInlnObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFullOprSlctInln
   : GqlpModelBase
   , ItestFullOprSlctInln
@@ -511,6 +567,7 @@ public class testFullOprSlctInln
   public ItestFullOprSlctInlnObject? As_FullOprSlctInln { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFullOprSlctInlnObject
   : GqlpModelBase
   , ItestFullOprSlctInlnObject
@@ -531,6 +588,7 @@ public class testFullOprSlctInlnObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprSlctMods
   : GqlpModelBase
   , ItestCatOprSlctMods
@@ -538,6 +596,7 @@ public class testCatOprSlctMods
   public ItestCatOprSlctModsObject? As_CatOprSlctMods { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprSlctModsObject
   : GqlpModelBase
   , ItestCatOprSlctModsObject
@@ -558,6 +617,7 @@ public class testCatOprSlctModsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAddrOprSlctMods
   : GqlpModelBase
   , ItestAddrOprSlctMods
@@ -565,6 +625,7 @@ public class testAddrOprSlctMods
   public ItestAddrOprSlctModsObject? As_AddrOprSlctMods { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAddrOprSlctModsObject
   : GqlpModelBase
   , ItestAddrOprSlctModsObject
@@ -585,6 +646,7 @@ public class testAddrOprSlctModsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprSlctSprd
   : GqlpModelBase
   , ItestCatOprSlctSprd
@@ -592,6 +654,7 @@ public class testCatOprSlctSprd
   public ItestCatOprSlctSprdObject? As_CatOprSlctSprd { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCatOprSlctSprdObject
   : GqlpModelBase
   , ItestCatOprSlctSprdObject
@@ -612,6 +675,7 @@ public class testCatOprSlctSprdObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAddrOprSlctSprd
   : GqlpModelBase
   , ItestAddrOprSlctSprd
@@ -619,6 +683,7 @@ public class testAddrOprSlctSprd
   public ItestAddrOprSlctSprdObject? As_AddrOprSlctSprd { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAddrOprSlctSprdObject
   : GqlpModelBase
   , ItestAddrOprSlctSprdObject

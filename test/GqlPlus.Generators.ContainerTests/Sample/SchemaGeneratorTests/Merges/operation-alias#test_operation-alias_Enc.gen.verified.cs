@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}operation-alias.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_alias;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testOpEncoder : IEncoder<ItestOpObject>
 {
   public IGqlpValue Encode(ItestOpObject input)
@@ -15,9 +19,10 @@ internal class testOpEncoder : IEncoder<ItestOpObject>
   internal static testOpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_operation_aliasEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_operation_aliasEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_operation_aliasEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_operation_aliasEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestOpObject>(testOpEncoder.Factory);
 }

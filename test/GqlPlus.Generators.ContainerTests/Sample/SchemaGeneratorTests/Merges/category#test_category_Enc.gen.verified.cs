@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}category.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_category;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCtgrEncoder : IEncoder<ItestCtgrObject>
 {
   public IGqlpValue Encode(ItestCtgrObject input)
@@ -15,9 +19,10 @@ internal class testCtgrEncoder : IEncoder<ItestCtgrObject>
   internal static testCtgrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_categoryEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_categoryEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_categoryEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_categoryEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCtgrObject>(testCtgrEncoder.Factory);
 }

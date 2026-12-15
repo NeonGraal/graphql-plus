@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-parent-string-dom+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_string_dom_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcPrntStrDomDual
   : testFieldGnrcPrntStrDomDual<ItestDomGnrcPrntStrDomDual>
   , ItestGnrcPrntStrDomDual
@@ -14,6 +18,7 @@ public class testGnrcPrntStrDomDual
   public ItestGnrcPrntStrDomDualObject? As_GnrcPrntStrDomDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcPrntStrDomDualObject
   : testFieldGnrcPrntStrDomDualObject<ItestDomGnrcPrntStrDomDual>
   , ItestGnrcPrntStrDomDualObject
@@ -26,6 +31,7 @@ public class testGnrcPrntStrDomDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFieldGnrcPrntStrDomDual<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntStrDomDual<TRef>
@@ -33,6 +39,7 @@ public class testFieldGnrcPrntStrDomDual<TRef>
   public ItestFieldGnrcPrntStrDomDualObject<TRef>? As_FieldGnrcPrntStrDomDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFieldGnrcPrntStrDomDualObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntStrDomDualObject<TRef>
@@ -47,6 +54,7 @@ public class testFieldGnrcPrntStrDomDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDomGnrcPrntStrDomDual
   : GqlpDomainString
   , ItestDomGnrcPrntStrDomDual

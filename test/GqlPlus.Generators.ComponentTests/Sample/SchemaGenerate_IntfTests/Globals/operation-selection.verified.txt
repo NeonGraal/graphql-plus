@@ -16,17 +16,22 @@ output AddrOprSlct {
 // Generated from Schema operation-selection
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_operation-selection, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_selection;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprSlct
   : Schema_operation-selection
 {
   ICmptCatOprSlctObject? As_CatOprSlct { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCatOprSlctObject
   : Schema_operation-selection
 {
@@ -35,12 +40,14 @@ public interface ICmptCatOprSlctObject
   ICmptAddrOprSlct Address { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAddrOprSlct
   : Schema_operation-selection
 {
   ICmptAddrOprSlctObject? As_AddrOprSlct { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAddrOprSlctObject
   : Schema_operation-selection
 {

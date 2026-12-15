@@ -5,11 +5,15 @@ output FieldSmplOutp { field: Number }
 // Generated from Schema field-simple+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-simple+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_simple_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFieldSmplOutpEncoder : IEncoder<ICmptFieldSmplOutpObject>
 {
   public IGqlpValue Encode(ICmptFieldSmplOutpObject input)
@@ -19,9 +23,10 @@ internal class CmptFieldSmplOutpEncoder : IEncoder<ICmptFieldSmplOutpObject>
   internal static CmptFieldSmplOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_simple_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_field_simple_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_field_simple_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_field_simple_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptFieldSmplOutpObject>(CmptFieldSmplOutpEncoder.Factory);
 }

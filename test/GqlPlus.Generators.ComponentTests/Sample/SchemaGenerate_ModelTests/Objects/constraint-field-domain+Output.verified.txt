@@ -7,11 +7,15 @@ domain DomCnstFieldDmnOutp { String /\w+/ }
 // Generated from Schema constraint-field-domain+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-field-domain+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_domain_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCnstFieldDmnOutp
   : CmptRefCnstFieldDmnOutp<ICmptDomCnstFieldDmnOutp>
   , ICmptCnstFieldDmnOutp
@@ -19,6 +23,7 @@ public class CmptCnstFieldDmnOutp
   public ICmptCnstFieldDmnOutpObject? As_CnstFieldDmnOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCnstFieldDmnOutpObject
   : CmptRefCnstFieldDmnOutpObject<ICmptDomCnstFieldDmnOutp>
   , ICmptCnstFieldDmnOutpObject
@@ -31,6 +36,7 @@ public class CmptCnstFieldDmnOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefCnstFieldDmnOutp<TRef>
   : Schema_constraint-field-domain+Output
   , ICmptRefCnstFieldDmnOutp<TRef>
@@ -38,6 +44,7 @@ public class CmptRefCnstFieldDmnOutp<TRef>
   public ICmptRefCnstFieldDmnOutpObject<TRef>? As_RefCnstFieldDmnOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefCnstFieldDmnOutpObject<TRef>
   : Schema_constraint-field-domain+Output
   , ICmptRefCnstFieldDmnOutpObject<TRef>
@@ -52,6 +59,7 @@ public class CmptRefCnstFieldDmnOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDomCnstFieldDmnOutp
   : GqlpDomainString
   , ICmptDomCnstFieldDmnOutp

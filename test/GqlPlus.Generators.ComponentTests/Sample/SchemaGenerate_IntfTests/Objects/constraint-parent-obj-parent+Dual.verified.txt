@@ -8,22 +8,28 @@ dual AltCnstPrntObjPrntDual { :PrntCnstPrntObjPrntDual alt: Number }
 // Generated from Schema constraint-parent-obj-parent+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-parent-obj-parent+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_obj_parent_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntObjPrntDual
   : ICmptRefCnstPrntObjPrntDual<ICmptAltCnstPrntObjPrntDual>
 {
   ICmptCnstPrntObjPrntDualObject? As_CnstPrntObjPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntObjPrntDualObject
   : ICmptRefCnstPrntObjPrntDualObject<ICmptAltCnstPrntObjPrntDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntObjPrntDual<TRef>
   : Schema_constraint-parent-obj-parent+Dual
 {
@@ -31,11 +37,13 @@ public interface ICmptRefCnstPrntObjPrntDual<TRef>
   ICmptRefCnstPrntObjPrntDualObject<TRef>? As_RefCnstPrntObjPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntObjPrntDualObject<TRef>
   : Schema_constraint-parent-obj-parent+Dual
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntObjPrntDual
   : Schema_constraint-parent-obj-parent+Dual
 {
@@ -43,17 +51,20 @@ public interface ICmptPrntCnstPrntObjPrntDual
   ICmptPrntCnstPrntObjPrntDualObject? As_PrntCnstPrntObjPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntObjPrntDualObject
   : Schema_constraint-parent-obj-parent+Dual
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntObjPrntDual
   : ICmptPrntCnstPrntObjPrntDual
 {
   ICmptAltCnstPrntObjPrntDualObject? As_AltCnstPrntObjPrntDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntObjPrntDualObject
   : ICmptPrntCnstPrntObjPrntDualObject
 {

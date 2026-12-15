@@ -6,6 +6,9 @@ output CtgrOutpDict { }
 // Generated from Schema category-output-dict
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_category-output-dict, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Category ctgrOutpDict

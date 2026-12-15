@@ -6,15 +6,20 @@ input AltAltModParamInp { alt: Number | String }
 // Generated from Schema alt-mod-param+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-mod-param+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_mod_param_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltModParamInpDecoder<TMod>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltAltModParamInpDecoder : NullDecoder<ICmptAltAltModParamInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -22,9 +27,10 @@ internal class CmptAltAltModParamInpDecoder : NullDecoder<ICmptAltAltModParamInp
   internal static CmptAltAltModParamInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_alt_mod_param_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_alt_mod_param_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_alt_mod_param_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_alt_mod_param_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptAltAltModParamInpObject>(CmptAltAltModParamInpDecoder.Factory);
 }

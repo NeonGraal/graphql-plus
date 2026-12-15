@@ -5,11 +5,15 @@ input GnrcPrntDescrInp<$type:_Dual> { :"Parent comment"$type }
 // Generated from Schema generic-parent-descr+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-parent-descr+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_descr_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDescrInp<TType>
   : Schema_generic-parent-descr+Input
 {
@@ -17,6 +21,7 @@ public interface ICmptGnrcPrntDescrInp<TType>
   ICmptGnrcPrntDescrInpObject<TType>? As_GnrcPrntDescrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntDescrInpObject<TType>
   : Schema_generic-parent-descr+Input
 {

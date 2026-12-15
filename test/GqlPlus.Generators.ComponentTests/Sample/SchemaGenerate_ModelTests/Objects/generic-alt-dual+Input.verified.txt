@@ -7,11 +7,15 @@ dual AltGnrcAltDualInp { alt: Number | String }
 // Generated from Schema generic-alt-dual+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-alt-dual+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_dual_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcAltDualInp
   : Schema_generic-alt-dual+Input
   , ICmptGnrcAltDualInp
@@ -20,6 +24,7 @@ public class CmptGnrcAltDualInp
   public ICmptGnrcAltDualInpObject? As_GnrcAltDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcAltDualInpObject
   : Schema_generic-alt-dual+Input
   , ICmptGnrcAltDualInpObject
@@ -31,6 +36,7 @@ public class CmptGnrcAltDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcAltDualInp<TRef>
   : Schema_generic-alt-dual+Input
   , ICmptRefGnrcAltDualInp<TRef>
@@ -39,6 +45,7 @@ public class CmptRefGnrcAltDualInp<TRef>
   public ICmptRefGnrcAltDualInpObject<TRef>? As_RefGnrcAltDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcAltDualInpObject<TRef>
   : Schema_generic-alt-dual+Input
   , ICmptRefGnrcAltDualInpObject<TRef>
@@ -50,6 +57,7 @@ public class CmptRefGnrcAltDualInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltGnrcAltDualInp
   : Schema_generic-alt-dual+Input
   , ICmptAltGnrcAltDualInp
@@ -58,6 +66,7 @@ public class CmptAltGnrcAltDualInp
   public ICmptAltGnrcAltDualInpObject? As_AltGnrcAltDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltGnrcAltDualInpObject
   : Schema_generic-alt-dual+Input
   , ICmptAltGnrcAltDualInpObject

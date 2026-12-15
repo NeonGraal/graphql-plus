@@ -7,11 +7,15 @@ domain RegexDmnNmbrPrnt { Number 3> }
 // Generated from Schema domain-number-parent
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-number-parent, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_number_parent;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnNmbrPrntEncoder : IEncoder<ICmptDmnNmbrPrnt>
 {
   public IGqlpValue Encode(ICmptDmnNmbrPrnt input)
@@ -20,6 +24,7 @@ internal class CmptDmnNmbrPrntEncoder : IEncoder<ICmptDmnNmbrPrnt>
   internal static CmptDmnNmbrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnNmbrPrntEncoder : IEncoder<ICmptPrntDmnNmbrPrnt>
 {
   public IGqlpValue Encode(ICmptPrntDmnNmbrPrnt input)
@@ -28,6 +33,7 @@ internal class CmptPrntDmnNmbrPrntEncoder : IEncoder<ICmptPrntDmnNmbrPrnt>
   internal static CmptPrntDmnNmbrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRegexDmnNmbrPrntEncoder : IEncoder<ICmptRegexDmnNmbrPrnt>
 {
   public IGqlpValue Encode(ICmptRegexDmnNmbrPrnt input)
@@ -36,10 +42,11 @@ internal class CmptRegexDmnNmbrPrntEncoder : IEncoder<ICmptRegexDmnNmbrPrnt>
   internal static CmptRegexDmnNmbrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_number_parentEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_domain_number_parentEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_domain_number_parentEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_domain_number_parentEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptDmnNmbrPrnt>(CmptDmnNmbrPrntEncoder.Factory)
       .AddEncoder<ICmptPrntDmnNmbrPrnt>(CmptPrntDmnNmbrPrntEncoder.Factory)
       .AddEncoder<ICmptRegexDmnNmbrPrnt>(CmptRegexDmnNmbrPrntEncoder.Factory);

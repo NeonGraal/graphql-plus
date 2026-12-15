@@ -5,11 +5,15 @@ input InpFieldNmbrDescr { field: "Test" "Descr" Number = 42 }
 // Generated from Schema input-field-Number-descr
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_input-field-Number-descr, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_input_field_Number_descr;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptInpFieldNmbrDescrDecoder : NullDecoder<ICmptInpFieldNmbrDescrObject>
 {
   public decimal Field { get; set; } = default!;
@@ -17,9 +21,10 @@ internal class CmptInpFieldNmbrDescrDecoder : NullDecoder<ICmptInpFieldNmbrDescr
   internal static CmptInpFieldNmbrDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_input_field_Number_descrDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_input_field_Number_descrDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_input_field_Number_descrDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_input_field_Number_descrDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptInpFieldNmbrDescrObject>(CmptInpFieldNmbrDescrDecoder.Factory);
 }

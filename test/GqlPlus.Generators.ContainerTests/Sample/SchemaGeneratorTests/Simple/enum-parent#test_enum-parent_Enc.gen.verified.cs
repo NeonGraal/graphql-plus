@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}enum-parent.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_enum_parent;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumPrntEncoder : IEncoder<testEnumPrnt>
 {
   public IGqlpValue Encode(testEnumPrnt input)
@@ -15,6 +19,7 @@ internal class testEnumPrntEncoder : IEncoder<testEnumPrnt>
   internal static testEnumPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntEnumPrntEncoder : IEncoder<testPrntEnumPrnt>
 {
   public IGqlpValue Encode(testPrntEnumPrnt input)
@@ -23,10 +28,11 @@ internal class testPrntEnumPrntEncoder : IEncoder<testPrntEnumPrnt>
   internal static testPrntEnumPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_enum_parentEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_enum_parentEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_enum_parentEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_enum_parentEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<testEnumPrnt>(testEnumPrntEncoder.Factory)
       .AddEncoder<testPrntEnumPrnt>(testPrntEnumPrntEncoder.Factory);
 }

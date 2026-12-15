@@ -6,11 +6,15 @@ enum PrntEnumPrntDup { prnt_enumPrntDup[enumPrntDup] }
 // Generated from Schema enum-parent-dup
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_enum-parent-dup, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_enum_parent_dup;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumPrntDupDecoder : NullDecoder<CmptEnumPrntDup>
 {
   public string prnt_enumPrntDup { get; set; } = default!;
@@ -20,6 +24,7 @@ internal class CmptEnumPrntDupDecoder : NullDecoder<CmptEnumPrntDup>
   internal static CmptEnumPrntDupDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntEnumPrntDupDecoder : NullDecoder<CmptPrntEnumPrntDup>
 {
   public string prnt_enumPrntDup { get; set; } = default!;
@@ -28,10 +33,11 @@ internal class CmptPrntEnumPrntDupDecoder : NullDecoder<CmptPrntEnumPrntDup>
   internal static CmptPrntEnumPrntDupDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_enum_parent_dupDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_enum_parent_dupDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_enum_parent_dupDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_enum_parent_dupDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<CmptEnumPrntDup>(CmptEnumPrntDupDecoder.Factory)
       .AddDecoder<CmptPrntEnumPrntDup>(CmptPrntEnumPrntDupDecoder.Factory);
 }

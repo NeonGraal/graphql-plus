@@ -6,17 +6,22 @@ input ObjInp { }
 // Generated from Schema object+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjInp
   : Schema_object+Input
 {
   ICmptObjInpObject? As_ObjInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjInpObject
   : Schema_object+Input
 {

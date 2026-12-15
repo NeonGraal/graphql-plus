@@ -2,34 +2,42 @@
 // Generated from {CurrentDirectory}constraint-field-domain+Dual.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_domain_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstFieldDmnDual
   : ItestRefCnstFieldDmnDual<ItestDomCnstFieldDmnDual>
 {
   ItestCnstFieldDmnDualObject? As_CnstFieldDmnDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCnstFieldDmnDualObject
   : ItestRefCnstFieldDmnDualObject<ItestDomCnstFieldDmnDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefCnstFieldDmnDual<TRef>
   : IGqlpInterfaceBase
 {
   ItestRefCnstFieldDmnDualObject<TRef>? As_RefCnstFieldDmnDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefCnstFieldDmnDualObject<TRef>
   : IGqlpInterfaceBase
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestDomCnstFieldDmnDual
   : IGqlpDomainString
 {

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-parent-param-parent+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_param_parent_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcPrntParamPrntDual
   : testRefGnrcPrntParamPrntDual<ItestAltGnrcPrntParamPrntDual>
   , ItestGnrcPrntParamPrntDual
@@ -14,6 +18,7 @@ public class testGnrcPrntParamPrntDual
   public ItestGnrcPrntParamPrntDualObject? As_GnrcPrntParamPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcPrntParamPrntDualObject
   : testRefGnrcPrntParamPrntDualObject<ItestAltGnrcPrntParamPrntDual>
   , ItestGnrcPrntParamPrntDualObject
@@ -25,6 +30,7 @@ public class testGnrcPrntParamPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcPrntParamPrntDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamPrntDual<TRef>
@@ -33,6 +39,7 @@ public class testRefGnrcPrntParamPrntDual<TRef>
   public ItestRefGnrcPrntParamPrntDualObject<TRef>? As_RefGnrcPrntParamPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcPrntParamPrntDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamPrntDualObject<TRef>
@@ -44,6 +51,7 @@ public class testRefGnrcPrntParamPrntDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltGnrcPrntParamPrntDual
   : GqlpModelBase
   , ItestAltGnrcPrntParamPrntDual
@@ -52,6 +60,7 @@ public class testAltGnrcPrntParamPrntDual
   public ItestAltGnrcPrntParamPrntDualObject? As_AltGnrcPrntParamPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltGnrcPrntParamPrntDualObject
   : GqlpModelBase
   , ItestAltGnrcPrntParamPrntDualObject

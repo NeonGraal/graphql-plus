@@ -5,11 +5,15 @@ input GnrcAltInp<$type:String> { | $type }
 // Generated from Schema generic-alt+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-alt+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcAltInp<TType>
   : Schema_generic-alt+Input
   , ICmptGnrcAltInp<TType>
@@ -18,6 +22,7 @@ public class CmptGnrcAltInp<TType>
   public ICmptGnrcAltInpObject<TType>? As_GnrcAltInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcAltInpObject<TType>
   : Schema_generic-alt+Input
   , ICmptGnrcAltInpObject<TType>

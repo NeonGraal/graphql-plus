@@ -6,16 +6,21 @@ domain PrntDmnStrPrntDescr { String /b+/ }
 // Generated from Schema domain-string-parent-descr
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_domain-string-parent-descr, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_string_parent_descr;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDmnStrPrntDescr
   : ICmptPrntDmnStrPrntDescr
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDmnStrPrntDescr
   : IGqlpDomainString
 {

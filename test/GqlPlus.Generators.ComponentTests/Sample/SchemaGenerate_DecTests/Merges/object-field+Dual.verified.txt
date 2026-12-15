@@ -7,11 +7,15 @@ dual FldObjFieldDual { }
 // Generated from Schema object-field+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-field+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_field_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjFieldDualDecoder : NullDecoder<ICmptObjFieldDualObject>
 {
   public ICmptFldObjFieldDual Field { get; set; } = default!;
@@ -19,16 +23,18 @@ internal class CmptObjFieldDualDecoder : NullDecoder<ICmptObjFieldDualObject>
   internal static CmptObjFieldDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFldObjFieldDualDecoder : NullDecoder<ICmptFldObjFieldDualObject>
 {
 
   internal static CmptFldObjFieldDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_object_field_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_object_field_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_object_field_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_object_field_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptObjFieldDualObject>(CmptObjFieldDualDecoder.Factory)
       .AddDecoder<ICmptFldObjFieldDualObject>(CmptFldObjFieldDualDecoder.Factory);
 }

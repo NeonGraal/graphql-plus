@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}parent-alt+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_alt_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntAltOutp
   : testRefPrntAltOutp
   , ItestPrntAltOutp
@@ -15,6 +19,7 @@ public class testPrntAltOutp
   public ItestPrntAltOutpObject? As_PrntAltOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntAltOutpObject
   : testRefPrntAltOutpObject
   , ItestPrntAltOutpObject
@@ -27,6 +32,7 @@ public class testPrntAltOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefPrntAltOutp
   : GqlpModelBase
   , ItestRefPrntAltOutp
@@ -35,6 +41,7 @@ public class testRefPrntAltOutp
   public ItestRefPrntAltOutpObject? As_RefPrntAltOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefPrntAltOutpObject
   : GqlpModelBase
   , ItestRefPrntAltOutpObject

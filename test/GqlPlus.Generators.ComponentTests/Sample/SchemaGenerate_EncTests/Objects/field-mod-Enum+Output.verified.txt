@@ -6,11 +6,15 @@ enum EnumFieldModEnumOutp { value }
 // Generated from Schema field-mod-Enum+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-mod-Enum+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_mod_Enum_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFieldModEnumOutpEncoder : IEncoder<ICmptFieldModEnumOutpObject>
 {
   public IGqlpValue Encode(ICmptFieldModEnumOutpObject input)
@@ -19,6 +23,7 @@ internal class CmptFieldModEnumOutpEncoder : IEncoder<ICmptFieldModEnumOutpObjec
   internal static CmptFieldModEnumOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumFieldModEnumOutpEncoder : IEncoder<CmptEnumFieldModEnumOutp>
 {
   public IGqlpValue Encode(CmptEnumFieldModEnumOutp input)
@@ -27,10 +32,11 @@ internal class CmptEnumFieldModEnumOutpEncoder : IEncoder<CmptEnumFieldModEnumOu
   internal static CmptEnumFieldModEnumOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_mod_Enum_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_field_mod_Enum_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_field_mod_Enum_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_field_mod_Enum_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptFieldModEnumOutpObject>(CmptFieldModEnumOutpEncoder.Factory)
       .AddEncoder<CmptEnumFieldModEnumOutp>(CmptEnumFieldModEnumOutpEncoder.Factory);
 }

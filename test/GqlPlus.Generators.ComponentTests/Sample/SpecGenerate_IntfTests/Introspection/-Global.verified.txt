@@ -140,11 +140,15 @@ output _Setting {
 // Generated from Spec -Global
 //   with GeneratorOption: BaseType: Interface, BaseName: Spec_-Global, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Global;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_AndType
   : ICmpt_Named
 {
@@ -152,12 +156,14 @@ public interface ICmpt_AndType
   ICmpt_AndTypeObject? As__AndType { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_AndTypeObject
   : ICmpt_NamedObject
 {
   ICmpt_Type Type { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_Categories
   : ICmpt_AndType
 {
@@ -165,18 +171,21 @@ public interface ICmpt_Categories
   ICmpt_CategoriesObject? As__Categories { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_CategoriesObject
   : ICmpt_AndTypeObject
 {
   ICmpt_Category Category { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_Category
   : ICmpt_Aliased
 {
   ICmpt_CategoryObject? As__Category { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_CategoryObject
   : ICmpt_AliasedObject
 {
@@ -185,6 +194,7 @@ public interface ICmpt_CategoryObject
   ICollection<ICmpt_Modifiers> Modifiers { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum Cmpt_Resolution
 {
   Parallel,
@@ -192,6 +202,7 @@ public enum Cmpt_Resolution
   Single,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_Directives
   : ICmpt_AndType
 {
@@ -199,18 +210,21 @@ public interface ICmpt_Directives
   ICmpt_DirectivesObject? As__Directives { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DirectivesObject
   : ICmpt_AndTypeObject
 {
   ICmpt_Directive Directive { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_Directive
   : ICmpt_Aliased
 {
   ICmpt_DirectiveObject? As__Directive { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_DirectiveObject
   : ICmpt_AliasedObject
 {
@@ -219,6 +233,7 @@ public interface ICmpt_DirectiveObject
   IDictionary<Cmpt_Location, GqlpUnit> Locations { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum Cmpt_Location
 {
   Operation,
@@ -229,6 +244,7 @@ public enum Cmpt_Location
   Fragment,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_Operations
   : ICmpt_AndType
 {
@@ -236,30 +252,35 @@ public interface ICmpt_Operations
   ICmpt_OperationsObject? As__Operations { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OperationsObject
   : ICmpt_AndTypeObject
 {
   ICmpt_Operation Operation { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpDirectives
   : ICmpt_Named
 {
   ICmpt_OpDirectivesObject? As__OpDirectives { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpDirectivesObject
   : ICmpt_NamedObject
 {
   ICollection<ICmpt_OpDirective> Directives { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_Operation
   : ICmpt_Aliased
 {
   ICmpt_OperationObject? As__Operation { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OperationObject
   : ICmpt_AliasedObject
 {
@@ -272,12 +293,14 @@ public interface ICmpt_OperationObject
   ICollection<ICmpt_Modifiers> Modifiers { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpVariable
   : ICmpt_OpDirectives
 {
   ICmpt_OpVariableObject? As__OpVariable { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpVariableObject
   : ICmpt_OpDirectivesObject
 {
@@ -286,30 +309,35 @@ public interface ICmpt_OpVariableObject
   GqlpValue? DefaultValue { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpDirective
   : ICmpt_Named
 {
   ICmpt_OpDirectiveObject? As__OpDirective { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpDirectiveObject
   : ICmpt_NamedObject
 {
   ICmpt_OpArgument? Argument { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpFragment
   : ICmpt_OpDirectives
 {
   ICmpt_OpFragmentObject? As__OpFragment { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpFragmentObject
   : ICmpt_OpDirectivesObject
 {
   ICmpt_TypeRef<ICmpt_TypeKind> Type { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpArgument
   : Spec_-Global
 {
@@ -319,11 +347,13 @@ public interface ICmpt_OpArgument
   ICmpt_OpArgumentObject? As__OpArgument { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpArgumentObject
   : Spec_-Global
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpArgValue
   : Spec_-Global
 {
@@ -331,12 +361,14 @@ public interface ICmpt_OpArgValue
   ICmpt_OpArgValueObject? As__OpArgValue { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpArgValueObject
   : Spec_-Global
 {
   ICmpt_Name Variable { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpArgList
   : Spec_-Global
 {
@@ -344,11 +376,13 @@ public interface ICmpt_OpArgList
   ICmpt_OpArgListObject? As__OpArgList { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpArgListObject
   : Spec_-Global
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpArgMap
   : Spec_-Global
 {
@@ -356,6 +390,7 @@ public interface ICmpt_OpArgMap
   ICmpt_OpArgMapObject? As__OpArgMap { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpArgMapObject
   : Spec_-Global
 {
@@ -363,12 +398,14 @@ public interface ICmpt_OpArgMapObject
   ICmpt_Name ByVariable { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpResult
   : Spec_-Global
 {
   ICmpt_OpResultObject? As__OpResult { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpResultObject
   : Spec_-Global
 {
@@ -376,11 +413,13 @@ public interface ICmpt_OpResultObject
   ICmpt_OpArgument? Argument { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_Path
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpSelection
   : Spec_-Global
 {
@@ -390,17 +429,20 @@ public interface ICmpt_OpSelection
   ICmpt_OpSelectionObject? As__OpSelection { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpSelectionObject
   : Spec_-Global
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOpSelectionBase
   : Spec_-Global
 {
   ICmptOpSelectionBaseObject? As_OpSelectionBase { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOpSelectionBaseObject
   : Spec_-Global
 {
@@ -408,12 +450,14 @@ public interface ICmptOpSelectionBaseObject
   ICollection<ICmpt_Modifiers> Modifiers { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpField
   : ICmptOpSelectionBase
 {
   ICmpt_OpFieldObject? As__OpField { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpFieldObject
   : ICmptOpSelectionBaseObject
 {
@@ -422,36 +466,42 @@ public interface ICmpt_OpFieldObject
   ICmpt_OpArgument? Argument { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpInline
   : ICmptOpSelectionBase
 {
   ICmpt_OpInlineObject? As__OpInline { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpInlineObject
   : ICmptOpSelectionBaseObject
 {
   ICmpt_TypeRef<ICmpt_TypeKind>? Type { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpSpread
   : ICmptOpSelectionBase
 {
   ICmpt_OpSpreadObject? As__OpSpread { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_OpSpreadObject
   : ICmptOpSelectionBaseObject
 {
   string Fragment { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_Setting
   : ICmpt_Named
 {
   ICmpt_SettingObject? As__Setting { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmpt_SettingObject
   : ICmpt_NamedObject
 {

@@ -6,17 +6,22 @@ output ObjOutp { }
 // Generated from Schema object+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjOutp
   : Schema_object+Output
 {
   ICmptObjOutpObject? As_ObjOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjOutpObject
   : Schema_object+Output
 {

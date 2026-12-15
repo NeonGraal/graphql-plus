@@ -7,34 +7,42 @@ domain DomGnrcPrntStrDomOutp { string /\w+/ }
 // Generated from Schema generic-parent-string-dom+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-parent-string-dom+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_string_dom_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntStrDomOutp
   : ICmptFieldGnrcPrntStrDomOutp<ICmptDomGnrcPrntStrDomOutp>
 {
   ICmptGnrcPrntStrDomOutpObject? As_GnrcPrntStrDomOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcPrntStrDomOutpObject
   : ICmptFieldGnrcPrntStrDomOutpObject<ICmptDomGnrcPrntStrDomOutp>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntStrDomOutp<TRef>
   : Schema_generic-parent-string-dom+Output
 {
   ICmptFieldGnrcPrntStrDomOutpObject<TRef>? As_FieldGnrcPrntStrDomOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldGnrcPrntStrDomOutpObject<TRef>
   : Schema_generic-parent-string-dom+Output
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomGnrcPrntStrDomOutp
   : IGqlpDomainString
 {

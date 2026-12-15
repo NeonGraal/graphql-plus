@@ -6,17 +6,22 @@ output ObjCnstOutp<$type:String> { str: $type }
 // Generated from Schema object-constraint+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-constraint+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_constraint_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjCnstOutp<TType>
   : Schema_object-constraint+Output
 {
   ICmptObjCnstOutpObject<TType>? As_ObjCnstOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptObjCnstOutpObject<TType>
   : Schema_object-constraint+Output
 {

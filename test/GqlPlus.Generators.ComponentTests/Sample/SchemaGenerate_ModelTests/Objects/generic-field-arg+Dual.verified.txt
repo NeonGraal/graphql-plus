@@ -6,11 +6,15 @@ dual RefGnrcFieldArgDual<$ref:String> { | $ref }
 // Generated from Schema generic-field-arg+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-field-arg+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_field_arg_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcFieldArgDual<TType>
   : Schema_generic-field-arg+Dual
   , ICmptGnrcFieldArgDual<TType>
@@ -18,6 +22,7 @@ public class CmptGnrcFieldArgDual<TType>
   public ICmptGnrcFieldArgDualObject<TType>? As_GnrcFieldArgDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcFieldArgDualObject<TType>
   : Schema_generic-field-arg+Dual
   , ICmptGnrcFieldArgDualObject<TType>
@@ -32,6 +37,7 @@ public class CmptGnrcFieldArgDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcFieldArgDual<TRef>
   : Schema_generic-field-arg+Dual
   , ICmptRefGnrcFieldArgDual<TRef>
@@ -40,6 +46,7 @@ public class CmptRefGnrcFieldArgDual<TRef>
   public ICmptRefGnrcFieldArgDualObject<TRef>? As_RefGnrcFieldArgDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefGnrcFieldArgDualObject<TRef>
   : Schema_generic-field-arg+Dual
   , ICmptRefGnrcFieldArgDualObject<TRef>

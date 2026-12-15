@@ -6,11 +6,15 @@ enum EnumFieldValueDescrDual { fieldValueDescrDual }
 // Generated from Schema field-value-descr+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-value-descr+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_value_descr_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFieldValueDescrDualEncoder : IEncoder<ICmptFieldValueDescrDualObject>
 {
   public IGqlpValue Encode(ICmptFieldValueDescrDualObject input)
@@ -20,6 +24,7 @@ internal class CmptFieldValueDescrDualEncoder : IEncoder<ICmptFieldValueDescrDua
   internal static CmptFieldValueDescrDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumFieldValueDescrDualEncoder : IEncoder<CmptEnumFieldValueDescrDual>
 {
   public IGqlpValue Encode(CmptEnumFieldValueDescrDual input)
@@ -28,10 +33,11 @@ internal class CmptEnumFieldValueDescrDualEncoder : IEncoder<CmptEnumFieldValueD
   internal static CmptEnumFieldValueDescrDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_value_descr_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_field_value_descr_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_field_value_descr_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_field_value_descr_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptFieldValueDescrDualObject>(CmptFieldValueDescrDualEncoder.Factory)
       .AddEncoder<CmptEnumFieldValueDescrDual>(CmptEnumFieldValueDescrDualEncoder.Factory);
 }

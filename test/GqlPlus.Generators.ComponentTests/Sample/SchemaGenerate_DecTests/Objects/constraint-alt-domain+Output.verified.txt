@@ -7,20 +7,25 @@ domain DomCnstAltDmnOutp { String /\w+/ }
 // Generated from Schema constraint-alt-domain+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-alt-domain+Output, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_domain_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDomCnstAltDmnOutpDecoder : NullDecoder<ICmptDomCnstAltDmnOutp>
 {
 
   internal static CmptDomCnstAltDmnOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_alt_domain_OutputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_alt_domain_OutputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_alt_domain_OutputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_alt_domain_OutputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptDomCnstAltDmnOutp>(CmptDomCnstAltDmnOutpDecoder.Factory);
 }

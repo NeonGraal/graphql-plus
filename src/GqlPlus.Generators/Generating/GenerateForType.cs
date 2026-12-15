@@ -29,6 +29,7 @@ internal abstract class GenerateForType<TType>
     GenerateDelegate? tail = null)
   {
     context.Write("");
+    context.WriteAttribute();
     head(ast, context);
     context.Write("{");
     foreach (TItem item in members(ast, context)) {

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-parent-enum+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_parent_enum_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCnstPrntEnumInp
   : GqlpModelBase
   , ItestCnstPrntEnumInp
@@ -15,6 +19,7 @@ public class testCnstPrntEnumInp
   public ItestCnstPrntEnumInpObject? As_CnstPrntEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testCnstPrntEnumInpObject
   : GqlpModelBase
   , ItestCnstPrntEnumInpObject
@@ -26,6 +31,7 @@ public class testCnstPrntEnumInpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefCnstPrntEnumInp<TType>
   : GqlpModelBase
   , ItestRefCnstPrntEnumInp<TType>
@@ -33,6 +39,7 @@ public class testRefCnstPrntEnumInp<TType>
   public ItestRefCnstPrntEnumInpObject<TType>? As_RefCnstPrntEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefCnstPrntEnumInpObject<TType>
   : GqlpModelBase
   , ItestRefCnstPrntEnumInpObject<TType>

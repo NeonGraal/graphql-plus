@@ -26,63 +26,78 @@ dual _Any { }
 // Generated from Spec Schema
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Schema, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Schema;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ReqDecoder<TT>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_OptDecoder<TT>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ListDecoder<TT>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_DictDecoder<TK,TT>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_MapDecoder<TT>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_ArrayDecoder<TT>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_IfElseDecoder<TT>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_SetDecoder<TK>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_MaskDecoder<TK>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class Cmpt_KeyDecoder : NullDecoder<ICmpt_Key>
 {
 
   internal static Cmpt_KeyDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class objectDecoder : NullDecoder<objectObject>
 {
 
   internal static objectDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Spec_SchemaDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Spec_SchemaDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Spec_SchemaDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Spec_SchemaDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmpt_Key>(Cmpt_KeyDecoder.Factory)
       .AddDecoder<objectObject>(objectDecoder.Factory);
 }

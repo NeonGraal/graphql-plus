@@ -7,11 +7,15 @@ input InOutpParam { param: Number | String }
 // Generated from Schema output-param
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_output-param, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_param;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptOutpParam
   : Schema_output-param
   , ICmptOutpParam
@@ -19,6 +23,7 @@ public class CmptOutpParam
   public ICmptOutpParamObject? As_OutpParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptOutpParamObject
   : Schema_output-param
   , ICmptOutpParamObject
@@ -34,6 +39,7 @@ public class CmptOutpParamObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFldOutpParam
   : Schema_output-param
   , ICmptFldOutpParam
@@ -41,6 +47,7 @@ public class CmptFldOutpParam
   public ICmptFldOutpParamObject? As_FldOutpParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFldOutpParamObject
   : Schema_output-param
   , ICmptFldOutpParamObject
@@ -52,6 +59,7 @@ public class CmptFldOutpParamObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptInOutpParam
   : Schema_output-param
   , ICmptInOutpParam
@@ -60,6 +68,7 @@ public class CmptInOutpParam
   public ICmptInOutpParamObject? As_InOutpParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptInOutpParamObject
   : Schema_output-param
   , ICmptInOutpParamObject

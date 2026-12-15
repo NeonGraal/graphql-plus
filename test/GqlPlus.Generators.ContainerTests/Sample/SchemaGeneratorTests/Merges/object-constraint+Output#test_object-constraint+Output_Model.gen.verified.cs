@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}object-constraint+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_constraint_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testObjCnstOutp<TType>
   : GqlpModelBase
   , ItestObjCnstOutp<TType>
@@ -14,6 +18,7 @@ public class testObjCnstOutp<TType>
   public ItestObjCnstOutpObject<TType>? As_ObjCnstOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testObjCnstOutpObject<TType>
   : GqlpModelBase
   , ItestObjCnstOutpObject<TType>

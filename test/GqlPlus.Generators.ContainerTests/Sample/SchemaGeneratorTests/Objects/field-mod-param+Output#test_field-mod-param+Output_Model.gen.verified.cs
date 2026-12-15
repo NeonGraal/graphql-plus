@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field-mod-param+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_mod_param_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFieldModParamOutp<TMod>
   : GqlpModelBase
   , ItestFieldModParamOutp<TMod>
@@ -14,6 +18,7 @@ public class testFieldModParamOutp<TMod>
   public ItestFieldModParamOutpObject<TMod>? As_FieldModParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFieldModParamOutpObject<TMod>
   : GqlpModelBase
   , ItestFieldModParamOutpObject<TMod>
@@ -28,6 +33,7 @@ public class testFieldModParamOutpObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFldFieldModParamOutp
   : GqlpModelBase
   , ItestFldFieldModParamOutp
@@ -36,6 +42,7 @@ public class testFldFieldModParamOutp
   public ItestFldFieldModParamOutpObject? As_FldFieldModParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFldFieldModParamOutpObject
   : GqlpModelBase
   , ItestFldFieldModParamOutpObject

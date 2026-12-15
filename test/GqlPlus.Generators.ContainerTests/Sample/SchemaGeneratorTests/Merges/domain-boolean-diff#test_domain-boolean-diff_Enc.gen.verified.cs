@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-boolean-diff.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_boolean_diff;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnBoolDiffEncoder : IEncoder<ItestDmnBoolDiff>
 {
   public IGqlpValue Encode(ItestDmnBoolDiff input)
@@ -15,9 +19,10 @@ internal class testDmnBoolDiffEncoder : IEncoder<ItestDmnBoolDiff>
   internal static testDmnBoolDiffEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_boolean_diffEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_boolean_diffEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_boolean_diffEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_boolean_diffEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnBoolDiff>(testDmnBoolDiffEncoder.Factory);
 }

@@ -7,17 +7,22 @@ enum PrntDmnEnumExclPrnt { prnt_dmnEnumExclPrnt dmnEnumExclPrntPrnt }
 // Generated from Schema domain-enum-exclude-parent
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-enum-exclude-parent, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_exclude_parent;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumExclPrntDecoder : NullDecoder<ICmptDmnEnumExclPrnt>
 {
 
   internal static CmptDmnEnumExclPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumExclPrntDecoder : NullDecoder<CmptEnumDmnEnumExclPrnt>
 {
   public string prnt_dmnEnumExclPrnt { get; set; } = default!;
@@ -28,6 +33,7 @@ internal class CmptEnumDmnEnumExclPrntDecoder : NullDecoder<CmptEnumDmnEnumExclP
   internal static CmptEnumDmnEnumExclPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntDmnEnumExclPrntDecoder : NullDecoder<CmptPrntDmnEnumExclPrnt>
 {
   public string prnt_dmnEnumExclPrnt { get; set; } = default!;
@@ -36,10 +42,11 @@ internal class CmptPrntDmnEnumExclPrntDecoder : NullDecoder<CmptPrntDmnEnumExclP
   internal static CmptPrntDmnEnumExclPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_enum_exclude_parentDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_domain_enum_exclude_parentDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_exclude_parentDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_exclude_parentDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptDmnEnumExclPrnt>(CmptDmnEnumExclPrntDecoder.Factory)
       .AddDecoder<CmptEnumDmnEnumExclPrnt>(CmptEnumDmnEnumExclPrntDecoder.Factory)
       .AddDecoder<CmptPrntDmnEnumExclPrnt>(CmptPrntDmnEnumExclPrntDecoder.Factory);

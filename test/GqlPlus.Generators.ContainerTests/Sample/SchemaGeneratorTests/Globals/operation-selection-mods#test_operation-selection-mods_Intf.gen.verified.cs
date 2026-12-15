@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}operation-selection-mods.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_selection_mods;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCatOprSlctMods
   : IGqlpInterfaceBase
 {
   ItestCatOprSlctModsObject? As_CatOprSlctMods { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCatOprSlctModsObject
   : IGqlpInterfaceBase
 {
@@ -21,12 +26,14 @@ public interface ItestCatOprSlctModsObject
   ItestAddrOprSlctMods Address { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAddrOprSlctMods
   : IGqlpInterfaceBase
 {
   ItestAddrOprSlctModsObject? As_AddrOprSlctMods { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAddrOprSlctModsObject
   : IGqlpInterfaceBase
 {

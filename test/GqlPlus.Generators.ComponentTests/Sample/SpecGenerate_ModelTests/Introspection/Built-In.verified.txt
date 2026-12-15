@@ -27,11 +27,15 @@ dual _Modifier<$modifierKind:_ModifierKind> {
 // Generated from Spec Built-In
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Built-In, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Built_In;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Collections
   : Spec_Built-In
   , ICmpt_Collections
@@ -42,6 +46,7 @@ public class Cmpt_Collections
   public ICmpt_CollectionsObject? As__Collections { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_CollectionsObject
   : Spec_Built-In
   , ICmpt_CollectionsObject
@@ -53,6 +58,7 @@ public class Cmpt_CollectionsObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ModifierKeyed<TModifierKind>
   : Cmpt_Modifier<TModifierKind>
   , ICmpt_ModifierKeyed<TModifierKind>
@@ -60,6 +66,7 @@ public class Cmpt_ModifierKeyed<TModifierKind>
   public ICmpt_ModifierKeyedObject<TModifierKind>? As__ModifierKeyed { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ModifierKeyedObject<TModifierKind>
   : Cmpt_ModifierObject<TModifierKind>
   , ICmpt_ModifierKeyedObject<TModifierKind>
@@ -78,6 +85,7 @@ public class Cmpt_ModifierKeyedObject<TModifierKind>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Modifiers
   : Spec_Built-In
   , ICmpt_Modifiers
@@ -88,6 +96,7 @@ public class Cmpt_Modifiers
   public ICmpt_ModifiersObject? As__Modifiers { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ModifiersObject
   : Spec_Built-In
   , ICmpt_ModifiersObject
@@ -99,6 +108,7 @@ public class Cmpt_ModifiersObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_Modifier<TModifierKind>
   : Spec_Built-In
   , ICmpt_Modifier<TModifierKind>
@@ -106,6 +116,7 @@ public class Cmpt_Modifier<TModifierKind>
   public ICmpt_ModifierObject<TModifierKind>? As__Modifier { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_ModifierObject<TModifierKind>
   : Spec_Built-In
   , ICmpt_ModifierObject<TModifierKind>

@@ -7,11 +7,15 @@ input AltGnrcPrntParamPrntInp { alt: Number | String }
 // Generated from Schema generic-parent-param-parent+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-param-parent+Input, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_param_parent_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptGnrcPrntParamPrntInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptGnrcPrntParamPrntInpObject>
@@ -23,12 +27,14 @@ internal class CmptGnrcPrntParamPrntInpEncoder(
   internal static CmptGnrcPrntParamPrntInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefGnrcPrntParamPrntInpEncoder<TRef> : IEncoder<ICmptRefGnrcPrntParamPrntInpObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefGnrcPrntParamPrntInpObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltGnrcPrntParamPrntInpEncoder : IEncoder<ICmptAltGnrcPrntParamPrntInpObject>
 {
   public IGqlpValue Encode(ICmptAltGnrcPrntParamPrntInpObject input)
@@ -38,10 +44,11 @@ internal class CmptAltGnrcPrntParamPrntInpEncoder : IEncoder<ICmptAltGnrcPrntPar
   internal static CmptAltGnrcPrntParamPrntInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_parent_param_parent_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_generic_parent_param_parent_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_generic_parent_param_parent_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_generic_parent_param_parent_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptGnrcPrntParamPrntInpObject>(CmptGnrcPrntParamPrntInpEncoder.Factory)
       .AddEncoder<ICmptAltGnrcPrntParamPrntInpObject>(CmptAltGnrcPrntParamPrntInpEncoder.Factory);
 }

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-number-range.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_number_range;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnNmbrRangeEncoder : IEncoder<ItestDmnNmbrRange>
 {
   public IGqlpValue Encode(ItestDmnNmbrRange input)
@@ -15,6 +19,7 @@ internal class testDmnNmbrRangeEncoder : IEncoder<ItestDmnNmbrRange>
   internal static testDmnNmbrRangeEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRegexDmnNmbrRangeEncoder : IEncoder<ItestRegexDmnNmbrRange>
 {
   public IGqlpValue Encode(ItestRegexDmnNmbrRange input)
@@ -23,10 +28,11 @@ internal class testRegexDmnNmbrRangeEncoder : IEncoder<ItestRegexDmnNmbrRange>
   internal static testRegexDmnNmbrRangeEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_number_rangeEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_number_rangeEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_number_rangeEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_number_rangeEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnNmbrRange>(testDmnNmbrRangeEncoder.Factory)
       .AddEncoder<ItestRegexDmnNmbrRange>(testRegexDmnNmbrRangeEncoder.Factory);
 }

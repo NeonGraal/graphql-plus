@@ -6,16 +6,21 @@ domain PrntDmnBoolPrnt { Boolean true }
 // Generated from Schema domain-bool-parent
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_domain-bool-parent, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_bool_parent;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDmnBoolPrnt
   : ICmptPrntDmnBoolPrnt
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDmnBoolPrnt
   : IGqlpDomainBoolean
 {

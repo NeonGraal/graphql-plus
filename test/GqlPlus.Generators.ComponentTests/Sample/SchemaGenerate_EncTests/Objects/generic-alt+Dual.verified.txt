@@ -5,11 +5,15 @@ dual GnrcAltDual<$type:String> { | $type }
 // Generated from Schema generic-alt+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-alt+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptGnrcAltDualEncoder<TType> : IEncoder<ICmptGnrcAltDualObject<TType>>
 {
   public IGqlpValue Encode(ICmptGnrcAltDualObject<TType> input)

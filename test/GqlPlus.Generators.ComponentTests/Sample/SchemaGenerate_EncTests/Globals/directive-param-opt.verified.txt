@@ -6,11 +6,15 @@ input InDrctParamOpt { }
 // Generated from Schema directive-param-opt
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_directive-param-opt, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_directive_param_opt;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptInDrctParamOptEncoder : IEncoder<ICmptInDrctParamOptObject>
 {
   public IGqlpValue Encode(ICmptInDrctParamOptObject input)
@@ -19,9 +23,10 @@ internal class CmptInDrctParamOptEncoder : IEncoder<ICmptInDrctParamOptObject>
   internal static CmptInDrctParamOptEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_directive_param_optEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_directive_param_optEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_directive_param_optEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_directive_param_optEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptInDrctParamOptObject>(CmptInDrctParamOptEncoder.Factory);
 }

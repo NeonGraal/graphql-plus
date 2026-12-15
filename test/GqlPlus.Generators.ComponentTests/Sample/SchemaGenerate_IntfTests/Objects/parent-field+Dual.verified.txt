@@ -6,23 +6,29 @@ dual RefPrntFieldDual { parent: Number | String }
 // Generated from Schema parent-field+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_parent-field+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_field_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntFieldDual
   : ICmptRefPrntFieldDual
 {
   ICmptPrntFieldDualObject? As_PrntFieldDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntFieldDualObject
   : ICmptRefPrntFieldDualObject
 {
   decimal Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntFieldDual
   : Schema_parent-field+Dual
 {
@@ -30,6 +36,7 @@ public interface ICmptRefPrntFieldDual
   ICmptRefPrntFieldDualObject? As_RefPrntFieldDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefPrntFieldDualObject
   : Schema_parent-field+Dual
 {

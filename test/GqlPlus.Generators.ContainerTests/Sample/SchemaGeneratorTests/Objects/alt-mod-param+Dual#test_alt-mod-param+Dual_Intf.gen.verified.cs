@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt-mod-param+Dual.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_mod_param_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltModParamDual<TMod>
   : IGqlpInterfaceBase
 {
@@ -14,11 +18,13 @@ public interface ItestAltModParamDual<TMod>
   ItestAltModParamDualObject<TMod>? As_AltModParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltModParamDualObject<TMod>
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltAltModParamDual
   : IGqlpInterfaceBase
 {
@@ -26,6 +32,7 @@ public interface ItestAltAltModParamDual
   ItestAltAltModParamDualObject? As_AltAltModParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltAltModParamDualObject
   : IGqlpInterfaceBase
 {

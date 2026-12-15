@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt-descr+Dual.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_descr_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltDescrDual
   : IGqlpInterfaceBase
 {
@@ -14,6 +18,7 @@ public interface ItestAltDescrDual
   ItestAltDescrDualObject? As_AltDescrDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltDescrDualObject
   : IGqlpInterfaceBase
 {

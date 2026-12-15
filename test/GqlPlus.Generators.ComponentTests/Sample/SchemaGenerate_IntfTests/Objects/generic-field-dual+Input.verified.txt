@@ -7,23 +7,29 @@ dual AltGnrcFieldDualInp { alt: Number | String }
 // Generated from Schema generic-field-dual+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-field-dual+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_field_dual_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldDualInp
   : Schema_generic-field-dual+Input
 {
   ICmptGnrcFieldDualInpObject? As_GnrcFieldDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldDualInpObject
   : Schema_generic-field-dual+Input
 {
   ICmptRefGnrcFieldDualInp<ICmptAltGnrcFieldDualInp> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldDualInp<TRef>
   : Schema_generic-field-dual+Input
 {
@@ -31,11 +37,13 @@ public interface ICmptRefGnrcFieldDualInp<TRef>
   ICmptRefGnrcFieldDualInpObject<TRef>? As_RefGnrcFieldDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldDualInpObject<TRef>
   : Schema_generic-field-dual+Input
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldDualInp
   : Schema_generic-field-dual+Input
 {
@@ -43,6 +51,7 @@ public interface ICmptAltGnrcFieldDualInp
   ICmptAltGnrcFieldDualInpObject? As_AltGnrcFieldDualInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldDualInpObject
   : Schema_generic-field-dual+Input
 {

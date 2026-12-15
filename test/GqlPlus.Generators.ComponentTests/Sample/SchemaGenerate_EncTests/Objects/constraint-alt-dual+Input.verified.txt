@@ -8,11 +8,15 @@ input AltCnstAltDualInp { :PrntCnstAltDualInp alt: Number }
 // Generated from Schema constraint-alt-dual+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-alt-dual+Input, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_dual_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstAltDualInpEncoder : IEncoder<ICmptCnstAltDualInpObject>
 {
   public IGqlpValue Encode(ICmptCnstAltDualInpObject input)
@@ -21,12 +25,14 @@ internal class CmptCnstAltDualInpEncoder : IEncoder<ICmptCnstAltDualInpObject>
   internal static CmptCnstAltDualInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstAltDualInpEncoder<TRef> : IEncoder<ICmptRefCnstAltDualInpObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefCnstAltDualInpObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntCnstAltDualInpEncoder : IEncoder<ICmptPrntCnstAltDualInpObject>
 {
   public IGqlpValue Encode(ICmptPrntCnstAltDualInpObject input)
@@ -35,6 +41,7 @@ internal class CmptPrntCnstAltDualInpEncoder : IEncoder<ICmptPrntCnstAltDualInpO
   internal static CmptPrntCnstAltDualInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltCnstAltDualInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptAltCnstAltDualInpObject>
@@ -47,10 +54,11 @@ internal class CmptAltCnstAltDualInpEncoder(
   internal static CmptAltCnstAltDualInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Schema_constraint_alt_dual_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_alt_dual_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_alt_dual_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_alt_dual_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstAltDualInpObject>(CmptCnstAltDualInpEncoder.Factory)
       .AddEncoder<ICmptPrntCnstAltDualInpObject>(CmptPrntCnstAltDualInpEncoder.Factory)
       .AddEncoder<ICmptAltCnstAltDualInpObject>(CmptAltCnstAltDualInpEncoder.Factory);

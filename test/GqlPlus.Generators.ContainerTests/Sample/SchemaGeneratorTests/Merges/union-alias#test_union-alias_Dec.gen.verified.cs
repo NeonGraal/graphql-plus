@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}union-alias.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_union_alias;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testUnionAliasDecoder : NullDecoder<ItestUnionAlias>
 {
   public Boolean AsBoolean { get; set; } = default!;
@@ -15,9 +19,10 @@ internal class testUnionAliasDecoder : NullDecoder<ItestUnionAlias>
   internal static testUnionAliasDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_union_aliasDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_union_aliasDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_union_aliasDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_union_aliasDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestUnionAlias>(testUnionAliasDecoder.Factory);
 }

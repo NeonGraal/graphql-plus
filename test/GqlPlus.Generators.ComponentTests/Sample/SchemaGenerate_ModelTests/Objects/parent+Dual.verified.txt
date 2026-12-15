@@ -6,11 +6,15 @@ dual RefPrntDual { parent: Number | String }
 // Generated from Schema parent+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntDual
   : CmptRefPrntDual
   , ICmptPrntDual
@@ -18,6 +22,7 @@ public class CmptPrntDual
   public ICmptPrntDualObject? As_PrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntDualObject
   : CmptRefPrntDualObject
   , ICmptPrntDualObject
@@ -30,6 +35,7 @@ public class CmptPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefPrntDual
   : Schema_parent+Dual
   , ICmptRefPrntDual
@@ -38,6 +44,7 @@ public class CmptRefPrntDual
   public ICmptRefPrntDualObject? As_RefPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefPrntDualObject
   : Schema_parent+Dual
   , ICmptRefPrntDualObject

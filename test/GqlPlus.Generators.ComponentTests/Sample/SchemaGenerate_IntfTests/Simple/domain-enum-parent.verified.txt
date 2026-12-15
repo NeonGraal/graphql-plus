@@ -7,23 +7,29 @@ enum EnumDmnEnumPrnt { enum_dmnEnumPrnt prnt_dmnEnumPrnt }
 // Generated from Schema domain-enum-parent
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_domain-enum-parent, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_parent;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDmnEnumPrnt
   : ICmptPrntDmnEnumPrnt
 {
   new CmptEnumDmnEnumPrnt? Value { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntDmnEnumPrnt
   : IGqlpDomainEnum
 {
   new CmptEnumDmnEnumPrnt? Value { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumDmnEnumPrnt
 {
   enum_dmnEnumPrnt,

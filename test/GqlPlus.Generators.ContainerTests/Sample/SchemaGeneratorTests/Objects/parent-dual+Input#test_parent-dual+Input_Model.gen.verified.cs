@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}parent-dual+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_dual_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntDualInp
   : testRefPrntDualInp
   , ItestPrntDualInp
@@ -14,6 +18,7 @@ public class testPrntDualInp
   public ItestPrntDualInpObject? As_PrntDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntDualInpObject
   : testRefPrntDualInpObject
   , ItestPrntDualInpObject
@@ -26,6 +31,7 @@ public class testPrntDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefPrntDualInp
   : GqlpModelBase
   , ItestRefPrntDualInp
@@ -34,6 +40,7 @@ public class testRefPrntDualInp
   public ItestRefPrntDualInpObject? As_RefPrntDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefPrntDualInpObject
   : GqlpModelBase
   , ItestRefPrntDualInpObject

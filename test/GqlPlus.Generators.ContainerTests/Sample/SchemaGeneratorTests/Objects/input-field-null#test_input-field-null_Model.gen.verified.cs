@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}input-field-null.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_input_field_null;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testInpFieldNull
   : GqlpModelBase
   , ItestInpFieldNull
@@ -14,6 +18,7 @@ public class testInpFieldNull
   public ItestInpFieldNullObject? As_InpFieldNull { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testInpFieldNullObject
   : GqlpModelBase
   , ItestInpFieldNullObject
@@ -26,6 +31,7 @@ public class testInpFieldNullObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFldInpFieldNull
   : GqlpModelBase
   , ItestFldInpFieldNull
@@ -33,6 +39,7 @@ public class testFldInpFieldNull
   public ItestFldInpFieldNullObject? As_FldInpFieldNull { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testFldInpFieldNullObject
   : GqlpModelBase
   , ItestFldInpFieldNullObject

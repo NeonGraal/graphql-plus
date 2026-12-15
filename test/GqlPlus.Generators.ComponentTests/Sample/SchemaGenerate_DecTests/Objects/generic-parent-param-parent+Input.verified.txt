@@ -7,21 +7,27 @@ input AltGnrcPrntParamPrntInp { alt: Number | String }
 // Generated from Schema generic-parent-param-parent+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-param-parent+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_param_parent_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptGnrcPrntParamPrntInpDecoder : NullDecoder<ICmptGnrcPrntParamPrntInpObject>
 {
 
   internal static CmptGnrcPrntParamPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefGnrcPrntParamPrntInpDecoder<TRef>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltGnrcPrntParamPrntInpDecoder : NullDecoder<ICmptAltGnrcPrntParamPrntInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -29,10 +35,11 @@ internal class CmptAltGnrcPrntParamPrntInpDecoder : NullDecoder<ICmptAltGnrcPrnt
   internal static CmptAltGnrcPrntParamPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_parent_param_parent_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_generic_parent_param_parent_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_generic_parent_param_parent_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_generic_parent_param_parent_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptGnrcPrntParamPrntInpObject>(CmptGnrcPrntParamPrntInpDecoder.Factory)
       .AddDecoder<ICmptAltGnrcPrntParamPrntInpObject>(CmptAltGnrcPrntParamPrntInpDecoder.Factory);
 }

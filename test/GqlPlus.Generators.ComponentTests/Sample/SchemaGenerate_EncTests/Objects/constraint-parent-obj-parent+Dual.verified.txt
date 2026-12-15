@@ -8,11 +8,15 @@ dual AltCnstPrntObjPrntDual { :PrntCnstPrntObjPrntDual alt: Number }
 // Generated from Schema constraint-parent-obj-parent+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-parent-obj-parent+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_obj_parent_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstPrntObjPrntDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptCnstPrntObjPrntDualObject>
@@ -24,12 +28,14 @@ internal class CmptCnstPrntObjPrntDualEncoder(
   internal static CmptCnstPrntObjPrntDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstPrntObjPrntDualEncoder<TRef> : IEncoder<ICmptRefCnstPrntObjPrntDualObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefCnstPrntObjPrntDualObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntCnstPrntObjPrntDualEncoder : IEncoder<ICmptPrntCnstPrntObjPrntDualObject>
 {
   public IGqlpValue Encode(ICmptPrntCnstPrntObjPrntDualObject input)
@@ -38,6 +44,7 @@ internal class CmptPrntCnstPrntObjPrntDualEncoder : IEncoder<ICmptPrntCnstPrntOb
   internal static CmptPrntCnstPrntObjPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltCnstPrntObjPrntDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptAltCnstPrntObjPrntDualObject>
@@ -50,10 +57,11 @@ internal class CmptAltCnstPrntObjPrntDualEncoder(
   internal static CmptAltCnstPrntObjPrntDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Schema_constraint_parent_obj_parent_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_parent_obj_parent_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_parent_obj_parent_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_parent_obj_parent_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstPrntObjPrntDualObject>(CmptCnstPrntObjPrntDualEncoder.Factory)
       .AddEncoder<ICmptPrntCnstPrntObjPrntDualObject>(CmptPrntCnstPrntObjPrntDualEncoder.Factory)
       .AddEncoder<ICmptAltCnstPrntObjPrntDualObject>(CmptAltCnstPrntObjPrntDualEncoder.Factory);

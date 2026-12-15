@@ -6,11 +6,15 @@ output RefPrntAltOutp {  parent: Number | String }
 // Generated from Schema parent-alt+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent-alt+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_alt_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntAltOutp
   : CmptRefPrntAltOutp
   , ICmptPrntAltOutp
@@ -19,6 +23,7 @@ public class CmptPrntAltOutp
   public ICmptPrntAltOutpObject? As_PrntAltOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntAltOutpObject
   : CmptRefPrntAltOutpObject
   , ICmptPrntAltOutpObject
@@ -31,6 +36,7 @@ public class CmptPrntAltOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefPrntAltOutp
   : Schema_parent-alt+Output
   , ICmptRefPrntAltOutp
@@ -39,6 +45,7 @@ public class CmptRefPrntAltOutp
   public ICmptRefPrntAltOutpObject? As_RefPrntAltOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefPrntAltOutpObject
   : Schema_parent-alt+Output
   , ICmptRefPrntAltOutpObject

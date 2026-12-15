@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}object-alt-enum+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_alt_enum_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testObjAltEnumOutp
   : GqlpModelBase
   , ItestObjAltEnumOutp
@@ -16,6 +20,7 @@ public class testObjAltEnumOutp
   public ItestObjAltEnumOutpObject? As_ObjAltEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testObjAltEnumOutpObject
   : GqlpModelBase
   , ItestObjAltEnumOutpObject

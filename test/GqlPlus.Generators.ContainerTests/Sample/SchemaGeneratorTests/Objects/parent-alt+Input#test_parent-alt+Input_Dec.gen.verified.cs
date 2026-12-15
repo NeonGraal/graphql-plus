@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}parent-alt+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_alt_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntAltInpDecoder : NullDecoder<ItestPrntAltInpObject>
 {
 
   internal static testPrntAltInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefPrntAltInpDecoder : NullDecoder<ItestRefPrntAltInpObject>
 {
   public decimal Parent { get; set; } = default!;
@@ -20,10 +25,11 @@ internal class testRefPrntAltInpDecoder : NullDecoder<ItestRefPrntAltInpObject>
   internal static testRefPrntAltInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_parent_alt_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_parent_alt_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_parent_alt_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_parent_alt_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestPrntAltInpObject>(testPrntAltInpDecoder.Factory)
       .AddDecoder<ItestRefPrntAltInpObject>(testRefPrntAltInpDecoder.Factory);
 }

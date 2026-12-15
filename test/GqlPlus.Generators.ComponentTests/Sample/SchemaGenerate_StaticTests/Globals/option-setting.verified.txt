@@ -5,6 +5,9 @@ option Schema { global=true }
 // Generated from Schema option-setting
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_option-setting, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Option Schema

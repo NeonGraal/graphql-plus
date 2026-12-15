@@ -8,11 +8,15 @@ output AltCnstAltObjOutp { :PrntCnstAltObjOutp alt: Number }
 // Generated from Schema constraint-alt-obj+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-alt-obj+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_obj_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstAltObjOutpEncoder : IEncoder<ICmptCnstAltObjOutpObject>
 {
   public IGqlpValue Encode(ICmptCnstAltObjOutpObject input)
@@ -21,12 +25,14 @@ internal class CmptCnstAltObjOutpEncoder : IEncoder<ICmptCnstAltObjOutpObject>
   internal static CmptCnstAltObjOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstAltObjOutpEncoder<TRef> : IEncoder<ICmptRefCnstAltObjOutpObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefCnstAltObjOutpObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntCnstAltObjOutpEncoder : IEncoder<ICmptPrntCnstAltObjOutpObject>
 {
   public IGqlpValue Encode(ICmptPrntCnstAltObjOutpObject input)
@@ -35,6 +41,7 @@ internal class CmptPrntCnstAltObjOutpEncoder : IEncoder<ICmptPrntCnstAltObjOutpO
   internal static CmptPrntCnstAltObjOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltCnstAltObjOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptAltCnstAltObjOutpObject>
@@ -47,10 +54,11 @@ internal class CmptAltCnstAltObjOutpEncoder(
   internal static CmptAltCnstAltObjOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Schema_constraint_alt_obj_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_alt_obj_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_alt_obj_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_alt_obj_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstAltObjOutpObject>(CmptCnstAltObjOutpEncoder.Factory)
       .AddEncoder<ICmptPrntCnstAltObjOutpObject>(CmptPrntCnstAltObjOutpEncoder.Factory)
       .AddEncoder<ICmptAltCnstAltObjOutpObject>(CmptAltCnstAltObjOutpEncoder.Factory);

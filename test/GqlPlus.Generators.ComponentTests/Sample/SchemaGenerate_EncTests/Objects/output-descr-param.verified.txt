@@ -7,11 +7,15 @@ input InOutpDescrParam { param: Number | String }
 // Generated from Schema output-descr-param
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_output-descr-param, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_descr_param;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptOutpDescrParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptOutpDescrParamObject>
@@ -24,6 +28,7 @@ internal class CmptOutpDescrParamEncoder(
   internal static CmptOutpDescrParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFldOutpDescrParamEncoder : IEncoder<ICmptFldOutpDescrParamObject>
 {
   public IGqlpValue Encode(ICmptFldOutpDescrParamObject input)
@@ -32,6 +37,7 @@ internal class CmptFldOutpDescrParamEncoder : IEncoder<ICmptFldOutpDescrParamObj
   internal static CmptFldOutpDescrParamEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptInOutpDescrParamEncoder : IEncoder<ICmptInOutpDescrParamObject>
 {
   public IGqlpValue Encode(ICmptInOutpDescrParamObject input)
@@ -41,10 +47,11 @@ internal class CmptInOutpDescrParamEncoder : IEncoder<ICmptInOutpDescrParamObjec
   internal static CmptInOutpDescrParamEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_output_descr_paramEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_output_descr_paramEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_output_descr_paramEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_output_descr_paramEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptOutpDescrParamObject>(CmptOutpDescrParamEncoder.Factory)
       .AddEncoder<ICmptFldOutpDescrParamObject>(CmptFldOutpDescrParamEncoder.Factory)
       .AddEncoder<ICmptInOutpDescrParamObject>(CmptInOutpDescrParamEncoder.Factory);

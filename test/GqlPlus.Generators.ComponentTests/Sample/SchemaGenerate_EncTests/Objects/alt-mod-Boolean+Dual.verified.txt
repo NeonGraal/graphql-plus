@@ -6,11 +6,15 @@ dual AltAltModBoolDual { alt: Number | String }
 // Generated from Schema alt-mod-Boolean+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-mod-Boolean+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_mod_Boolean_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltModBoolDualEncoder : IEncoder<ICmptAltModBoolDualObject>
 {
   public IGqlpValue Encode(ICmptAltModBoolDualObject input)
@@ -19,6 +23,7 @@ internal class CmptAltModBoolDualEncoder : IEncoder<ICmptAltModBoolDualObject>
   internal static CmptAltModBoolDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltAltModBoolDualEncoder : IEncoder<ICmptAltAltModBoolDualObject>
 {
   public IGqlpValue Encode(ICmptAltAltModBoolDualObject input)
@@ -28,10 +33,11 @@ internal class CmptAltAltModBoolDualEncoder : IEncoder<ICmptAltAltModBoolDualObj
   internal static CmptAltAltModBoolDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_alt_mod_Boolean_DualEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_alt_mod_Boolean_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_alt_mod_Boolean_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_alt_mod_Boolean_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptAltModBoolDualObject>(CmptAltModBoolDualEncoder.Factory)
       .AddEncoder<ICmptAltAltModBoolDualObject>(CmptAltAltModBoolDualEncoder.Factory);
 }

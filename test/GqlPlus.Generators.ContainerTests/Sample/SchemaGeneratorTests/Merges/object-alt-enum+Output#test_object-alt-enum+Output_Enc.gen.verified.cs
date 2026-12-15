@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}object-alt-enum+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_alt_enum_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testObjAltEnumOutpEncoder : IEncoder<ItestObjAltEnumOutpObject>
 {
   public IGqlpValue Encode(ItestObjAltEnumOutpObject input)
@@ -15,9 +19,10 @@ internal class testObjAltEnumOutpEncoder : IEncoder<ItestObjAltEnumOutpObject>
   internal static testObjAltEnumOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_object_alt_enum_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_object_alt_enum_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_object_alt_enum_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_object_alt_enum_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestObjAltEnumOutpObject>(testObjAltEnumOutpEncoder.Factory);
 }

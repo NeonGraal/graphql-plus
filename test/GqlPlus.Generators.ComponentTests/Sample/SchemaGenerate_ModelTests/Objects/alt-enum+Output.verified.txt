@@ -6,11 +6,15 @@ enum EnumAltEnumOutp { altEnumOutp }
 // Generated from Schema alt-enum+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-enum+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_enum_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltEnumOutp
   : Schema_alt-enum+Output
   , ICmptAltEnumOutp
@@ -19,6 +23,7 @@ public class CmptAltEnumOutp
   public ICmptAltEnumOutpObject? As_AltEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptAltEnumOutpObject
   : Schema_alt-enum+Output
   , ICmptAltEnumOutpObject

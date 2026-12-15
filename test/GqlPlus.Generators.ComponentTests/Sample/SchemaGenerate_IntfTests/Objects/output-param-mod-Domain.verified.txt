@@ -7,17 +7,22 @@ domain DomOutpParamModDmn { number 1 < 10 }
 // Generated from Schema output-param-mod-Domain
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_output-param-mod-Domain, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_param_mod_Domain;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamModDmn
   : Schema_output-param-mod-Domain
 {
   ICmptOutpParamModDmnObject? As_OutpParamModDmn { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOutpParamModDmnObject
   : Schema_output-param-mod-Domain
 {
@@ -25,6 +30,7 @@ public interface ICmptOutpParamModDmnObject
   ICmptDomOutpParamModDmn? Field();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamModDmn
   : Schema_output-param-mod-Domain
 {
@@ -32,12 +38,14 @@ public interface ICmptInOutpParamModDmn
   ICmptInOutpParamModDmnObject? As_InOutpParamModDmn { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInOutpParamModDmnObject
   : Schema_output-param-mod-Domain
 {
   decimal Param { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptDomOutpParamModDmn
   : IGqlpDomainNumber
 {

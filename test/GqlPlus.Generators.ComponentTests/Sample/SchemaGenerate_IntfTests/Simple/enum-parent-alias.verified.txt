@@ -6,11 +6,15 @@ enum PrntEnumPrntAlias { prnt_enumPrntAlias }
 // Generated from Schema enum-parent-alias
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_enum-parent-alias, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_enum_parent_alias;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumPrntAlias
 {
   prnt_enumPrntAlias = CmptPrntEnumPrntAlias.prnt_enumPrntAlias,
@@ -19,6 +23,7 @@ public enum CmptEnumPrntAlias
   enumPrntAlias = prnt_enumPrntAlias,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptPrntEnumPrntAlias
 {
   prnt_enumPrntAlias,

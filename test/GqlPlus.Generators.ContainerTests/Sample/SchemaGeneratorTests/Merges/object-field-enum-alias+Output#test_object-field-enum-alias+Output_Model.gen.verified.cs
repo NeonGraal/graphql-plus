@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}object-field-enum-alias+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_field_enum_alias_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testObjFieldEnumAliasOutp
   : GqlpModelBase
   , ItestObjFieldEnumAliasOutp
@@ -14,6 +18,7 @@ public class testObjFieldEnumAliasOutp
   public ItestObjFieldEnumAliasOutpObject? As_ObjFieldEnumAliasOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testObjFieldEnumAliasOutpObject
   : GqlpModelBase
   , ItestObjFieldEnumAliasOutpObject

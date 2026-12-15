@@ -7,11 +7,15 @@ output CatOprDmnArg { }
 // Generated from Schema operation-domain-arg
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_operation-domain-arg, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_domain_arg;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprDmnArg
   : Schema_operation-domain-arg
   , ICmptCatOprDmnArg
@@ -19,6 +23,7 @@ public class CmptCatOprDmnArg
   public ICmptCatOprDmnArgObject? As_CatOprDmnArg { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptCatOprDmnArgObject
   : Schema_operation-domain-arg
   , ICmptCatOprDmnArgObject

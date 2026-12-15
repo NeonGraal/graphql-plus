@@ -6,11 +6,15 @@ enum EnumDmnEnumLabel { dmnEnumLabel }
 // Generated from Schema domain-enum-label
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-enum-label, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_label;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptDmnEnumLabelEncoder : IEncoder<ICmptDmnEnumLabel>
 {
   public IGqlpValue Encode(ICmptDmnEnumLabel input)
@@ -19,6 +23,7 @@ internal class CmptDmnEnumLabelEncoder : IEncoder<ICmptDmnEnumLabel>
   internal static CmptDmnEnumLabelEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumDmnEnumLabelEncoder : IEncoder<CmptEnumDmnEnumLabel>
 {
   public IGqlpValue Encode(CmptEnumDmnEnumLabel input)
@@ -27,10 +32,11 @@ internal class CmptEnumDmnEnumLabelEncoder : IEncoder<CmptEnumDmnEnumLabel>
   internal static CmptEnumDmnEnumLabelEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_enum_labelEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_domain_enum_labelEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_domain_enum_labelEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_domain_enum_labelEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptDmnEnumLabel>(CmptDmnEnumLabelEncoder.Factory)
       .AddEncoder<CmptEnumDmnEnumLabel>(CmptEnumDmnEnumLabelEncoder.Factory);
 }

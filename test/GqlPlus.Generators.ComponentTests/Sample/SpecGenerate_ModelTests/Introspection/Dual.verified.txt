@@ -7,11 +7,15 @@ output _DualField {
 // Generated from Spec Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DualField
   : Cmpt_ObjField<ICmpt_ObjFieldType>
   , ICmpt_DualField
@@ -19,6 +23,7 @@ public class Cmpt_DualField
   public ICmpt_DualFieldObject? As__DualField { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DualFieldObject
   : Cmpt_ObjFieldObject<ICmpt_ObjFieldType>
   , ICmpt_DualFieldObject

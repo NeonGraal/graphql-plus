@@ -5,6 +5,9 @@ option Schema { "Option" "Descr" descr=true }
 // Generated from Schema option-setting-descr
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_option-setting-descr, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Option Schema

@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}operation-selection-inline.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_selection_inline;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCatOprSlctInln
   : IGqlpInterfaceBase
 {
   ItestCatOprSlctInlnObject? As_CatOprSlctInln { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestCatOprSlctInlnObject
   : IGqlpInterfaceBase
 {
@@ -21,6 +26,7 @@ public interface ItestCatOprSlctInlnObject
   ItestAddrOprSlctInln Address { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAddrOprSlctInln
   : IGqlpInterfaceBase
 {
@@ -29,17 +35,20 @@ public interface ItestAddrOprSlctInln
   ItestAddrOprSlctInlnObject? As_AddrOprSlctInln { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAddrOprSlctInlnObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFullOprSlctInln
   : IGqlpInterfaceBase
 {
   ItestFullOprSlctInlnObject? As_FullOprSlctInln { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestFullOprSlctInlnObject
   : IGqlpInterfaceBase
 {

@@ -103,6 +103,9 @@ domain Date { String /\d{4}-\d{2}-\d{2}/ }
 // Generated from GraphQl Samples
 //   with GeneratorOption: BaseType: Other, BaseName: GraphQl_Samples, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Directive include

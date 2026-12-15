@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-bool-parent.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_bool_parent;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnBoolPrntEncoder : IEncoder<ItestDmnBoolPrnt>
 {
   public IGqlpValue Encode(ItestDmnBoolPrnt input)
@@ -15,6 +19,7 @@ internal class testDmnBoolPrntEncoder : IEncoder<ItestDmnBoolPrnt>
   internal static testDmnBoolPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnBoolPrntEncoder : IEncoder<ItestPrntDmnBoolPrnt>
 {
   public IGqlpValue Encode(ItestPrntDmnBoolPrnt input)
@@ -23,10 +28,11 @@ internal class testPrntDmnBoolPrntEncoder : IEncoder<ItestPrntDmnBoolPrnt>
   internal static testPrntDmnBoolPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_bool_parentEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_bool_parentEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_bool_parentEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_bool_parentEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnBoolPrnt>(testDmnBoolPrntEncoder.Factory)
       .AddEncoder<ItestPrntDmnBoolPrnt>(testPrntDmnBoolPrntEncoder.Factory);
 }

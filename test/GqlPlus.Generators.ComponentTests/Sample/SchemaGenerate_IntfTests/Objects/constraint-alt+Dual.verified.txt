@@ -5,11 +5,15 @@ dual CnstAltDual<$type:Number> { | $type }
 // Generated from Schema constraint-alt+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-alt+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDual<TType>
   : Schema_constraint-alt+Dual
 {
@@ -17,6 +21,7 @@ public interface ICmptCnstAltDual<TType>
   ICmptCnstAltDualObject<TType>? As_CnstAltDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstAltDualObject<TType>
   : Schema_constraint-alt+Dual
 {

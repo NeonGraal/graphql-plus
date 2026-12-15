@@ -6,11 +6,15 @@ output RefPrntParamSameOutp<$a:String> { | $a }
 // Generated from Schema parent-param-same+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent-param-same+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_param_same_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntParamSameOutp<TA>
   : CmptRefPrntParamSameOutp<TA>
   , ICmptPrntParamSameOutp<TA>
@@ -18,6 +22,7 @@ public class CmptPrntParamSameOutp<TA>
   public ICmptPrntParamSameOutpObject<TA>? As_PrntParamSameOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptPrntParamSameOutpObject<TA>
   : CmptRefPrntParamSameOutpObject<TA>
   , ICmptPrntParamSameOutpObject<TA>
@@ -32,6 +37,7 @@ public class CmptPrntParamSameOutpObject<TA>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefPrntParamSameOutp<TA>
   : Schema_parent-param-same+Output
   , ICmptRefPrntParamSameOutp<TA>
@@ -40,6 +46,7 @@ public class CmptRefPrntParamSameOutp<TA>
   public ICmptRefPrntParamSameOutpObject<TA>? As_RefPrntParamSameOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptRefPrntParamSameOutpObject<TA>
   : Schema_parent-param-same+Output
   , ICmptRefPrntParamSameOutpObject<TA>

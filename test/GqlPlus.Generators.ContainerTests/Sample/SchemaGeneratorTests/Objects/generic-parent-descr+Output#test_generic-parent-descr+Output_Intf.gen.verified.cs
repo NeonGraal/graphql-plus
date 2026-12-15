@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-parent-descr+Output.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_descr_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestGnrcPrntDescrOutp<TType>
   : IGqlpInterfaceBase
 {
@@ -14,6 +18,7 @@ public interface ItestGnrcPrntDescrOutp<TType>
   ItestGnrcPrntDescrOutpObject<TType>? As_GnrcPrntDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestGnrcPrntDescrOutpObject<TType>
   : IGqlpInterfaceBase
 {

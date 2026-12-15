@@ -6,11 +6,15 @@ output DescrCmpl { }
 // Generated from Schema descr-complex
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_descr-complex, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_descr_complex;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescrCmpl
   : Schema_descr-complex
   , ICmptDescrCmpl
@@ -18,6 +22,7 @@ public class CmptDescrCmpl
   public ICmptDescrCmplObject? As_DescrCmpl { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDescrCmplObject
   : Schema_descr-complex
   , ICmptDescrCmplObject

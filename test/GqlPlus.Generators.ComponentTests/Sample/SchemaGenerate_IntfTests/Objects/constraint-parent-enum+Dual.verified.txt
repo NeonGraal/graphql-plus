@@ -8,11 +8,15 @@ enum ParentCnstPrntEnumDual { parentCnstPrntEnumDual }
 // Generated from Schema constraint-parent-enum+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-parent-enum+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_enum_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntEnumDual
   : Schema_constraint-parent-enum+Dual
 {
@@ -20,29 +24,34 @@ public interface ICmptCnstPrntEnumDual
   ICmptCnstPrntEnumDualObject? As_CnstPrntEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntEnumDualObject
   : Schema_constraint-parent-enum+Dual
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntEnumDual<TType>
   : Schema_constraint-parent-enum+Dual
 {
   ICmptRefCnstPrntEnumDualObject<TType>? As_RefCnstPrntEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntEnumDualObject<TType>
   : Schema_constraint-parent-enum+Dual
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumCnstPrntEnumDual
 {
   parentCnstPrntEnumDual = CmptParentCnstPrntEnumDual.parentCnstPrntEnumDual,
   cnstPrntEnumDual,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptParentCnstPrntEnumDual
 {
   parentCnstPrntEnumDual,

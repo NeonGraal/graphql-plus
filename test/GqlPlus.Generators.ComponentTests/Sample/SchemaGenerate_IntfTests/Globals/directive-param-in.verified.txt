@@ -6,17 +6,22 @@ input InDrctParamIn { }
 // Generated from Schema directive-param-in
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_directive-param-in, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_directive_param_in;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInDrctParamIn
   : Schema_directive-param-in
 {
   ICmptInDrctParamInObject? As_InDrctParamIn { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptInDrctParamInObject
   : Schema_directive-param-in
 {

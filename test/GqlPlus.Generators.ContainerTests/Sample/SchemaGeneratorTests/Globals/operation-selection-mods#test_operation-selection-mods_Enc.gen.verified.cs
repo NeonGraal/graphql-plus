@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}operation-selection-mods.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_selection_mods;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCatOprSlctModsEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCatOprSlctModsObject>
@@ -21,6 +25,7 @@ internal class testCatOprSlctModsEncoder(
   internal static testCatOprSlctModsEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAddrOprSlctModsEncoder : IEncoder<ItestAddrOprSlctModsObject>
 {
   public IGqlpValue Encode(ItestAddrOprSlctModsObject input)
@@ -32,10 +37,11 @@ internal class testAddrOprSlctModsEncoder : IEncoder<ItestAddrOprSlctModsObject>
   internal static testAddrOprSlctModsEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_operation_selection_modsEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_operation_selection_modsEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_operation_selection_modsEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_operation_selection_modsEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCatOprSlctModsObject>(testCatOprSlctModsEncoder.Factory)
       .AddEncoder<ItestAddrOprSlctModsObject>(testAddrOprSlctModsEncoder.Factory);
 }

@@ -7,11 +7,15 @@ enum EnumGnrcEnumDual { gnrcEnumDual }
 // Generated from Schema generic-enum+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-enum+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_enum_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcEnumDual
   : Schema_generic-enum+Dual
 {
@@ -19,23 +23,27 @@ public interface ICmptGnrcEnumDual
   ICmptGnrcEnumDualObject? As_GnrcEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcEnumDualObject
   : Schema_generic-enum+Dual
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcEnumDual<TType>
   : Schema_generic-enum+Dual
 {
   ICmptRefGnrcEnumDualObject<TType>? As_RefGnrcEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcEnumDualObject<TType>
   : Schema_generic-enum+Dual
 {
   TType Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum CmptEnumGnrcEnumDual
 {
   gnrcEnumDual,

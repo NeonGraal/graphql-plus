@@ -8,17 +8,22 @@ output Op { }
 // Generated from Schema operation
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_operation, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOp
   : Schema_operation
 {
   ICmptOpObject? As_Op { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptOpObject
   : Schema_operation
 {

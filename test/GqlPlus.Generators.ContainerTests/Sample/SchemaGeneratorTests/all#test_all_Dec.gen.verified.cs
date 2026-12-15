@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}all.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_all;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testGuidDecoder : NullDecoder<ItestGuid>
 {
 
   internal static testGuidDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testOneDecoder : NullDecoder<testOne>
 {
   public string Two { get; set; } = default!;
@@ -21,6 +26,7 @@ internal class testOneDecoder : NullDecoder<testOne>
   internal static testOneDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testManyDecoder : NullDecoder<ItestMany>
 {
   public Guid AsGuid { get; set; } = default!;
@@ -29,6 +35,7 @@ internal class testManyDecoder : NullDecoder<ItestMany>
   internal static testManyDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFieldDecoder : NullDecoder<ItestFieldObject>
 {
   public ICollection<string> Strings { get; set; } = default!;
@@ -36,6 +43,7 @@ internal class testFieldDecoder : NullDecoder<ItestFieldObject>
   internal static testFieldDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testParamDecoder : NullDecoder<ItestParamObject>
 {
   public ItestMany? AfterId { get; set; } = default!;
@@ -44,10 +52,11 @@ internal class testParamDecoder : NullDecoder<ItestParamObject>
   internal static testParamDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_allDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_allDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_allDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_allDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestGuid>(testGuidDecoder.Factory)
       .AddDecoder<testOne>(testOneDecoder.Factory)
       .AddDecoder<ItestMany>(testManyDecoder.Factory)

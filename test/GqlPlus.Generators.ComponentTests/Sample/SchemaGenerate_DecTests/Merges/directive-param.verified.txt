@@ -7,20 +7,25 @@ input InDrctParam { }
 // Generated from Schema directive-param
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_directive-param, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_directive_param;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptInDrctParamDecoder : NullDecoder<ICmptInDrctParamObject>
 {
 
   internal static CmptInDrctParamDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_directive_paramDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_directive_paramDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_directive_paramDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_directive_paramDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptInDrctParamObject>(CmptInDrctParamDecoder.Factory);
 }

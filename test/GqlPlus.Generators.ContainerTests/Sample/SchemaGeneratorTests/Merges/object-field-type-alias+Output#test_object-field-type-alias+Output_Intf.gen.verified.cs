@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}object-field-type-alias+Output.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_field_type_alias_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestObjFieldTypeAliasOutp
   : IGqlpInterfaceBase
 {
   ItestObjFieldTypeAliasOutpObject? As_ObjFieldTypeAliasOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestObjFieldTypeAliasOutpObject
   : IGqlpInterfaceBase
 {

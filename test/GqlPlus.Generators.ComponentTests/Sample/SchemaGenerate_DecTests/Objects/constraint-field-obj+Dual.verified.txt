@@ -8,28 +8,35 @@ dual AltCnstFieldObjDual { :PrntCnstFieldObjDual alt: Number }
 // Generated from Schema constraint-field-obj+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-field-obj+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_obj_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstFieldObjDualDecoder : NullDecoder<ICmptCnstFieldObjDualObject>
 {
 
   internal static CmptCnstFieldObjDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstFieldObjDualDecoder<TRef>
 {
   public TRef Field { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntCnstFieldObjDualDecoder : NullDecoder<ICmptPrntCnstFieldObjDualObject>
 {
 
   internal static CmptPrntCnstFieldObjDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltCnstFieldObjDualDecoder : NullDecoder<ICmptAltCnstFieldObjDualObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -37,10 +44,11 @@ internal class CmptAltCnstFieldObjDualDecoder : NullDecoder<ICmptAltCnstFieldObj
   internal static CmptAltCnstFieldObjDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_field_obj_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_field_obj_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_field_obj_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_field_obj_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptCnstFieldObjDualObject>(CmptCnstFieldObjDualDecoder.Factory)
       .AddDecoder<ICmptPrntCnstFieldObjDualObject>(CmptPrntCnstFieldObjDualDecoder.Factory)
       .AddDecoder<ICmptAltCnstFieldObjDualObject>(CmptAltCnstFieldObjDualDecoder.Factory);

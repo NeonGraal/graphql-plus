@@ -94,11 +94,15 @@ output _UnionMember {
 // Generated from Spec -Simple
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_-Simple, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Simple;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainRef<TDomainKind>
   : Cmpt_TypeRef<ICmpt_TypeKind>
   , ICmpt_DomainRef<TDomainKind>
@@ -106,6 +110,7 @@ public class Cmpt_DomainRef<TDomainKind>
   public ICmpt_DomainRefObject<TDomainKind>? As__DomainRef { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainRefObject<TDomainKind>
   : Cmpt_TypeRefObject<ICmpt_TypeKind>
   , ICmpt_DomainRefObject<TDomainKind>
@@ -120,6 +125,7 @@ public class Cmpt_DomainRefObject<TDomainKind>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_BaseDomain<TDomainKind,TItem,TDomainItem>
   : Cmpt_ParentType<ICmpt_TypeKind, TItem, TDomainItem>
   , ICmpt_BaseDomain<TDomainKind,TItem,TDomainItem>
@@ -127,6 +133,7 @@ public class Cmpt_BaseDomain<TDomainKind,TItem,TDomainItem>
   public ICmpt_BaseDomainObject<TDomainKind,TItem,TDomainItem>? As__BaseDomain { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_BaseDomainObject<TDomainKind,TItem,TDomainItem>
   : Cmpt_ParentTypeObject<ICmpt_TypeKind, TItem, TDomainItem>
   , ICmpt_BaseDomainObject<TDomainKind,TItem,TDomainItem>
@@ -141,6 +148,7 @@ public class Cmpt_BaseDomainObject<TDomainKind,TItem,TDomainItem>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_BaseDomainItem
   : Cmpt_Described
   , ICmpt_BaseDomainItem
@@ -148,6 +156,7 @@ public class Cmpt_BaseDomainItem
   public ICmpt_BaseDomainItemObject? As__BaseDomainItem { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_BaseDomainItemObject
   : Cmpt_DescribedObject
   , ICmpt_BaseDomainItemObject
@@ -162,6 +171,7 @@ public class Cmpt_BaseDomainItemObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainItem<TItem>
   : Spec_-Simple
   , ICmpt_DomainItem<TItem>
@@ -170,6 +180,7 @@ public class Cmpt_DomainItem<TItem>
   public ICmpt_DomainItemObject<TItem>? As__DomainItem { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainItemObject<TItem>
   : Spec_-Simple
   , ICmpt_DomainItemObject<TItem>
@@ -184,6 +195,7 @@ public class Cmpt_DomainItemObject<TItem>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainValue<TDomainKind,TValue>
   : Cmpt_DomainRef<TDomainKind>
   , ICmpt_DomainValue<TDomainKind,TValue>
@@ -192,6 +204,7 @@ public class Cmpt_DomainValue<TDomainKind,TValue>
   public ICmpt_DomainValueObject<TDomainKind,TValue>? As__DomainValue { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainValueObject<TDomainKind,TValue>
   : Cmpt_DomainRefObject<TDomainKind>
   , ICmpt_DomainValueObject<TDomainKind,TValue>
@@ -207,6 +220,7 @@ public class Cmpt_DomainValueObject<TDomainKind,TValue>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_BasicValue
   : Spec_-Simple
   , ICmpt_BasicValue
@@ -218,6 +232,7 @@ public class Cmpt_BasicValue
   public ICmpt_BasicValueObject? As__BasicValue { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_BasicValueObject
   : Spec_-Simple
   , ICmpt_BasicValueObject
@@ -229,6 +244,7 @@ public class Cmpt_BasicValueObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainTrueFalse
   : Cmpt_BaseDomainItem
   , ICmpt_DomainTrueFalse
@@ -236,6 +252,7 @@ public class Cmpt_DomainTrueFalse
   public ICmpt_DomainTrueFalseObject? As__DomainTrueFalse { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainTrueFalseObject
   : Cmpt_BaseDomainItemObject
   , ICmpt_DomainTrueFalseObject
@@ -251,6 +268,7 @@ public class Cmpt_DomainTrueFalseObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainItemTrueFalse
   : Cmpt_DomainItem<ICmpt_DomainTrueFalse>
   , ICmpt_DomainItemTrueFalse
@@ -258,6 +276,7 @@ public class Cmpt_DomainItemTrueFalse
   public ICmpt_DomainItemTrueFalseObject? As__DomainItemTrueFalse { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainItemTrueFalseObject
   : Cmpt_DomainItemObject<ICmpt_DomainTrueFalse>
   , ICmpt_DomainItemTrueFalseObject
@@ -270,6 +289,7 @@ public class Cmpt_DomainItemTrueFalseObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainLabel
   : Cmpt_BaseDomainItem
   , ICmpt_DomainLabel
@@ -277,6 +297,7 @@ public class Cmpt_DomainLabel
   public ICmpt_DomainLabelObject? As__DomainLabel { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainLabelObject
   : Cmpt_BaseDomainItemObject
   , ICmpt_DomainLabelObject
@@ -292,6 +313,7 @@ public class Cmpt_DomainLabelObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainItemLabel
   : Cmpt_DomainItem<ICmpt_DomainLabel>
   , ICmpt_DomainItemLabel
@@ -299,6 +321,7 @@ public class Cmpt_DomainItemLabel
   public ICmpt_DomainItemLabelObject? As__DomainItemLabel { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainItemLabelObject
   : Cmpt_DomainItemObject<ICmpt_DomainLabel>
   , ICmpt_DomainItemLabelObject
@@ -311,6 +334,7 @@ public class Cmpt_DomainItemLabelObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainRange
   : Cmpt_BaseDomainItem
   , ICmpt_DomainRange
@@ -318,6 +342,7 @@ public class Cmpt_DomainRange
   public ICmpt_DomainRangeObject? As__DomainRange { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainRangeObject
   : Cmpt_BaseDomainItemObject
   , ICmpt_DomainRangeObject
@@ -332,6 +357,7 @@ public class Cmpt_DomainRangeObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainItemRange
   : Cmpt_DomainItem<ICmpt_DomainRange>
   , ICmpt_DomainItemRange
@@ -339,6 +365,7 @@ public class Cmpt_DomainItemRange
   public ICmpt_DomainItemRangeObject? As__DomainItemRange { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainItemRangeObject
   : Cmpt_DomainItemObject<ICmpt_DomainRange>
   , ICmpt_DomainItemRangeObject
@@ -351,6 +378,7 @@ public class Cmpt_DomainItemRangeObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainRegex
   : Cmpt_BaseDomainItem
   , ICmpt_DomainRegex
@@ -358,6 +386,7 @@ public class Cmpt_DomainRegex
   public ICmpt_DomainRegexObject? As__DomainRegex { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainRegexObject
   : Cmpt_BaseDomainItemObject
   , ICmpt_DomainRegexObject
@@ -373,6 +402,7 @@ public class Cmpt_DomainRegexObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainItemRegex
   : Cmpt_DomainItem<ICmpt_DomainRegex>
   , ICmpt_DomainItemRegex
@@ -380,6 +410,7 @@ public class Cmpt_DomainItemRegex
   public ICmpt_DomainItemRegexObject? As__DomainItemRegex { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_DomainItemRegexObject
   : Cmpt_DomainItemObject<ICmpt_DomainRegex>
   , ICmpt_DomainItemRegexObject
@@ -392,6 +423,7 @@ public class Cmpt_DomainItemRegexObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_EnumLabel
   : Cmpt_Aliased
   , ICmpt_EnumLabel
@@ -399,6 +431,7 @@ public class Cmpt_EnumLabel
   public ICmpt_EnumLabelObject? As__EnumLabel { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_EnumLabelObject
   : Cmpt_AliasedObject
   , ICmpt_EnumLabelObject
@@ -413,6 +446,7 @@ public class Cmpt_EnumLabelObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_EnumValue
   : Cmpt_TypeRef<ICmpt_TypeKind>
   , ICmpt_EnumValue
@@ -420,6 +454,7 @@ public class Cmpt_EnumValue
   public ICmpt_EnumValueObject? As__EnumValue { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_EnumValueObject
   : Cmpt_TypeRefObject<ICmpt_TypeKind>
   , ICmpt_EnumValueObject
@@ -434,6 +469,7 @@ public class Cmpt_EnumValueObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_UnionRef
   : Cmpt_TypeRef<ICmpt_SimpleKind>
   , ICmpt_UnionRef
@@ -441,6 +477,7 @@ public class Cmpt_UnionRef
   public ICmpt_UnionRefObject? As__UnionRef { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_UnionRefObject
   : Cmpt_TypeRefObject<ICmpt_SimpleKind>
   , ICmpt_UnionRefObject
@@ -452,6 +489,7 @@ public class Cmpt_UnionRefObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_UnionMember
   : Cmpt_UnionRef
   , ICmpt_UnionMember
@@ -459,6 +497,7 @@ public class Cmpt_UnionMember
   public ICmpt_UnionMemberObject? As__UnionMember { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class Cmpt_UnionMemberObject
   : Cmpt_UnionRefObject
   , ICmpt_UnionMemberObject

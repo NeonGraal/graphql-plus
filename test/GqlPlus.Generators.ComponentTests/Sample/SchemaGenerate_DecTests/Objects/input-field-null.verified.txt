@@ -6,11 +6,15 @@ dual FldInpFieldNull { }
 // Generated from Schema input-field-null
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_input-field-null, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_input_field_null;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptInpFieldNullDecoder : NullDecoder<ICmptInpFieldNullObject>
 {
   public ICmptFldInpFieldNull? Field { get; set; } = default!;
@@ -18,16 +22,18 @@ internal class CmptInpFieldNullDecoder : NullDecoder<ICmptInpFieldNullObject>
   internal static CmptInpFieldNullDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFldInpFieldNullDecoder : NullDecoder<ICmptFldInpFieldNullObject>
 {
 
   internal static CmptFldInpFieldNullDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_input_field_nullDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_input_field_nullDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_input_field_nullDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_input_field_nullDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptInpFieldNullObject>(CmptInpFieldNullDecoder.Factory)
       .AddDecoder<ICmptFldInpFieldNullObject>(CmptFldInpFieldNullDecoder.Factory);
 }

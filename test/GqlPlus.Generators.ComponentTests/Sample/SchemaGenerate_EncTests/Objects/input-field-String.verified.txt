@@ -5,11 +5,15 @@ input InpFieldStr { field: String = 'default' }
 // Generated from Schema input-field-String
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_input-field-String, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_input_field_String;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptInpFieldStrEncoder : IEncoder<ICmptInpFieldStrObject>
 {
   public IGqlpValue Encode(ICmptInpFieldStrObject input)
@@ -19,9 +23,10 @@ internal class CmptInpFieldStrEncoder : IEncoder<ICmptInpFieldStrObject>
   internal static CmptInpFieldStrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_input_field_StringEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_input_field_StringEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_input_field_StringEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_input_field_StringEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptInpFieldStrObject>(CmptInpFieldStrEncoder.Factory);
 }

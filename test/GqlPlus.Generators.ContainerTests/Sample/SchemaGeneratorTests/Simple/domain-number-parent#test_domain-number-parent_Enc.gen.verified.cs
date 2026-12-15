@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-number-parent.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_number_parent;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnNmbrPrntEncoder : IEncoder<ItestDmnNmbrPrnt>
 {
   public IGqlpValue Encode(ItestDmnNmbrPrnt input)
@@ -15,6 +19,7 @@ internal class testDmnNmbrPrntEncoder : IEncoder<ItestDmnNmbrPrnt>
   internal static testDmnNmbrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDmnNmbrPrntEncoder : IEncoder<ItestPrntDmnNmbrPrnt>
 {
   public IGqlpValue Encode(ItestPrntDmnNmbrPrnt input)
@@ -23,6 +28,7 @@ internal class testPrntDmnNmbrPrntEncoder : IEncoder<ItestPrntDmnNmbrPrnt>
   internal static testPrntDmnNmbrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRegexDmnNmbrPrntEncoder : IEncoder<ItestRegexDmnNmbrPrnt>
 {
   public IGqlpValue Encode(ItestRegexDmnNmbrPrnt input)
@@ -31,10 +37,11 @@ internal class testRegexDmnNmbrPrntEncoder : IEncoder<ItestRegexDmnNmbrPrnt>
   internal static testRegexDmnNmbrPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_number_parentEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_number_parentEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_number_parentEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_number_parentEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnNmbrPrnt>(testDmnNmbrPrntEncoder.Factory)
       .AddEncoder<ItestPrntDmnNmbrPrnt>(testPrntDmnNmbrPrntEncoder.Factory)
       .AddEncoder<ItestRegexDmnNmbrPrnt>(testRegexDmnNmbrPrntEncoder.Factory);

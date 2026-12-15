@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}parent-dual+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_dual_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntDualDualDecoder : NullDecoder<ItestPrntDualDualObject>
 {
 
   internal static testPrntDualDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefPrntDualDualDecoder : NullDecoder<ItestRefPrntDualDualObject>
 {
   public decimal Parent { get; set; } = default!;
@@ -20,10 +25,11 @@ internal class testRefPrntDualDualDecoder : NullDecoder<ItestRefPrntDualDualObje
   internal static testRefPrntDualDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_parent_dual_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_parent_dual_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_parent_dual_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_parent_dual_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestPrntDualDualObject>(testPrntDualDualDecoder.Factory)
       .AddDecoder<ItestRefPrntDualDualObject>(testRefPrntDualDualDecoder.Factory);
 }

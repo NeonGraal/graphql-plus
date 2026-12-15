@@ -5,17 +5,22 @@ output FieldDescrOutp { "Test" "Descr" field: String }
 // Generated from Schema field-descr+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_field-descr+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_descr_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDescrOutp
   : Schema_field-descr+Output
 {
   ICmptFieldDescrOutpObject? As_FieldDescrOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldDescrOutpObject
   : Schema_field-descr+Output
 {

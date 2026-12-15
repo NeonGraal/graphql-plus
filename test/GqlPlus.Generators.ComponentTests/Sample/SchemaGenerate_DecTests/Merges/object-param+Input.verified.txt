@@ -6,11 +6,15 @@ input ObjParamInp<$type:String> { type: $type }
 // Generated from Schema object-param+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-param+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_param_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptObjParamInpDecoder<TTest,TType>
 {
   public TTest Test { get; set; } = default!;

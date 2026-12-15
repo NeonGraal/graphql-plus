@@ -8,20 +8,25 @@ output AltCnstFieldDualOutp { :PrntCnstFieldDualOutp alt: Number }
 // Generated from Schema constraint-field-dual+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-field-dual+Output, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_dual_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntCnstFieldDualOutpDecoder : NullDecoder<ICmptPrntCnstFieldDualOutpObject>
 {
 
   internal static CmptPrntCnstFieldDualOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_field_dual_OutputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_field_dual_OutputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_field_dual_OutputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_field_dual_OutputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptPrntCnstFieldDualOutpObject>(CmptPrntCnstFieldDualOutpDecoder.Factory);
 }

@@ -7,6 +7,9 @@ input InDrctParam { }
 // Generated from Schema directive-param
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_directive-param, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Directive DrctParam

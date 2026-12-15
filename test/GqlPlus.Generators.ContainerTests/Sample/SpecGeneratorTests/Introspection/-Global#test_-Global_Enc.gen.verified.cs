@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}-Global.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp__Global;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_AndTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_AndTypeObject>
@@ -20,6 +24,7 @@ internal class test_AndTypeEncoder(
   internal static test_AndTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_CategoriesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_CategoriesObject>
@@ -33,6 +38,7 @@ internal class test_CategoriesEncoder(
   internal static test_CategoriesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_CategoryEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_CategoryObject>
@@ -49,6 +55,7 @@ internal class test_CategoryEncoder(
   internal static test_CategoryEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_ResolutionEncoder : IEncoder<test_Resolution>
 {
   public IGqlpValue Encode(test_Resolution input)
@@ -57,6 +64,7 @@ internal class test_ResolutionEncoder : IEncoder<test_Resolution>
   internal static test_ResolutionEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_DirectivesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DirectivesObject>
@@ -70,6 +78,7 @@ internal class test_DirectivesEncoder(
   internal static test_DirectivesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_DirectiveEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DirectiveObject>
@@ -84,6 +93,7 @@ internal class test_DirectiveEncoder(
   internal static test_DirectiveEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_LocationEncoder : IEncoder<test_Location>
 {
   public IGqlpValue Encode(test_Location input)
@@ -92,6 +102,7 @@ internal class test_LocationEncoder : IEncoder<test_Location>
   internal static test_LocationEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OperationsEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OperationsObject>
@@ -105,6 +116,7 @@ internal class test_OperationsEncoder(
   internal static test_OperationsEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpDirectivesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpDirectivesObject>
@@ -118,6 +130,7 @@ internal class test_OpDirectivesEncoder(
   internal static test_OpDirectivesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OperationEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OperationObject>
@@ -137,6 +150,7 @@ internal class test_OperationEncoder(
   internal static test_OperationEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpVariableEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpVariableObject>
@@ -154,6 +168,7 @@ internal class test_OpVariableEncoder(
   internal static test_OpVariableEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpDirectiveEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpDirectiveObject>
@@ -167,6 +182,7 @@ internal class test_OpDirectiveEncoder(
   internal static test_OpDirectiveEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpFragmentEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpFragmentObject>
@@ -180,6 +196,7 @@ internal class test_OpFragmentEncoder(
   internal static test_OpFragmentEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpArgumentEncoder : IEncoder<Itest_OpArgumentObject>
 {
   public IGqlpValue Encode(Itest_OpArgumentObject input)
@@ -188,6 +205,7 @@ internal class test_OpArgumentEncoder : IEncoder<Itest_OpArgumentObject>
   internal static test_OpArgumentEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpArgValueEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpArgValueObject>
@@ -200,6 +218,7 @@ internal class test_OpArgValueEncoder(
   internal static test_OpArgValueEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpArgListEncoder : IEncoder<Itest_OpArgListObject>
 {
   public IGqlpValue Encode(Itest_OpArgListObject input)
@@ -208,6 +227,7 @@ internal class test_OpArgListEncoder : IEncoder<Itest_OpArgListObject>
   internal static test_OpArgListEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpArgMapEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpArgMapObject>
@@ -222,6 +242,7 @@ internal class test_OpArgMapEncoder(
   internal static test_OpArgMapEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpResultEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpResultObject>
@@ -236,6 +257,7 @@ internal class test_OpResultEncoder(
   internal static test_OpResultEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_PathEncoder : IEncoder<Itest_Path>
 {
   public IGqlpValue Encode(Itest_Path input)
@@ -244,6 +266,7 @@ internal class test_PathEncoder : IEncoder<Itest_Path>
   internal static test_PathEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpSelectionEncoder : IEncoder<Itest_OpSelectionObject>
 {
   public IGqlpValue Encode(Itest_OpSelectionObject input)
@@ -252,6 +275,7 @@ internal class test_OpSelectionEncoder : IEncoder<Itest_OpSelectionObject>
   internal static test_OpSelectionEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testOpSelectionBaseEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestOpSelectionBaseObject>
@@ -266,6 +290,7 @@ internal class testOpSelectionBaseEncoder(
   internal static testOpSelectionBaseEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpFieldEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpFieldObject>
@@ -281,6 +306,7 @@ internal class test_OpFieldEncoder(
   internal static test_OpFieldEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpInlineEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpInlineObject>
@@ -294,6 +320,7 @@ internal class test_OpInlineEncoder(
   internal static test_OpInlineEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_OpSpreadEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpSpreadObject>
@@ -306,6 +333,7 @@ internal class test_OpSpreadEncoder(
   internal static test_OpSpreadEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class test_SettingEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_SettingObject>
@@ -319,10 +347,11 @@ internal class test_SettingEncoder(
   internal static test_SettingEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test__GlobalEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test__GlobalEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest__GlobalEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest__GlobalEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<Itest_AndTypeObject>(test_AndTypeEncoder.Factory)
       .AddEncoder<Itest_CategoriesObject>(test_CategoriesEncoder.Factory)
       .AddEncoder<Itest_CategoryObject>(test_CategoryEncoder.Factory)

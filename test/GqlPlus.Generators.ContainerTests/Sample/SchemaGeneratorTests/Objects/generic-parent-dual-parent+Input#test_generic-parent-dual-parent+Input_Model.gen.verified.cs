@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-parent-dual-parent+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_dual_parent_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcPrntDualPrntInp
   : testRefGnrcPrntDualPrntInp<ItestAltGnrcPrntDualPrntInp>
   , ItestGnrcPrntDualPrntInp
@@ -14,6 +18,7 @@ public class testGnrcPrntDualPrntInp
   public ItestGnrcPrntDualPrntInpObject? As_GnrcPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testGnrcPrntDualPrntInpObject
   : testRefGnrcPrntDualPrntInpObject<ItestAltGnrcPrntDualPrntInp>
   , ItestGnrcPrntDualPrntInpObject
@@ -25,6 +30,7 @@ public class testGnrcPrntDualPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcPrntDualPrntInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualPrntInp<TRef>
@@ -33,6 +39,7 @@ public class testRefGnrcPrntDualPrntInp<TRef>
   public ItestRefGnrcPrntDualPrntInpObject<TRef>? As_RefGnrcPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRefGnrcPrntDualPrntInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualPrntInpObject<TRef>
@@ -44,6 +51,7 @@ public class testRefGnrcPrntDualPrntInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltGnrcPrntDualPrntInp
   : GqlpModelBase
   , ItestAltGnrcPrntDualPrntInp
@@ -52,6 +60,7 @@ public class testAltGnrcPrntDualPrntInp
   public ItestAltGnrcPrntDualPrntInpObject? As_AltGnrcPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltGnrcPrntDualPrntInpObject
   : GqlpModelBase
   , ItestAltGnrcPrntDualPrntInpObject

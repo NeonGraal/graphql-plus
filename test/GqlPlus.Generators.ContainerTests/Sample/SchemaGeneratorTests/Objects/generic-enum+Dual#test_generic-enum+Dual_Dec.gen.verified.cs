@@ -2,22 +2,28 @@
 // Generated from {CurrentDirectory}generic-enum+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_enum_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testGnrcEnumDualDecoder : NullDecoder<ItestGnrcEnumDualObject>
 {
 
   internal static testGnrcEnumDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefGnrcEnumDualDecoder<TType>
 {
   public TType Field { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testEnumGnrcEnumDualDecoder : NullDecoder<testEnumGnrcEnumDual>
 {
   public string gnrcEnumDual { get; set; } = default!;
@@ -25,10 +31,11 @@ internal class testEnumGnrcEnumDualDecoder : NullDecoder<testEnumGnrcEnumDual>
   internal static testEnumGnrcEnumDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_generic_enum_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_generic_enum_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_generic_enum_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_generic_enum_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestGnrcEnumDualObject>(testGnrcEnumDualDecoder.Factory)
       .AddDecoder<testEnumGnrcEnumDual>(testEnumGnrcEnumDualDecoder.Factory);
 }

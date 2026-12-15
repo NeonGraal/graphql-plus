@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field-descr+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_descr_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testFieldDescrDualDecoder : NullDecoder<ItestFieldDescrDualObject>
 {
   public string Field { get; set; } = default!;
@@ -14,9 +18,10 @@ internal class testFieldDescrDualDecoder : NullDecoder<ItestFieldDescrDualObject
   internal static testFieldDescrDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_field_descr_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_field_descr_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_field_descr_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_field_descr_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestFieldDescrDualObject>(testFieldDescrDualDecoder.Factory);
 }

@@ -7,11 +7,15 @@ domain DomGnrcPrntStrDomDual { string /\w+/ }
 // Generated from Schema generic-parent-string-dom+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-string-dom+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_string_dom_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcPrntStrDomDual
   : CmptFieldGnrcPrntStrDomDual<ICmptDomGnrcPrntStrDomDual>
   , ICmptGnrcPrntStrDomDual
@@ -19,6 +23,7 @@ public class CmptGnrcPrntStrDomDual
   public ICmptGnrcPrntStrDomDualObject? As_GnrcPrntStrDomDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptGnrcPrntStrDomDualObject
   : CmptFieldGnrcPrntStrDomDualObject<ICmptDomGnrcPrntStrDomDual>
   , ICmptGnrcPrntStrDomDualObject
@@ -31,6 +36,7 @@ public class CmptGnrcPrntStrDomDualObject
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldGnrcPrntStrDomDual<TRef>
   : Schema_generic-parent-string-dom+Dual
   , ICmptFieldGnrcPrntStrDomDual<TRef>
@@ -38,6 +44,7 @@ public class CmptFieldGnrcPrntStrDomDual<TRef>
   public ICmptFieldGnrcPrntStrDomDualObject<TRef>? As_FieldGnrcPrntStrDomDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptFieldGnrcPrntStrDomDualObject<TRef>
   : Schema_generic-parent-string-dom+Dual
   , ICmptFieldGnrcPrntStrDomDualObject<TRef>
@@ -52,6 +59,7 @@ public class CmptFieldGnrcPrntStrDomDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class CmptDomGnrcPrntStrDomDual
   : GqlpDomainString
   , ICmptDomGnrcPrntStrDomDual

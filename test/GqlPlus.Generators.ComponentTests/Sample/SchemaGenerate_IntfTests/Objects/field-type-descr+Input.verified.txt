@@ -5,17 +5,22 @@ input FieldTypeDescrInp { field: "Test" "Descr" Number }
 // Generated from Schema field-type-descr+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_field-type-descr+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_type_descr_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldTypeDescrInp
   : Schema_field-type-descr+Input
 {
   ICmptFieldTypeDescrInpObject? As_FieldTypeDescrInp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptFieldTypeDescrInpObject
   : Schema_field-type-descr+Input
 {

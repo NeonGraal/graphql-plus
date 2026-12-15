@@ -2,20 +2,25 @@
 // Generated from {CurrentDirectory}domain-enum-same.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_same;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testDmnEnumSameDecoder : NullDecoder<ItestDmnEnumSame>
 {
 
   internal static testDmnEnumSameDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_domain_enum_sameDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_domain_enum_sameDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_domain_enum_sameDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_domain_enum_sameDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestDmnEnumSame>(testDmnEnumSameDecoder.Factory);
 }

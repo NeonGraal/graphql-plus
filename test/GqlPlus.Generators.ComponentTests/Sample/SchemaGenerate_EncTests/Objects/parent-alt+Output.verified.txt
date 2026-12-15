@@ -6,11 +6,15 @@ output RefPrntAltOutp {  parent: Number | String }
 // Generated from Schema parent-alt+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent-alt+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_alt_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntAltOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptPrntAltOutpObject>
@@ -22,6 +26,7 @@ internal class CmptPrntAltOutpEncoder(
   internal static CmptPrntAltOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefPrntAltOutpEncoder : IEncoder<ICmptRefPrntAltOutpObject>
 {
   public IGqlpValue Encode(ICmptRefPrntAltOutpObject input)
@@ -31,10 +36,11 @@ internal class CmptRefPrntAltOutpEncoder : IEncoder<ICmptRefPrntAltOutpObject>
   internal static CmptRefPrntAltOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_parent_alt_OutputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_parent_alt_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_parent_alt_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_parent_alt_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptPrntAltOutpObject>(CmptPrntAltOutpEncoder.Factory)
       .AddEncoder<ICmptRefPrntAltOutpObject>(CmptRefPrntAltOutpEncoder.Factory);
 }

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-field-dual+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_dual_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testCnstFieldDualInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCnstFieldDualInpObject>
@@ -18,6 +22,7 @@ internal class testCnstFieldDualInpEncoder(
   internal static testCnstFieldDualInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testRefCnstFieldDualInpEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefCnstFieldDualInpObject<TRef>>
@@ -28,6 +33,7 @@ internal class testRefCnstFieldDualInpEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testPrntCnstFieldDualInpEncoder : IEncoder<ItestPrntCnstFieldDualInpObject>
 {
   public IGqlpValue Encode(ItestPrntCnstFieldDualInpObject input)
@@ -36,6 +42,7 @@ internal class testPrntCnstFieldDualInpEncoder : IEncoder<ItestPrntCnstFieldDual
   internal static testPrntCnstFieldDualInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testAltCnstFieldDualInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestAltCnstFieldDualInpObject>
@@ -48,10 +55,11 @@ internal class testAltCnstFieldDualInpEncoder(
   internal static testAltCnstFieldDualInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_constraint_field_dual_InputEncoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_constraint_field_dual_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_constraint_field_dual_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_constraint_field_dual_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCnstFieldDualInpObject>(testCnstFieldDualInpEncoder.Factory)
       .AddEncoder<ItestPrntCnstFieldDualInpObject>(testPrntCnstFieldDualInpEncoder.Factory)
       .AddEncoder<ItestAltCnstFieldDualInpObject>(testAltCnstFieldDualInpEncoder.Factory);

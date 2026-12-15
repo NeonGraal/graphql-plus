@@ -6,11 +6,15 @@ enum EnumFieldModEnumDual { value }
 // Generated from Schema field-mod-Enum+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-mod-Enum+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_mod_Enum_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFieldModEnumDualDecoder : NullDecoder<ICmptFieldModEnumDualObject>
 {
   public IDictionary<CmptEnumFieldModEnumDual, string> Field { get; set; } = default!;
@@ -18,6 +22,7 @@ internal class CmptFieldModEnumDualDecoder : NullDecoder<ICmptFieldModEnumDualOb
   internal static CmptFieldModEnumDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumFieldModEnumDualDecoder : NullDecoder<CmptEnumFieldModEnumDual>
 {
   public string value { get; set; } = default!;
@@ -25,10 +30,11 @@ internal class CmptEnumFieldModEnumDualDecoder : NullDecoder<CmptEnumFieldModEnu
   internal static CmptEnumFieldModEnumDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_mod_Enum_DualDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_field_mod_Enum_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_field_mod_Enum_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_field_mod_Enum_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptFieldModEnumDualObject>(CmptFieldModEnumDualDecoder.Factory)
       .AddDecoder<CmptEnumFieldModEnumDual>(CmptEnumFieldModEnumDualDecoder.Factory);
 }

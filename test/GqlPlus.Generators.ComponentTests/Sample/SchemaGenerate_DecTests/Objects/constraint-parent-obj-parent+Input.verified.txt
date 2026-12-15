@@ -8,27 +8,34 @@ input AltCnstPrntObjPrntInp { :PrntCnstPrntObjPrntInp alt: Number }
 // Generated from Schema constraint-parent-obj-parent+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-parent-obj-parent+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_obj_parent_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptCnstPrntObjPrntInpDecoder : NullDecoder<ICmptCnstPrntObjPrntInpObject>
 {
 
   internal static CmptCnstPrntObjPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptRefCnstPrntObjPrntInpDecoder<TRef>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptPrntCnstPrntObjPrntInpDecoder : NullDecoder<ICmptPrntCnstPrntObjPrntInpObject>
 {
 
   internal static CmptPrntCnstPrntObjPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptAltCnstPrntObjPrntInpDecoder : NullDecoder<ICmptAltCnstPrntObjPrntInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -36,10 +43,11 @@ internal class CmptAltCnstPrntObjPrntInpDecoder : NullDecoder<ICmptAltCnstPrntOb
   internal static CmptAltCnstPrntObjPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_parent_obj_parent_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_constraint_parent_obj_parent_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_parent_obj_parent_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_parent_obj_parent_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptCnstPrntObjPrntInpObject>(CmptCnstPrntObjPrntInpDecoder.Factory)
       .AddDecoder<ICmptPrntCnstPrntObjPrntInpObject>(CmptPrntCnstPrntObjPrntInpDecoder.Factory)
       .AddDecoder<ICmptAltCnstPrntObjPrntInpObject>(CmptAltCnstPrntObjPrntInpDecoder.Factory);

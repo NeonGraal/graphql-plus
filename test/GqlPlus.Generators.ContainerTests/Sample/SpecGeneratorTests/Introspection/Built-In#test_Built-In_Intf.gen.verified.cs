@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Built-In.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Built_In;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_Collections
   : IGqlpInterfaceBase
 {
@@ -16,17 +20,20 @@ public interface Itest_Collections
   Itest_CollectionsObject? As__Collections { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_CollectionsObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ModifierKeyed<TModifierKind>
   : Itest_Modifier<TModifierKind>
 {
   Itest_ModifierKeyedObject<TModifierKind>? As__ModifierKeyed { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ModifierKeyedObject<TModifierKind>
   : Itest_ModifierObject<TModifierKind>
 {
@@ -34,6 +41,7 @@ public interface Itest_ModifierKeyedObject<TModifierKind>
   bool IsOptional { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_Modifiers
   : IGqlpInterfaceBase
 {
@@ -43,11 +51,13 @@ public interface Itest_Modifiers
   Itest_ModifiersObject? As__Modifiers { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ModifiersObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public enum test_ModifierKind
 {
   Req,
@@ -61,12 +71,14 @@ public enum test_ModifierKind
   TypeParam = Param,
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_Modifier<TModifierKind>
   : IGqlpInterfaceBase
 {
   Itest_ModifierObject<TModifierKind>? As__Modifier { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface Itest_ModifierObject<TModifierKind>
   : IGqlpInterfaceBase
 {

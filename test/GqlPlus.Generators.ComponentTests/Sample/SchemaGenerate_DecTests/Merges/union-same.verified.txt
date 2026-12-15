@@ -6,11 +6,15 @@ union UnionSame { Boolean }
 // Generated from Schema union-same
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_union-same, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_union_same;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptUnionSameDecoder : NullDecoder<ICmptUnionSame>
 {
   public Boolean AsBoolean { get; set; } = default!;
@@ -18,9 +22,10 @@ internal class CmptUnionSameDecoder : NullDecoder<ICmptUnionSame>
   internal static CmptUnionSameDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_union_sameDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_union_sameDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_union_sameDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_union_sameDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptUnionSame>(CmptUnionSameDecoder.Factory);
 }

@@ -2,23 +2,29 @@
 // Generated from {CurrentDirectory}generic-field-dual+Output.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_field_dual_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestGnrcFieldDualOutp
   : IGqlpInterfaceBase
 {
   ItestGnrcFieldDualOutpObject? As_GnrcFieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestGnrcFieldDualOutpObject
   : IGqlpInterfaceBase
 {
   ItestRefGnrcFieldDualOutp<ItestAltGnrcFieldDualOutp> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefGnrcFieldDualOutp<TRef>
   : IGqlpInterfaceBase
 {
@@ -26,11 +32,13 @@ public interface ItestRefGnrcFieldDualOutp<TRef>
   ItestRefGnrcFieldDualOutpObject<TRef>? As_RefGnrcFieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestRefGnrcFieldDualOutpObject<TRef>
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltGnrcFieldDualOutp
   : IGqlpInterfaceBase
 {
@@ -38,6 +46,7 @@ public interface ItestAltGnrcFieldDualOutp
   ItestAltGnrcFieldDualOutpObject? As_AltGnrcFieldDualOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ItestAltGnrcFieldDualOutpObject
   : IGqlpInterfaceBase
 {

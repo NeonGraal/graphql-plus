@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt-descr+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_descr_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltDescrDual
   : GqlpModelBase
   , ItestAltDescrDual
@@ -15,6 +19,7 @@ public class testAltDescrDual
   public ItestAltDescrDualObject? As_AltDescrDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testAltDescrDualObject
   : GqlpModelBase
   , ItestAltDescrDualObject

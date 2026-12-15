@@ -6,11 +6,15 @@ enum EnumFieldEnumInp { fieldEnumInp }
 // Generated from Schema field-enum+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-enum+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_enum_Input;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptFieldEnumInpDecoder : NullDecoder<ICmptFieldEnumInpObject>
 {
   public CmptEnumFieldEnumInp Field { get; set; } = default!;
@@ -18,6 +22,7 @@ internal class CmptFieldEnumInpDecoder : NullDecoder<ICmptFieldEnumInpObject>
   internal static CmptFieldEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class CmptEnumFieldEnumInpDecoder : NullDecoder<CmptEnumFieldEnumInp>
 {
   public string fieldEnumInp { get; set; } = default!;
@@ -25,10 +30,11 @@ internal class CmptEnumFieldEnumInpDecoder : NullDecoder<CmptEnumFieldEnumInp>
   internal static CmptEnumFieldEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_enum_InputDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class Cmpt_Schema_field_enum_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_field_enum_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_field_enum_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptFieldEnumInpObject>(CmptFieldEnumInpDecoder.Factory)
       .AddDecoder<CmptEnumFieldEnumInp>(CmptEnumFieldEnumInpDecoder.Factory);
 }

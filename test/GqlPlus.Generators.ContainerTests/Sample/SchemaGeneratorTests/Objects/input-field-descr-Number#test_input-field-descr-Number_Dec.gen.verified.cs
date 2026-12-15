@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}input-field-descr-Number.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_input_field_descr_Number;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 internal class testInpFieldDescrNmbrDecoder : NullDecoder<ItestInpFieldDescrNmbrObject>
 {
   public decimal Field { get; set; } = default!;
@@ -14,9 +18,10 @@ internal class testInpFieldDescrNmbrDecoder : NullDecoder<ItestInpFieldDescrNmbr
   internal static testInpFieldDescrNmbrDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_input_field_descr_NumberDecoders
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
+public static class test_input_field_descr_NumberDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_input_field_descr_NumberDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_input_field_descr_NumberDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestInpFieldDescrNmbrObject>(testInpFieldDescrNmbrDecoder.Factory);
 }

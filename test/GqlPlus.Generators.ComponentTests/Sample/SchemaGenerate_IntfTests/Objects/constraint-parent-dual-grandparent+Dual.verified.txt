@@ -9,22 +9,28 @@ dual AltCnstPrntDualGrndDual { :PrntCnstPrntDualGrndDual alt: Number }
 // Generated from Schema constraint-parent-dual-grandparent+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-parent-dual-grandparent+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_dual_grandparent_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualGrndDual
   : ICmptRefCnstPrntDualGrndDual<ICmptAltCnstPrntDualGrndDual>
 {
   ICmptCnstPrntDualGrndDualObject? As_CnstPrntDualGrndDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptCnstPrntDualGrndDualObject
   : ICmptRefCnstPrntDualGrndDualObject<ICmptAltCnstPrntDualGrndDual>
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualGrndDual<TRef>
   : Schema_constraint-parent-dual-grandparent+Dual
 {
@@ -32,11 +38,13 @@ public interface ICmptRefCnstPrntDualGrndDual<TRef>
   ICmptRefCnstPrntDualGrndDualObject<TRef>? As_RefCnstPrntDualGrndDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefCnstPrntDualGrndDualObject<TRef>
   : Schema_constraint-parent-dual-grandparent+Dual
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGrndCnstPrntDualGrndDual
   : Schema_constraint-parent-dual-grandparent+Dual
 {
@@ -44,28 +52,33 @@ public interface ICmptGrndCnstPrntDualGrndDual
   ICmptGrndCnstPrntDualGrndDualObject? As_GrndCnstPrntDualGrndDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGrndCnstPrntDualGrndDualObject
   : Schema_constraint-parent-dual-grandparent+Dual
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualGrndDual
   : ICmptGrndCnstPrntDualGrndDual
 {
   ICmptPrntCnstPrntDualGrndDualObject? As_PrntCnstPrntDualGrndDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptPrntCnstPrntDualGrndDualObject
   : ICmptGrndCnstPrntDualGrndDualObject
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualGrndDual
   : ICmptPrntCnstPrntDualGrndDual
 {
   ICmptAltCnstPrntDualGrndDualObject? As_AltCnstPrntDualGrndDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltCnstPrntDualGrndDualObject
   : ICmptPrntCnstPrntDualGrndDualObject
 {

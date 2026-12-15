@@ -7,23 +7,29 @@ output AltGnrcFieldParamOutp { alt: Number | String }
 // Generated from Schema generic-field-param+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-field-param+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_field_param_Output;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldParamOutp
   : Schema_generic-field-param+Output
 {
   ICmptGnrcFieldParamOutpObject? As_GnrcFieldParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcFieldParamOutpObject
   : Schema_generic-field-param+Output
 {
   ICmptRefGnrcFieldParamOutp<ICmptAltGnrcFieldParamOutp> Field { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldParamOutp<TRef>
   : Schema_generic-field-param+Output
 {
@@ -31,11 +37,13 @@ public interface ICmptRefGnrcFieldParamOutp<TRef>
   ICmptRefGnrcFieldParamOutpObject<TRef>? As_RefGnrcFieldParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcFieldParamOutpObject<TRef>
   : Schema_generic-field-param+Output
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldParamOutp
   : Schema_generic-field-param+Output
 {
@@ -43,6 +51,7 @@ public interface ICmptAltGnrcFieldParamOutp
   ICmptAltGnrcFieldParamOutpObject? As_AltGnrcFieldParamOutp { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcFieldParamOutpObject
   : Schema_generic-field-param+Output
 {

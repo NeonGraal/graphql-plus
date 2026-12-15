@@ -7,11 +7,15 @@ dual AltGnrcAltParamDual { alt: Number | String }
 // Generated from Schema generic-alt-param+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-alt-param+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_param_Dual;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltParamDual
   : Schema_generic-alt-param+Dual
 {
@@ -19,11 +23,13 @@ public interface ICmptGnrcAltParamDual
   ICmptGnrcAltParamDualObject? As_GnrcAltParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptGnrcAltParamDualObject
   : Schema_generic-alt-param+Dual
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltParamDual<TRef>
   : Schema_generic-alt-param+Dual
 {
@@ -31,11 +37,13 @@ public interface ICmptRefGnrcAltParamDual<TRef>
   ICmptRefGnrcAltParamDualObject<TRef>? As_RefGnrcAltParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptRefGnrcAltParamDualObject<TRef>
   : Schema_generic-alt-param+Dual
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltParamDual
   : Schema_generic-alt-param+Dual
 {
@@ -43,6 +51,7 @@ public interface ICmptAltGnrcAltParamDual
   ICmptAltGnrcAltParamDualObject? As_AltGnrcAltParamDual { get; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public interface ICmptAltGnrcAltParamDualObject
   : Schema_generic-alt-param+Dual
 {

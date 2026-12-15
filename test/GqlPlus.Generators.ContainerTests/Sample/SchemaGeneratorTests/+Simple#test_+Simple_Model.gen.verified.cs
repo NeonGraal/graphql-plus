@@ -2,41 +2,50 @@
 // Generated from {CurrentDirectory}+Simple.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp__Simple;
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnBoolDescr
   : GqlpDomainBoolean
   , ItestDmnBoolDescr
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnBoolPrnt
   : testPrntDmnBoolPrnt
   , ItestDmnBoolPrnt
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntDmnBoolPrnt
   : GqlpDomainBoolean
   , ItestPrntDmnBoolPrnt
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnBoolPrntDescr
   : testPrntDmnBoolPrntDescr
   , ItestDmnBoolPrntDescr
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntDmnBoolPrntDescr
   : GqlpDomainBoolean
   , ItestPrntDmnBoolPrntDescr
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnEnumAll
   : GqlpDomainEnum
   , ItestDmnEnumAll
@@ -44,6 +53,7 @@ public class testDmnEnumAll
   public new testEnumDmnEnumAll? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnEnumAllDescr
   : GqlpDomainEnum
   , ItestDmnEnumAllDescr
@@ -51,6 +61,7 @@ public class testDmnEnumAllDescr
   public new testEnumDmnEnumAllDescr? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnEnumAllPrnt
   : GqlpDomainEnum
   , ItestDmnEnumAllPrnt
@@ -58,6 +69,7 @@ public class testDmnEnumAllPrnt
   public new testEnumDmnEnumAllPrnt? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnEnumDescr
   : GqlpDomainEnum
   , ItestDmnEnumDescr
@@ -65,6 +77,7 @@ public class testDmnEnumDescr
   public new testEnumDmnEnumDescr? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnEnumExcl
   : GqlpDomainEnum
   , ItestDmnEnumExcl
@@ -72,12 +85,14 @@ public class testDmnEnumExcl
   public new testEnumDmnEnumExcl? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnEnumExclPrnt
   : GqlpDomainEnum
   , ItestDmnEnumExclPrnt
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnEnumLabel
   : GqlpDomainEnum
   , ItestDmnEnumLabel
@@ -85,6 +100,7 @@ public class testDmnEnumLabel
   public new testEnumDmnEnumLabel? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnEnumPrnt
   : testPrntDmnEnumPrnt
   , ItestDmnEnumPrnt
@@ -92,6 +108,7 @@ public class testDmnEnumPrnt
   public new testEnumDmnEnumPrnt? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntDmnEnumPrnt
   : GqlpDomainEnum
   , ItestPrntDmnEnumPrnt
@@ -99,6 +116,7 @@ public class testPrntDmnEnumPrnt
   public new testEnumDmnEnumPrnt? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnEnumPrntDescr
   : testPrntDmnEnumPrntDescr
   , ItestDmnEnumPrntDescr
@@ -106,6 +124,7 @@ public class testDmnEnumPrntDescr
   public new testEnumDmnEnumPrntDescr? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntDmnEnumPrntDescr
   : GqlpDomainEnum
   , ItestPrntDmnEnumPrntDescr
@@ -113,18 +132,21 @@ public class testPrntDmnEnumPrntDescr
   public new testEnumDmnEnumPrntDescr? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnEnumUnq
   : GqlpDomainEnum
   , ItestDmnEnumUnq
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnEnumUnqPrnt
   : GqlpDomainEnum
   , ItestDmnEnumUnqPrnt
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnEnumValue
   : GqlpDomainEnum
   , ItestDmnEnumValue
@@ -132,6 +154,7 @@ public class testDmnEnumValue
   public new testEnumDmnEnumValue? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnEnumValuePrnt
   : GqlpDomainEnum
   , ItestDmnEnumValuePrnt
@@ -139,102 +162,119 @@ public class testDmnEnumValuePrnt
   public new testEnumDmnEnumValuePrnt? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnNmbrDescr
   : GqlpDomainNumber
   , ItestDmnNmbrDescr
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnNmbrPrnt
   : testPrntDmnNmbrPrnt
   , ItestDmnNmbrPrnt
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntDmnNmbrPrnt
   : GqlpDomainNumber
   , ItestPrntDmnNmbrPrnt
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRegexDmnNmbrPrnt
   : GqlpDomainNumber
   , ItestRegexDmnNmbrPrnt
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnNmbrPrntDescr
   : testPrntDmnNmbrPrntDescr
   , ItestDmnNmbrPrntDescr
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntDmnNmbrPrntDescr
   : GqlpDomainNumber
   , ItestPrntDmnNmbrPrntDescr
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnNmbrPstv
   : GqlpDomainNumber
   , ItestDmnNmbrPstv
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnNmbrRange
   : GqlpDomainNumber
   , ItestDmnNmbrRange
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRegexDmnNmbrRange
   : GqlpDomainNumber
   , ItestRegexDmnNmbrRange
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnStrDescr
   : GqlpDomainString
   , ItestDmnStrDescr
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnStrNonEmpty
   : GqlpDomainString
   , ItestDmnStrNonEmpty
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRegexDmnStrNonEmpty
   : GqlpDomainString
   , ItestRegexDmnStrNonEmpty
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnStrPrnt
   : testPrntDmnStrPrnt
   , ItestDmnStrPrnt
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntDmnStrPrnt
   : GqlpDomainString
   , ItestPrntDmnStrPrnt
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testRegexDmnStrPrnt
   : GqlpDomainString
   , ItestRegexDmnStrPrnt
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testDmnStrPrntDescr
   : testPrntDmnStrPrntDescr
   , ItestDmnStrPrntDescr
 {
 }
 
+[GeneratedCode("GqlPlus Generator", "0.4.1")]
 public class testPrntDmnStrPrntDescr
   : GqlpDomainString
   , ItestPrntDmnStrPrntDescr

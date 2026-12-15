@@ -8,22 +8,28 @@ input AltCnstPrntDualPrntInp { :PrntCnstPrntDualPrntInp alt: Number }
 // Generated from Schema constraint-parent-dual-parent+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-parent-dual-parent+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_dual_parent_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstPrntDualPrntInp
   : ICmptRefCnstPrntDualPrntInp<ICmptAltCnstPrntDualPrntInp>
 {
   ICmptCnstPrntDualPrntInpObject? As_CnstPrntDualPrntInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstPrntDualPrntInpObject
   : ICmptRefCnstPrntDualPrntInpObject<ICmptAltCnstPrntDualPrntInp>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstPrntDualPrntInp<TRef>
   : Schema_constraint-parent-dual-parent+Input
 {
@@ -31,11 +37,13 @@ public interface ICmptRefCnstPrntDualPrntInp<TRef>
   ICmptRefCnstPrntDualPrntInpObject<TRef>? As_RefCnstPrntDualPrntInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstPrntDualPrntInpObject<TRef>
   : Schema_constraint-parent-dual-parent+Input
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstPrntDualPrntInp
   : Schema_constraint-parent-dual-parent+Input
 {
@@ -43,17 +51,20 @@ public interface ICmptPrntCnstPrntDualPrntInp
   ICmptPrntCnstPrntDualPrntInpObject? As_PrntCnstPrntDualPrntInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstPrntDualPrntInpObject
   : Schema_constraint-parent-dual-parent+Input
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstPrntDualPrntInp
   : ICmptPrntCnstPrntDualPrntInp
 {
   ICmptAltCnstPrntDualPrntInpObject? As_AltCnstPrntDualPrntInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstPrntDualPrntInpObject
   : ICmptPrntCnstPrntDualPrntInpObject
 {

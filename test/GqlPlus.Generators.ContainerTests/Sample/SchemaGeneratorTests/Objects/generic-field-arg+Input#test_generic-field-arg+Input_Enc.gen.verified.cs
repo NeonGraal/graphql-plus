@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-field-arg+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_field_arg_Input;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGnrcFieldArgInpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ItestGnrcFieldArgInpObject<TType>>
@@ -17,6 +21,7 @@ internal class testGnrcFieldArgInpEncoder<TType>(
       .AddEncoded("field", input.Field, _itestRefGnrcFieldArgInp);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefGnrcFieldArgInpEncoder<TRef> : IEncoder<ItestRefGnrcFieldArgInpObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefGnrcFieldArgInpObject<TRef> input)

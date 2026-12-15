@@ -6,17 +6,22 @@ output DescrDbl { }
 // Generated from Schema descr-double
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_descr-double, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_descr_double;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDescrDbl
   : Schema_descr-double
 {
   ICmptDescrDblObject? As_DescrDbl { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDescrDblObject
   : Schema_descr-double
 {

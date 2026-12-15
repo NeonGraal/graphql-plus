@@ -7,11 +7,15 @@ dual AltGnrcFieldDualInp { alt: Number | String }
 // Generated from Schema generic-field-dual+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-field-dual+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_field_dual_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcFieldDualInpDecoder : NullDecoder<ICmptGnrcFieldDualInpObject>
 {
   public ICmptRefGnrcFieldDualInp<ICmptAltGnrcFieldDualInp> Field { get; set; } = default!;
@@ -19,10 +23,12 @@ internal class CmptGnrcFieldDualInpDecoder : NullDecoder<ICmptGnrcFieldDualInpOb
   internal static CmptGnrcFieldDualInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefGnrcFieldDualInpDecoder<TRef>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltGnrcFieldDualInpDecoder : NullDecoder<ICmptAltGnrcFieldDualInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -30,10 +36,11 @@ internal class CmptAltGnrcFieldDualInpDecoder : NullDecoder<ICmptAltGnrcFieldDua
   internal static CmptAltGnrcFieldDualInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_field_dual_InputDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_generic_field_dual_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_generic_field_dual_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_generic_field_dual_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptGnrcFieldDualInpObject>(CmptGnrcFieldDualInpDecoder.Factory)
       .AddDecoder<ICmptAltGnrcFieldDualInpObject>(CmptAltGnrcFieldDualInpDecoder.Factory);
 }

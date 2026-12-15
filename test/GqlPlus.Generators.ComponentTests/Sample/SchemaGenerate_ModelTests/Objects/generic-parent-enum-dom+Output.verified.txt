@@ -8,11 +8,15 @@ domain DomGnrcPrntEnumDomOutp { enum gnrcPrntEnumDomOutpLabel }
 // Generated from Schema generic-parent-enum-dom+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-enum-dom+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_enum_dom_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntEnumDomOutp
   : CmptFieldGnrcPrntEnumDomOutp<ICmptDomGnrcPrntEnumDomOutp>
   , ICmptGnrcPrntEnumDomOutp
@@ -20,6 +24,7 @@ public class CmptGnrcPrntEnumDomOutp
   public ICmptGnrcPrntEnumDomOutpObject? As_GnrcPrntEnumDomOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntEnumDomOutpObject
   : CmptFieldGnrcPrntEnumDomOutpObject<ICmptDomGnrcPrntEnumDomOutp>
   , ICmptGnrcPrntEnumDomOutpObject
@@ -32,6 +37,7 @@ public class CmptGnrcPrntEnumDomOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldGnrcPrntEnumDomOutp<TRef>
   : Schema_generic-parent-enum-dom+Output
   , ICmptFieldGnrcPrntEnumDomOutp<TRef>
@@ -39,6 +45,7 @@ public class CmptFieldGnrcPrntEnumDomOutp<TRef>
   public ICmptFieldGnrcPrntEnumDomOutpObject<TRef>? As_FieldGnrcPrntEnumDomOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldGnrcPrntEnumDomOutpObject<TRef>
   : Schema_generic-parent-enum-dom+Output
   , ICmptFieldGnrcPrntEnumDomOutpObject<TRef>
@@ -53,6 +60,7 @@ public class CmptFieldGnrcPrntEnumDomOutpObject<TRef>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDomGnrcPrntEnumDomOutp
   : GqlpDomainEnum
   , ICmptDomGnrcPrntEnumDomOutp

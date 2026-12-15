@@ -163,7 +163,7 @@ public static class RenderPlain
   }
 
   private static bool ScalarIsEmpty(IGqlpScalar value)
-    => (value.Kind is GqlpScalarKind.Text or GqlpScalarKind.Identifier) && string.IsNullOrEmpty(value.Text);
+    => value.Kind is GqlpScalarKind.Text or GqlpScalarKind.Identifier && string.IsNullOrEmpty(value.Text);
 
   private static string ScalarText(IGqlpScalar value)
     => value.Kind switch {

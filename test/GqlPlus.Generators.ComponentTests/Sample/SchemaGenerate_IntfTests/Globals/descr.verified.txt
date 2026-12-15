@@ -6,17 +6,22 @@ output Descr { }
 // Generated from Schema descr
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_descr, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_descr;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDescr
   : Schema_descr
 {
   ICmptDescrObject? As_Descr { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDescrObject
   : Schema_descr
 {

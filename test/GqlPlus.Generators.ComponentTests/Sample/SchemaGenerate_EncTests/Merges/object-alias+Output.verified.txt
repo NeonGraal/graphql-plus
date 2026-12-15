@@ -6,11 +6,15 @@ output ObjAliasOutp [Output2] { }
 // Generated from Schema object-alias+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-alias+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_alias_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptObjAliasOutpEncoder : IEncoder<ICmptObjAliasOutpObject>
 {
   public IGqlpValue Encode(ICmptObjAliasOutpObject input)
@@ -19,9 +23,10 @@ internal class CmptObjAliasOutpEncoder : IEncoder<ICmptObjAliasOutpObject>
   internal static CmptObjAliasOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_object_alias_OutputEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_object_alias_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_object_alias_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_object_alias_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptObjAliasOutpObject>(CmptObjAliasOutpEncoder.Factory);
 }

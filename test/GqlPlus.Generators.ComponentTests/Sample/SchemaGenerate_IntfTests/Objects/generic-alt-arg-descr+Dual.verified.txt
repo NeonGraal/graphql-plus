@@ -6,11 +6,15 @@ dual RefGnrcAltArgDescrDual<$ref:String> { | $ref }
 // Generated from Schema generic-alt-arg-descr+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-alt-arg-descr+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_arg_descr_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltArgDescrDual<TType>
   : Schema_generic-alt-arg-descr+Dual
 {
@@ -18,11 +22,13 @@ public interface ICmptGnrcAltArgDescrDual<TType>
   ICmptGnrcAltArgDescrDualObject<TType>? As_GnrcAltArgDescrDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltArgDescrDualObject<TType>
   : Schema_generic-alt-arg-descr+Dual
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltArgDescrDual<TRef>
   : Schema_generic-alt-arg-descr+Dual
 {
@@ -30,6 +36,7 @@ public interface ICmptRefGnrcAltArgDescrDual<TRef>
   ICmptRefGnrcAltArgDescrDualObject<TRef>? As_RefGnrcAltArgDescrDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltArgDescrDualObject<TRef>
   : Schema_generic-alt-arg-descr+Dual
 {

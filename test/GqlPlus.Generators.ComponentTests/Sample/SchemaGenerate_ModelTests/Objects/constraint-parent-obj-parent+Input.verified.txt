@@ -8,11 +8,15 @@ input AltCnstPrntObjPrntInp { :PrntCnstPrntObjPrntInp alt: Number }
 // Generated from Schema constraint-parent-obj-parent+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-parent-obj-parent+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_obj_parent_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstPrntObjPrntInp
   : CmptRefCnstPrntObjPrntInp<ICmptAltCnstPrntObjPrntInp>
   , ICmptCnstPrntObjPrntInp
@@ -20,6 +24,7 @@ public class CmptCnstPrntObjPrntInp
   public ICmptCnstPrntObjPrntInpObject? As_CnstPrntObjPrntInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstPrntObjPrntInpObject
   : CmptRefCnstPrntObjPrntInpObject<ICmptAltCnstPrntObjPrntInp>
   , ICmptCnstPrntObjPrntInpObject
@@ -31,6 +36,7 @@ public class CmptCnstPrntObjPrntInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstPrntObjPrntInp<TRef>
   : Schema_constraint-parent-obj-parent+Input
   , ICmptRefCnstPrntObjPrntInp<TRef>
@@ -39,6 +45,7 @@ public class CmptRefCnstPrntObjPrntInp<TRef>
   public ICmptRefCnstPrntObjPrntInpObject<TRef>? As_RefCnstPrntObjPrntInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstPrntObjPrntInpObject<TRef>
   : Schema_constraint-parent-obj-parent+Input
   , ICmptRefCnstPrntObjPrntInpObject<TRef>
@@ -50,6 +57,7 @@ public class CmptRefCnstPrntObjPrntInpObject<TRef>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstPrntObjPrntInp
   : Schema_constraint-parent-obj-parent+Input
   , ICmptPrntCnstPrntObjPrntInp
@@ -58,6 +66,7 @@ public class CmptPrntCnstPrntObjPrntInp
   public ICmptPrntCnstPrntObjPrntInpObject? As_PrntCnstPrntObjPrntInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstPrntObjPrntInpObject
   : Schema_constraint-parent-obj-parent+Input
   , ICmptPrntCnstPrntObjPrntInpObject
@@ -69,6 +78,7 @@ public class CmptPrntCnstPrntObjPrntInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstPrntObjPrntInp
   : CmptPrntCnstPrntObjPrntInp
   , ICmptAltCnstPrntObjPrntInp
@@ -76,6 +86,7 @@ public class CmptAltCnstPrntObjPrntInp
   public ICmptAltCnstPrntObjPrntInpObject? As_AltCnstPrntObjPrntInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstPrntObjPrntInpObject
   : CmptPrntCnstPrntObjPrntInpObject
   , ICmptAltCnstPrntObjPrntInpObject

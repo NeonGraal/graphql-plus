@@ -6,11 +6,15 @@ input RefPrntParamDiffInp<$b:String> { | $b }
 // Generated from Schema parent-param-diff+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent-param-diff+Input, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_param_diff_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntParamDiffInpEncoder<TA>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptPrntParamDiffInpObject<TA>>
@@ -22,6 +26,7 @@ internal class CmptPrntParamDiffInpEncoder<TA>(
       .AddEncoded("field", input.Field, _a);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefPrntParamDiffInpEncoder<TB> : IEncoder<ICmptRefPrntParamDiffInpObject<TB>>
 {
   public IGqlpValue Encode(ICmptRefPrntParamDiffInpObject<TB> input)

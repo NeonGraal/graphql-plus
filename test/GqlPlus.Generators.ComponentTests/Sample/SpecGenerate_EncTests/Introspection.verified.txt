@@ -440,11 +440,15 @@ output _OutputFieldType {
 // Generated from Spec Introspection
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Introspection, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Introspection;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_SchemaEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_SchemaObject>
@@ -456,6 +460,7 @@ internal class Cmpt_SchemaEncoder(
   internal static Cmpt_SchemaEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_NameEncoder : IEncoder<ICmpt_Name>
 {
   public IGqlpValue Encode(ICmpt_Name input)
@@ -464,6 +469,7 @@ internal class Cmpt_NameEncoder : IEncoder<ICmpt_Name>
   internal static Cmpt_NameEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_FilterEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_FilterObject>
@@ -480,6 +486,7 @@ internal class Cmpt_FilterEncoder(
   internal static Cmpt_FilterEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_NameFilterEncoder : IEncoder<ICmpt_NameFilter>
 {
   public IGqlpValue Encode(ICmpt_NameFilter input)
@@ -488,6 +495,7 @@ internal class Cmpt_NameFilterEncoder : IEncoder<ICmpt_NameFilter>
   internal static Cmpt_NameFilterEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_CategoryFilterEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_CategoryFilterObject>
@@ -500,6 +508,7 @@ internal class Cmpt_CategoryFilterEncoder(
   internal static Cmpt_CategoryFilterEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeFilterEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_TypeFilterObject>
@@ -512,6 +521,7 @@ internal class Cmpt_TypeFilterEncoder(
   internal static Cmpt_TypeFilterEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_AliasedEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_AliasedObject>
@@ -525,6 +535,7 @@ internal class Cmpt_AliasedEncoder(
   internal static Cmpt_AliasedEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_NamedEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_NamedObject>
@@ -538,6 +549,7 @@ internal class Cmpt_NamedEncoder(
   internal static Cmpt_NamedEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DescribedEncoder : IEncoder<ICmpt_DescribedObject>
 {
   public IGqlpValue Encode(ICmpt_DescribedObject input)
@@ -547,6 +559,7 @@ internal class Cmpt_DescribedEncoder : IEncoder<ICmpt_DescribedObject>
   internal static Cmpt_DescribedEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_AndTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_AndTypeObject>
@@ -560,6 +573,7 @@ internal class Cmpt_AndTypeEncoder(
   internal static Cmpt_AndTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_CategoriesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_CategoriesObject>
@@ -573,6 +587,7 @@ internal class Cmpt_CategoriesEncoder(
   internal static Cmpt_CategoriesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_CategoryEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_CategoryObject>
@@ -589,6 +604,7 @@ internal class Cmpt_CategoryEncoder(
   internal static Cmpt_CategoryEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ResolutionEncoder : IEncoder<Cmpt_Resolution>
 {
   public IGqlpValue Encode(Cmpt_Resolution input)
@@ -597,6 +613,7 @@ internal class Cmpt_ResolutionEncoder : IEncoder<Cmpt_Resolution>
   internal static Cmpt_ResolutionEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DirectivesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DirectivesObject>
@@ -610,6 +627,7 @@ internal class Cmpt_DirectivesEncoder(
   internal static Cmpt_DirectivesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DirectiveEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DirectiveObject>
@@ -624,6 +642,7 @@ internal class Cmpt_DirectiveEncoder(
   internal static Cmpt_DirectiveEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_LocationEncoder : IEncoder<Cmpt_Location>
 {
   public IGqlpValue Encode(Cmpt_Location input)
@@ -632,6 +651,7 @@ internal class Cmpt_LocationEncoder : IEncoder<Cmpt_Location>
   internal static Cmpt_LocationEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OperationsEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OperationsObject>
@@ -645,6 +665,7 @@ internal class Cmpt_OperationsEncoder(
   internal static Cmpt_OperationsEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpDirectivesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpDirectivesObject>
@@ -658,6 +679,7 @@ internal class Cmpt_OpDirectivesEncoder(
   internal static Cmpt_OpDirectivesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OperationEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OperationObject>
@@ -677,6 +699,7 @@ internal class Cmpt_OperationEncoder(
   internal static Cmpt_OperationEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpVariableEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpVariableObject>
@@ -694,6 +717,7 @@ internal class Cmpt_OpVariableEncoder(
   internal static Cmpt_OpVariableEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpDirectiveEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpDirectiveObject>
@@ -707,6 +731,7 @@ internal class Cmpt_OpDirectiveEncoder(
   internal static Cmpt_OpDirectiveEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpFragmentEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpFragmentObject>
@@ -720,6 +745,7 @@ internal class Cmpt_OpFragmentEncoder(
   internal static Cmpt_OpFragmentEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpArgumentEncoder : IEncoder<ICmpt_OpArgumentObject>
 {
   public IGqlpValue Encode(ICmpt_OpArgumentObject input)
@@ -728,6 +754,7 @@ internal class Cmpt_OpArgumentEncoder : IEncoder<ICmpt_OpArgumentObject>
   internal static Cmpt_OpArgumentEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpArgValueEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpArgValueObject>
@@ -740,6 +767,7 @@ internal class Cmpt_OpArgValueEncoder(
   internal static Cmpt_OpArgValueEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpArgListEncoder : IEncoder<ICmpt_OpArgListObject>
 {
   public IGqlpValue Encode(ICmpt_OpArgListObject input)
@@ -748,6 +776,7 @@ internal class Cmpt_OpArgListEncoder : IEncoder<ICmpt_OpArgListObject>
   internal static Cmpt_OpArgListEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpArgMapEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpArgMapObject>
@@ -762,6 +791,7 @@ internal class Cmpt_OpArgMapEncoder(
   internal static Cmpt_OpArgMapEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpResultEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpResultObject>
@@ -776,6 +806,7 @@ internal class Cmpt_OpResultEncoder(
   internal static Cmpt_OpResultEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_PathEncoder : IEncoder<ICmpt_Path>
 {
   public IGqlpValue Encode(ICmpt_Path input)
@@ -784,6 +815,7 @@ internal class Cmpt_PathEncoder : IEncoder<ICmpt_Path>
   internal static Cmpt_PathEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpSelectionEncoder : IEncoder<ICmpt_OpSelectionObject>
 {
   public IGqlpValue Encode(ICmpt_OpSelectionObject input)
@@ -792,6 +824,7 @@ internal class Cmpt_OpSelectionEncoder : IEncoder<ICmpt_OpSelectionObject>
   internal static Cmpt_OpSelectionEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptOpSelectionBaseEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptOpSelectionBaseObject>
@@ -806,6 +839,7 @@ internal class CmptOpSelectionBaseEncoder(
   internal static CmptOpSelectionBaseEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpFieldEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpFieldObject>
@@ -821,6 +855,7 @@ internal class Cmpt_OpFieldEncoder(
   internal static Cmpt_OpFieldEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpInlineEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpInlineObject>
@@ -834,6 +869,7 @@ internal class Cmpt_OpInlineEncoder(
   internal static Cmpt_OpInlineEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpSpreadEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpSpreadObject>
@@ -846,6 +882,7 @@ internal class Cmpt_OpSpreadEncoder(
   internal static Cmpt_OpSpreadEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_SettingEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_SettingObject>
@@ -859,6 +896,7 @@ internal class Cmpt_SettingEncoder(
   internal static Cmpt_SettingEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeEncoder : IEncoder<ICmpt_TypeObject>
 {
   public IGqlpValue Encode(ICmpt_TypeObject input)
@@ -867,6 +905,7 @@ internal class Cmpt_TypeEncoder : IEncoder<ICmpt_TypeObject>
   internal static Cmpt_TypeEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_BaseTypeEncoder<TTypeKind>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_BaseTypeObject<TTypeKind>>
@@ -878,6 +917,7 @@ internal class Cmpt_BaseTypeEncoder<TTypeKind>(
       .AddEncoded("typeKind", input.TypeKind, _typeKind);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ChildTypeEncoder<TTypeKind,TParent>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ChildTypeObject<TTypeKind,TParent>>
@@ -889,6 +929,7 @@ internal class Cmpt_ChildTypeEncoder<TTypeKind,TParent>(
       .AddEncoded("parent", input.Parent, _parent);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ParentTypeEncoder<TTypeKind,TItem,TAllItem>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>>
@@ -902,6 +943,7 @@ internal class Cmpt_ParentTypeEncoder<TTypeKind,TItem,TAllItem>(
       .AddList("allItems", input.AllItems, _allItem);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_SimpleKindEncoder : IEncoder<Cmpt_SimpleKind>
 {
   public IGqlpValue Encode(Cmpt_SimpleKind input)
@@ -910,6 +952,7 @@ internal class Cmpt_SimpleKindEncoder : IEncoder<Cmpt_SimpleKind>
   internal static Cmpt_SimpleKindEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeKindEncoder : IEncoder<Cmpt_TypeKind>
 {
   public IGqlpValue Encode(Cmpt_TypeKind input)
@@ -918,6 +961,7 @@ internal class Cmpt_TypeKindEncoder : IEncoder<Cmpt_TypeKind>
   internal static Cmpt_TypeKindEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeRefEncoder<TTypeKind>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_TypeRefObject<TTypeKind>>
@@ -929,6 +973,7 @@ internal class Cmpt_TypeRefEncoder<TTypeKind>(
       .AddEncoded("typeKind", input.TypeKind, _typeKind);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeSimpleEncoder : IEncoder<ICmpt_TypeSimpleObject>
 {
   public IGqlpValue Encode(ICmpt_TypeSimpleObject input)
@@ -937,6 +982,7 @@ internal class Cmpt_TypeSimpleEncoder : IEncoder<ICmpt_TypeSimpleObject>
   internal static Cmpt_TypeSimpleEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_CollectionsEncoder : IEncoder<ICmpt_CollectionsObject>
 {
   public IGqlpValue Encode(ICmpt_CollectionsObject input)
@@ -945,6 +991,7 @@ internal class Cmpt_CollectionsEncoder : IEncoder<ICmpt_CollectionsObject>
   internal static Cmpt_CollectionsEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ModifierKeyedEncoder<TModifierKind>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ModifierKeyedObject<TModifierKind>>
@@ -957,6 +1004,7 @@ internal class Cmpt_ModifierKeyedEncoder<TModifierKind>(
       .Add("isOptional", input.IsOptional.Encode());
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ModifiersEncoder : IEncoder<ICmpt_ModifiersObject>
 {
   public IGqlpValue Encode(ICmpt_ModifiersObject input)
@@ -965,6 +1013,7 @@ internal class Cmpt_ModifiersEncoder : IEncoder<ICmpt_ModifiersObject>
   internal static Cmpt_ModifiersEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ModifierKindEncoder : IEncoder<Cmpt_ModifierKind>
 {
   public IGqlpValue Encode(Cmpt_ModifierKind input)
@@ -973,6 +1022,7 @@ internal class Cmpt_ModifierKindEncoder : IEncoder<Cmpt_ModifierKind>
   internal static Cmpt_ModifierKindEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ModifierEncoder<TModifierKind>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ModifierObject<TModifierKind>>
@@ -983,6 +1033,7 @@ internal class Cmpt_ModifierEncoder<TModifierKind>(
       .AddEncoded("modifierKind", input.ModifierKind, _modifierKind);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DomainKindEncoder : IEncoder<Cmpt_DomainKind>
 {
   public IGqlpValue Encode(Cmpt_DomainKind input)
@@ -991,6 +1042,7 @@ internal class Cmpt_DomainKindEncoder : IEncoder<Cmpt_DomainKind>
   internal static Cmpt_DomainKindEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DomainRefEncoder<TDomainKind>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainRefObject<TDomainKind>>
@@ -1002,6 +1054,7 @@ internal class Cmpt_DomainRefEncoder<TDomainKind>(
       .AddEncoded("domainKind", input.DomainKind, _domainKind);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_BaseDomainEncoder<TDomainKind,TItem,TDomainItem>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_BaseDomainObject<TDomainKind,TItem,TDomainItem>>
@@ -1013,6 +1066,7 @@ internal class Cmpt_BaseDomainEncoder<TDomainKind,TItem,TDomainItem>(
       .AddEncoded("domainKind", input.DomainKind, _domainKind);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_BaseDomainItemEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_BaseDomainItemObject>
@@ -1025,6 +1079,7 @@ internal class Cmpt_BaseDomainItemEncoder(
   internal static Cmpt_BaseDomainItemEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DomainItemEncoder<TItem>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainItemObject<TItem>>
@@ -1035,6 +1090,7 @@ internal class Cmpt_DomainItemEncoder<TItem>(
       .AddEncoded("domain", input.Domain, _name);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DomainValueEncoder<TDomainKind,TValue>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainValueObject<TDomainKind,TValue>>
@@ -1046,6 +1102,7 @@ internal class Cmpt_DomainValueEncoder<TDomainKind,TValue>(
       .AddEncoded("value", input.Value, _value);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_BasicValueEncoder : IEncoder<ICmpt_BasicValueObject>
 {
   public IGqlpValue Encode(ICmpt_BasicValueObject input)
@@ -1054,6 +1111,7 @@ internal class Cmpt_BasicValueEncoder : IEncoder<ICmpt_BasicValueObject>
   internal static Cmpt_BasicValueEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DomainTrueFalseEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainTrueFalseObject>
@@ -1066,6 +1124,7 @@ internal class Cmpt_DomainTrueFalseEncoder(
   internal static Cmpt_DomainTrueFalseEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DomainItemTrueFalseEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainItemTrueFalseObject>
@@ -1077,6 +1136,7 @@ internal class Cmpt_DomainItemTrueFalseEncoder(
   internal static Cmpt_DomainItemTrueFalseEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DomainLabelEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainLabelObject>
@@ -1090,6 +1150,7 @@ internal class Cmpt_DomainLabelEncoder(
   internal static Cmpt_DomainLabelEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DomainItemLabelEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainItemLabelObject>
@@ -1101,6 +1162,7 @@ internal class Cmpt_DomainItemLabelEncoder(
   internal static Cmpt_DomainItemLabelEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DomainRangeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainRangeObject>
@@ -1114,6 +1176,7 @@ internal class Cmpt_DomainRangeEncoder(
   internal static Cmpt_DomainRangeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DomainItemRangeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainItemRangeObject>
@@ -1125,6 +1188,7 @@ internal class Cmpt_DomainItemRangeEncoder(
   internal static Cmpt_DomainItemRangeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DomainRegexEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainRegexObject>
@@ -1137,6 +1201,7 @@ internal class Cmpt_DomainRegexEncoder(
   internal static Cmpt_DomainRegexEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DomainItemRegexEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DomainItemRegexObject>
@@ -1148,6 +1213,7 @@ internal class Cmpt_DomainItemRegexEncoder(
   internal static Cmpt_DomainItemRegexEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_EnumLabelEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_EnumLabelObject>
@@ -1161,6 +1227,7 @@ internal class Cmpt_EnumLabelEncoder(
   internal static Cmpt_EnumLabelEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_EnumValueEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_EnumValueObject>
@@ -1174,6 +1241,7 @@ internal class Cmpt_EnumValueEncoder(
   internal static Cmpt_EnumValueEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_UnionRefEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_UnionRefObject>
@@ -1185,6 +1253,7 @@ internal class Cmpt_UnionRefEncoder(
   internal static Cmpt_UnionRefEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_UnionMemberEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_UnionMemberObject>
@@ -1198,6 +1267,7 @@ internal class Cmpt_UnionMemberEncoder(
   internal static Cmpt_UnionMemberEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjectKindEncoder : IEncoder<ICmpt_ObjectKind>
 {
   public IGqlpValue Encode(ICmpt_ObjectKind input)
@@ -1206,6 +1276,7 @@ internal class Cmpt_ObjectKindEncoder : IEncoder<ICmpt_ObjectKind>
   internal static Cmpt_ObjectKindEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeObjectEncoder<TObjectKind,TField>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_TypeObjectObject<TObjectKind,TField>>
@@ -1225,6 +1296,7 @@ internal class Cmpt_TypeObjectEncoder<TObjectKind,TField>(
       .AddList("allAlternates", input.AllAlternates, _objectFor2);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjTypeParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjTypeParamObject>
@@ -1238,6 +1310,7 @@ internal class Cmpt_ObjTypeParamEncoder(
   internal static Cmpt_ObjTypeParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjBaseEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjBaseObject>
@@ -1251,6 +1324,7 @@ internal class Cmpt_ObjBaseEncoder(
   internal static Cmpt_ObjBaseEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjTypeArgEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjTypeArgObject>
@@ -1264,6 +1338,7 @@ internal class Cmpt_ObjTypeArgEncoder(
   internal static Cmpt_ObjTypeArgEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_TypeParamObject>
@@ -1277,6 +1352,7 @@ internal class Cmpt_TypeParamEncoder(
   internal static Cmpt_TypeParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjAlternateEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjAlternateObject>
@@ -1291,6 +1367,7 @@ internal class Cmpt_ObjAlternateEncoder(
   internal static Cmpt_ObjAlternateEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjAlternateEnumEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjAlternateEnumObject>
@@ -1304,6 +1381,7 @@ internal class Cmpt_ObjAlternateEnumEncoder(
   internal static Cmpt_ObjAlternateEnumEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjectForEncoder<TFor>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjectForObject<TFor>>
@@ -1314,6 +1392,7 @@ internal class Cmpt_ObjectForEncoder<TFor>(
       .AddEncoded("objectType", input.ObjectType, _name);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjFieldEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjFieldObject<TType>>
@@ -1325,6 +1404,7 @@ internal class Cmpt_ObjFieldEncoder<TType>(
       .AddEncoded("type", input.Type, _type);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjFieldTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjFieldTypeObject>
@@ -1338,6 +1418,7 @@ internal class Cmpt_ObjFieldTypeEncoder(
   internal static Cmpt_ObjFieldTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ObjFieldEnumEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ObjFieldEnumObject>
@@ -1351,12 +1432,14 @@ internal class Cmpt_ObjFieldEnumEncoder(
   internal static Cmpt_ObjFieldEnumEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ForParamEncoder<TType> : IEncoder<ICmpt_ForParamObject<TType>>
 {
   public IGqlpValue Encode(ICmpt_ForParamObject<TType> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DualFieldEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_DualFieldObject>
@@ -1368,6 +1451,7 @@ internal class Cmpt_DualFieldEncoder(
   internal static Cmpt_DualFieldEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_InputFieldEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_InputFieldObject>
@@ -1379,6 +1463,7 @@ internal class Cmpt_InputFieldEncoder(
   internal static Cmpt_InputFieldEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_InputFieldTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_InputFieldTypeObject>
@@ -1392,6 +1477,7 @@ internal class Cmpt_InputFieldTypeEncoder(
   internal static Cmpt_InputFieldTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OutputFieldEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OutputFieldObject>
@@ -1403,6 +1489,7 @@ internal class Cmpt_OutputFieldEncoder(
   internal static Cmpt_OutputFieldEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OutputFieldTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OutputFieldTypeObject>
@@ -1416,10 +1503,11 @@ internal class Cmpt_OutputFieldTypeEncoder(
   internal static Cmpt_OutputFieldTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Spec_IntrospectionEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Spec_IntrospectionEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Spec_IntrospectionEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Spec_IntrospectionEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmpt_SchemaObject>(Cmpt_SchemaEncoder.Factory)
       .AddEncoder<ICmpt_Name>(Cmpt_NameEncoder.Factory)
       .AddEncoder<ICmpt_FilterObject>(Cmpt_FilterEncoder.Factory)

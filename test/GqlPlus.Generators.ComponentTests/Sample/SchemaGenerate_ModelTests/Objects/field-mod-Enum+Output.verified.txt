@@ -6,11 +6,15 @@ enum EnumFieldModEnumOutp { value }
 // Generated from Schema field-mod-Enum+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-mod-Enum+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_mod_Enum_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldModEnumOutp
   : Schema_field-mod-Enum+Output
   , ICmptFieldModEnumOutp
@@ -18,6 +22,7 @@ public class CmptFieldModEnumOutp
   public ICmptFieldModEnumOutpObject? As_FieldModEnumOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldModEnumOutpObject
   : Schema_field-mod-Enum+Output
   , ICmptFieldModEnumOutpObject

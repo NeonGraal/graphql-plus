@@ -7,6 +7,9 @@ output CatOprDmnVar { }
 // Generated from Schema operation-domain-var
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_operation-domain-var, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Category catOprDmnVar

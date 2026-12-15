@@ -2,20 +2,25 @@
 // Generated from {CurrentDirectory}directive-param-list.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_directive_param_list;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testInDrctParamListDecoder : NullDecoder<ItestInDrctParamListObject>
 {
 
   internal static testInDrctParamListDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_directive_param_listDecoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_directive_param_listDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_directive_param_listDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_directive_param_listDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestInDrctParamListObject>(testInDrctParamListDecoder.Factory);
 }

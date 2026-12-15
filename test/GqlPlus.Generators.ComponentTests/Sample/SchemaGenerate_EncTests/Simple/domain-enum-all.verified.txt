@@ -6,11 +6,15 @@ enum EnumDmnEnumAll { dmnEnumAll enum_dmnEnumAll dmnEnumAllValue }
 // Generated from Schema domain-enum-all
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-enum-all, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_all;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnEnumAllEncoder : IEncoder<ICmptDmnEnumAll>
 {
   public IGqlpValue Encode(ICmptDmnEnumAll input)
@@ -19,6 +23,7 @@ internal class CmptDmnEnumAllEncoder : IEncoder<ICmptDmnEnumAll>
   internal static CmptDmnEnumAllEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumDmnEnumAllEncoder : IEncoder<CmptEnumDmnEnumAll>
 {
   public IGqlpValue Encode(CmptEnumDmnEnumAll input)
@@ -27,10 +32,11 @@ internal class CmptEnumDmnEnumAllEncoder : IEncoder<CmptEnumDmnEnumAll>
   internal static CmptEnumDmnEnumAllEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_enum_allEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_domain_enum_allEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_domain_enum_allEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_domain_enum_allEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptDmnEnumAll>(CmptDmnEnumAllEncoder.Factory)
       .AddEncoder<CmptEnumDmnEnumAll>(CmptEnumDmnEnumAllEncoder.Factory);
 }

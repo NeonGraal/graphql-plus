@@ -6,11 +6,15 @@ enum EnumFieldEnumDual { fieldEnumDual }
 // Generated from Schema field-enum+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-enum+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_enum_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldEnumDual
   : Schema_field-enum+Dual
   , ICmptFieldEnumDual
@@ -18,6 +22,7 @@ public class CmptFieldEnumDual
   public ICmptFieldEnumDualObject? As_FieldEnumDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldEnumDualObject
   : Schema_field-enum+Dual
   , ICmptFieldEnumDualObject

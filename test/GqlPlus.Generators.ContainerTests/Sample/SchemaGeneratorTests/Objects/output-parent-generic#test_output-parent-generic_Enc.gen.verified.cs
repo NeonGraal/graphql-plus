@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}output-parent-generic.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_output_parent_generic;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testOutpPrntGnrcEncoder : IEncoder<ItestOutpPrntGnrcObject>
 {
   public IGqlpValue Encode(ItestOutpPrntGnrcObject input)
@@ -15,6 +19,7 @@ internal class testOutpPrntGnrcEncoder : IEncoder<ItestOutpPrntGnrcObject>
   internal static testOutpPrntGnrcEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefOutpPrntGnrcEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefOutpPrntGnrcObject<TType>>
@@ -25,6 +30,7 @@ internal class testRefOutpPrntGnrcEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumOutpPrntGnrcEncoder : IEncoder<testEnumOutpPrntGnrc>
 {
   public IGqlpValue Encode(testEnumOutpPrntGnrc input)
@@ -33,6 +39,7 @@ internal class testEnumOutpPrntGnrcEncoder : IEncoder<testEnumOutpPrntGnrc>
   internal static testEnumOutpPrntGnrcEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntOutpPrntGnrcEncoder : IEncoder<testPrntOutpPrntGnrc>
 {
   public IGqlpValue Encode(testPrntOutpPrntGnrc input)
@@ -41,10 +48,11 @@ internal class testPrntOutpPrntGnrcEncoder : IEncoder<testPrntOutpPrntGnrc>
   internal static testPrntOutpPrntGnrcEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_output_parent_genericEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_output_parent_genericEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_output_parent_genericEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_output_parent_genericEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestOutpPrntGnrcObject>(testOutpPrntGnrcEncoder.Factory)
       .AddEncoder<testEnumOutpPrntGnrc>(testEnumOutpPrntGnrcEncoder.Factory)
       .AddEncoder<testPrntOutpPrntGnrc>(testPrntOutpPrntGnrcEncoder.Factory);

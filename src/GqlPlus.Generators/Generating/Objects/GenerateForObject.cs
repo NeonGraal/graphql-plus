@@ -179,6 +179,7 @@ internal abstract class GenerateForObject<TObjField, TFieldItem>
 
   private static void WriteEncoderDeclaration(GqlpGeneratorContext context, string typeName, string typeParams, string encoderInterface, bool needsEncoders)
   {
+    context.WriteAttribute();
     if (!needsEncoders) {
       context.Write($"internal class {typeName}Encoder{typeParams} : IEncoder<{encoderInterface}>");
       return;
@@ -303,6 +304,7 @@ internal abstract class GenerateForObject<TObjField, TFieldItem>
 
   private string AlternateHeader(IAstObject<TObjField> ast, GqlpGeneratorContext context, string type, string prefix, GqlpBaseType baseType)
   {
+    // context.WriteAttribute();
     context.Write($"public {type} {context.TypeName(ast, prefix)}{TypeParamsString(ast)}");
     if (ast.Parent is not null && !ast.Parent.IsTypeParam) {
       context.Write("  : " + context.TypeName(ast.Parent, prefix) + TypeArgsString(ast.Parent.Args, context));
@@ -540,6 +542,7 @@ internal abstract class GenerateForObject<TObjField, TFieldItem>
 
   protected override string TypeHeader(IAstObject<TObjField> ast, GqlpGeneratorContext context, string type, string prefix, GqlpBaseType baseType)
   {
+    // context.WriteAttribute();
     context.Write($"public {type} {context.TypeName(ast, prefix)}Object{TypeParamsString(ast)}");
     if (ast.Parent is not null && !ast.Parent.IsTypeParam) {
       context.Write("  : " + context.TypeName(ast.Parent, prefix) + "Object" + TypeArgsString(ast.Parent.Args, context));

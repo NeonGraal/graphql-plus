@@ -8,7 +8,7 @@ public static class AllResolvers
 {
   public static IServiceCollection AddResolvers(this IServiceCollection services, Action<IResolverRepositoryBuilder> config)
     => services
-      .AddSingleton(new ResolverRepositoryBuilder().FluentInterface(config))
+      .AddSingletonFor<IResolverRepositoryBuilder, ResolverRepositoryBuilder>(new ResolverRepositoryBuilder().FluentInterface(config))
       .AddSingleton<IResolverRepository, ResolverRepository>();
 
   internal static IResolverRepositoryBuilder AddSchemaResolvers(this IResolverRepositoryBuilder builder)

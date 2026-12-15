@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}object-alt-enum+Dual.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_alt_enum_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjAltEnumDual
   : IGqlpInterfaceBase
 {
@@ -15,6 +19,7 @@ public interface ItestObjAltEnumDual
   ItestObjAltEnumDualObject? As_ObjAltEnumDual { get; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjAltEnumDualObject
   : IGqlpInterfaceBase
 {

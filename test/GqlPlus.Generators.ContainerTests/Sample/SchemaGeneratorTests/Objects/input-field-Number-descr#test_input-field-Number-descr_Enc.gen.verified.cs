@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}input-field-Number-descr.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_input_field_Number_descr;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testInpFieldNmbrDescrEncoder : IEncoder<ItestInpFieldNmbrDescrObject>
 {
   public IGqlpValue Encode(ItestInpFieldNmbrDescrObject input)
@@ -16,9 +20,10 @@ internal class testInpFieldNmbrDescrEncoder : IEncoder<ItestInpFieldNmbrDescrObj
   internal static testInpFieldNmbrDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_input_field_Number_descrEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_input_field_Number_descrEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_input_field_Number_descrEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_input_field_Number_descrEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestInpFieldNmbrDescrObject>(testInpFieldNmbrDescrEncoder.Factory);
 }

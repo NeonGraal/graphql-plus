@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-bool-descr.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_bool_descr;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnBoolDescrEncoder : IEncoder<ItestDmnBoolDescr>
 {
   public IGqlpValue Encode(ItestDmnBoolDescr input)
@@ -15,9 +19,10 @@ internal class testDmnBoolDescrEncoder : IEncoder<ItestDmnBoolDescr>
   internal static testDmnBoolDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_bool_descrEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_domain_bool_descrEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_bool_descrEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_bool_descrEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnBoolDescr>(testDmnBoolDescrEncoder.Factory);
 }

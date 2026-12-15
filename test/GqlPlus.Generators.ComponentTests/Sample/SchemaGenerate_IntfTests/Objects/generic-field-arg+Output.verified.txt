@@ -6,23 +6,29 @@ output RefGnrcFieldArgOutp<$ref:String> { | $ref }
 // Generated from Schema generic-field-arg+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-field-arg+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_field_arg_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcFieldArgOutp<TType>
   : Schema_generic-field-arg+Output
 {
   ICmptGnrcFieldArgOutpObject<TType>? As_GnrcFieldArgOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcFieldArgOutpObject<TType>
   : Schema_generic-field-arg+Output
 {
   ICmptRefGnrcFieldArgOutp<TType> Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcFieldArgOutp<TRef>
   : Schema_generic-field-arg+Output
 {
@@ -30,6 +36,7 @@ public interface ICmptRefGnrcFieldArgOutp<TRef>
   ICmptRefGnrcFieldArgOutpObject<TRef>? As_RefGnrcFieldArgOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcFieldArgOutpObject<TRef>
   : Schema_generic-field-arg+Output
 {

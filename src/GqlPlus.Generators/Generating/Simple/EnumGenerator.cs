@@ -69,6 +69,7 @@ internal sealed class EnumEncoderGenerator
   {
     string typeName = context.TypeName(ast, "");
     context.Write("");
+    context.WriteAttribute();
     context.Write($"internal class {typeName}Encoder : IEncoder<{typeName}>");
     context.Write("{");
     context.Write($"  public IGqlpValue Encode({typeName} input)");

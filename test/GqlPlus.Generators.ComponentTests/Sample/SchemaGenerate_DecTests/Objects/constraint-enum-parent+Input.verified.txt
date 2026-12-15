@@ -8,22 +8,28 @@ enum ParentCnstEnumPrntInp { parentCnstEnumPrntInp }
 // Generated from Schema constraint-enum-parent+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-enum-parent+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_enum_parent_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstEnumPrntInpDecoder : NullDecoder<ICmptCnstEnumPrntInpObject>
 {
 
   internal static CmptCnstEnumPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstEnumPrntInpDecoder<TType>
 {
   public TType Field { get; set; } = default!;
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumCnstEnumPrntInpDecoder : NullDecoder<CmptEnumCnstEnumPrntInp>
 {
   public string parentCnstEnumPrntInp { get; set; } = default!;
@@ -32,6 +38,7 @@ internal class CmptEnumCnstEnumPrntInpDecoder : NullDecoder<CmptEnumCnstEnumPrnt
   internal static CmptEnumCnstEnumPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptParentCnstEnumPrntInpDecoder : NullDecoder<CmptParentCnstEnumPrntInp>
 {
   public string parentCnstEnumPrntInp { get; set; } = default!;
@@ -39,10 +46,11 @@ internal class CmptParentCnstEnumPrntInpDecoder : NullDecoder<CmptParentCnstEnum
   internal static CmptParentCnstEnumPrntInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_enum_parent_InputDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_constraint_enum_parent_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_enum_parent_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_enum_parent_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptCnstEnumPrntInpObject>(CmptCnstEnumPrntInpDecoder.Factory)
       .AddDecoder<CmptEnumCnstEnumPrntInp>(CmptEnumCnstEnumPrntInpDecoder.Factory)
       .AddDecoder<CmptParentCnstEnumPrntInp>(CmptParentCnstEnumPrntInpDecoder.Factory);

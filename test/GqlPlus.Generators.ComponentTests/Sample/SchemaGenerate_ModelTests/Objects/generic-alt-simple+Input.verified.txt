@@ -6,11 +6,15 @@ input RefGnrcAltSmplInp<$ref:String> { | $ref }
 // Generated from Schema generic-alt-simple+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-alt-simple+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_simple_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcAltSmplInp
   : Schema_generic-alt-simple+Input
   , ICmptGnrcAltSmplInp
@@ -19,6 +23,7 @@ public class CmptGnrcAltSmplInp
   public ICmptGnrcAltSmplInpObject? As_GnrcAltSmplInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcAltSmplInpObject
   : Schema_generic-alt-simple+Input
   , ICmptGnrcAltSmplInpObject
@@ -30,6 +35,7 @@ public class CmptGnrcAltSmplInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltSmplInp<TRef>
   : Schema_generic-alt-simple+Input
   , ICmptRefGnrcAltSmplInp<TRef>
@@ -38,6 +44,7 @@ public class CmptRefGnrcAltSmplInp<TRef>
   public ICmptRefGnrcAltSmplInpObject<TRef>? As_RefGnrcAltSmplInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcAltSmplInpObject<TRef>
   : Schema_generic-alt-simple+Input
   , ICmptRefGnrcAltSmplInpObject<TRef>

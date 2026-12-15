@@ -6,16 +6,21 @@ domain PrntDmnNmbrPrntDescr { Number <2 }
 // Generated from Schema domain-number-parent-descr
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_domain-number-parent-descr, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_number_parent_descr;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnNmbrPrntDescr
   : ICmptPrntDmnNmbrPrntDescr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntDmnNmbrPrntDescr
   : IGqlpDomainNumber
 {

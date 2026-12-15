@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt-dual+Dual.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_dual_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltDualDual
   : IGqlpInterfaceBase
 {
@@ -14,11 +18,13 @@ public interface ItestAltDualDual
   ItestAltDualDualObject? As_AltDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltDualDualObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjDualAltDualDual
   : IGqlpInterfaceBase
 {
@@ -26,6 +32,7 @@ public interface ItestObjDualAltDualDual
   ItestObjDualAltDualDualObject? As_ObjDualAltDualDual { get; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestObjDualAltDualDualObject
   : IGqlpInterfaceBase
 {

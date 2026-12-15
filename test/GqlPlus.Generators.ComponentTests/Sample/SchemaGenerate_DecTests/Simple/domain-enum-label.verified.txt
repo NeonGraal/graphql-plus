@@ -6,17 +6,22 @@ enum EnumDmnEnumLabel { dmnEnumLabel }
 // Generated from Schema domain-enum-label
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-enum-label, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_label;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnEnumLabelDecoder : NullDecoder<ICmptDmnEnumLabel>
 {
 
   internal static CmptDmnEnumLabelDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumDmnEnumLabelDecoder : NullDecoder<CmptEnumDmnEnumLabel>
 {
   public string dmnEnumLabel { get; set; } = default!;
@@ -24,10 +29,11 @@ internal class CmptEnumDmnEnumLabelDecoder : NullDecoder<CmptEnumDmnEnumLabel>
   internal static CmptEnumDmnEnumLabelDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_enum_labelDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_domain_enum_labelDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_labelDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_labelDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptDmnEnumLabel>(CmptDmnEnumLabelDecoder.Factory)
       .AddDecoder<CmptEnumDmnEnumLabel>(CmptEnumDmnEnumLabelDecoder.Factory);
 }

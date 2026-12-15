@@ -16,17 +16,22 @@ output AddrOprSlctSprd {
 // Generated from Schema operation-selection-spread
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_operation-selection-spread, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_selection_spread;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCatOprSlctSprd
   : Schema_operation-selection-spread
 {
   ICmptCatOprSlctSprdObject? As_CatOprSlctSprd { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCatOprSlctSprdObject
   : Schema_operation-selection-spread
 {
@@ -35,12 +40,14 @@ public interface ICmptCatOprSlctSprdObject
   ICmptAddrOprSlctSprd Address { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAddrOprSlctSprd
   : Schema_operation-selection-spread
 {
   ICmptAddrOprSlctSprdObject? As_AddrOprSlctSprd { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAddrOprSlctSprdObject
   : Schema_operation-selection-spread
 {

@@ -5,17 +5,22 @@ input GnrcFieldInp<$type:String> { field: $type }
 // Generated from Schema generic-field+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-field+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_field_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcFieldInp<TType>
   : Schema_generic-field+Input
 {
   ICmptGnrcFieldInpObject<TType>? As_GnrcFieldInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcFieldInpObject<TType>
   : Schema_generic-field+Input
 {

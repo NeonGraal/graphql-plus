@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-value+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_value_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGnrcValueDualEncoder : IEncoder<ItestGnrcValueDualObject>
 {
   public IGqlpValue Encode(ItestGnrcValueDualObject input)
@@ -15,6 +19,7 @@ internal class testGnrcValueDualEncoder : IEncoder<ItestGnrcValueDualObject>
   internal static testGnrcValueDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefGnrcValueDualEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefGnrcValueDualObject<TType>>
@@ -25,6 +30,7 @@ internal class testRefGnrcValueDualEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumGnrcValueDualEncoder : IEncoder<testEnumGnrcValueDual>
 {
   public IGqlpValue Encode(testEnumGnrcValueDual input)
@@ -33,10 +39,11 @@ internal class testEnumGnrcValueDualEncoder : IEncoder<testEnumGnrcValueDual>
   internal static testEnumGnrcValueDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_generic_value_DualEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_generic_value_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_generic_value_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_generic_value_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestGnrcValueDualObject>(testGnrcValueDualEncoder.Factory)
       .AddEncoder<testEnumGnrcValueDual>(testEnumGnrcValueDualEncoder.Factory);
 }

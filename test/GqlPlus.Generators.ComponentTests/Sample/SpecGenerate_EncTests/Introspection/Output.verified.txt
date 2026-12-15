@@ -12,11 +12,15 @@ output _OutputFieldType {
 // Generated from Spec Output
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OutputFieldEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OutputFieldObject>
@@ -28,6 +32,7 @@ internal class Cmpt_OutputFieldEncoder(
   internal static Cmpt_OutputFieldEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OutputFieldTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OutputFieldTypeObject>
@@ -41,10 +46,11 @@ internal class Cmpt_OutputFieldTypeEncoder(
   internal static Cmpt_OutputFieldTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Spec_OutputEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Spec_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Spec_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Spec_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmpt_OutputFieldObject>(Cmpt_OutputFieldEncoder.Factory)
       .AddEncoder<ICmpt_OutputFieldTypeObject>(Cmpt_OutputFieldTypeEncoder.Factory);
 }

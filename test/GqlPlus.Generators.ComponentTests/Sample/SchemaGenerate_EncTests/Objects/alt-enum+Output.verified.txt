@@ -6,11 +6,15 @@ enum EnumAltEnumOutp { altEnumOutp }
 // Generated from Schema alt-enum+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-enum+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_enum_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltEnumOutpEncoder : IEncoder<ICmptAltEnumOutpObject>
 {
   public IGqlpValue Encode(ICmptAltEnumOutpObject input)
@@ -19,6 +23,7 @@ internal class CmptAltEnumOutpEncoder : IEncoder<ICmptAltEnumOutpObject>
   internal static CmptAltEnumOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumAltEnumOutpEncoder : IEncoder<CmptEnumAltEnumOutp>
 {
   public IGqlpValue Encode(CmptEnumAltEnumOutp input)
@@ -27,10 +32,11 @@ internal class CmptEnumAltEnumOutpEncoder : IEncoder<CmptEnumAltEnumOutp>
   internal static CmptEnumAltEnumOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_alt_enum_OutputEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_alt_enum_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_alt_enum_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_alt_enum_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptAltEnumOutpObject>(CmptAltEnumOutpEncoder.Factory)
       .AddEncoder<CmptEnumAltEnumOutp>(CmptEnumAltEnumOutpEncoder.Factory);
 }

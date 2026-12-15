@@ -63,11 +63,15 @@ dual _OpArgMap {
 // Generated from Spec Operation
 //   with GeneratorOption: BaseType: Interface, BaseName: Spec_Operation, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Operation;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Operation
   : Spec_Operation
 {
@@ -75,6 +79,7 @@ public interface ICmpt_Operation
   ICmpt_OperationObject? As__Operation { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OperationObject
   : Spec_Operation
 {
@@ -85,17 +90,20 @@ public interface ICmpt_OperationObject
   IDictionary<ICmpt_Path, ICollection<ICmpt_OpSelection>> Selections { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Path
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpDirectives
   : Spec_Operation
 {
   ICmpt_OpDirectivesObject? As__OpDirectives { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpDirectivesObject
   : Spec_Operation
 {
@@ -104,12 +112,14 @@ public interface ICmpt_OpDirectivesObject
   ICollection<ICmpt_OpDirective> Directives { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpVariable
   : ICmpt_OpDirectives
 {
   ICmpt_OpVariableObject? As__OpVariable { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpVariableObject
   : ICmpt_OpDirectivesObject
 {
@@ -118,12 +128,14 @@ public interface ICmpt_OpVariableObject
   GqlpValue? DefaultValue { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpDirective
   : Spec_Operation
 {
   ICmpt_OpDirectiveObject? As__OpDirective { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpDirectiveObject
   : Spec_Operation
 {
@@ -131,24 +143,28 @@ public interface ICmpt_OpDirectiveObject
   ICmpt_OpArgument? Argument { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpFragment
   : ICmpt_OpDirectives
 {
   ICmpt_OpFragmentObject? As__OpFragment { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpFragmentObject
   : ICmpt_OpDirectivesObject
 {
   ICmpt_Identifier? Type { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpResult
   : Spec_Operation
 {
   ICmpt_OpResultObject? As__OpResult { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpResultObject
   : Spec_Operation
 {
@@ -156,6 +172,7 @@ public interface ICmpt_OpResultObject
   ICmpt_OpArgument? Argument { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgument
   : Spec_Operation
 {
@@ -165,11 +182,13 @@ public interface ICmpt_OpArgument
   ICmpt_OpArgumentObject? As__OpArgument { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgumentObject
   : Spec_Operation
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgValue
   : Spec_Operation
 {
@@ -177,12 +196,14 @@ public interface ICmpt_OpArgValue
   ICmpt_OpArgValueObject? As__OpArgValue { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgValueObject
   : Spec_Operation
 {
   ICmpt_Identifier Variable { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgList
   : Spec_Operation
 {
@@ -190,11 +211,13 @@ public interface ICmpt_OpArgList
   ICmpt_OpArgListObject? As__OpArgList { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgListObject
   : Spec_Operation
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgMap
   : Spec_Operation
 {
@@ -202,6 +225,7 @@ public interface ICmpt_OpArgMap
   ICmpt_OpArgMapObject? As__OpArgMap { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgMapObject
   : Spec_Operation
 {

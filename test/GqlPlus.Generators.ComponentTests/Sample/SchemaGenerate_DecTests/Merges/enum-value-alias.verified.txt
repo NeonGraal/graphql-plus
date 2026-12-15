@@ -6,11 +6,15 @@ enum EnumValueAlias { enumValueAlias [val2] }
 // Generated from Schema enum-value-alias
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_enum-value-alias, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_enum_value_alias;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumValueAliasDecoder : NullDecoder<CmptEnumValueAlias>
 {
   public string enumValueAlias { get; set; } = default!;
@@ -20,9 +24,10 @@ internal class CmptEnumValueAliasDecoder : NullDecoder<CmptEnumValueAlias>
   internal static CmptEnumValueAliasDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_enum_value_aliasDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_enum_value_aliasDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_enum_value_aliasDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_enum_value_aliasDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<CmptEnumValueAlias>(CmptEnumValueAliasDecoder.Factory);
 }

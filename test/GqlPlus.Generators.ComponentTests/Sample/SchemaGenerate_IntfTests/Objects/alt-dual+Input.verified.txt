@@ -6,11 +6,15 @@ dual ObjDualAltDualInp { alt: Number | String }
 // Generated from Schema alt-dual+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_alt-dual+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_dual_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltDualInp
   : Schema_alt-dual+Input
 {
@@ -18,11 +22,13 @@ public interface ICmptAltDualInp
   ICmptAltDualInpObject? As_AltDualInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltDualInpObject
   : Schema_alt-dual+Input
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjDualAltDualInp
   : Schema_alt-dual+Input
 {
@@ -30,6 +36,7 @@ public interface ICmptObjDualAltDualInp
   ICmptObjDualAltDualInpObject? As_ObjDualAltDualInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjDualAltDualInpObject
   : Schema_alt-dual+Input
 {

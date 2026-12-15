@@ -49,11 +49,15 @@ dual _TypeSimple {
 // Generated from Spec Common
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Common, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Common;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_SimpleKindDecoder : NullDecoder<Cmpt_SimpleKind>
 {
   public string Basic { get; set; } = default!;
@@ -65,6 +69,7 @@ internal class Cmpt_SimpleKindDecoder : NullDecoder<Cmpt_SimpleKind>
   internal static Cmpt_SimpleKindDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeKindDecoder : NullDecoder<Cmpt_TypeKind>
 {
   public string Basic { get; set; } = default!;
@@ -79,21 +84,24 @@ internal class Cmpt_TypeKindDecoder : NullDecoder<Cmpt_TypeKind>
   internal static Cmpt_TypeKindDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeRefDecoder<TTypeKind>
 {
   public TTypeKind TypeKind { get; set; } = default!;
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeSimpleDecoder : NullDecoder<ICmpt_TypeSimpleObject>
 {
 
   internal static Cmpt_TypeSimpleDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Spec_CommonDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Spec_CommonDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Spec_CommonDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Spec_CommonDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<Cmpt_SimpleKind>(Cmpt_SimpleKindDecoder.Factory)
       .AddDecoder<Cmpt_TypeKind>(Cmpt_TypeKindDecoder.Factory)
       .AddDecoder<ICmpt_TypeSimpleObject>(Cmpt_TypeSimpleDecoder.Factory);

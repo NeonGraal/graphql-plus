@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-dom-enum+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_dom_enum_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstDomEnumDualEncoder : IEncoder<ItestCnstDomEnumDualObject>
 {
   public IGqlpValue Encode(ItestCnstDomEnumDualObject input)
@@ -15,6 +19,7 @@ internal class testCnstDomEnumDualEncoder : IEncoder<ItestCnstDomEnumDualObject>
   internal static testCnstDomEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstDomEnumDualEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefCnstDomEnumDualObject<TType>>
@@ -25,6 +30,7 @@ internal class testRefCnstDomEnumDualEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumCnstDomEnumDualEncoder : IEncoder<testEnumCnstDomEnumDual>
 {
   public IGqlpValue Encode(testEnumCnstDomEnumDual input)
@@ -33,6 +39,7 @@ internal class testEnumCnstDomEnumDualEncoder : IEncoder<testEnumCnstDomEnumDual
   internal static testEnumCnstDomEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testJustCnstDomEnumDualEncoder : IEncoder<ItestJustCnstDomEnumDual>
 {
   public IGqlpValue Encode(ItestJustCnstDomEnumDual input)
@@ -41,10 +48,11 @@ internal class testJustCnstDomEnumDualEncoder : IEncoder<ItestJustCnstDomEnumDua
   internal static testJustCnstDomEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_constraint_dom_enum_DualEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_constraint_dom_enum_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_constraint_dom_enum_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_constraint_dom_enum_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCnstDomEnumDualObject>(testCnstDomEnumDualEncoder.Factory)
       .AddEncoder<testEnumCnstDomEnumDual>(testEnumCnstDomEnumDualEncoder.Factory)
       .AddEncoder<ItestJustCnstDomEnumDual>(testJustCnstDomEnumDualEncoder.Factory);

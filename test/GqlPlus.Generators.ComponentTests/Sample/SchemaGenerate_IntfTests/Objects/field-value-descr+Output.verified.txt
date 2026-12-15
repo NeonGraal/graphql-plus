@@ -6,23 +6,29 @@ enum EnumFieldValueDescrOutp { fieldValueDescrOutp }
 // Generated from Schema field-value-descr+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_field-value-descr+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_value_descr_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldValueDescrOutp
   : Schema_field-value-descr+Output
 {
   ICmptFieldValueDescrOutpObject? As_FieldValueDescrOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldValueDescrOutpObject
   : Schema_field-value-descr+Output
 {
   CmptEnumFieldValueDescrOutp Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumFieldValueDescrOutp
 {
   fieldValueDescrOutp,

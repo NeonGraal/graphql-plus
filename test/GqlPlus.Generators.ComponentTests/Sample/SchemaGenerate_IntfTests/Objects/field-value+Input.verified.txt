@@ -6,23 +6,29 @@ enum EnumFieldValueInp { fieldValueInp }
 // Generated from Schema field-value+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_field-value+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_value_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldValueInp
   : Schema_field-value+Input
 {
   ICmptFieldValueInpObject? As_FieldValueInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldValueInpObject
   : Schema_field-value+Input
 {
   CmptEnumFieldValueInp Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumFieldValueInp
 {
   fieldValueInp,

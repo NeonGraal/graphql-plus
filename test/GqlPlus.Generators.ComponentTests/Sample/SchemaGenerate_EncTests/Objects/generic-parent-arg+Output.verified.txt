@@ -6,11 +6,15 @@ output RefGnrcPrntArgOutp<$ref:String> { | $ref }
 // Generated from Schema generic-parent-arg+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-arg+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_arg_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcPrntArgOutpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptGnrcPrntArgOutpObject<TType>>
@@ -20,6 +24,7 @@ internal class CmptGnrcPrntArgOutpEncoder<TType>(
     => _refGnrcPrntArgOutp.Encode(input);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefGnrcPrntArgOutpEncoder<TRef> : IEncoder<ICmptRefGnrcPrntArgOutpObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefGnrcPrntArgOutpObject<TRef> input)

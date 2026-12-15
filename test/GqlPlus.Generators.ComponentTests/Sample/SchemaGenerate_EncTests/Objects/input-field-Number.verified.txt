@@ -5,11 +5,15 @@ input InpFieldNmbr { field: Number = 42 }
 // Generated from Schema input-field-Number
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_input-field-Number, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_input_field_Number;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInpFieldNmbrEncoder : IEncoder<ICmptInpFieldNmbrObject>
 {
   public IGqlpValue Encode(ICmptInpFieldNmbrObject input)
@@ -19,9 +23,10 @@ internal class CmptInpFieldNmbrEncoder : IEncoder<ICmptInpFieldNmbrObject>
   internal static CmptInpFieldNmbrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_input_field_NumberEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_input_field_NumberEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_input_field_NumberEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_input_field_NumberEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptInpFieldNmbrObject>(CmptInpFieldNmbrEncoder.Factory);
 }

@@ -7,11 +7,15 @@ enum EnumGnrcPrntSmplEnumOutp { gnrcPrntSmplEnumOutp }
 // Generated from Schema generic-parent-simple-enum+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-simple-enum+Output, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_simple_enum_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumGnrcPrntSmplEnumOutpDecoder : NullDecoder<CmptEnumGnrcPrntSmplEnumOutp>
 {
   public string gnrcPrntSmplEnumOutp { get; set; } = default!;
@@ -19,9 +23,10 @@ internal class CmptEnumGnrcPrntSmplEnumOutpDecoder : NullDecoder<CmptEnumGnrcPrn
   internal static CmptEnumGnrcPrntSmplEnumOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_parent_simple_enum_OutputDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_generic_parent_simple_enum_OutputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_generic_parent_simple_enum_OutputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_generic_parent_simple_enum_OutputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<CmptEnumGnrcPrntSmplEnumOutp>(CmptEnumGnrcPrntSmplEnumOutpDecoder.Factory);
 }

@@ -2,9 +2,9 @@ using System.Collections.Concurrent;
 using System.Runtime.CompilerServices;
 using Microsoft.Extensions.Logging;
 
-namespace GqlPlus.Encoding;
+namespace GqlPlus.Structures;
 
-internal class EncoderRepository(
+internal sealed class EncoderRepository(
   EncoderRepositoryBuilder builder,
   ILoggerFactory loggerFactory
 ) : BaseRepository<IEncoderRepository>(loggerFactory)

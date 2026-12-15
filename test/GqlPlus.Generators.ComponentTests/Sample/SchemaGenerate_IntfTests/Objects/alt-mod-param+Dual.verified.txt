@@ -6,11 +6,15 @@ dual AltAltModParamDual { alt: Number | String }
 // Generated from Schema alt-mod-param+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_alt-mod-param+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_mod_param_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltModParamDual<TMod>
   : Schema_alt-mod-param+Dual
 {
@@ -18,11 +22,13 @@ public interface ICmptAltModParamDual<TMod>
   ICmptAltModParamDualObject<TMod>? As_AltModParamDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltModParamDualObject<TMod>
   : Schema_alt-mod-param+Dual
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltAltModParamDual
   : Schema_alt-mod-param+Dual
 {
@@ -30,6 +36,7 @@ public interface ICmptAltAltModParamDual
   ICmptAltAltModParamDualObject? As_AltAltModParamDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltAltModParamDualObject
   : Schema_alt-mod-param+Dual
 {

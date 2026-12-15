@@ -6,11 +6,15 @@ dual ObjParamDual<$type:String> { type: $type }
 // Generated from Schema object-param+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-param+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_param_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptObjParamDualEncoder<TTest,TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjParamDualObject<TTest,TType>>

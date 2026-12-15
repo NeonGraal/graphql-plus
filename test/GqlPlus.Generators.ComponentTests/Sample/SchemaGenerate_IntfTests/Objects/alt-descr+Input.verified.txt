@@ -5,11 +5,15 @@ input AltDescrInp { | "Test" "Descr" String }
 // Generated from Schema alt-descr+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_alt-descr+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_descr_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltDescrInp
   : Schema_alt-descr+Input
 {
@@ -17,6 +21,7 @@ public interface ICmptAltDescrInp
   ICmptAltDescrInpObject? As_AltDescrInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltDescrInpObject
   : Schema_alt-descr+Input
 {

@@ -7,22 +7,28 @@ dual AltGnrcPrntDualPrntDual { alt: Number | String }
 // Generated from Schema generic-parent-dual-parent+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-parent-dual-parent+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_dual_parent_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntDualPrntDual
   : ICmptRefGnrcPrntDualPrntDual<ICmptAltGnrcPrntDualPrntDual>
 {
   ICmptGnrcPrntDualPrntDualObject? As_GnrcPrntDualPrntDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntDualPrntDualObject
   : ICmptRefGnrcPrntDualPrntDualObject<ICmptAltGnrcPrntDualPrntDual>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcPrntDualPrntDual<TRef>
   : Schema_generic-parent-dual-parent+Dual
 {
@@ -30,11 +36,13 @@ public interface ICmptRefGnrcPrntDualPrntDual<TRef>
   ICmptRefGnrcPrntDualPrntDualObject<TRef>? As_RefGnrcPrntDualPrntDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcPrntDualPrntDualObject<TRef>
   : Schema_generic-parent-dual-parent+Dual
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltGnrcPrntDualPrntDual
   : Schema_generic-parent-dual-parent+Dual
 {
@@ -42,6 +50,7 @@ public interface ICmptAltGnrcPrntDualPrntDual
   ICmptAltGnrcPrntDualPrntDualObject? As_AltGnrcPrntDualPrntDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltGnrcPrntDualPrntDualObject
   : Schema_generic-parent-dual-parent+Dual
 {

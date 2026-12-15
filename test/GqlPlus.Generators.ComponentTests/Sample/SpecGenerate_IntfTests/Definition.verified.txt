@@ -33,36 +33,45 @@ union _Simple [Simple] { _Enum _Domain _Union }
 // Generated from Spec Definition
 //   with GeneratorOption: BaseType: Interface, BaseName: Spec_Definition, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Definition;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum bool
 {
   false,
   true,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum GqlpNull
 {
   null,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum GqlpUnit
 {
   _,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum void
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface decimal
   : IGqlpDomainNumber
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface string
   : IGqlpDomainString
 {
@@ -89,12 +98,14 @@ public interface ICmpt_Key
   T AsA<T>();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Object
   : Spec_Definition
 {
   ICmpt_ObjectObject? As__Object { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjectObject
   : Spec_Definition
 {
@@ -107,12 +118,14 @@ public interface ICmpt_Domain
   T AsA<T>();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Dual
   : Spec_Definition
 {
   ICmpt_DualObject? As__Dual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DualObject
   : Spec_Definition
 {
@@ -125,23 +138,27 @@ public interface ICmpt_Enum
   T AsA<T>();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Input
   : Spec_Definition
 {
   ICmpt_InputObject? As__Input { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_InputObject
   : Spec_Definition
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Output
   : Spec_Definition
 {
   ICmpt_OutputObject? As__Output { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OutputObject
   : Spec_Definition
 {

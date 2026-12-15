@@ -6,11 +6,15 @@ dual FldFieldObjDual { field: Number | String }
 // Generated from Schema field-object+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-object+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_object_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldObjDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptFieldObjDualObject>
@@ -23,6 +27,7 @@ internal class CmptFieldObjDualEncoder(
   internal static CmptFieldObjDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldFieldObjDualEncoder : IEncoder<ICmptFldFieldObjDualObject>
 {
   public IGqlpValue Encode(ICmptFldFieldObjDualObject input)
@@ -32,10 +37,11 @@ internal class CmptFldFieldObjDualEncoder : IEncoder<ICmptFldFieldObjDualObject>
   internal static CmptFldFieldObjDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_object_DualEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_field_object_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_field_object_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_field_object_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptFieldObjDualObject>(CmptFieldObjDualEncoder.Factory)
       .AddEncoder<ICmptFldFieldObjDualObject>(CmptFldFieldObjDualEncoder.Factory);
 }

@@ -7,23 +7,29 @@ domain RegexDmnNmbrPrnt { Number 3> }
 // Generated from Schema domain-number-parent
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-number-parent, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_number_parent;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnNmbrPrnt
   : CmptPrntDmnNmbrPrnt
   , ICmptDmnNmbrPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDmnNmbrPrnt
   : GqlpDomainNumber
   , ICmptPrntDmnNmbrPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRegexDmnNmbrPrnt
   : GqlpDomainNumber
   , ICmptRegexDmnNmbrPrnt

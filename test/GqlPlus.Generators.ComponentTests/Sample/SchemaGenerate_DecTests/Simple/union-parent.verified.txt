@@ -6,11 +6,15 @@ union PrntUnionPrnt { Number }
 // Generated from Schema union-parent
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_union-parent, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_union_parent;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptUnionPrntDecoder : NullDecoder<ICmptUnionPrnt>
 {
   public String AsString { get; set; } = default!;
@@ -18,6 +22,7 @@ internal class CmptUnionPrntDecoder : NullDecoder<ICmptUnionPrnt>
   internal static CmptUnionPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntUnionPrntDecoder : NullDecoder<ICmptPrntUnionPrnt>
 {
   public Number AsNumber { get; set; } = default!;
@@ -25,10 +30,11 @@ internal class CmptPrntUnionPrntDecoder : NullDecoder<ICmptPrntUnionPrnt>
   internal static CmptPrntUnionPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_union_parentDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_union_parentDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_union_parentDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_union_parentDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptUnionPrnt>(CmptUnionPrntDecoder.Factory)
       .AddDecoder<ICmptPrntUnionPrnt>(CmptPrntUnionPrntDecoder.Factory);
 }

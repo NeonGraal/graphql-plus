@@ -9,11 +9,15 @@ input PrntOutpPrntParamIn { parent: Number | String }
 // Generated from Schema output-parent-param
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_output-parent-param, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_parent_param;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpPrntParam
   : CmptPrntOutpPrntParam
   , ICmptOutpPrntParam
@@ -21,6 +25,7 @@ public class CmptOutpPrntParam
   public ICmptOutpPrntParamObject? As_OutpPrntParam { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpPrntParamObject
   : CmptPrntOutpPrntParamObject
   , ICmptOutpPrntParamObject
@@ -36,6 +41,7 @@ public class CmptOutpPrntParamObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntOutpPrntParam
   : Schema_output-parent-param
   , ICmptPrntOutpPrntParam
@@ -43,6 +49,7 @@ public class CmptPrntOutpPrntParam
   public ICmptPrntOutpPrntParamObject? As_PrntOutpPrntParam { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntOutpPrntParamObject
   : Schema_output-parent-param
   , ICmptPrntOutpPrntParamObject
@@ -58,6 +65,7 @@ public class CmptPrntOutpPrntParamObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldOutpPrntParam
   : Schema_output-parent-param
   , ICmptFldOutpPrntParam
@@ -65,6 +73,7 @@ public class CmptFldOutpPrntParam
   public ICmptFldOutpPrntParamObject? As_FldOutpPrntParam { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldOutpPrntParamObject
   : Schema_output-parent-param
   , ICmptFldOutpPrntParamObject
@@ -76,6 +85,7 @@ public class CmptFldOutpPrntParamObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInOutpPrntParam
   : Schema_output-parent-param
   , ICmptInOutpPrntParam
@@ -84,6 +94,7 @@ public class CmptInOutpPrntParam
   public ICmptInOutpPrntParamObject? As_InOutpPrntParam { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInOutpPrntParamObject
   : Schema_output-parent-param
   , ICmptInOutpPrntParamObject
@@ -98,6 +109,7 @@ public class CmptInOutpPrntParamObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntOutpPrntParamIn
   : Schema_output-parent-param
   , ICmptPrntOutpPrntParamIn
@@ -106,6 +118,7 @@ public class CmptPrntOutpPrntParamIn
   public ICmptPrntOutpPrntParamInObject? As_PrntOutpPrntParamIn { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntOutpPrntParamInObject
   : Schema_output-parent-param
   , ICmptPrntOutpPrntParamInObject

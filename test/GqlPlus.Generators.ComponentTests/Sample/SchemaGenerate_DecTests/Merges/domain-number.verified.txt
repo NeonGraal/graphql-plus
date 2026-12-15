@@ -7,20 +7,25 @@ domain DmnNmbr { number 5<8 }
 // Generated from Schema domain-number
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-number, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_number;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnNmbrDecoder : NullDecoder<ICmptDmnNmbr>
 {
 
   internal static CmptDmnNmbrDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_numberDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_domain_numberDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_domain_numberDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_domain_numberDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptDmnNmbr>(CmptDmnNmbrDecoder.Factory);
 }

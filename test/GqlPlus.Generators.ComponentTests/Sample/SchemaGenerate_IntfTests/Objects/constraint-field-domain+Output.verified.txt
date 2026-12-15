@@ -7,34 +7,42 @@ domain DomCnstFieldDmnOutp { String /\w+/ }
 // Generated from Schema constraint-field-domain+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-field-domain+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_domain_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstFieldDmnOutp
   : ICmptRefCnstFieldDmnOutp<ICmptDomCnstFieldDmnOutp>
 {
   ICmptCnstFieldDmnOutpObject? As_CnstFieldDmnOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstFieldDmnOutpObject
   : ICmptRefCnstFieldDmnOutpObject<ICmptDomCnstFieldDmnOutp>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstFieldDmnOutp<TRef>
   : Schema_constraint-field-domain+Output
 {
   ICmptRefCnstFieldDmnOutpObject<TRef>? As_RefCnstFieldDmnOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstFieldDmnOutpObject<TRef>
   : Schema_constraint-field-domain+Output
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDomCnstFieldDmnOutp
   : IGqlpDomainString
 {

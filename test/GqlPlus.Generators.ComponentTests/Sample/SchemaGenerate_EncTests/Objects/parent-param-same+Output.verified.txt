@@ -6,11 +6,15 @@ output RefPrntParamSameOutp<$a:String> { | $a }
 // Generated from Schema parent-param-same+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent-param-same+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_param_same_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntParamSameOutpEncoder<TA>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptPrntParamSameOutpObject<TA>>
@@ -22,6 +26,7 @@ internal class CmptPrntParamSameOutpEncoder<TA>(
       .AddEncoded("field", input.Field, _a);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefPrntParamSameOutpEncoder<TA> : IEncoder<ICmptRefPrntParamSameOutpObject<TA>>
 {
   public IGqlpValue Encode(ICmptRefPrntParamSameOutpObject<TA> input)

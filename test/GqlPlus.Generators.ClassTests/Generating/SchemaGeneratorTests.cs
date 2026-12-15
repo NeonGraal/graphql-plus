@@ -91,7 +91,7 @@ public class SchemaGeneratorTests
 
     // Assert
     context.CheckAll(
-      r => r.ShouldContain($"internal static class {TestPrefix}_testPathDecoders"),
+      r => r.ShouldContain($"public static class {TestPrefix}_testPathDecoders"),
       r => r.ShouldContain($"IDecoderRepositoryBuilder Add{TestPrefix}_testPathDecoders"),
       r => r.ShouldContain($".AddDecoder<{serviceType}>({implType}.Factory);")
     );
@@ -131,7 +131,7 @@ public class SchemaGeneratorTests
 
     // Assert
     context.CheckAll(
-      r => r.ShouldContain($"internal static class {TestPrefix}_testPathEncoders"),
+      r => r.ShouldContain($"public static class {TestPrefix}_testPathEncoders"),
       r => r.ShouldContain($"IEncoderRepositoryBuilder Add{TestPrefix}_testPathEncoders"),
       r => r.ShouldContain($".AddEncoder<{serviceType}>({implType}.Factory);")
     );

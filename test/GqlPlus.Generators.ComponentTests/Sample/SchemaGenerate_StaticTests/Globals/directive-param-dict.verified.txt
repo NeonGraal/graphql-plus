@@ -6,6 +6,9 @@ input InDrctParamDict { }
 // Generated from Schema directive-param-dict
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_directive-param-dict, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Directive DrctParamDict

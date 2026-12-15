@@ -6,11 +6,15 @@ output RefGnrcPrntArgOutp<$ref:String> { | $ref }
 // Generated from Schema generic-parent-arg+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-arg+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_arg_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntArgOutp<TType>
   : CmptRefGnrcPrntArgOutp<TType>
   , ICmptGnrcPrntArgOutp<TType>
@@ -18,6 +22,7 @@ public class CmptGnrcPrntArgOutp<TType>
   public ICmptGnrcPrntArgOutpObject<TType>? As_GnrcPrntArgOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntArgOutpObject<TType>
   : CmptRefGnrcPrntArgOutpObject<TType>
   , ICmptGnrcPrntArgOutpObject<TType>
@@ -29,6 +34,7 @@ public class CmptGnrcPrntArgOutpObject<TType>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcPrntArgOutp<TRef>
   : Schema_generic-parent-arg+Output
   , ICmptRefGnrcPrntArgOutp<TRef>
@@ -37,6 +43,7 @@ public class CmptRefGnrcPrntArgOutp<TRef>
   public ICmptRefGnrcPrntArgOutpObject<TRef>? As_RefGnrcPrntArgOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcPrntArgOutpObject<TRef>
   : Schema_generic-parent-arg+Output
   , ICmptRefGnrcPrntArgOutpObject<TRef>

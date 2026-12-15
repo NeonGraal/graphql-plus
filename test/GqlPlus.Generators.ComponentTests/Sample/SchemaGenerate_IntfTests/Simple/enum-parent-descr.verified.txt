@@ -6,17 +6,22 @@ enum PrntEnumPrntDescr { prnt_enumPrntDescr }
 // Generated from Schema enum-parent-descr
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_enum-parent-descr, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_enum_parent_descr;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumPrntDescr
 {
   prnt_enumPrntDescr = CmptPrntEnumPrntDescr.prnt_enumPrntDescr,
   enumPrntDescr,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntEnumPrntDescr
 {
   prnt_enumPrntDescr,

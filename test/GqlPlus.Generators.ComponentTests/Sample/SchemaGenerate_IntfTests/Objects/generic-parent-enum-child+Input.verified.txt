@@ -8,40 +8,49 @@ enum ParentGnrcPrntEnumChildInp { gnrcPrntEnumChildInpParent }
 // Generated from Schema generic-parent-enum-child+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-parent-enum-child+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_enum_child_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntEnumChildInp
   : ICmptFieldGnrcPrntEnumChildInp<CmptParentGnrcPrntEnumChildInp>
 {
   ICmptGnrcPrntEnumChildInpObject? As_GnrcPrntEnumChildInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntEnumChildInpObject
   : ICmptFieldGnrcPrntEnumChildInpObject<CmptParentGnrcPrntEnumChildInp>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldGnrcPrntEnumChildInp<TRef>
   : Schema_generic-parent-enum-child+Input
 {
   ICmptFieldGnrcPrntEnumChildInpObject<TRef>? As_FieldGnrcPrntEnumChildInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldGnrcPrntEnumChildInpObject<TRef>
   : Schema_generic-parent-enum-child+Input
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumGnrcPrntEnumChildInp
 {
   gnrcPrntEnumChildInpParent = CmptParentGnrcPrntEnumChildInp.gnrcPrntEnumChildInpParent,
   gnrcPrntEnumChildInpLabel,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptParentGnrcPrntEnumChildInp
 {
   gnrcPrntEnumChildInpParent,

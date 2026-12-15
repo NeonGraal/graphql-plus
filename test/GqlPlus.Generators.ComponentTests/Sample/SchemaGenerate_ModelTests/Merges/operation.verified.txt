@@ -8,11 +8,15 @@ output Op { }
 // Generated from Schema operation
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_operation, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOp
   : Schema_operation
   , ICmptOp
@@ -20,6 +24,7 @@ public class CmptOp
   public ICmptOpObject? As_Op { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOpObject
   : Schema_operation
   , ICmptOpObject

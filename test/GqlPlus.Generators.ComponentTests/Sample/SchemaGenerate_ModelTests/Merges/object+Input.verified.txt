@@ -6,11 +6,15 @@ input ObjInp { }
 // Generated from Schema object+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjInp
   : Schema_object+Input
   , ICmptObjInp
@@ -18,6 +22,7 @@ public class CmptObjInp
   public ICmptObjInpObject? As_ObjInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjInpObject
   : Schema_object+Input
   , ICmptObjInpObject

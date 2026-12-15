@@ -37,11 +37,15 @@ input _TypeFilter {
 // Generated from Spec Declarations
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Declarations, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Declarations;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Schema
   : Cmpt_Named
   , ICmpt_Schema
@@ -49,6 +53,7 @@ public class Cmpt_Schema
   public ICmpt_SchemaObject? As__Schema { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_SchemaObject
   : Cmpt_NamedObject
   , ICmpt_SchemaObject
@@ -80,12 +85,14 @@ public class Cmpt_SchemaObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Name
   : GqlpDomainString
   , ICmpt_Name
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Filter
   : Spec_Declarations
   , ICmpt_Filter
@@ -94,6 +101,7 @@ public class Cmpt_Filter
   public ICmpt_FilterObject? As__Filter { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_FilterObject
   : Spec_Declarations
   , ICmpt_FilterObject
@@ -114,12 +122,14 @@ public class Cmpt_FilterObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_NameFilter
   : GqlpDomainString
   , ICmpt_NameFilter
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_CategoryFilter
   : Cmpt_Filter
   , ICmpt_CategoryFilter
@@ -127,6 +137,7 @@ public class Cmpt_CategoryFilter
   public ICmpt_CategoryFilterObject? As__CategoryFilter { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_CategoryFilterObject
   : Cmpt_FilterObject
   , ICmpt_CategoryFilterObject
@@ -143,6 +154,7 @@ public class Cmpt_CategoryFilterObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_TypeFilter
   : Cmpt_Filter
   , ICmpt_TypeFilter
@@ -150,6 +162,7 @@ public class Cmpt_TypeFilter
   public ICmpt_TypeFilterObject? As__TypeFilter { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_TypeFilterObject
   : Cmpt_FilterObject
   , ICmpt_TypeFilterObject

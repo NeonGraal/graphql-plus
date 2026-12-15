@@ -13,11 +13,15 @@ output _EnumValue {
 // Generated from Spec Enum
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Enum, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Enum;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_EnumLabelDecoder : NullDecoder<ICmpt_EnumLabelObject>
 {
   public ICmpt_Name EnumType { get; set; } = default!;
@@ -25,9 +29,10 @@ internal class Cmpt_EnumLabelDecoder : NullDecoder<ICmpt_EnumLabelObject>
   internal static Cmpt_EnumLabelDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Spec_EnumDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Spec_EnumDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Spec_EnumDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Spec_EnumDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmpt_EnumLabelObject>(Cmpt_EnumLabelDecoder.Factory);
 }

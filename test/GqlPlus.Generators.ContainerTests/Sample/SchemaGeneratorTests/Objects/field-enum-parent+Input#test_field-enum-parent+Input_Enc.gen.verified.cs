@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field-enum-parent+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_enum_parent_Input;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldEnumPrntInpEncoder : IEncoder<ItestFieldEnumPrntInpObject>
 {
   public IGqlpValue Encode(ItestFieldEnumPrntInpObject input)
@@ -16,6 +20,7 @@ internal class testFieldEnumPrntInpEncoder : IEncoder<ItestFieldEnumPrntInpObjec
   internal static testFieldEnumPrntInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumFieldEnumPrntInpEncoder : IEncoder<testEnumFieldEnumPrntInp>
 {
   public IGqlpValue Encode(testEnumFieldEnumPrntInp input)
@@ -24,6 +29,7 @@ internal class testEnumFieldEnumPrntInpEncoder : IEncoder<testEnumFieldEnumPrntI
   internal static testEnumFieldEnumPrntInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntFieldEnumPrntInpEncoder : IEncoder<testPrntFieldEnumPrntInp>
 {
   public IGqlpValue Encode(testPrntFieldEnumPrntInp input)
@@ -32,10 +38,11 @@ internal class testPrntFieldEnumPrntInpEncoder : IEncoder<testPrntFieldEnumPrntI
   internal static testPrntFieldEnumPrntInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_field_enum_parent_InputEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_field_enum_parent_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_field_enum_parent_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_field_enum_parent_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestFieldEnumPrntInpObject>(testFieldEnumPrntInpEncoder.Factory)
       .AddEncoder<testEnumFieldEnumPrntInp>(testEnumFieldEnumPrntInpEncoder.Factory)
       .AddEncoder<testPrntFieldEnumPrntInp>(testPrntFieldEnumPrntInpEncoder.Factory);

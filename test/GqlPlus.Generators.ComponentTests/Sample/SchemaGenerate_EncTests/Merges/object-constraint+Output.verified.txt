@@ -6,11 +6,15 @@ output ObjCnstOutp<$type:String> { str: $type }
 // Generated from Schema object-constraint+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-constraint+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_constraint_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptObjCnstOutpEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptObjCnstOutpObject<TType>>

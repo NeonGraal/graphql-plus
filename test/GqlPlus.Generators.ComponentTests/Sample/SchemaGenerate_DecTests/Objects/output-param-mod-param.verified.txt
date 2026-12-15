@@ -7,11 +7,15 @@ domain DomOutpParamModParam { number 1 > 10 }
 // Generated from Schema output-param-mod-param
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_output-param-mod-param, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_param_mod_param;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInOutpParamModParamDecoder : NullDecoder<ICmptInOutpParamModParamObject>
 {
   public decimal Param { get; set; } = default!;
@@ -19,16 +23,18 @@ internal class CmptInOutpParamModParamDecoder : NullDecoder<ICmptInOutpParamModP
   internal static CmptInOutpParamModParamDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDomOutpParamModParamDecoder : NullDecoder<ICmptDomOutpParamModParam>
 {
 
   internal static CmptDomOutpParamModParamDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_output_param_mod_paramDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_output_param_mod_paramDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_output_param_mod_paramDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_output_param_mod_paramDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptInOutpParamModParamObject>(CmptInOutpParamModParamDecoder.Factory)
       .AddDecoder<ICmptDomOutpParamModParam>(CmptDomOutpParamModParamDecoder.Factory);
 }

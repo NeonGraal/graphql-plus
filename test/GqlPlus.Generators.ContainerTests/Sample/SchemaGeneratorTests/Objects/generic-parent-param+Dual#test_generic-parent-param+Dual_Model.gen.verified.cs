@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-parent-param+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_param_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamDual
   : testRefGnrcPrntParamDual<ItestAltGnrcPrntParamDual>
   , ItestGnrcPrntParamDual
@@ -14,6 +18,7 @@ public class testGnrcPrntParamDual
   public ItestGnrcPrntParamDualObject? As_GnrcPrntParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamDualObject
   : testRefGnrcPrntParamDualObject<ItestAltGnrcPrntParamDual>
   , ItestGnrcPrntParamDualObject
@@ -25,6 +30,7 @@ public class testGnrcPrntParamDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamDual<TRef>
@@ -33,6 +39,7 @@ public class testRefGnrcPrntParamDual<TRef>
   public ItestRefGnrcPrntParamDualObject<TRef>? As_RefGnrcPrntParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamDualObject<TRef>
@@ -44,6 +51,7 @@ public class testRefGnrcPrntParamDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamDual
   : GqlpModelBase
   , ItestAltGnrcPrntParamDual
@@ -52,6 +60,7 @@ public class testAltGnrcPrntParamDual
   public ItestAltGnrcPrntParamDualObject? As_AltGnrcPrntParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamDualObject
   : GqlpModelBase
   , ItestAltGnrcPrntParamDualObject

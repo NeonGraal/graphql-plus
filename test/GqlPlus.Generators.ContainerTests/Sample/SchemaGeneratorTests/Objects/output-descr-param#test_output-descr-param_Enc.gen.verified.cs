@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}output-descr-param.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_output_descr_param;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testOutpDescrParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestOutpDescrParamObject>
@@ -19,6 +23,7 @@ internal class testOutpDescrParamEncoder(
   internal static testOutpDescrParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFldOutpDescrParamEncoder : IEncoder<ItestFldOutpDescrParamObject>
 {
   public IGqlpValue Encode(ItestFldOutpDescrParamObject input)
@@ -27,6 +32,7 @@ internal class testFldOutpDescrParamEncoder : IEncoder<ItestFldOutpDescrParamObj
   internal static testFldOutpDescrParamEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testInOutpDescrParamEncoder : IEncoder<ItestInOutpDescrParamObject>
 {
   public IGqlpValue Encode(ItestInOutpDescrParamObject input)
@@ -36,10 +42,11 @@ internal class testInOutpDescrParamEncoder : IEncoder<ItestInOutpDescrParamObjec
   internal static testInOutpDescrParamEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_output_descr_paramEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_output_descr_paramEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_output_descr_paramEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_output_descr_paramEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestOutpDescrParamObject>(testOutpDescrParamEncoder.Factory)
       .AddEncoder<ItestFldOutpDescrParamObject>(testFldOutpDescrParamEncoder.Factory)
       .AddEncoder<ItestInOutpDescrParamObject>(testInOutpDescrParamEncoder.Factory);

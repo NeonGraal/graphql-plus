@@ -6,11 +6,15 @@ output ObjAltEnumOutp { ! false }
 // Generated from Schema object-alt-enum+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-alt-enum+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_alt_enum_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjAltEnumOutp
   : Schema_object-alt-enum+Output
 {
@@ -19,6 +23,7 @@ public interface ICmptObjAltEnumOutp
   ICmptObjAltEnumOutpObject? As_ObjAltEnumOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjAltEnumOutpObject
   : Schema_object-alt-enum+Output
 {

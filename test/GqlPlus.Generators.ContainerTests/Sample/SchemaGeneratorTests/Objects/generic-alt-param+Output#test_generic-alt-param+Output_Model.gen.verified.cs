@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-alt-param+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_param_Output;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltParamOutp
   : GqlpModelBase
   , ItestGnrcAltParamOutp
@@ -15,6 +19,7 @@ public class testGnrcAltParamOutp
   public ItestGnrcAltParamOutpObject? As_GnrcAltParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltParamOutpObject
   : GqlpModelBase
   , ItestGnrcAltParamOutpObject
@@ -26,6 +31,7 @@ public class testGnrcAltParamOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltParamOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltParamOutp<TRef>
@@ -34,6 +40,7 @@ public class testRefGnrcAltParamOutp<TRef>
   public ItestRefGnrcAltParamOutpObject<TRef>? As_RefGnrcAltParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltParamOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltParamOutpObject<TRef>
@@ -45,6 +52,7 @@ public class testRefGnrcAltParamOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltParamOutp
   : GqlpModelBase
   , ItestAltGnrcAltParamOutp
@@ -53,6 +61,7 @@ public class testAltGnrcAltParamOutp
   public ItestAltGnrcAltParamOutpObject? As_AltGnrcAltParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltParamOutpObject
   : GqlpModelBase
   , ItestAltGnrcAltParamOutpObject

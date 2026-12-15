@@ -7,23 +7,29 @@ domain RegexDmnStrPrnt { String /c+/ }
 // Generated from Schema domain-string-parent
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-string-parent, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_string_parent;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnStrPrnt
   : CmptPrntDmnStrPrnt
   , ICmptDmnStrPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDmnStrPrnt
   : GqlpDomainString
   , ICmptPrntDmnStrPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRegexDmnStrPrnt
   : GqlpDomainString
   , ICmptRegexDmnStrPrnt

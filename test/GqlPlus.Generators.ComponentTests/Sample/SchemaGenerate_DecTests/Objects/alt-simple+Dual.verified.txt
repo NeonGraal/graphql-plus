@@ -5,20 +5,25 @@ dual AltSmplDual { | String }
 // Generated from Schema alt-simple+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-simple+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_simple_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltSmplDualDecoder : NullDecoder<ICmptAltSmplDualObject>
 {
 
   internal static CmptAltSmplDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_alt_simple_DualDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_alt_simple_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_alt_simple_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_alt_simple_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptAltSmplDualObject>(CmptAltSmplDualDecoder.Factory);
 }

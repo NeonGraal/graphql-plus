@@ -103,11 +103,15 @@ domain Date { String /\d{4}-\d{2}-\d{2}/ }
 // Generated from GraphQl Samples
 //   with GeneratorOption: BaseType: Interface, BaseName: GraphQl_Samples, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_GraphQl_Samples;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptQuery
   : GraphQl_Samples
 {
@@ -115,6 +119,7 @@ public interface ICmptQuery
   ICmptQueryObject? As_Query { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptQueryObject
   : GraphQl_Samples
 {
@@ -133,12 +138,14 @@ public interface ICmptQueryObject
   string? NearestThing();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptMutation
   : GraphQl_Samples
 {
   ICmptMutationObject? As_Mutation { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptMutationObject
   : GraphQl_Samples
 {
@@ -146,24 +153,28 @@ public interface ICmptMutationObject
   bool? SendEmail();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptUserFilter
   : GraphQl_Samples
 {
   ICmptUserFilterObject? As_UserFilter { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptUserFilterObject
   : GraphQl_Samples
 {
   decimal Id { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptUser
   : GraphQl_Samples
 {
   ICmptUserObject? As_User { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptUserObject
   : GraphQl_Samples
 {
@@ -174,12 +185,14 @@ public interface ICmptUserObject
   ICmptDate Birthday { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFullUser
   : ICmptUser
 {
   ICmptFullUserObject? As_FullUser { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFullUserObject
   : ICmptUserObject
 {
@@ -191,6 +204,7 @@ public interface ICmptFullUserObject
   ICmptUserList? MutualFriends();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptUserList
   : GraphQl_Samples
 {
@@ -198,6 +212,7 @@ public interface ICmptUserList
   ICmptUserListObject? As_UserList { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptUserListObject
   : GraphQl_Samples
 {
@@ -205,48 +220,56 @@ public interface ICmptUserListObject
   ICollection<ICmptUser> Users { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptStoryFilter
   : GraphQl_Samples
 {
   ICmptStoryFilterObject? As_StoryFilter { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptStoryFilterObject
   : GraphQl_Samples
 {
   decimal StoryID { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptStory
   : GraphQl_Samples
 {
   ICmptStoryObject? As_Story { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptStoryObject
   : GraphQl_Samples
 {
   decimal LikeCount { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldFilter
   : GraphQl_Samples
 {
   ICmptFieldFilterObject? As_FieldFilter { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldFilterObject
   : GraphQl_Samples
 {
   string? Arg { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPicFilter
   : GraphQl_Samples
 {
   ICmptPicFilterObject? As_PicFilter { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPicFilterObject
   : GraphQl_Samples
 {
@@ -255,18 +278,21 @@ public interface ICmptPicFilterObject
   decimal Height { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFriendsFilter
   : GraphQl_Samples
 {
   ICmptFriendsFilterObject? As_FriendsFilter { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFriendsFilterObject
   : GraphQl_Samples
 {
   decimal First { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptProfile
   : ICmptUser
 {
@@ -274,30 +300,35 @@ public interface ICmptProfile
   ICmptProfileObject? As_Profile { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptProfileObject
   : ICmptUserObject
 {
   string Handle { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptProfileFilter
   : GraphQl_Samples
 {
   ICmptProfileFilterObject? As_ProfileFilter { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptProfileFilterObject
   : GraphQl_Samples
 {
   ICollection<string> Handles { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPage
   : GraphQl_Samples
 {
   ICmptPageObject? As_Page { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPageObject
   : GraphQl_Samples
 {
@@ -305,48 +336,56 @@ public interface ICmptPageObject
   ICmptUserList Likers { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptIncludeParams
   : GraphQl_Samples
 {
   ICmptIncludeParamsObject? As_IncludeParams { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptIncludeParamsObject
   : GraphQl_Samples
 {
   bool If { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptEmail
   : GraphQl_Samples
 {
   ICmptEmailObject? As_Email { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptEmailObject
   : GraphQl_Samples
 {
   string Message { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptThingFilter
   : GraphQl_Samples
 {
   ICmptThingFilterObject? As_ThingFilter { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptThingFilterObject
   : GraphQl_Samples
 {
   ICmptLocation Location { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptLocation
   : GraphQl_Samples
 {
   ICmptLocationObject? As_Location { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptLocationObject
   : GraphQl_Samples
 {
@@ -354,11 +393,13 @@ public interface ICmptLocationObject
   decimal Lon { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptInt
   : IGqlpDomainNumber
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDate
   : IGqlpDomainString
 {

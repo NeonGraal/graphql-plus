@@ -12,6 +12,9 @@ output NoParams<> {}
 // Generated from Schema errors
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_errors, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Category query

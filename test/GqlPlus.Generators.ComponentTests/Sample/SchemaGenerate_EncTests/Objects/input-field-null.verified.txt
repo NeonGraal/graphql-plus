@@ -6,11 +6,15 @@ dual FldInpFieldNull { }
 // Generated from Schema input-field-null
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_input-field-null, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_input_field_null;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInpFieldNullEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptInpFieldNullObject>
@@ -23,6 +27,7 @@ internal class CmptInpFieldNullEncoder(
   internal static CmptInpFieldNullEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldInpFieldNullEncoder : IEncoder<ICmptFldInpFieldNullObject>
 {
   public IGqlpValue Encode(ICmptFldInpFieldNullObject input)
@@ -31,10 +36,11 @@ internal class CmptFldInpFieldNullEncoder : IEncoder<ICmptFldInpFieldNullObject>
   internal static CmptFldInpFieldNullEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_input_field_nullEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_input_field_nullEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_input_field_nullEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_input_field_nullEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptInpFieldNullObject>(CmptInpFieldNullEncoder.Factory)
       .AddEncoder<ICmptFldInpFieldNullObject>(CmptFldInpFieldNullEncoder.Factory);
 }

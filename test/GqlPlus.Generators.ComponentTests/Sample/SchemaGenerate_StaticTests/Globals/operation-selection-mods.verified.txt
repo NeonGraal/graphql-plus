@@ -16,6 +16,9 @@ output AddrOprSlctMods {
 // Generated from Schema operation-selection-mods
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_operation-selection-mods, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Category catOprSlctMods

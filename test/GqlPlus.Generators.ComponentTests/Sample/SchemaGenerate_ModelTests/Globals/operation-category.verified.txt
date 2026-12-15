@@ -7,11 +7,15 @@ output CatOprCtgr { }
 // Generated from Schema operation-category
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_operation-category, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_category;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCatOprCtgr
   : Schema_operation-category
   , ICmptCatOprCtgr
@@ -19,6 +23,7 @@ public class CmptCatOprCtgr
   public ICmptCatOprCtgrObject? As_CatOprCtgr { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCatOprCtgrObject
   : Schema_operation-category
   , ICmptCatOprCtgrObject

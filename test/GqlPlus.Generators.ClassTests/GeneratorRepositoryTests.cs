@@ -1,32 +1,26 @@
+using System.Security.AccessControl;
 using GqlPlus.Generating;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace GqlPlus;
 
-public class GeneratorRepositoryTests : SubstituteBase
+public class GeneratorRepositoryTests
+  : RepositoryTestBase
 {
   [Fact]
   public void GeneratorRepository()
-  {
-    IServiceProvider services = new ServiceCollection()
-      .AddLogging()
-      .AddGenerators()
-      .BuildServiceProvider();
-
-    services.GetService<IGeneratorRepository>()
+    => Services().GetService<IGeneratorRepository>()
         .ShouldNotBeNull();
-  }
+
+  [Fact]
+  public void CheckFactories()
+    => AllFactoriesShouldBeInvokable(_ => new GeneratorRepositoryBuilder());
 
   [Fact]
   public void GenerateSchema()
   {
     // Arrange
-    IServiceProvider services = new ServiceCollection()
-      .AddLogging()
-      .AddGenerators()
-      .BuildServiceProvider();
-
-    Generator<IAstSchema> factory = services
+    Generator<IAstSchema> factory = Services()
       .GetService<IGeneratorRepository>()
       .ShouldNotBeNull()
       .GeneratorFor<IAstSchema>();
@@ -34,9 +28,15 @@ public class GeneratorRepositoryTests : SubstituteBase
     IAstSchema ast = A.Of<IAstSchema>();
     GqlpGeneratorOptions generatorOptions = new("Test", GqlpBaseType.Interface, GqlpGeneratorType.Interface);
     GqlpModelOptions modelOptions = new("Test.Test", "Test");
-    GqlpGeneratorContext context = new(".", generatorOptions, modelOptions);
-
+    GqlpGeneratorContext context = new(".", modelOptions) {
+      GeneratorName = "TestGenerator",
+      GeneratorVersion = "1.0.0",
+      GeneratorOptions = generatorOptions,
+    };
     // Act
     factory.Generate(ast, context);
   }
+
+  protected override void Configure(IServiceCollection services)
+    => services.AddGenerators();
 }

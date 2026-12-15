@@ -440,17 +440,22 @@ output _OutputFieldType {
 // Generated from Spec Introspection
 //   with GeneratorOption: BaseType: Interface, BaseName: Spec_Introspection, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Introspection;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Schema
   : ICmpt_Named
 {
   ICmpt_SchemaObject? As__Schema { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_SchemaObject
   : ICmpt_NamedObject
 {
@@ -466,11 +471,13 @@ public interface ICmpt_SchemaObject
   IDictionary<ICmpt_Name, ICmpt_Setting>? Settings();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Name
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Filter
   : Spec_Introspection
 {
@@ -478,6 +485,7 @@ public interface ICmpt_Filter
   ICmpt_FilterObject? As__Filter { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_FilterObject
   : Spec_Introspection
 {
@@ -488,71 +496,83 @@ public interface ICmpt_FilterObject
   bool? ReturnReferencedTypes { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_NameFilter
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_CategoryFilter
   : ICmpt_Filter
 {
   ICmpt_CategoryFilterObject? As__CategoryFilter { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_CategoryFilterObject
   : ICmpt_FilterObject
 {
   ICollection<Cmpt_Resolution> Resolutions { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeFilter
   : ICmpt_Filter
 {
   ICmpt_TypeFilterObject? As__TypeFilter { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeFilterObject
   : ICmpt_FilterObject
 {
   ICollection<Cmpt_TypeKind> Kinds { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Aliased
   : ICmpt_Named
 {
   ICmpt_AliasedObject? As__Aliased { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_AliasedObject
   : ICmpt_NamedObject
 {
   ICollection<ICmpt_Name> Aliases { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Named
   : ICmpt_Described
 {
   ICmpt_NamedObject? As__Named { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_NamedObject
   : ICmpt_DescribedObject
 {
   ICmpt_Name Name { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Described
   : Spec_Introspection
 {
   ICmpt_DescribedObject? As__Described { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DescribedObject
   : Spec_Introspection
 {
   ICollection<string> Description { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_AndType
   : ICmpt_Named
 {
@@ -560,12 +580,14 @@ public interface ICmpt_AndType
   ICmpt_AndTypeObject? As__AndType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_AndTypeObject
   : ICmpt_NamedObject
 {
   ICmpt_Type Type { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Categories
   : ICmpt_AndType
 {
@@ -573,18 +595,21 @@ public interface ICmpt_Categories
   ICmpt_CategoriesObject? As__Categories { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_CategoriesObject
   : ICmpt_AndTypeObject
 {
   ICmpt_Category Category { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Category
   : ICmpt_Aliased
 {
   ICmpt_CategoryObject? As__Category { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_CategoryObject
   : ICmpt_AliasedObject
 {
@@ -593,6 +618,7 @@ public interface ICmpt_CategoryObject
   ICollection<ICmpt_Modifiers> Modifiers { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_Resolution
 {
   Parallel,
@@ -600,6 +626,7 @@ public enum Cmpt_Resolution
   Single,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Directives
   : ICmpt_AndType
 {
@@ -607,18 +634,21 @@ public interface ICmpt_Directives
   ICmpt_DirectivesObject? As__Directives { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DirectivesObject
   : ICmpt_AndTypeObject
 {
   ICmpt_Directive Directive { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Directive
   : ICmpt_Aliased
 {
   ICmpt_DirectiveObject? As__Directive { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DirectiveObject
   : ICmpt_AliasedObject
 {
@@ -627,6 +657,7 @@ public interface ICmpt_DirectiveObject
   IDictionary<Cmpt_Location, GqlpUnit> Locations { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_Location
 {
   Operation,
@@ -637,6 +668,7 @@ public enum Cmpt_Location
   Fragment,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Operations
   : ICmpt_AndType
 {
@@ -644,30 +676,35 @@ public interface ICmpt_Operations
   ICmpt_OperationsObject? As__Operations { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OperationsObject
   : ICmpt_AndTypeObject
 {
   ICmpt_Operation Operation { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpDirectives
   : ICmpt_Named
 {
   ICmpt_OpDirectivesObject? As__OpDirectives { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpDirectivesObject
   : ICmpt_NamedObject
 {
   ICollection<ICmpt_OpDirective> Directives { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Operation
   : ICmpt_Aliased
 {
   ICmpt_OperationObject? As__Operation { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OperationObject
   : ICmpt_AliasedObject
 {
@@ -680,12 +717,14 @@ public interface ICmpt_OperationObject
   ICollection<ICmpt_Modifiers> Modifiers { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpVariable
   : ICmpt_OpDirectives
 {
   ICmpt_OpVariableObject? As__OpVariable { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpVariableObject
   : ICmpt_OpDirectivesObject
 {
@@ -694,30 +733,35 @@ public interface ICmpt_OpVariableObject
   GqlpValue? DefaultValue { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpDirective
   : ICmpt_Named
 {
   ICmpt_OpDirectiveObject? As__OpDirective { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpDirectiveObject
   : ICmpt_NamedObject
 {
   ICmpt_OpArgument? Argument { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpFragment
   : ICmpt_OpDirectives
 {
   ICmpt_OpFragmentObject? As__OpFragment { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpFragmentObject
   : ICmpt_OpDirectivesObject
 {
   ICmpt_TypeRef<Cmpt_TypeKind> Type { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgument
   : Spec_Introspection
 {
@@ -727,11 +771,13 @@ public interface ICmpt_OpArgument
   ICmpt_OpArgumentObject? As__OpArgument { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgumentObject
   : Spec_Introspection
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgValue
   : Spec_Introspection
 {
@@ -739,12 +785,14 @@ public interface ICmpt_OpArgValue
   ICmpt_OpArgValueObject? As__OpArgValue { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgValueObject
   : Spec_Introspection
 {
   ICmpt_Name Variable { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgList
   : Spec_Introspection
 {
@@ -752,11 +800,13 @@ public interface ICmpt_OpArgList
   ICmpt_OpArgListObject? As__OpArgList { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgListObject
   : Spec_Introspection
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgMap
   : Spec_Introspection
 {
@@ -764,6 +814,7 @@ public interface ICmpt_OpArgMap
   ICmpt_OpArgMapObject? As__OpArgMap { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpArgMapObject
   : Spec_Introspection
 {
@@ -771,12 +822,14 @@ public interface ICmpt_OpArgMapObject
   ICmpt_Name ByVariable { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpResult
   : Spec_Introspection
 {
   ICmpt_OpResultObject? As__OpResult { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpResultObject
   : Spec_Introspection
 {
@@ -784,11 +837,13 @@ public interface ICmpt_OpResultObject
   ICmpt_OpArgument? Argument { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Path
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpSelection
   : Spec_Introspection
 {
@@ -798,17 +853,20 @@ public interface ICmpt_OpSelection
   ICmpt_OpSelectionObject? As__OpSelection { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpSelectionObject
   : Spec_Introspection
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptOpSelectionBase
   : Spec_Introspection
 {
   ICmptOpSelectionBaseObject? As_OpSelectionBase { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptOpSelectionBaseObject
   : Spec_Introspection
 {
@@ -816,12 +874,14 @@ public interface ICmptOpSelectionBaseObject
   ICollection<ICmpt_Modifiers> Modifiers { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpField
   : ICmptOpSelectionBase
 {
   ICmpt_OpFieldObject? As__OpField { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpFieldObject
   : ICmptOpSelectionBaseObject
 {
@@ -830,42 +890,49 @@ public interface ICmpt_OpFieldObject
   ICmpt_OpArgument? Argument { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpInline
   : ICmptOpSelectionBase
 {
   ICmpt_OpInlineObject? As__OpInline { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpInlineObject
   : ICmptOpSelectionBaseObject
 {
   ICmpt_TypeRef<Cmpt_TypeKind>? Type { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpSpread
   : ICmptOpSelectionBase
 {
   ICmpt_OpSpreadObject? As__OpSpread { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OpSpreadObject
   : ICmptOpSelectionBaseObject
 {
   string Fragment { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Setting
   : ICmpt_Named
 {
   ICmpt_SettingObject? As__Setting { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_SettingObject
   : ICmpt_NamedObject
 {
   GqlpValue Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Type
   : Spec_Introspection
 {
@@ -883,41 +950,48 @@ public interface ICmpt_Type
   ICmpt_TypeObject? As__Type { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeObject
   : Spec_Introspection
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_BaseType<TTypeKind>
   : ICmpt_Aliased
 {
   ICmpt_BaseTypeObject<TTypeKind>? As__BaseType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_BaseTypeObject<TTypeKind>
   : ICmpt_AliasedObject
 {
   TTypeKind TypeKind { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ChildType<TTypeKind,TParent>
   : ICmpt_BaseType<TTypeKind>
 {
   ICmpt_ChildTypeObject<TTypeKind,TParent>? As__ChildType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ChildTypeObject<TTypeKind,TParent>
   : ICmpt_BaseTypeObject<TTypeKind>
 {
   TParent Parent { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ParentType<TTypeKind,TItem,TAllItem>
   : ICmpt_ChildType<TTypeKind, ICmpt_Named>
 {
   ICmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>? As__ParentType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>
   : ICmpt_ChildTypeObject<TTypeKind, ICmpt_Named>
 {
@@ -925,6 +999,7 @@ public interface ICmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>
   ICollection<TAllItem> AllItems { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_SimpleKind
 {
   Basic,
@@ -934,6 +1009,7 @@ public enum Cmpt_SimpleKind
   Union,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_TypeKind
 {
   Basic = Cmpt_SimpleKind.Basic,
@@ -946,18 +1022,21 @@ public enum Cmpt_TypeKind
   Output,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeRef<TTypeKind>
   : ICmpt_Named
 {
   ICmpt_TypeRefObject<TTypeKind>? As__TypeRef { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeRefObject<TTypeKind>
   : ICmpt_NamedObject
 {
   TTypeKind TypeKind { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeSimple
   : Spec_Introspection
 {
@@ -968,11 +1047,13 @@ public interface ICmpt_TypeSimple
   ICmpt_TypeSimpleObject? As__TypeSimple { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeSimpleObject
   : Spec_Introspection
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Collections
   : Spec_Introspection
 {
@@ -982,17 +1063,20 @@ public interface ICmpt_Collections
   ICmpt_CollectionsObject? As__Collections { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_CollectionsObject
   : Spec_Introspection
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifierKeyed<TModifierKind>
   : ICmpt_Modifier<TModifierKind>
 {
   ICmpt_ModifierKeyedObject<TModifierKind>? As__ModifierKeyed { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifierKeyedObject<TModifierKind>
   : ICmpt_ModifierObject<TModifierKind>
 {
@@ -1000,6 +1084,7 @@ public interface ICmpt_ModifierKeyedObject<TModifierKind>
   bool IsOptional { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Modifiers
   : Spec_Introspection
 {
@@ -1009,11 +1094,13 @@ public interface ICmpt_Modifiers
   ICmpt_ModifiersObject? As__Modifiers { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifiersObject
   : Spec_Introspection
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_ModifierKind
 {
   Req,
@@ -1027,18 +1114,21 @@ public enum Cmpt_ModifierKind
   TypeParam = Param,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Modifier<TModifierKind>
   : Spec_Introspection
 {
   ICmpt_ModifierObject<TModifierKind>? As__Modifier { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ModifierObject<TModifierKind>
   : Spec_Introspection
 {
   TModifierKind ModifierKind { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_DomainKind
 {
   Boolean,
@@ -1047,42 +1137,49 @@ public enum Cmpt_DomainKind
   String,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainRef<TDomainKind>
   : ICmpt_TypeRef<Cmpt_TypeKind>
 {
   ICmpt_DomainRefObject<TDomainKind>? As__DomainRef { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainRefObject<TDomainKind>
   : ICmpt_TypeRefObject<Cmpt_TypeKind>
 {
   TDomainKind DomainKind { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_BaseDomain<TDomainKind,TItem,TDomainItem>
   : ICmpt_ParentType<Cmpt_TypeKind, TItem, TDomainItem>
 {
   ICmpt_BaseDomainObject<TDomainKind,TItem,TDomainItem>? As__BaseDomain { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_BaseDomainObject<TDomainKind,TItem,TDomainItem>
   : ICmpt_ParentTypeObject<Cmpt_TypeKind, TItem, TDomainItem>
 {
   TDomainKind DomainKind { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_BaseDomainItem
   : ICmpt_Described
 {
   ICmpt_BaseDomainItemObject? As__BaseDomainItem { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_BaseDomainItemObject
   : ICmpt_DescribedObject
 {
   bool Exclude { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainItem<TItem>
   : Spec_Introspection
 {
@@ -1090,12 +1187,14 @@ public interface ICmpt_DomainItem<TItem>
   ICmpt_DomainItemObject<TItem>? As__DomainItem { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainItemObject<TItem>
   : Spec_Introspection
 {
   ICmpt_Name Domain { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainValue<TDomainKind,TValue>
   : ICmpt_DomainRef<TDomainKind>
 {
@@ -1103,12 +1202,14 @@ public interface ICmpt_DomainValue<TDomainKind,TValue>
   ICmpt_DomainValueObject<TDomainKind,TValue>? As__DomainValue { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainValueObject<TDomainKind,TValue>
   : ICmpt_DomainRefObject<TDomainKind>
 {
   TValue Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_BasicValue
   : Spec_Introspection
 {
@@ -1119,63 +1220,74 @@ public interface ICmpt_BasicValue
   ICmpt_BasicValueObject? As__BasicValue { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_BasicValueObject
   : Spec_Introspection
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainTrueFalse
   : ICmpt_BaseDomainItem
 {
   ICmpt_DomainTrueFalseObject? As__DomainTrueFalse { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainTrueFalseObject
   : ICmpt_BaseDomainItemObject
 {
   bool Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainItemTrueFalse
   : ICmpt_DomainItem<ICmpt_DomainTrueFalse>
 {
   ICmpt_DomainItemTrueFalseObject? As__DomainItemTrueFalse { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainItemTrueFalseObject
   : ICmpt_DomainItemObject<ICmpt_DomainTrueFalse>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainLabel
   : ICmpt_BaseDomainItem
 {
   ICmpt_DomainLabelObject? As__DomainLabel { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainLabelObject
   : ICmpt_BaseDomainItemObject
 {
   ICmpt_EnumValue Label { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainItemLabel
   : ICmpt_DomainItem<ICmpt_DomainLabel>
 {
   ICmpt_DomainItemLabelObject? As__DomainItemLabel { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainItemLabelObject
   : ICmpt_DomainItemObject<ICmpt_DomainLabel>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainRange
   : ICmpt_BaseDomainItem
 {
   ICmpt_DomainRangeObject? As__DomainRange { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainRangeObject
   : ICmpt_BaseDomainItemObject
 {
@@ -1183,99 +1295,116 @@ public interface ICmpt_DomainRangeObject
   decimal? Upper { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainItemRange
   : ICmpt_DomainItem<ICmpt_DomainRange>
 {
   ICmpt_DomainItemRangeObject? As__DomainItemRange { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainItemRangeObject
   : ICmpt_DomainItemObject<ICmpt_DomainRange>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainRegex
   : ICmpt_BaseDomainItem
 {
   ICmpt_DomainRegexObject? As__DomainRegex { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainRegexObject
   : ICmpt_BaseDomainItemObject
 {
   string Pattern { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainItemRegex
   : ICmpt_DomainItem<ICmpt_DomainRegex>
 {
   ICmpt_DomainItemRegexObject? As__DomainItemRegex { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DomainItemRegexObject
   : ICmpt_DomainItemObject<ICmpt_DomainRegex>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_EnumLabel
   : ICmpt_Aliased
 {
   ICmpt_EnumLabelObject? As__EnumLabel { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_EnumLabelObject
   : ICmpt_AliasedObject
 {
   ICmpt_Name EnumType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_EnumValue
   : ICmpt_TypeRef<Cmpt_TypeKind>
 {
   ICmpt_EnumValueObject? As__EnumValue { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_EnumValueObject
   : ICmpt_TypeRefObject<Cmpt_TypeKind>
 {
   ICmpt_Name Label { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_UnionRef
   : ICmpt_TypeRef<Cmpt_SimpleKind>
 {
   ICmpt_UnionRefObject? As__UnionRef { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_UnionRefObject
   : ICmpt_TypeRefObject<Cmpt_SimpleKind>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_UnionMember
   : ICmpt_UnionRef
 {
   ICmpt_UnionMemberObject? As__UnionMember { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_UnionMemberObject
   : ICmpt_UnionRefObject
 {
   ICmpt_Name Union { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjectKind
   : IGqlpDomainEnum
 {
   new Cmpt_TypeKind? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeObject<TObjectKind,TField>
   : ICmpt_ChildType<TObjectKind, ICmpt_ObjBase>
 {
   ICmpt_TypeObjectObject<TObjectKind,TField>? As__TypeObject { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeObjectObject<TObjectKind,TField>
   : ICmpt_ChildTypeObject<TObjectKind, ICmpt_ObjBase>
 {
@@ -1286,18 +1415,21 @@ public interface ICmpt_TypeObjectObject<TObjectKind,TField>
   ICollection<ICmpt_ObjectFor<ICmpt_ObjAlternate>> AllAlternates { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjTypeParam
   : ICmpt_Named
 {
   ICmpt_ObjTypeParamObject? As__ObjTypeParam { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjTypeParamObject
   : ICmpt_NamedObject
 {
   ICmpt_TypeRef<Cmpt_TypeKind> Constraint { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjBase
   : ICmpt_Named
 {
@@ -1305,12 +1437,14 @@ public interface ICmpt_ObjBase
   ICmpt_ObjBaseObject? As__ObjBase { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjBaseObject
   : ICmpt_NamedObject
 {
   ICollection<ICmpt_ObjTypeArg> TypeArgs { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjTypeArg
   : ICmpt_TypeRef<Cmpt_TypeKind>
 {
@@ -1318,24 +1452,28 @@ public interface ICmpt_ObjTypeArg
   ICmpt_ObjTypeArgObject? As__ObjTypeArg { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjTypeArgObject
   : ICmpt_TypeRefObject<Cmpt_TypeKind>
 {
   ICmpt_Name? Label { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeParam
   : ICmpt_Described
 {
   ICmpt_TypeParamObject? As__TypeParam { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeParamObject
   : ICmpt_DescribedObject
 {
   ICmpt_Name TypeParam { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjAlternate
   : Spec_Introspection
 {
@@ -1343,6 +1481,7 @@ public interface ICmpt_ObjAlternate
   ICmpt_ObjAlternateObject? As__ObjAlternate { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjAlternateObject
   : Spec_Introspection
 {
@@ -1350,18 +1489,21 @@ public interface ICmpt_ObjAlternateObject
   ICollection<ICmpt_Collections> Collections { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjAlternateEnum
   : ICmpt_TypeRef<Cmpt_TypeKind>
 {
   ICmpt_ObjAlternateEnumObject? As__ObjAlternateEnum { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjAlternateEnumObject
   : ICmpt_TypeRefObject<Cmpt_TypeKind>
 {
   ICmpt_Name Label { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjectFor<TFor>
   : Spec_Introspection
 {
@@ -1369,24 +1511,28 @@ public interface ICmpt_ObjectFor<TFor>
   ICmpt_ObjectForObject<TFor>? As__ObjectFor { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjectForObject<TFor>
   : Spec_Introspection
 {
   ICmpt_Name ObjectType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjField<TType>
   : ICmpt_Aliased
 {
   ICmpt_ObjFieldObject<TType>? As__ObjField { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjFieldObject<TType>
   : ICmpt_AliasedObject
 {
   TType Type { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjFieldType
   : ICmpt_ObjBase
 {
@@ -1394,24 +1540,28 @@ public interface ICmpt_ObjFieldType
   ICmpt_ObjFieldTypeObject? As__ObjFieldType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjFieldTypeObject
   : ICmpt_ObjBaseObject
 {
   ICollection<ICmpt_Modifiers> Modifiers { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjFieldEnum
   : ICmpt_TypeRef<Cmpt_TypeKind>
 {
   ICmpt_ObjFieldEnumObject? As__ObjFieldEnum { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ObjFieldEnumObject
   : ICmpt_TypeRefObject<Cmpt_TypeKind>
 {
   ICmpt_Name Label { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ForParam<TType>
   : Spec_Introspection
 {
@@ -1420,62 +1570,73 @@ public interface ICmpt_ForParam<TType>
   ICmpt_ForParamObject<TType>? As__ForParam { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ForParamObject<TType>
   : Spec_Introspection
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DualField
   : ICmpt_ObjField<ICmpt_ObjFieldType>
 {
   ICmpt_DualFieldObject? As__DualField { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_DualFieldObject
   : ICmpt_ObjFieldObject<ICmpt_ObjFieldType>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_InputField
   : ICmpt_ObjField<ICmpt_InputFieldType>
 {
   ICmpt_InputFieldObject? As__InputField { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_InputFieldObject
   : ICmpt_ObjFieldObject<ICmpt_InputFieldType>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_InputFieldType
   : ICmpt_ObjFieldType
 {
   ICmpt_InputFieldTypeObject? As__InputFieldType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_InputFieldTypeObject
   : ICmpt_ObjFieldTypeObject
 {
   GqlpValue? DefaultValue { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OutputField
   : ICmpt_ObjField<ICmpt_ObjFieldType>
 {
   ICmpt_OutputFieldObject? As__OutputField { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OutputFieldObject
   : ICmpt_ObjFieldObject<ICmpt_ObjFieldType>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OutputFieldType
   : ICmpt_ObjFieldType
 {
   ICmpt_OutputFieldTypeObject? As__OutputFieldType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OutputFieldTypeObject
   : ICmpt_ObjFieldTypeObject
 {

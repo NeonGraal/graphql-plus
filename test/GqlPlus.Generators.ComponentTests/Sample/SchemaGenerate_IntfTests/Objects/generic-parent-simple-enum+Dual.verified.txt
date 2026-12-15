@@ -7,34 +7,42 @@ enum EnumGnrcPrntSmplEnumDual { gnrcPrntSmplEnumDual }
 // Generated from Schema generic-parent-simple-enum+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-parent-simple-enum+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_simple_enum_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntSmplEnumDual
   : ICmptFieldGnrcPrntSmplEnumDual<CmptEnumGnrcPrntSmplEnumDual>
 {
   ICmptGnrcPrntSmplEnumDualObject? As_GnrcPrntSmplEnumDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntSmplEnumDualObject
   : ICmptFieldGnrcPrntSmplEnumDualObject<CmptEnumGnrcPrntSmplEnumDual>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldGnrcPrntSmplEnumDual<TRef>
   : Schema_generic-parent-simple-enum+Dual
 {
   ICmptFieldGnrcPrntSmplEnumDualObject<TRef>? As_FieldGnrcPrntSmplEnumDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldGnrcPrntSmplEnumDualObject<TRef>
   : Schema_generic-parent-simple-enum+Dual
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumGnrcPrntSmplEnumDual
 {
   gnrcPrntSmplEnumDual,

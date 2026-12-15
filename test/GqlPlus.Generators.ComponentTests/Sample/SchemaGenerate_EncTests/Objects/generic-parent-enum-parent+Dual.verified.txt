@@ -8,11 +8,15 @@ enum ParentGnrcPrntEnumPrntDual { gnrcPrntEnumPrntDualParent }
 // Generated from Schema generic-parent-enum-parent+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-enum-parent+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_enum_parent_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcPrntEnumPrntDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptGnrcPrntEnumPrntDualObject>
@@ -24,6 +28,7 @@ internal class CmptGnrcPrntEnumPrntDualEncoder(
   internal static CmptGnrcPrntEnumPrntDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldGnrcPrntEnumPrntDualEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptFieldGnrcPrntEnumPrntDualObject<TRef>>
@@ -34,6 +39,7 @@ internal class CmptFieldGnrcPrntEnumPrntDualEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumGnrcPrntEnumPrntDualEncoder : IEncoder<CmptEnumGnrcPrntEnumPrntDual>
 {
   public IGqlpValue Encode(CmptEnumGnrcPrntEnumPrntDual input)
@@ -42,6 +48,7 @@ internal class CmptEnumGnrcPrntEnumPrntDualEncoder : IEncoder<CmptEnumGnrcPrntEn
   internal static CmptEnumGnrcPrntEnumPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptParentGnrcPrntEnumPrntDualEncoder : IEncoder<CmptParentGnrcPrntEnumPrntDual>
 {
   public IGqlpValue Encode(CmptParentGnrcPrntEnumPrntDual input)
@@ -50,10 +57,11 @@ internal class CmptParentGnrcPrntEnumPrntDualEncoder : IEncoder<CmptParentGnrcPr
   internal static CmptParentGnrcPrntEnumPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_parent_enum_parent_DualEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_generic_parent_enum_parent_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_generic_parent_enum_parent_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_generic_parent_enum_parent_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptGnrcPrntEnumPrntDualObject>(CmptGnrcPrntEnumPrntDualEncoder.Factory)
       .AddEncoder<CmptEnumGnrcPrntEnumPrntDual>(CmptEnumGnrcPrntEnumPrntDualEncoder.Factory)
       .AddEncoder<CmptParentGnrcPrntEnumPrntDual>(CmptParentGnrcPrntEnumPrntDualEncoder.Factory);

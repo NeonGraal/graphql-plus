@@ -8,22 +8,28 @@ output AltCnstPrntObjPrntOutp { :PrntCnstPrntObjPrntOutp alt: Number }
 // Generated from Schema constraint-parent-obj-parent+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-parent-obj-parent+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_obj_parent_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstPrntObjPrntOutp
   : ICmptRefCnstPrntObjPrntOutp<ICmptAltCnstPrntObjPrntOutp>
 {
   ICmptCnstPrntObjPrntOutpObject? As_CnstPrntObjPrntOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstPrntObjPrntOutpObject
   : ICmptRefCnstPrntObjPrntOutpObject<ICmptAltCnstPrntObjPrntOutp>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstPrntObjPrntOutp<TRef>
   : Schema_constraint-parent-obj-parent+Output
 {
@@ -31,11 +37,13 @@ public interface ICmptRefCnstPrntObjPrntOutp<TRef>
   ICmptRefCnstPrntObjPrntOutpObject<TRef>? As_RefCnstPrntObjPrntOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstPrntObjPrntOutpObject<TRef>
   : Schema_constraint-parent-obj-parent+Output
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstPrntObjPrntOutp
   : Schema_constraint-parent-obj-parent+Output
 {
@@ -43,17 +51,20 @@ public interface ICmptPrntCnstPrntObjPrntOutp
   ICmptPrntCnstPrntObjPrntOutpObject? As_PrntCnstPrntObjPrntOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstPrntObjPrntOutpObject
   : Schema_constraint-parent-obj-parent+Output
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstPrntObjPrntOutp
   : ICmptPrntCnstPrntObjPrntOutp
 {
   ICmptAltCnstPrntObjPrntOutpObject? As_AltCnstPrntObjPrntOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstPrntObjPrntOutpObject
   : ICmptPrntCnstPrntObjPrntOutpObject
 {

@@ -6,6 +6,9 @@ union UnionDiff { Number }
 // Generated from Schema union-diff
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_union-diff, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
@@ -25,9 +28,10 @@ internal class CmptUnionDiffEncoder(
   internal static CmptUnionDiffEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Schema_union_diffEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_union_diffEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_union_diffEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_union_diffEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptUnionDiff>(CmptUnionDiffEncoder.Factory);
 }

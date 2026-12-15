@@ -3,6 +3,7 @@ using GqlPlus.Ast;
 namespace GqlPlus.Generating;
 
 internal interface IGeneratorRepositoryBuilder
+  : IRepositoryBuilder<IGeneratorRepository>
 {
   IGeneratorRepositoryBuilder AddGenerator<TAst>(Factory<IGenerator<TAst>, IGeneratorRepository> factory)
     where TAst : IAstError;

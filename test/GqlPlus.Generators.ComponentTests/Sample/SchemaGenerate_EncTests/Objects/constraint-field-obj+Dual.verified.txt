@@ -8,11 +8,15 @@ dual AltCnstFieldObjDual { :PrntCnstFieldObjDual alt: Number }
 // Generated from Schema constraint-field-obj+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-field-obj+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_obj_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstFieldObjDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptCnstFieldObjDualObject>
@@ -24,6 +28,7 @@ internal class CmptCnstFieldObjDualEncoder(
   internal static CmptCnstFieldObjDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstFieldObjDualEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefCnstFieldObjDualObject<TRef>>
@@ -34,6 +39,7 @@ internal class CmptRefCnstFieldObjDualEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntCnstFieldObjDualEncoder : IEncoder<ICmptPrntCnstFieldObjDualObject>
 {
   public IGqlpValue Encode(ICmptPrntCnstFieldObjDualObject input)
@@ -42,6 +48,7 @@ internal class CmptPrntCnstFieldObjDualEncoder : IEncoder<ICmptPrntCnstFieldObjD
   internal static CmptPrntCnstFieldObjDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltCnstFieldObjDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptAltCnstFieldObjDualObject>
@@ -54,10 +61,11 @@ internal class CmptAltCnstFieldObjDualEncoder(
   internal static CmptAltCnstFieldObjDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Schema_constraint_field_obj_DualEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_constraint_field_obj_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_field_obj_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_field_obj_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstFieldObjDualObject>(CmptCnstFieldObjDualEncoder.Factory)
       .AddEncoder<ICmptPrntCnstFieldObjDualObject>(CmptPrntCnstFieldObjDualEncoder.Factory)
       .AddEncoder<ICmptAltCnstFieldObjDualObject>(CmptAltCnstFieldObjDualEncoder.Factory);

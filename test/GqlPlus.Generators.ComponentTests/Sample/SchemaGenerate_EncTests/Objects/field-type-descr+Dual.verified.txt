@@ -5,11 +5,15 @@ dual FieldTypeDescrDual { field: "Test" "Descr" Number }
 // Generated from Schema field-type-descr+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-type-descr+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_type_descr_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldTypeDescrDualEncoder : IEncoder<ICmptFieldTypeDescrDualObject>
 {
   public IGqlpValue Encode(ICmptFieldTypeDescrDualObject input)
@@ -19,9 +23,10 @@ internal class CmptFieldTypeDescrDualEncoder : IEncoder<ICmptFieldTypeDescrDualO
   internal static CmptFieldTypeDescrDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_type_descr_DualEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_field_type_descr_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_field_type_descr_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_field_type_descr_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptFieldTypeDescrDualObject>(CmptFieldTypeDescrDualEncoder.Factory);
 }

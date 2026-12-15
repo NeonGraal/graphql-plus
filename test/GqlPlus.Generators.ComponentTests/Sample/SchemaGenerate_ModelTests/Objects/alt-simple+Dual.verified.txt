@@ -5,11 +5,15 @@ dual AltSmplDual { | String }
 // Generated from Schema alt-simple+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-simple+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_simple_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltSmplDual
   : Schema_alt-simple+Dual
   , ICmptAltSmplDual
@@ -18,6 +22,7 @@ public class CmptAltSmplDual
   public ICmptAltSmplDualObject? As_AltSmplDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltSmplDualObject
   : Schema_alt-simple+Dual
   , ICmptAltSmplDualObject

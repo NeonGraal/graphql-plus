@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}parent-param-diff+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_param_diff_Output;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntParamDiffOutpEncoder<TA>(
   IEncoderRepository encoders
 ) : IEncoder<ItestPrntParamDiffOutpObject<TA>>
@@ -18,6 +22,7 @@ internal class testPrntParamDiffOutpEncoder<TA>(
       .AddEncoded("field", input.Field, _a);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefPrntParamDiffOutpEncoder<TB> : IEncoder<ItestRefPrntParamDiffOutpObject<TB>>
 {
   public IGqlpValue Encode(ItestRefPrntParamDiffOutpObject<TB> input)

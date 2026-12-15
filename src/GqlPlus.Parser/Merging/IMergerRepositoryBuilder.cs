@@ -3,6 +3,7 @@ using GqlPlus.Ast.Schema;
 namespace GqlPlus.Merging;
 
 public interface IMergerRepositoryBuilder
+  : IRepositoryBuilder<IMergerRepository>
 {
   IMergerRepositoryBuilder AddMerge<T>(Factory<IMerge<T>, IMergerRepository> factory)
     where T : IAstError;

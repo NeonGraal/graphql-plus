@@ -6,17 +6,22 @@ input ObjAliasInp [Input2] { }
 // Generated from Schema object-alias+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-alias+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_alias_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjAliasInp
   : Schema_object-alias+Input
 {
   ICmptObjAliasInpObject? As_ObjAliasInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjAliasInpObject
   : Schema_object-alias+Input
 {

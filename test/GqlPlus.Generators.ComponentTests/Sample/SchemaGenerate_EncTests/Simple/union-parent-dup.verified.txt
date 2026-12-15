@@ -6,6 +6,9 @@ union PrntUnionPrntDup { Number }
 // Generated from Schema union-parent-dup
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_union-parent-dup, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
@@ -35,10 +38,11 @@ internal class CmptPrntUnionPrntDupEncoder(
   internal static CmptPrntUnionPrntDupEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Schema_union_parent_dupEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_union_parent_dupEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_union_parent_dupEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_union_parent_dupEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptUnionPrntDup>(CmptUnionPrntDupEncoder.Factory)
       .AddEncoder<ICmptPrntUnionPrntDup>(CmptPrntUnionPrntDupEncoder.Factory);
 }

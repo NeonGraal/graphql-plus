@@ -7,11 +7,15 @@ output CtgrAlias { }
 // Generated from Schema category-alias
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_category-alias, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_category_alias;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCtgrAlias
   : Schema_category-alias
   , ICmptCtgrAlias
@@ -19,6 +23,7 @@ public class CmptCtgrAlias
   public ICmptCtgrAliasObject? As_CtgrAlias { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCtgrAliasObject
   : Schema_category-alias
   , ICmptCtgrAliasObject

@@ -6,20 +6,25 @@ input InDrctParamOpt { }
 // Generated from Schema directive-param-opt
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_directive-param-opt, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_directive_param_opt;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInDrctParamOptDecoder : NullDecoder<ICmptInDrctParamOptObject>
 {
 
   internal static CmptInDrctParamOptDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_directive_param_optDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_directive_param_optDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_directive_param_optDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_directive_param_optDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptInDrctParamOptObject>(CmptInDrctParamOptDecoder.Factory);
 }

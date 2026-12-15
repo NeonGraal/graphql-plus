@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}object+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_Input;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testObjInpEncoder : IEncoder<ItestObjInpObject>
 {
   public IGqlpValue Encode(ItestObjInpObject input)
@@ -15,9 +19,10 @@ internal class testObjInpEncoder : IEncoder<ItestObjInpObject>
   internal static testObjInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_object_InputEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_object_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_object_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_object_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestObjInpObject>(testObjInpEncoder.Factory);
 }

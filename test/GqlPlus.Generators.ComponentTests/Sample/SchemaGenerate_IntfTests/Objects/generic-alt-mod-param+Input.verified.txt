@@ -5,11 +5,15 @@ input RefGnrcAltModParamInp<$ref:String $mod:String> { | $ref[$mod] }
 // Generated from Schema generic-alt-mod-param+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-alt-mod-param+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_mod_param_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltModParamInp<TRef,TMod>
   : Schema_generic-alt-mod-param+Input
 {
@@ -17,6 +21,7 @@ public interface ICmptRefGnrcAltModParamInp<TRef,TMod>
   ICmptRefGnrcAltModParamInpObject<TRef,TMod>? As_RefGnrcAltModParamInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltModParamInpObject<TRef,TMod>
   : Schema_generic-alt-mod-param+Input
 {

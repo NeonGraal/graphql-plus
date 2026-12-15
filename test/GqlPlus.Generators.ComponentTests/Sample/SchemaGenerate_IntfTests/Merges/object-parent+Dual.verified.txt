@@ -7,28 +7,35 @@ dual RefObjPrntDual { }
 // Generated from Schema object-parent+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-parent+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_parent_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjPrntDual
   : ICmptRefObjPrntDual
 {
   ICmptObjPrntDualObject? As_ObjPrntDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjPrntDualObject
   : ICmptRefObjPrntDualObject
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefObjPrntDual
   : Schema_object-parent+Dual
 {
   ICmptRefObjPrntDualObject? As_RefObjPrntDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefObjPrntDualObject
   : Schema_object-parent+Dual
 {

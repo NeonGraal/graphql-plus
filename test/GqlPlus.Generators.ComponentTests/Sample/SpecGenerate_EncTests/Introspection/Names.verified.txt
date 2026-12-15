@@ -23,11 +23,15 @@ output _AndType {
 // Generated from Spec Names
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Names, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Names;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_AliasedEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_AliasedObject>
@@ -41,6 +45,7 @@ internal class Cmpt_AliasedEncoder(
   internal static Cmpt_AliasedEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_NamedEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_NamedObject>
@@ -54,6 +59,7 @@ internal class Cmpt_NamedEncoder(
   internal static Cmpt_NamedEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DescribedEncoder : IEncoder<ICmpt_DescribedObject>
 {
   public IGqlpValue Encode(ICmpt_DescribedObject input)
@@ -63,6 +69,7 @@ internal class Cmpt_DescribedEncoder : IEncoder<ICmpt_DescribedObject>
   internal static Cmpt_DescribedEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_AndTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_AndTypeObject>
@@ -76,10 +83,11 @@ internal class Cmpt_AndTypeEncoder(
   internal static Cmpt_AndTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Spec_NamesEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Spec_NamesEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Spec_NamesEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Spec_NamesEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmpt_AliasedObject>(Cmpt_AliasedEncoder.Factory)
       .AddEncoder<ICmpt_NamedObject>(Cmpt_NamedEncoder.Factory)
       .AddEncoder<ICmpt_DescribedObject>(Cmpt_DescribedEncoder.Factory)

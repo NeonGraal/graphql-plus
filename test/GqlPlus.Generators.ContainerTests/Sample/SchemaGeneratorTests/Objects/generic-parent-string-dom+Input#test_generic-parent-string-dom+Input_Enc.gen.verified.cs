@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-parent-string-dom+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_string_dom_Input;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGnrcPrntStrDomInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestGnrcPrntStrDomInpObject>
@@ -18,6 +22,7 @@ internal class testGnrcPrntStrDomInpEncoder(
   internal static testGnrcPrntStrDomInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldGnrcPrntStrDomInpEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ItestFieldGnrcPrntStrDomInpObject<TRef>>
@@ -28,6 +33,7 @@ internal class testFieldGnrcPrntStrDomInpEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDomGnrcPrntStrDomInpEncoder : IEncoder<ItestDomGnrcPrntStrDomInp>
 {
   public IGqlpValue Encode(ItestDomGnrcPrntStrDomInp input)
@@ -36,10 +42,11 @@ internal class testDomGnrcPrntStrDomInpEncoder : IEncoder<ItestDomGnrcPrntStrDom
   internal static testDomGnrcPrntStrDomInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_generic_parent_string_dom_InputEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_generic_parent_string_dom_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_generic_parent_string_dom_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_generic_parent_string_dom_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestGnrcPrntStrDomInpObject>(testGnrcPrntStrDomInpEncoder.Factory)
       .AddEncoder<ItestDomGnrcPrntStrDomInp>(testDomGnrcPrntStrDomInpEncoder.Factory);
 }

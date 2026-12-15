@@ -6,23 +6,29 @@ enum EnumFieldValueDual { fieldValueDual }
 // Generated from Schema field-value+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_field-value+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_value_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldValueDual
   : Schema_field-value+Dual
 {
   ICmptFieldValueDualObject? As_FieldValueDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldValueDualObject
   : Schema_field-value+Dual
 {
   CmptEnumFieldValueDual Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumFieldValueDual
 {
   fieldValueDual,

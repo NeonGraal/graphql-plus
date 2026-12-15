@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}-ALL.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp__ALL;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrDscrs
   : GqlpModelBase
   , ItestCtgrDscrs
@@ -14,6 +18,7 @@ public class testCtgrDscrs
   public ItestCtgrDscrsObject? As_CtgrDscrs { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrDscrsObject
   : GqlpModelBase
   , ItestCtgrDscrsObject
@@ -25,6 +30,7 @@ public class testCtgrDscrsObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrOutp
   : GqlpModelBase
   , ItestCtgrOutp
@@ -32,6 +38,7 @@ public class testCtgrOutp
   public ItestCtgrOutpObject? As_CtgrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrOutpObject
   : GqlpModelBase
   , ItestCtgrOutpObject
@@ -43,6 +50,7 @@ public class testCtgrOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrOutpDescr
   : GqlpModelBase
   , ItestCtgrOutpDescr
@@ -50,6 +58,7 @@ public class testCtgrOutpDescr
   public ItestCtgrOutpDescrObject? As_CtgrOutpDescr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrOutpDescrObject
   : GqlpModelBase
   , ItestCtgrOutpDescrObject
@@ -61,6 +70,7 @@ public class testCtgrOutpDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrOutpDict
   : GqlpModelBase
   , ItestCtgrOutpDict
@@ -68,6 +78,7 @@ public class testCtgrOutpDict
   public ItestCtgrOutpDictObject? As_CtgrOutpDict { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrOutpDictObject
   : GqlpModelBase
   , ItestCtgrOutpDictObject
@@ -79,6 +90,7 @@ public class testCtgrOutpDictObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrOutpList
   : GqlpModelBase
   , ItestCtgrOutpList
@@ -86,6 +98,7 @@ public class testCtgrOutpList
   public ItestCtgrOutpListObject? As_CtgrOutpList { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrOutpListObject
   : GqlpModelBase
   , ItestCtgrOutpListObject
@@ -97,6 +110,7 @@ public class testCtgrOutpListObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrOutpOptl
   : GqlpModelBase
   , ItestCtgrOutpOptl
@@ -104,6 +118,7 @@ public class testCtgrOutpOptl
   public ItestCtgrOutpOptlObject? As_CtgrOutpOptl { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrOutpOptlObject
   : GqlpModelBase
   , ItestCtgrOutpOptlObject
@@ -115,6 +130,7 @@ public class testCtgrOutpOptlObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescr
   : GqlpModelBase
   , ItestDescr
@@ -122,6 +138,7 @@ public class testDescr
   public ItestDescrObject? As_Descr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescrObject
   : GqlpModelBase
   , ItestDescrObject
@@ -133,6 +150,7 @@ public class testDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescrBcks
   : GqlpModelBase
   , ItestDescrBcks
@@ -140,6 +158,7 @@ public class testDescrBcks
   public ItestDescrBcksObject? As_DescrBcks { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescrBcksObject
   : GqlpModelBase
   , ItestDescrBcksObject
@@ -151,6 +170,7 @@ public class testDescrBcksObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescrBtwn
   : GqlpModelBase
   , ItestDescrBtwn
@@ -158,6 +178,7 @@ public class testDescrBtwn
   public ItestDescrBtwnObject? As_DescrBtwn { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescrBtwnObject
   : GqlpModelBase
   , ItestDescrBtwnObject
@@ -169,6 +190,7 @@ public class testDescrBtwnObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescrCmpl
   : GqlpModelBase
   , ItestDescrCmpl
@@ -176,6 +198,7 @@ public class testDescrCmpl
   public ItestDescrCmplObject? As_DescrCmpl { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescrCmplObject
   : GqlpModelBase
   , ItestDescrCmplObject
@@ -187,6 +210,7 @@ public class testDescrCmplObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescrDbl
   : GqlpModelBase
   , ItestDescrDbl
@@ -194,6 +218,7 @@ public class testDescrDbl
   public ItestDescrDblObject? As_DescrDbl { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescrDblObject
   : GqlpModelBase
   , ItestDescrDblObject
@@ -205,6 +230,7 @@ public class testDescrDblObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescrSngl
   : GqlpModelBase
   , ItestDescrSngl
@@ -212,6 +238,7 @@ public class testDescrSngl
   public ItestDescrSnglObject? As_DescrSngl { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDescrSnglObject
   : GqlpModelBase
   , ItestDescrSnglObject
@@ -223,6 +250,7 @@ public class testDescrSnglObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDscrs
   : GqlpModelBase
   , ItestDscrs
@@ -230,6 +258,7 @@ public class testDscrs
   public ItestDscrsObject? As_Dscrs { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDscrsObject
   : GqlpModelBase
   , ItestDscrsObject
@@ -241,6 +270,7 @@ public class testDscrsObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInDrctParamDict
   : GqlpModelBase
   , ItestInDrctParamDict
@@ -248,6 +278,7 @@ public class testInDrctParamDict
   public ItestInDrctParamDictObject? As_InDrctParamDict { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInDrctParamDictObject
   : GqlpModelBase
   , ItestInDrctParamDictObject
@@ -259,6 +290,7 @@ public class testInDrctParamDictObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInDrctParamIn
   : GqlpModelBase
   , ItestInDrctParamIn
@@ -266,6 +298,7 @@ public class testInDrctParamIn
   public ItestInDrctParamInObject? As_InDrctParamIn { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInDrctParamInObject
   : GqlpModelBase
   , ItestInDrctParamInObject
@@ -277,6 +310,7 @@ public class testInDrctParamInObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInDrctParamList
   : GqlpModelBase
   , ItestInDrctParamList
@@ -284,6 +318,7 @@ public class testInDrctParamList
   public ItestInDrctParamListObject? As_InDrctParamList { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInDrctParamListObject
   : GqlpModelBase
   , ItestInDrctParamListObject
@@ -295,6 +330,7 @@ public class testInDrctParamListObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInDrctParamOpt
   : GqlpModelBase
   , ItestInDrctParamOpt
@@ -302,6 +338,7 @@ public class testInDrctParamOpt
   public ItestInDrctParamOptObject? As_InDrctParamOpt { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInDrctParamOptObject
   : GqlpModelBase
   , ItestInDrctParamOptObject
@@ -313,6 +350,7 @@ public class testInDrctParamOptObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprCtgr
   : GqlpModelBase
   , ItestCatOprCtgr
@@ -320,6 +358,7 @@ public class testCatOprCtgr
   public ItestCatOprCtgrObject? As_CatOprCtgr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprCtgrObject
   : GqlpModelBase
   , ItestCatOprCtgrObject
@@ -331,6 +370,7 @@ public class testCatOprCtgrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprDmn
   : GqlpModelBase
   , ItestCatOprDmn
@@ -338,6 +378,7 @@ public class testCatOprDmn
   public ItestCatOprDmnObject? As_CatOprDmn { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprDmnObject
   : GqlpModelBase
   , ItestCatOprDmnObject
@@ -349,6 +390,7 @@ public class testCatOprDmnObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprDmnArg
   : GqlpModelBase
   , ItestCatOprDmnArg
@@ -356,6 +398,7 @@ public class testCatOprDmnArg
   public ItestCatOprDmnArgObject? As_CatOprDmnArg { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprDmnArgObject
   : GqlpModelBase
   , ItestCatOprDmnArgObject
@@ -367,6 +410,7 @@ public class testCatOprDmnArgObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprDmnMods
   : GqlpModelBase
   , ItestCatOprDmnMods
@@ -374,6 +418,7 @@ public class testCatOprDmnMods
   public ItestCatOprDmnModsObject? As_CatOprDmnMods { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprDmnModsObject
   : GqlpModelBase
   , ItestCatOprDmnModsObject
@@ -385,6 +430,7 @@ public class testCatOprDmnModsObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprDmnVar
   : GqlpModelBase
   , ItestCatOprDmnVar
@@ -392,6 +438,7 @@ public class testCatOprDmnVar
   public ItestCatOprDmnVarObject? As_CatOprDmnVar { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprDmnVarObject
   : GqlpModelBase
   , ItestCatOprDmnVarObject
@@ -403,6 +450,7 @@ public class testCatOprDmnVarObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlct
   : GqlpModelBase
   , ItestCatOprSlct
@@ -410,6 +458,7 @@ public class testCatOprSlct
   public ItestCatOprSlctObject? As_CatOprSlct { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlctObject
   : GqlpModelBase
   , ItestCatOprSlctObject
@@ -430,6 +479,7 @@ public class testCatOprSlctObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlct
   : GqlpModelBase
   , ItestAddrOprSlct
@@ -437,6 +487,7 @@ public class testAddrOprSlct
   public ItestAddrOprSlctObject? As_AddrOprSlct { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlctObject
   : GqlpModelBase
   , ItestAddrOprSlctObject
@@ -457,6 +508,7 @@ public class testAddrOprSlctObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlctInln
   : GqlpModelBase
   , ItestCatOprSlctInln
@@ -464,6 +516,7 @@ public class testCatOprSlctInln
   public ItestCatOprSlctInlnObject? As_CatOprSlctInln { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlctInlnObject
   : GqlpModelBase
   , ItestCatOprSlctInlnObject
@@ -484,6 +537,7 @@ public class testCatOprSlctInlnObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlctInln
   : GqlpModelBase
   , ItestAddrOprSlctInln
@@ -493,6 +547,7 @@ public class testAddrOprSlctInln
   public ItestAddrOprSlctInlnObject? As_AddrOprSlctInln { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlctInlnObject
   : GqlpModelBase
   , ItestAddrOprSlctInlnObject
@@ -504,6 +559,7 @@ public class testAddrOprSlctInlnObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFullOprSlctInln
   : GqlpModelBase
   , ItestFullOprSlctInln
@@ -511,6 +567,7 @@ public class testFullOprSlctInln
   public ItestFullOprSlctInlnObject? As_FullOprSlctInln { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFullOprSlctInlnObject
   : GqlpModelBase
   , ItestFullOprSlctInlnObject
@@ -531,6 +588,7 @@ public class testFullOprSlctInlnObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlctMods
   : GqlpModelBase
   , ItestCatOprSlctMods
@@ -538,6 +596,7 @@ public class testCatOprSlctMods
   public ItestCatOprSlctModsObject? As_CatOprSlctMods { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlctModsObject
   : GqlpModelBase
   , ItestCatOprSlctModsObject
@@ -558,6 +617,7 @@ public class testCatOprSlctModsObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlctMods
   : GqlpModelBase
   , ItestAddrOprSlctMods
@@ -565,6 +625,7 @@ public class testAddrOprSlctMods
   public ItestAddrOprSlctModsObject? As_AddrOprSlctMods { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlctModsObject
   : GqlpModelBase
   , ItestAddrOprSlctModsObject
@@ -585,6 +646,7 @@ public class testAddrOprSlctModsObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlctSprd
   : GqlpModelBase
   , ItestCatOprSlctSprd
@@ -592,6 +654,7 @@ public class testCatOprSlctSprd
   public ItestCatOprSlctSprdObject? As_CatOprSlctSprd { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlctSprdObject
   : GqlpModelBase
   , ItestCatOprSlctSprdObject
@@ -612,6 +675,7 @@ public class testCatOprSlctSprdObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlctSprd
   : GqlpModelBase
   , ItestAddrOprSlctSprd
@@ -619,6 +683,7 @@ public class testAddrOprSlctSprd
   public ItestAddrOprSlctSprdObject? As_AddrOprSlctSprd { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlctSprdObject
   : GqlpModelBase
   , ItestAddrOprSlctSprdObject
@@ -639,6 +704,7 @@ public class testAddrOprSlctSprdObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDual
   : GqlpModelBase
   , ItestAltDual
@@ -647,6 +713,7 @@ public class testAltDual
   public ItestAltDualObject? As_AltDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDualObject
   : GqlpModelBase
   , ItestAltDualObject
@@ -658,6 +725,7 @@ public class testAltDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltDual
   : GqlpModelBase
   , ItestAltAltDual
@@ -666,6 +734,7 @@ public class testAltAltDual
   public ItestAltAltDualObject? As_AltAltDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltDualObject
   : GqlpModelBase
   , ItestAltAltDualObject
@@ -680,6 +749,7 @@ public class testAltAltDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltInp
   : GqlpModelBase
   , ItestAltInp
@@ -688,6 +758,7 @@ public class testAltInp
   public ItestAltInpObject? As_AltInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltInpObject
   : GqlpModelBase
   , ItestAltInpObject
@@ -699,6 +770,7 @@ public class testAltInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltInp
   : GqlpModelBase
   , ItestAltAltInp
@@ -707,6 +779,7 @@ public class testAltAltInp
   public ItestAltAltInpObject? As_AltAltInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltInpObject
   : GqlpModelBase
   , ItestAltAltInpObject
@@ -721,6 +794,7 @@ public class testAltAltInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltOutp
   : GqlpModelBase
   , ItestAltOutp
@@ -729,6 +803,7 @@ public class testAltOutp
   public ItestAltOutpObject? As_AltOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltOutpObject
   : GqlpModelBase
   , ItestAltOutpObject
@@ -740,6 +815,7 @@ public class testAltOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltOutp
   : GqlpModelBase
   , ItestAltAltOutp
@@ -748,6 +824,7 @@ public class testAltAltOutp
   public ItestAltAltOutpObject? As_AltAltOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltOutpObject
   : GqlpModelBase
   , ItestAltAltOutpObject
@@ -762,6 +839,7 @@ public class testAltAltOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDescrDual
   : GqlpModelBase
   , ItestAltDescrDual
@@ -770,6 +848,7 @@ public class testAltDescrDual
   public ItestAltDescrDualObject? As_AltDescrDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDescrDualObject
   : GqlpModelBase
   , ItestAltDescrDualObject
@@ -781,6 +860,7 @@ public class testAltDescrDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDescrInp
   : GqlpModelBase
   , ItestAltDescrInp
@@ -789,6 +869,7 @@ public class testAltDescrInp
   public ItestAltDescrInpObject? As_AltDescrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDescrInpObject
   : GqlpModelBase
   , ItestAltDescrInpObject
@@ -800,6 +881,7 @@ public class testAltDescrInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDescrOutp
   : GqlpModelBase
   , ItestAltDescrOutp
@@ -808,6 +890,7 @@ public class testAltDescrOutp
   public ItestAltDescrOutpObject? As_AltDescrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDescrOutpObject
   : GqlpModelBase
   , ItestAltDescrOutpObject
@@ -819,6 +902,7 @@ public class testAltDescrOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDualDual
   : GqlpModelBase
   , ItestAltDualDual
@@ -827,6 +911,7 @@ public class testAltDualDual
   public ItestAltDualDualObject? As_AltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDualDualObject
   : GqlpModelBase
   , ItestAltDualDualObject
@@ -838,6 +923,7 @@ public class testAltDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjDualAltDualDual
   : GqlpModelBase
   , ItestObjDualAltDualDual
@@ -846,6 +932,7 @@ public class testObjDualAltDualDual
   public ItestObjDualAltDualDualObject? As_ObjDualAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjDualAltDualDualObject
   : GqlpModelBase
   , ItestObjDualAltDualDualObject
@@ -860,6 +947,7 @@ public class testObjDualAltDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDualInp
   : GqlpModelBase
   , ItestAltDualInp
@@ -868,6 +956,7 @@ public class testAltDualInp
   public ItestAltDualInpObject? As_AltDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDualInpObject
   : GqlpModelBase
   , ItestAltDualInpObject
@@ -879,6 +968,7 @@ public class testAltDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjDualAltDualInp
   : GqlpModelBase
   , ItestObjDualAltDualInp
@@ -887,6 +977,7 @@ public class testObjDualAltDualInp
   public ItestObjDualAltDualInpObject? As_ObjDualAltDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjDualAltDualInpObject
   : GqlpModelBase
   , ItestObjDualAltDualInpObject
@@ -901,6 +992,7 @@ public class testObjDualAltDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDualOutp
   : GqlpModelBase
   , ItestAltDualOutp
@@ -909,6 +1001,7 @@ public class testAltDualOutp
   public ItestAltDualOutpObject? As_AltDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltDualOutpObject
   : GqlpModelBase
   , ItestAltDualOutpObject
@@ -920,6 +1013,7 @@ public class testAltDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjDualAltDualOutp
   : GqlpModelBase
   , ItestObjDualAltDualOutp
@@ -928,6 +1022,7 @@ public class testObjDualAltDualOutp
   public ItestObjDualAltDualOutpObject? As_ObjDualAltDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjDualAltDualOutpObject
   : GqlpModelBase
   , ItestObjDualAltDualOutpObject
@@ -942,6 +1037,7 @@ public class testObjDualAltDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltEnumDual
   : GqlpModelBase
   , ItestAltEnumDual
@@ -950,6 +1046,7 @@ public class testAltEnumDual
   public ItestAltEnumDualObject? As_AltEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltEnumDualObject
   : GqlpModelBase
   , ItestAltEnumDualObject
@@ -961,6 +1058,7 @@ public class testAltEnumDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltEnumInp
   : GqlpModelBase
   , ItestAltEnumInp
@@ -969,6 +1067,7 @@ public class testAltEnumInp
   public ItestAltEnumInpObject? As_AltEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltEnumInpObject
   : GqlpModelBase
   , ItestAltEnumInpObject
@@ -980,6 +1079,7 @@ public class testAltEnumInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltEnumOutp
   : GqlpModelBase
   , ItestAltEnumOutp
@@ -988,6 +1088,7 @@ public class testAltEnumOutp
   public ItestAltEnumOutpObject? As_AltEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltEnumOutpObject
   : GqlpModelBase
   , ItestAltEnumOutpObject
@@ -999,6 +1100,7 @@ public class testAltEnumOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModBoolDual
   : GqlpModelBase
   , ItestAltModBoolDual
@@ -1007,6 +1109,7 @@ public class testAltModBoolDual
   public ItestAltModBoolDualObject? As_AltModBoolDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModBoolDualObject
   : GqlpModelBase
   , ItestAltModBoolDualObject
@@ -1018,6 +1121,7 @@ public class testAltModBoolDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModBoolDual
   : GqlpModelBase
   , ItestAltAltModBoolDual
@@ -1026,6 +1130,7 @@ public class testAltAltModBoolDual
   public ItestAltAltModBoolDualObject? As_AltAltModBoolDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModBoolDualObject
   : GqlpModelBase
   , ItestAltAltModBoolDualObject
@@ -1040,6 +1145,7 @@ public class testAltAltModBoolDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModBoolInp
   : GqlpModelBase
   , ItestAltModBoolInp
@@ -1048,6 +1154,7 @@ public class testAltModBoolInp
   public ItestAltModBoolInpObject? As_AltModBoolInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModBoolInpObject
   : GqlpModelBase
   , ItestAltModBoolInpObject
@@ -1059,6 +1166,7 @@ public class testAltModBoolInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModBoolInp
   : GqlpModelBase
   , ItestAltAltModBoolInp
@@ -1067,6 +1175,7 @@ public class testAltAltModBoolInp
   public ItestAltAltModBoolInpObject? As_AltAltModBoolInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModBoolInpObject
   : GqlpModelBase
   , ItestAltAltModBoolInpObject
@@ -1081,6 +1190,7 @@ public class testAltAltModBoolInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModBoolOutp
   : GqlpModelBase
   , ItestAltModBoolOutp
@@ -1089,6 +1199,7 @@ public class testAltModBoolOutp
   public ItestAltModBoolOutpObject? As_AltModBoolOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModBoolOutpObject
   : GqlpModelBase
   , ItestAltModBoolOutpObject
@@ -1100,6 +1211,7 @@ public class testAltModBoolOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModBoolOutp
   : GqlpModelBase
   , ItestAltAltModBoolOutp
@@ -1108,6 +1220,7 @@ public class testAltAltModBoolOutp
   public ItestAltAltModBoolOutpObject? As_AltAltModBoolOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModBoolOutpObject
   : GqlpModelBase
   , ItestAltAltModBoolOutpObject
@@ -1122,6 +1235,7 @@ public class testAltAltModBoolOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModParamDual<TMod>
   : GqlpModelBase
   , ItestAltModParamDual<TMod>
@@ -1130,6 +1244,7 @@ public class testAltModParamDual<TMod>
   public ItestAltModParamDualObject<TMod>? As_AltModParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModParamDualObject<TMod>
   : GqlpModelBase
   , ItestAltModParamDualObject<TMod>
@@ -1141,6 +1256,7 @@ public class testAltModParamDualObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModParamDual
   : GqlpModelBase
   , ItestAltAltModParamDual
@@ -1149,6 +1265,7 @@ public class testAltAltModParamDual
   public ItestAltAltModParamDualObject? As_AltAltModParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModParamDualObject
   : GqlpModelBase
   , ItestAltAltModParamDualObject
@@ -1163,6 +1280,7 @@ public class testAltAltModParamDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModParamInp<TMod>
   : GqlpModelBase
   , ItestAltModParamInp<TMod>
@@ -1171,6 +1289,7 @@ public class testAltModParamInp<TMod>
   public ItestAltModParamInpObject<TMod>? As_AltModParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModParamInpObject<TMod>
   : GqlpModelBase
   , ItestAltModParamInpObject<TMod>
@@ -1182,6 +1301,7 @@ public class testAltModParamInpObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModParamInp
   : GqlpModelBase
   , ItestAltAltModParamInp
@@ -1190,6 +1310,7 @@ public class testAltAltModParamInp
   public ItestAltAltModParamInpObject? As_AltAltModParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModParamInpObject
   : GqlpModelBase
   , ItestAltAltModParamInpObject
@@ -1204,6 +1325,7 @@ public class testAltAltModParamInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModParamOutp<TMod>
   : GqlpModelBase
   , ItestAltModParamOutp<TMod>
@@ -1212,6 +1334,7 @@ public class testAltModParamOutp<TMod>
   public ItestAltModParamOutpObject<TMod>? As_AltModParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModParamOutpObject<TMod>
   : GqlpModelBase
   , ItestAltModParamOutpObject<TMod>
@@ -1223,6 +1346,7 @@ public class testAltModParamOutpObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModParamOutp
   : GqlpModelBase
   , ItestAltAltModParamOutp
@@ -1231,6 +1355,7 @@ public class testAltAltModParamOutp
   public ItestAltAltModParamOutpObject? As_AltAltModParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModParamOutpObject
   : GqlpModelBase
   , ItestAltAltModParamOutpObject
@@ -1245,6 +1370,7 @@ public class testAltAltModParamOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltSmplDual
   : GqlpModelBase
   , ItestAltSmplDual
@@ -1253,6 +1379,7 @@ public class testAltSmplDual
   public ItestAltSmplDualObject? As_AltSmplDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltSmplDualObject
   : GqlpModelBase
   , ItestAltSmplDualObject
@@ -1264,6 +1391,7 @@ public class testAltSmplDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltSmplInp
   : GqlpModelBase
   , ItestAltSmplInp
@@ -1272,6 +1400,7 @@ public class testAltSmplInp
   public ItestAltSmplInpObject? As_AltSmplInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltSmplInpObject
   : GqlpModelBase
   , ItestAltSmplInpObject
@@ -1283,6 +1412,7 @@ public class testAltSmplInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltSmplOutp
   : GqlpModelBase
   , ItestAltSmplOutp
@@ -1291,6 +1421,7 @@ public class testAltSmplOutp
   public ItestAltSmplOutpObject? As_AltSmplOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltSmplOutpObject
   : GqlpModelBase
   , ItestAltSmplOutpObject
@@ -1302,6 +1433,7 @@ public class testAltSmplOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDual<TType>
   : GqlpModelBase
   , ItestCnstAltDual<TType>
@@ -1310,6 +1442,7 @@ public class testCnstAltDual<TType>
   public ItestCnstAltDualObject<TType>? As_CnstAltDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDualObject<TType>
   : GqlpModelBase
   , ItestCnstAltDualObject<TType>
@@ -1321,6 +1454,7 @@ public class testCnstAltDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltInp<TType>
   : GqlpModelBase
   , ItestCnstAltInp<TType>
@@ -1329,6 +1463,7 @@ public class testCnstAltInp<TType>
   public ItestCnstAltInpObject<TType>? As_CnstAltInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltInpObject<TType>
   : GqlpModelBase
   , ItestCnstAltInpObject<TType>
@@ -1340,6 +1475,7 @@ public class testCnstAltInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltOutp<TType>
   : GqlpModelBase
   , ItestCnstAltOutp<TType>
@@ -1348,6 +1484,7 @@ public class testCnstAltOutp<TType>
   public ItestCnstAltOutpObject<TType>? As_CnstAltOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltOutpObject<TType>
   : GqlpModelBase
   , ItestCnstAltOutpObject<TType>
@@ -1359,6 +1496,7 @@ public class testCnstAltOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDmnDual
   : GqlpModelBase
   , ItestCnstAltDmnDual
@@ -1367,6 +1505,7 @@ public class testCnstAltDmnDual
   public ItestCnstAltDmnDualObject? As_CnstAltDmnDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDmnDualObject
   : GqlpModelBase
   , ItestCnstAltDmnDualObject
@@ -1378,6 +1517,7 @@ public class testCnstAltDmnDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDmnDual<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDmnDual<TRef>
@@ -1386,6 +1526,7 @@ public class testRefCnstAltDmnDual<TRef>
   public ItestRefCnstAltDmnDualObject<TRef>? As_RefCnstAltDmnDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDmnDualObject<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDmnDualObject<TRef>
@@ -1397,12 +1538,14 @@ public class testRefCnstAltDmnDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomCnstAltDmnDual
   : GqlpDomainString
   , ItestDomCnstAltDmnDual
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDmnInp
   : GqlpModelBase
   , ItestCnstAltDmnInp
@@ -1411,6 +1554,7 @@ public class testCnstAltDmnInp
   public ItestCnstAltDmnInpObject? As_CnstAltDmnInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDmnInpObject
   : GqlpModelBase
   , ItestCnstAltDmnInpObject
@@ -1422,6 +1566,7 @@ public class testCnstAltDmnInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDmnInp<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDmnInp<TRef>
@@ -1430,6 +1575,7 @@ public class testRefCnstAltDmnInp<TRef>
   public ItestRefCnstAltDmnInpObject<TRef>? As_RefCnstAltDmnInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDmnInpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDmnInpObject<TRef>
@@ -1441,12 +1587,14 @@ public class testRefCnstAltDmnInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomCnstAltDmnInp
   : GqlpDomainString
   , ItestDomCnstAltDmnInp
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDmnOutp
   : GqlpModelBase
   , ItestCnstAltDmnOutp
@@ -1455,6 +1603,7 @@ public class testCnstAltDmnOutp
   public ItestCnstAltDmnOutpObject? As_CnstAltDmnOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDmnOutpObject
   : GqlpModelBase
   , ItestCnstAltDmnOutpObject
@@ -1466,6 +1615,7 @@ public class testCnstAltDmnOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDmnOutp<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDmnOutp<TRef>
@@ -1474,6 +1624,7 @@ public class testRefCnstAltDmnOutp<TRef>
   public ItestRefCnstAltDmnOutpObject<TRef>? As_RefCnstAltDmnOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDmnOutpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDmnOutpObject<TRef>
@@ -1485,12 +1636,14 @@ public class testRefCnstAltDmnOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomCnstAltDmnOutp
   : GqlpDomainString
   , ItestDomCnstAltDmnOutp
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDualDual
   : GqlpModelBase
   , ItestCnstAltDualDual
@@ -1499,6 +1652,7 @@ public class testCnstAltDualDual
   public ItestCnstAltDualDualObject? As_CnstAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDualDualObject
   : GqlpModelBase
   , ItestCnstAltDualDualObject
@@ -1510,6 +1664,7 @@ public class testCnstAltDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDualDual<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDualDual<TRef>
@@ -1518,6 +1673,7 @@ public class testRefCnstAltDualDual<TRef>
   public ItestRefCnstAltDualDualObject<TRef>? As_RefCnstAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDualDualObject<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDualDualObject<TRef>
@@ -1529,6 +1685,7 @@ public class testRefCnstAltDualDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltDualDual
   : GqlpModelBase
   , ItestPrntCnstAltDualDual
@@ -1537,6 +1694,7 @@ public class testPrntCnstAltDualDual
   public ItestPrntCnstAltDualDualObject? As_PrntCnstAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltDualDualObject
   : GqlpModelBase
   , ItestPrntCnstAltDualDualObject
@@ -1548,6 +1706,7 @@ public class testPrntCnstAltDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltDualDual
   : testPrntCnstAltDualDual
   , ItestAltCnstAltDualDual
@@ -1555,6 +1714,7 @@ public class testAltCnstAltDualDual
   public ItestAltCnstAltDualDualObject? As_AltCnstAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltDualDualObject
   : testPrntCnstAltDualDualObject
   , ItestAltCnstAltDualDualObject
@@ -1569,6 +1729,7 @@ public class testAltCnstAltDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDualInp
   : GqlpModelBase
   , ItestCnstAltDualInp
@@ -1577,6 +1738,7 @@ public class testCnstAltDualInp
   public ItestCnstAltDualInpObject? As_CnstAltDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDualInpObject
   : GqlpModelBase
   , ItestCnstAltDualInpObject
@@ -1588,6 +1750,7 @@ public class testCnstAltDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDualInp<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDualInp<TRef>
@@ -1596,6 +1759,7 @@ public class testRefCnstAltDualInp<TRef>
   public ItestRefCnstAltDualInpObject<TRef>? As_RefCnstAltDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDualInpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDualInpObject<TRef>
@@ -1607,6 +1771,7 @@ public class testRefCnstAltDualInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltDualInp
   : GqlpModelBase
   , ItestPrntCnstAltDualInp
@@ -1615,6 +1780,7 @@ public class testPrntCnstAltDualInp
   public ItestPrntCnstAltDualInpObject? As_PrntCnstAltDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltDualInpObject
   : GqlpModelBase
   , ItestPrntCnstAltDualInpObject
@@ -1626,6 +1792,7 @@ public class testPrntCnstAltDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltDualInp
   : testPrntCnstAltDualInp
   , ItestAltCnstAltDualInp
@@ -1633,6 +1800,7 @@ public class testAltCnstAltDualInp
   public ItestAltCnstAltDualInpObject? As_AltCnstAltDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltDualInpObject
   : testPrntCnstAltDualInpObject
   , ItestAltCnstAltDualInpObject
@@ -1647,6 +1815,7 @@ public class testAltCnstAltDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDualOutp
   : GqlpModelBase
   , ItestCnstAltDualOutp
@@ -1655,6 +1824,7 @@ public class testCnstAltDualOutp
   public ItestCnstAltDualOutpObject? As_CnstAltDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltDualOutpObject
   : GqlpModelBase
   , ItestCnstAltDualOutpObject
@@ -1666,6 +1836,7 @@ public class testCnstAltDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDualOutp<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDualOutp<TRef>
@@ -1674,6 +1845,7 @@ public class testRefCnstAltDualOutp<TRef>
   public ItestRefCnstAltDualOutpObject<TRef>? As_RefCnstAltDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltDualOutpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstAltDualOutpObject<TRef>
@@ -1685,6 +1857,7 @@ public class testRefCnstAltDualOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltDualOutp
   : GqlpModelBase
   , ItestPrntCnstAltDualOutp
@@ -1693,6 +1866,7 @@ public class testPrntCnstAltDualOutp
   public ItestPrntCnstAltDualOutpObject? As_PrntCnstAltDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltDualOutpObject
   : GqlpModelBase
   , ItestPrntCnstAltDualOutpObject
@@ -1704,6 +1878,7 @@ public class testPrntCnstAltDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltDualOutp
   : testPrntCnstAltDualOutp
   , ItestAltCnstAltDualOutp
@@ -1711,6 +1886,7 @@ public class testAltCnstAltDualOutp
   public ItestAltCnstAltDualOutpObject? As_AltCnstAltDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltDualOutpObject
   : testPrntCnstAltDualOutpObject
   , ItestAltCnstAltDualOutpObject
@@ -1725,6 +1901,7 @@ public class testAltCnstAltDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltObjDual
   : GqlpModelBase
   , ItestCnstAltObjDual
@@ -1733,6 +1910,7 @@ public class testCnstAltObjDual
   public ItestCnstAltObjDualObject? As_CnstAltObjDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltObjDualObject
   : GqlpModelBase
   , ItestCnstAltObjDualObject
@@ -1744,6 +1922,7 @@ public class testCnstAltObjDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltObjDual<TRef>
   : GqlpModelBase
   , ItestRefCnstAltObjDual<TRef>
@@ -1752,6 +1931,7 @@ public class testRefCnstAltObjDual<TRef>
   public ItestRefCnstAltObjDualObject<TRef>? As_RefCnstAltObjDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltObjDualObject<TRef>
   : GqlpModelBase
   , ItestRefCnstAltObjDualObject<TRef>
@@ -1763,6 +1943,7 @@ public class testRefCnstAltObjDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltObjDual
   : GqlpModelBase
   , ItestPrntCnstAltObjDual
@@ -1771,6 +1952,7 @@ public class testPrntCnstAltObjDual
   public ItestPrntCnstAltObjDualObject? As_PrntCnstAltObjDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltObjDualObject
   : GqlpModelBase
   , ItestPrntCnstAltObjDualObject
@@ -1782,6 +1964,7 @@ public class testPrntCnstAltObjDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltObjDual
   : testPrntCnstAltObjDual
   , ItestAltCnstAltObjDual
@@ -1789,6 +1972,7 @@ public class testAltCnstAltObjDual
   public ItestAltCnstAltObjDualObject? As_AltCnstAltObjDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltObjDualObject
   : testPrntCnstAltObjDualObject
   , ItestAltCnstAltObjDualObject
@@ -1803,6 +1987,7 @@ public class testAltCnstAltObjDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltObjInp
   : GqlpModelBase
   , ItestCnstAltObjInp
@@ -1811,6 +1996,7 @@ public class testCnstAltObjInp
   public ItestCnstAltObjInpObject? As_CnstAltObjInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltObjInpObject
   : GqlpModelBase
   , ItestCnstAltObjInpObject
@@ -1822,6 +2008,7 @@ public class testCnstAltObjInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltObjInp<TRef>
   : GqlpModelBase
   , ItestRefCnstAltObjInp<TRef>
@@ -1830,6 +2017,7 @@ public class testRefCnstAltObjInp<TRef>
   public ItestRefCnstAltObjInpObject<TRef>? As_RefCnstAltObjInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltObjInpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstAltObjInpObject<TRef>
@@ -1841,6 +2029,7 @@ public class testRefCnstAltObjInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltObjInp
   : GqlpModelBase
   , ItestPrntCnstAltObjInp
@@ -1849,6 +2038,7 @@ public class testPrntCnstAltObjInp
   public ItestPrntCnstAltObjInpObject? As_PrntCnstAltObjInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltObjInpObject
   : GqlpModelBase
   , ItestPrntCnstAltObjInpObject
@@ -1860,6 +2050,7 @@ public class testPrntCnstAltObjInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltObjInp
   : testPrntCnstAltObjInp
   , ItestAltCnstAltObjInp
@@ -1867,6 +2058,7 @@ public class testAltCnstAltObjInp
   public ItestAltCnstAltObjInpObject? As_AltCnstAltObjInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltObjInpObject
   : testPrntCnstAltObjInpObject
   , ItestAltCnstAltObjInpObject
@@ -1881,6 +2073,7 @@ public class testAltCnstAltObjInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltObjOutp
   : GqlpModelBase
   , ItestCnstAltObjOutp
@@ -1889,6 +2082,7 @@ public class testCnstAltObjOutp
   public ItestCnstAltObjOutpObject? As_CnstAltObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltObjOutpObject
   : GqlpModelBase
   , ItestCnstAltObjOutpObject
@@ -1900,6 +2094,7 @@ public class testCnstAltObjOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltObjOutp<TRef>
   : GqlpModelBase
   , ItestRefCnstAltObjOutp<TRef>
@@ -1908,6 +2103,7 @@ public class testRefCnstAltObjOutp<TRef>
   public ItestRefCnstAltObjOutpObject<TRef>? As_RefCnstAltObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltObjOutpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstAltObjOutpObject<TRef>
@@ -1919,6 +2115,7 @@ public class testRefCnstAltObjOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltObjOutp
   : GqlpModelBase
   , ItestPrntCnstAltObjOutp
@@ -1927,6 +2124,7 @@ public class testPrntCnstAltObjOutp
   public ItestPrntCnstAltObjOutpObject? As_PrntCnstAltObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltObjOutpObject
   : GqlpModelBase
   , ItestPrntCnstAltObjOutpObject
@@ -1938,6 +2136,7 @@ public class testPrntCnstAltObjOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltObjOutp
   : testPrntCnstAltObjOutp
   , ItestAltCnstAltObjOutp
@@ -1945,6 +2144,7 @@ public class testAltCnstAltObjOutp
   public ItestAltCnstAltObjOutpObject? As_AltCnstAltObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltObjOutpObject
   : testPrntCnstAltObjOutpObject
   , ItestAltCnstAltObjOutpObject
@@ -1959,6 +2159,7 @@ public class testAltCnstAltObjOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstDomEnumDual
   : GqlpModelBase
   , ItestCnstDomEnumDual
@@ -1967,6 +2168,7 @@ public class testCnstDomEnumDual
   public ItestCnstDomEnumDualObject? As_CnstDomEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstDomEnumDualObject
   : GqlpModelBase
   , ItestCnstDomEnumDualObject
@@ -1978,6 +2180,7 @@ public class testCnstDomEnumDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstDomEnumDual<TType>
   : GqlpModelBase
   , ItestRefCnstDomEnumDual<TType>
@@ -1985,6 +2188,7 @@ public class testRefCnstDomEnumDual<TType>
   public ItestRefCnstDomEnumDualObject<TType>? As_RefCnstDomEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstDomEnumDualObject<TType>
   : GqlpModelBase
   , ItestRefCnstDomEnumDualObject<TType>
@@ -1999,6 +2203,7 @@ public class testRefCnstDomEnumDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testJustCnstDomEnumDual
   : GqlpDomainEnum
   , ItestJustCnstDomEnumDual
@@ -2006,6 +2211,7 @@ public class testJustCnstDomEnumDual
   public new testEnumCnstDomEnumDual? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstDomEnumInp
   : GqlpModelBase
   , ItestCnstDomEnumInp
@@ -2014,6 +2220,7 @@ public class testCnstDomEnumInp
   public ItestCnstDomEnumInpObject? As_CnstDomEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstDomEnumInpObject
   : GqlpModelBase
   , ItestCnstDomEnumInpObject
@@ -2025,6 +2232,7 @@ public class testCnstDomEnumInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstDomEnumInp<TType>
   : GqlpModelBase
   , ItestRefCnstDomEnumInp<TType>
@@ -2032,6 +2240,7 @@ public class testRefCnstDomEnumInp<TType>
   public ItestRefCnstDomEnumInpObject<TType>? As_RefCnstDomEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstDomEnumInpObject<TType>
   : GqlpModelBase
   , ItestRefCnstDomEnumInpObject<TType>
@@ -2046,6 +2255,7 @@ public class testRefCnstDomEnumInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testJustCnstDomEnumInp
   : GqlpDomainEnum
   , ItestJustCnstDomEnumInp
@@ -2053,6 +2263,7 @@ public class testJustCnstDomEnumInp
   public new testEnumCnstDomEnumInp? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstDomEnumOutp
   : GqlpModelBase
   , ItestCnstDomEnumOutp
@@ -2061,6 +2272,7 @@ public class testCnstDomEnumOutp
   public ItestCnstDomEnumOutpObject? As_CnstDomEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstDomEnumOutpObject
   : GqlpModelBase
   , ItestCnstDomEnumOutpObject
@@ -2072,6 +2284,7 @@ public class testCnstDomEnumOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstDomEnumOutp<TType>
   : GqlpModelBase
   , ItestRefCnstDomEnumOutp<TType>
@@ -2079,6 +2292,7 @@ public class testRefCnstDomEnumOutp<TType>
   public ItestRefCnstDomEnumOutpObject<TType>? As_RefCnstDomEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstDomEnumOutpObject<TType>
   : GqlpModelBase
   , ItestRefCnstDomEnumOutpObject<TType>
@@ -2093,6 +2307,7 @@ public class testRefCnstDomEnumOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testJustCnstDomEnumOutp
   : GqlpDomainEnum
   , ItestJustCnstDomEnumOutp
@@ -2100,6 +2315,7 @@ public class testJustCnstDomEnumOutp
   public new testEnumCnstDomEnumOutp? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumDual
   : GqlpModelBase
   , ItestCnstEnumDual
@@ -2108,6 +2324,7 @@ public class testCnstEnumDual
   public ItestCnstEnumDualObject? As_CnstEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumDualObject
   : GqlpModelBase
   , ItestCnstEnumDualObject
@@ -2119,6 +2336,7 @@ public class testCnstEnumDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumDual<TType>
   : GqlpModelBase
   , ItestRefCnstEnumDual<TType>
@@ -2126,6 +2344,7 @@ public class testRefCnstEnumDual<TType>
   public ItestRefCnstEnumDualObject<TType>? As_RefCnstEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumDualObject<TType>
   : GqlpModelBase
   , ItestRefCnstEnumDualObject<TType>
@@ -2140,6 +2359,7 @@ public class testRefCnstEnumDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumInp
   : GqlpModelBase
   , ItestCnstEnumInp
@@ -2148,6 +2368,7 @@ public class testCnstEnumInp
   public ItestCnstEnumInpObject? As_CnstEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumInpObject
   : GqlpModelBase
   , ItestCnstEnumInpObject
@@ -2159,6 +2380,7 @@ public class testCnstEnumInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumInp<TType>
   : GqlpModelBase
   , ItestRefCnstEnumInp<TType>
@@ -2166,6 +2388,7 @@ public class testRefCnstEnumInp<TType>
   public ItestRefCnstEnumInpObject<TType>? As_RefCnstEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumInpObject<TType>
   : GqlpModelBase
   , ItestRefCnstEnumInpObject<TType>
@@ -2180,6 +2403,7 @@ public class testRefCnstEnumInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumOutp
   : GqlpModelBase
   , ItestCnstEnumOutp
@@ -2188,6 +2412,7 @@ public class testCnstEnumOutp
   public ItestCnstEnumOutpObject? As_CnstEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumOutpObject
   : GqlpModelBase
   , ItestCnstEnumOutpObject
@@ -2199,6 +2424,7 @@ public class testCnstEnumOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumOutp<TType>
   : GqlpModelBase
   , ItestRefCnstEnumOutp<TType>
@@ -2206,6 +2432,7 @@ public class testRefCnstEnumOutp<TType>
   public ItestRefCnstEnumOutpObject<TType>? As_RefCnstEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumOutpObject<TType>
   : GqlpModelBase
   , ItestRefCnstEnumOutpObject<TType>
@@ -2220,6 +2447,7 @@ public class testRefCnstEnumOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumPrntDual
   : GqlpModelBase
   , ItestCnstEnumPrntDual
@@ -2228,6 +2456,7 @@ public class testCnstEnumPrntDual
   public ItestCnstEnumPrntDualObject? As_CnstEnumPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumPrntDualObject
   : GqlpModelBase
   , ItestCnstEnumPrntDualObject
@@ -2239,6 +2468,7 @@ public class testCnstEnumPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumPrntDual<TType>
   : GqlpModelBase
   , ItestRefCnstEnumPrntDual<TType>
@@ -2246,6 +2476,7 @@ public class testRefCnstEnumPrntDual<TType>
   public ItestRefCnstEnumPrntDualObject<TType>? As_RefCnstEnumPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumPrntDualObject<TType>
   : GqlpModelBase
   , ItestRefCnstEnumPrntDualObject<TType>
@@ -2260,6 +2491,7 @@ public class testRefCnstEnumPrntDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumPrntInp
   : GqlpModelBase
   , ItestCnstEnumPrntInp
@@ -2268,6 +2500,7 @@ public class testCnstEnumPrntInp
   public ItestCnstEnumPrntInpObject? As_CnstEnumPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumPrntInpObject
   : GqlpModelBase
   , ItestCnstEnumPrntInpObject
@@ -2279,6 +2512,7 @@ public class testCnstEnumPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumPrntInp<TType>
   : GqlpModelBase
   , ItestRefCnstEnumPrntInp<TType>
@@ -2286,6 +2520,7 @@ public class testRefCnstEnumPrntInp<TType>
   public ItestRefCnstEnumPrntInpObject<TType>? As_RefCnstEnumPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumPrntInpObject<TType>
   : GqlpModelBase
   , ItestRefCnstEnumPrntInpObject<TType>
@@ -2300,6 +2535,7 @@ public class testRefCnstEnumPrntInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumPrntOutp
   : GqlpModelBase
   , ItestCnstEnumPrntOutp
@@ -2308,6 +2544,7 @@ public class testCnstEnumPrntOutp
   public ItestCnstEnumPrntOutpObject? As_CnstEnumPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstEnumPrntOutpObject
   : GqlpModelBase
   , ItestCnstEnumPrntOutpObject
@@ -2319,6 +2556,7 @@ public class testCnstEnumPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumPrntOutp<TType>
   : GqlpModelBase
   , ItestRefCnstEnumPrntOutp<TType>
@@ -2326,6 +2564,7 @@ public class testRefCnstEnumPrntOutp<TType>
   public ItestRefCnstEnumPrntOutpObject<TType>? As_RefCnstEnumPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstEnumPrntOutpObject<TType>
   : GqlpModelBase
   , ItestRefCnstEnumPrntOutpObject<TType>
@@ -2340,6 +2579,7 @@ public class testRefCnstEnumPrntOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDmnDual
   : testRefCnstFieldDmnDual<ItestDomCnstFieldDmnDual>
   , ItestCnstFieldDmnDual
@@ -2347,6 +2587,7 @@ public class testCnstFieldDmnDual
   public ItestCnstFieldDmnDualObject? As_CnstFieldDmnDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDmnDualObject
   : testRefCnstFieldDmnDualObject<ItestDomCnstFieldDmnDual>
   , ItestCnstFieldDmnDualObject
@@ -2359,6 +2600,7 @@ public class testCnstFieldDmnDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDmnDual<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDmnDual<TRef>
@@ -2366,6 +2608,7 @@ public class testRefCnstFieldDmnDual<TRef>
   public ItestRefCnstFieldDmnDualObject<TRef>? As_RefCnstFieldDmnDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDmnDualObject<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDmnDualObject<TRef>
@@ -2380,12 +2623,14 @@ public class testRefCnstFieldDmnDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomCnstFieldDmnDual
   : GqlpDomainString
   , ItestDomCnstFieldDmnDual
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDmnInp
   : testRefCnstFieldDmnInp<ItestDomCnstFieldDmnInp>
   , ItestCnstFieldDmnInp
@@ -2393,6 +2638,7 @@ public class testCnstFieldDmnInp
   public ItestCnstFieldDmnInpObject? As_CnstFieldDmnInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDmnInpObject
   : testRefCnstFieldDmnInpObject<ItestDomCnstFieldDmnInp>
   , ItestCnstFieldDmnInpObject
@@ -2405,6 +2651,7 @@ public class testCnstFieldDmnInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDmnInp<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDmnInp<TRef>
@@ -2412,6 +2659,7 @@ public class testRefCnstFieldDmnInp<TRef>
   public ItestRefCnstFieldDmnInpObject<TRef>? As_RefCnstFieldDmnInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDmnInpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDmnInpObject<TRef>
@@ -2426,12 +2674,14 @@ public class testRefCnstFieldDmnInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomCnstFieldDmnInp
   : GqlpDomainString
   , ItestDomCnstFieldDmnInp
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDmnOutp
   : testRefCnstFieldDmnOutp<ItestDomCnstFieldDmnOutp>
   , ItestCnstFieldDmnOutp
@@ -2439,6 +2689,7 @@ public class testCnstFieldDmnOutp
   public ItestCnstFieldDmnOutpObject? As_CnstFieldDmnOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDmnOutpObject
   : testRefCnstFieldDmnOutpObject<ItestDomCnstFieldDmnOutp>
   , ItestCnstFieldDmnOutpObject
@@ -2451,6 +2702,7 @@ public class testCnstFieldDmnOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDmnOutp<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDmnOutp<TRef>
@@ -2458,6 +2710,7 @@ public class testRefCnstFieldDmnOutp<TRef>
   public ItestRefCnstFieldDmnOutpObject<TRef>? As_RefCnstFieldDmnOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDmnOutpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDmnOutpObject<TRef>
@@ -2472,12 +2725,14 @@ public class testRefCnstFieldDmnOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomCnstFieldDmnOutp
   : GqlpDomainString
   , ItestDomCnstFieldDmnOutp
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDualDual
   : testRefCnstFieldDualDual<ItestAltCnstFieldDualDual>
   , ItestCnstFieldDualDual
@@ -2485,6 +2740,7 @@ public class testCnstFieldDualDual
   public ItestCnstFieldDualDualObject? As_CnstFieldDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDualDualObject
   : testRefCnstFieldDualDualObject<ItestAltCnstFieldDualDual>
   , ItestCnstFieldDualDualObject
@@ -2497,6 +2753,7 @@ public class testCnstFieldDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDualDual<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDualDual<TRef>
@@ -2504,6 +2761,7 @@ public class testRefCnstFieldDualDual<TRef>
   public ItestRefCnstFieldDualDualObject<TRef>? As_RefCnstFieldDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDualDualObject<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDualDualObject<TRef>
@@ -2518,6 +2776,7 @@ public class testRefCnstFieldDualDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldDualDual
   : GqlpModelBase
   , ItestPrntCnstFieldDualDual
@@ -2526,6 +2785,7 @@ public class testPrntCnstFieldDualDual
   public ItestPrntCnstFieldDualDualObject? As_PrntCnstFieldDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldDualDualObject
   : GqlpModelBase
   , ItestPrntCnstFieldDualDualObject
@@ -2537,6 +2797,7 @@ public class testPrntCnstFieldDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldDualDual
   : testPrntCnstFieldDualDual
   , ItestAltCnstFieldDualDual
@@ -2544,6 +2805,7 @@ public class testAltCnstFieldDualDual
   public ItestAltCnstFieldDualDualObject? As_AltCnstFieldDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldDualDualObject
   : testPrntCnstFieldDualDualObject
   , ItestAltCnstFieldDualDualObject
@@ -2558,6 +2820,7 @@ public class testAltCnstFieldDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDualInp
   : testRefCnstFieldDualInp<ItestAltCnstFieldDualInp>
   , ItestCnstFieldDualInp
@@ -2565,6 +2828,7 @@ public class testCnstFieldDualInp
   public ItestCnstFieldDualInpObject? As_CnstFieldDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDualInpObject
   : testRefCnstFieldDualInpObject<ItestAltCnstFieldDualInp>
   , ItestCnstFieldDualInpObject
@@ -2577,6 +2841,7 @@ public class testCnstFieldDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDualInp<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDualInp<TRef>
@@ -2584,6 +2849,7 @@ public class testRefCnstFieldDualInp<TRef>
   public ItestRefCnstFieldDualInpObject<TRef>? As_RefCnstFieldDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDualInpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDualInpObject<TRef>
@@ -2598,6 +2864,7 @@ public class testRefCnstFieldDualInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldDualInp
   : GqlpModelBase
   , ItestPrntCnstFieldDualInp
@@ -2606,6 +2873,7 @@ public class testPrntCnstFieldDualInp
   public ItestPrntCnstFieldDualInpObject? As_PrntCnstFieldDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldDualInpObject
   : GqlpModelBase
   , ItestPrntCnstFieldDualInpObject
@@ -2617,6 +2885,7 @@ public class testPrntCnstFieldDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldDualInp
   : testPrntCnstFieldDualInp
   , ItestAltCnstFieldDualInp
@@ -2624,6 +2893,7 @@ public class testAltCnstFieldDualInp
   public ItestAltCnstFieldDualInpObject? As_AltCnstFieldDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldDualInpObject
   : testPrntCnstFieldDualInpObject
   , ItestAltCnstFieldDualInpObject
@@ -2638,6 +2908,7 @@ public class testAltCnstFieldDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDualOutp
   : testRefCnstFieldDualOutp<ItestAltCnstFieldDualOutp>
   , ItestCnstFieldDualOutp
@@ -2645,6 +2916,7 @@ public class testCnstFieldDualOutp
   public ItestCnstFieldDualOutpObject? As_CnstFieldDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDualOutpObject
   : testRefCnstFieldDualOutpObject<ItestAltCnstFieldDualOutp>
   , ItestCnstFieldDualOutpObject
@@ -2657,6 +2929,7 @@ public class testCnstFieldDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDualOutp<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDualOutp<TRef>
@@ -2664,6 +2937,7 @@ public class testRefCnstFieldDualOutp<TRef>
   public ItestRefCnstFieldDualOutpObject<TRef>? As_RefCnstFieldDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDualOutpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDualOutpObject<TRef>
@@ -2678,6 +2952,7 @@ public class testRefCnstFieldDualOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldDualOutp
   : GqlpModelBase
   , ItestPrntCnstFieldDualOutp
@@ -2686,6 +2961,7 @@ public class testPrntCnstFieldDualOutp
   public ItestPrntCnstFieldDualOutpObject? As_PrntCnstFieldDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldDualOutpObject
   : GqlpModelBase
   , ItestPrntCnstFieldDualOutpObject
@@ -2697,6 +2973,7 @@ public class testPrntCnstFieldDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldDualOutp
   : testPrntCnstFieldDualOutp
   , ItestAltCnstFieldDualOutp
@@ -2704,6 +2981,7 @@ public class testAltCnstFieldDualOutp
   public ItestAltCnstFieldDualOutpObject? As_AltCnstFieldDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldDualOutpObject
   : testPrntCnstFieldDualOutpObject
   , ItestAltCnstFieldDualOutpObject
@@ -2718,6 +2996,7 @@ public class testAltCnstFieldDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldObjDual
   : testRefCnstFieldObjDual<ItestAltCnstFieldObjDual>
   , ItestCnstFieldObjDual
@@ -2725,6 +3004,7 @@ public class testCnstFieldObjDual
   public ItestCnstFieldObjDualObject? As_CnstFieldObjDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldObjDualObject
   : testRefCnstFieldObjDualObject<ItestAltCnstFieldObjDual>
   , ItestCnstFieldObjDualObject
@@ -2737,6 +3017,7 @@ public class testCnstFieldObjDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldObjDual<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldObjDual<TRef>
@@ -2744,6 +3025,7 @@ public class testRefCnstFieldObjDual<TRef>
   public ItestRefCnstFieldObjDualObject<TRef>? As_RefCnstFieldObjDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldObjDualObject<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldObjDualObject<TRef>
@@ -2758,6 +3040,7 @@ public class testRefCnstFieldObjDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldObjDual
   : GqlpModelBase
   , ItestPrntCnstFieldObjDual
@@ -2766,6 +3049,7 @@ public class testPrntCnstFieldObjDual
   public ItestPrntCnstFieldObjDualObject? As_PrntCnstFieldObjDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldObjDualObject
   : GqlpModelBase
   , ItestPrntCnstFieldObjDualObject
@@ -2777,6 +3061,7 @@ public class testPrntCnstFieldObjDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldObjDual
   : testPrntCnstFieldObjDual
   , ItestAltCnstFieldObjDual
@@ -2784,6 +3069,7 @@ public class testAltCnstFieldObjDual
   public ItestAltCnstFieldObjDualObject? As_AltCnstFieldObjDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldObjDualObject
   : testPrntCnstFieldObjDualObject
   , ItestAltCnstFieldObjDualObject
@@ -2798,6 +3084,7 @@ public class testAltCnstFieldObjDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldObjInp
   : testRefCnstFieldObjInp<ItestAltCnstFieldObjInp>
   , ItestCnstFieldObjInp
@@ -2805,6 +3092,7 @@ public class testCnstFieldObjInp
   public ItestCnstFieldObjInpObject? As_CnstFieldObjInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldObjInpObject
   : testRefCnstFieldObjInpObject<ItestAltCnstFieldObjInp>
   , ItestCnstFieldObjInpObject
@@ -2817,6 +3105,7 @@ public class testCnstFieldObjInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldObjInp<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldObjInp<TRef>
@@ -2824,6 +3113,7 @@ public class testRefCnstFieldObjInp<TRef>
   public ItestRefCnstFieldObjInpObject<TRef>? As_RefCnstFieldObjInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldObjInpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldObjInpObject<TRef>
@@ -2838,6 +3128,7 @@ public class testRefCnstFieldObjInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldObjInp
   : GqlpModelBase
   , ItestPrntCnstFieldObjInp
@@ -2846,6 +3137,7 @@ public class testPrntCnstFieldObjInp
   public ItestPrntCnstFieldObjInpObject? As_PrntCnstFieldObjInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldObjInpObject
   : GqlpModelBase
   , ItestPrntCnstFieldObjInpObject
@@ -2857,6 +3149,7 @@ public class testPrntCnstFieldObjInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldObjInp
   : testPrntCnstFieldObjInp
   , ItestAltCnstFieldObjInp
@@ -2864,6 +3157,7 @@ public class testAltCnstFieldObjInp
   public ItestAltCnstFieldObjInpObject? As_AltCnstFieldObjInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldObjInpObject
   : testPrntCnstFieldObjInpObject
   , ItestAltCnstFieldObjInpObject
@@ -2878,6 +3172,7 @@ public class testAltCnstFieldObjInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldObjOutp
   : testRefCnstFieldObjOutp<ItestAltCnstFieldObjOutp>
   , ItestCnstFieldObjOutp
@@ -2885,6 +3180,7 @@ public class testCnstFieldObjOutp
   public ItestCnstFieldObjOutpObject? As_CnstFieldObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldObjOutpObject
   : testRefCnstFieldObjOutpObject<ItestAltCnstFieldObjOutp>
   , ItestCnstFieldObjOutpObject
@@ -2897,6 +3193,7 @@ public class testCnstFieldObjOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldObjOutp<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldObjOutp<TRef>
@@ -2904,6 +3201,7 @@ public class testRefCnstFieldObjOutp<TRef>
   public ItestRefCnstFieldObjOutpObject<TRef>? As_RefCnstFieldObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldObjOutpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldObjOutpObject<TRef>
@@ -2918,6 +3216,7 @@ public class testRefCnstFieldObjOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldObjOutp
   : GqlpModelBase
   , ItestPrntCnstFieldObjOutp
@@ -2926,6 +3225,7 @@ public class testPrntCnstFieldObjOutp
   public ItestPrntCnstFieldObjOutpObject? As_PrntCnstFieldObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstFieldObjOutpObject
   : GqlpModelBase
   , ItestPrntCnstFieldObjOutpObject
@@ -2937,6 +3237,7 @@ public class testPrntCnstFieldObjOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldObjOutp
   : testPrntCnstFieldObjOutp
   , ItestAltCnstFieldObjOutp
@@ -2944,6 +3245,7 @@ public class testAltCnstFieldObjOutp
   public ItestAltCnstFieldObjOutpObject? As_AltCnstFieldObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstFieldObjOutpObject
   : testPrntCnstFieldObjOutpObject
   , ItestAltCnstFieldObjOutpObject
@@ -2958,6 +3260,7 @@ public class testAltCnstFieldObjOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntDualGrndDual
   : testRefCnstPrntDualGrndDual<ItestAltCnstPrntDualGrndDual>
   , ItestCnstPrntDualGrndDual
@@ -2965,6 +3268,7 @@ public class testCnstPrntDualGrndDual
   public ItestCnstPrntDualGrndDualObject? As_CnstPrntDualGrndDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntDualGrndDualObject
   : testRefCnstPrntDualGrndDualObject<ItestAltCnstPrntDualGrndDual>
   , ItestCnstPrntDualGrndDualObject
@@ -2976,6 +3280,7 @@ public class testCnstPrntDualGrndDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntDualGrndDual<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntDualGrndDual<TRef>
@@ -2984,6 +3289,7 @@ public class testRefCnstPrntDualGrndDual<TRef>
   public ItestRefCnstPrntDualGrndDualObject<TRef>? As_RefCnstPrntDualGrndDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntDualGrndDualObject<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntDualGrndDualObject<TRef>
@@ -2995,6 +3301,7 @@ public class testRefCnstPrntDualGrndDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGrndCnstPrntDualGrndDual
   : GqlpModelBase
   , ItestGrndCnstPrntDualGrndDual
@@ -3003,6 +3310,7 @@ public class testGrndCnstPrntDualGrndDual
   public ItestGrndCnstPrntDualGrndDualObject? As_GrndCnstPrntDualGrndDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGrndCnstPrntDualGrndDualObject
   : GqlpModelBase
   , ItestGrndCnstPrntDualGrndDualObject
@@ -3014,6 +3322,7 @@ public class testGrndCnstPrntDualGrndDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntDualGrndDual
   : testGrndCnstPrntDualGrndDual
   , ItestPrntCnstPrntDualGrndDual
@@ -3021,6 +3330,7 @@ public class testPrntCnstPrntDualGrndDual
   public ItestPrntCnstPrntDualGrndDualObject? As_PrntCnstPrntDualGrndDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntDualGrndDualObject
   : testGrndCnstPrntDualGrndDualObject
   , ItestPrntCnstPrntDualGrndDualObject
@@ -3032,6 +3342,7 @@ public class testPrntCnstPrntDualGrndDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntDualGrndDual
   : testPrntCnstPrntDualGrndDual
   , ItestAltCnstPrntDualGrndDual
@@ -3039,6 +3350,7 @@ public class testAltCnstPrntDualGrndDual
   public ItestAltCnstPrntDualGrndDualObject? As_AltCnstPrntDualGrndDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntDualGrndDualObject
   : testPrntCnstPrntDualGrndDualObject
   , ItestAltCnstPrntDualGrndDualObject
@@ -3053,6 +3365,7 @@ public class testAltCnstPrntDualGrndDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntDualGrndInp
   : testRefCnstPrntDualGrndInp<ItestAltCnstPrntDualGrndInp>
   , ItestCnstPrntDualGrndInp
@@ -3060,6 +3373,7 @@ public class testCnstPrntDualGrndInp
   public ItestCnstPrntDualGrndInpObject? As_CnstPrntDualGrndInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntDualGrndInpObject
   : testRefCnstPrntDualGrndInpObject<ItestAltCnstPrntDualGrndInp>
   , ItestCnstPrntDualGrndInpObject
@@ -3071,6 +3385,7 @@ public class testCnstPrntDualGrndInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntDualGrndInp<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntDualGrndInp<TRef>
@@ -3079,6 +3394,7 @@ public class testRefCnstPrntDualGrndInp<TRef>
   public ItestRefCnstPrntDualGrndInpObject<TRef>? As_RefCnstPrntDualGrndInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntDualGrndInpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntDualGrndInpObject<TRef>
@@ -3090,6 +3406,7 @@ public class testRefCnstPrntDualGrndInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGrndCnstPrntDualGrndInp
   : GqlpModelBase
   , ItestGrndCnstPrntDualGrndInp
@@ -3098,6 +3415,7 @@ public class testGrndCnstPrntDualGrndInp
   public ItestGrndCnstPrntDualGrndInpObject? As_GrndCnstPrntDualGrndInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGrndCnstPrntDualGrndInpObject
   : GqlpModelBase
   , ItestGrndCnstPrntDualGrndInpObject
@@ -3109,6 +3427,7 @@ public class testGrndCnstPrntDualGrndInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntDualGrndInp
   : testGrndCnstPrntDualGrndInp
   , ItestPrntCnstPrntDualGrndInp
@@ -3116,6 +3435,7 @@ public class testPrntCnstPrntDualGrndInp
   public ItestPrntCnstPrntDualGrndInpObject? As_PrntCnstPrntDualGrndInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntDualGrndInpObject
   : testGrndCnstPrntDualGrndInpObject
   , ItestPrntCnstPrntDualGrndInpObject
@@ -3127,6 +3447,7 @@ public class testPrntCnstPrntDualGrndInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntDualGrndInp
   : testPrntCnstPrntDualGrndInp
   , ItestAltCnstPrntDualGrndInp
@@ -3134,6 +3455,7 @@ public class testAltCnstPrntDualGrndInp
   public ItestAltCnstPrntDualGrndInpObject? As_AltCnstPrntDualGrndInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntDualGrndInpObject
   : testPrntCnstPrntDualGrndInpObject
   , ItestAltCnstPrntDualGrndInpObject
@@ -3148,6 +3470,7 @@ public class testAltCnstPrntDualGrndInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntDualGrndOutp
   : testRefCnstPrntDualGrndOutp<ItestAltCnstPrntDualGrndOutp>
   , ItestCnstPrntDualGrndOutp
@@ -3155,6 +3478,7 @@ public class testCnstPrntDualGrndOutp
   public ItestCnstPrntDualGrndOutpObject? As_CnstPrntDualGrndOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntDualGrndOutpObject
   : testRefCnstPrntDualGrndOutpObject<ItestAltCnstPrntDualGrndOutp>
   , ItestCnstPrntDualGrndOutpObject
@@ -3166,6 +3490,7 @@ public class testCnstPrntDualGrndOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntDualGrndOutp<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntDualGrndOutp<TRef>
@@ -3174,6 +3499,7 @@ public class testRefCnstPrntDualGrndOutp<TRef>
   public ItestRefCnstPrntDualGrndOutpObject<TRef>? As_RefCnstPrntDualGrndOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntDualGrndOutpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntDualGrndOutpObject<TRef>
@@ -3185,6 +3511,7 @@ public class testRefCnstPrntDualGrndOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGrndCnstPrntDualGrndOutp
   : GqlpModelBase
   , ItestGrndCnstPrntDualGrndOutp
@@ -3193,6 +3520,7 @@ public class testGrndCnstPrntDualGrndOutp
   public ItestGrndCnstPrntDualGrndOutpObject? As_GrndCnstPrntDualGrndOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGrndCnstPrntDualGrndOutpObject
   : GqlpModelBase
   , ItestGrndCnstPrntDualGrndOutpObject
@@ -3204,6 +3532,7 @@ public class testGrndCnstPrntDualGrndOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntDualGrndOutp
   : testGrndCnstPrntDualGrndOutp
   , ItestPrntCnstPrntDualGrndOutp
@@ -3211,6 +3540,7 @@ public class testPrntCnstPrntDualGrndOutp
   public ItestPrntCnstPrntDualGrndOutpObject? As_PrntCnstPrntDualGrndOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntDualGrndOutpObject
   : testGrndCnstPrntDualGrndOutpObject
   , ItestPrntCnstPrntDualGrndOutpObject
@@ -3222,6 +3552,7 @@ public class testPrntCnstPrntDualGrndOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntDualGrndOutp
   : testPrntCnstPrntDualGrndOutp
   , ItestAltCnstPrntDualGrndOutp
@@ -3229,6 +3560,7 @@ public class testAltCnstPrntDualGrndOutp
   public ItestAltCnstPrntDualGrndOutpObject? As_AltCnstPrntDualGrndOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntDualGrndOutpObject
   : testPrntCnstPrntDualGrndOutpObject
   , ItestAltCnstPrntDualGrndOutpObject
@@ -3243,6 +3575,7 @@ public class testAltCnstPrntDualGrndOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntDualPrntDual
   : testRefCnstPrntDualPrntDual<ItestAltCnstPrntDualPrntDual>
   , ItestCnstPrntDualPrntDual
@@ -3250,6 +3583,7 @@ public class testCnstPrntDualPrntDual
   public ItestCnstPrntDualPrntDualObject? As_CnstPrntDualPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntDualPrntDualObject
   : testRefCnstPrntDualPrntDualObject<ItestAltCnstPrntDualPrntDual>
   , ItestCnstPrntDualPrntDualObject
@@ -3261,6 +3595,7 @@ public class testCnstPrntDualPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntDualPrntDual<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntDualPrntDual<TRef>
@@ -3269,6 +3604,7 @@ public class testRefCnstPrntDualPrntDual<TRef>
   public ItestRefCnstPrntDualPrntDualObject<TRef>? As_RefCnstPrntDualPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntDualPrntDualObject<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntDualPrntDualObject<TRef>
@@ -3280,6 +3616,7 @@ public class testRefCnstPrntDualPrntDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntDualPrntDual
   : GqlpModelBase
   , ItestPrntCnstPrntDualPrntDual
@@ -3288,6 +3625,7 @@ public class testPrntCnstPrntDualPrntDual
   public ItestPrntCnstPrntDualPrntDualObject? As_PrntCnstPrntDualPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntDualPrntDualObject
   : GqlpModelBase
   , ItestPrntCnstPrntDualPrntDualObject
@@ -3299,6 +3637,7 @@ public class testPrntCnstPrntDualPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntDualPrntDual
   : testPrntCnstPrntDualPrntDual
   , ItestAltCnstPrntDualPrntDual
@@ -3306,6 +3645,7 @@ public class testAltCnstPrntDualPrntDual
   public ItestAltCnstPrntDualPrntDualObject? As_AltCnstPrntDualPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntDualPrntDualObject
   : testPrntCnstPrntDualPrntDualObject
   , ItestAltCnstPrntDualPrntDualObject
@@ -3320,6 +3660,7 @@ public class testAltCnstPrntDualPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntDualPrntInp
   : testRefCnstPrntDualPrntInp<ItestAltCnstPrntDualPrntInp>
   , ItestCnstPrntDualPrntInp
@@ -3327,6 +3668,7 @@ public class testCnstPrntDualPrntInp
   public ItestCnstPrntDualPrntInpObject? As_CnstPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntDualPrntInpObject
   : testRefCnstPrntDualPrntInpObject<ItestAltCnstPrntDualPrntInp>
   , ItestCnstPrntDualPrntInpObject
@@ -3338,6 +3680,7 @@ public class testCnstPrntDualPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntDualPrntInp<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntDualPrntInp<TRef>
@@ -3346,6 +3689,7 @@ public class testRefCnstPrntDualPrntInp<TRef>
   public ItestRefCnstPrntDualPrntInpObject<TRef>? As_RefCnstPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntDualPrntInpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntDualPrntInpObject<TRef>
@@ -3357,6 +3701,7 @@ public class testRefCnstPrntDualPrntInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntDualPrntInp
   : GqlpModelBase
   , ItestPrntCnstPrntDualPrntInp
@@ -3365,6 +3710,7 @@ public class testPrntCnstPrntDualPrntInp
   public ItestPrntCnstPrntDualPrntInpObject? As_PrntCnstPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntDualPrntInpObject
   : GqlpModelBase
   , ItestPrntCnstPrntDualPrntInpObject
@@ -3376,6 +3722,7 @@ public class testPrntCnstPrntDualPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntDualPrntInp
   : testPrntCnstPrntDualPrntInp
   , ItestAltCnstPrntDualPrntInp
@@ -3383,6 +3730,7 @@ public class testAltCnstPrntDualPrntInp
   public ItestAltCnstPrntDualPrntInpObject? As_AltCnstPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntDualPrntInpObject
   : testPrntCnstPrntDualPrntInpObject
   , ItestAltCnstPrntDualPrntInpObject
@@ -3397,6 +3745,7 @@ public class testAltCnstPrntDualPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntDualPrntOutp
   : testRefCnstPrntDualPrntOutp<ItestAltCnstPrntDualPrntOutp>
   , ItestCnstPrntDualPrntOutp
@@ -3404,6 +3753,7 @@ public class testCnstPrntDualPrntOutp
   public ItestCnstPrntDualPrntOutpObject? As_CnstPrntDualPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntDualPrntOutpObject
   : testRefCnstPrntDualPrntOutpObject<ItestAltCnstPrntDualPrntOutp>
   , ItestCnstPrntDualPrntOutpObject
@@ -3415,6 +3765,7 @@ public class testCnstPrntDualPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntDualPrntOutp<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntDualPrntOutp<TRef>
@@ -3423,6 +3774,7 @@ public class testRefCnstPrntDualPrntOutp<TRef>
   public ItestRefCnstPrntDualPrntOutpObject<TRef>? As_RefCnstPrntDualPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntDualPrntOutpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntDualPrntOutpObject<TRef>
@@ -3434,6 +3786,7 @@ public class testRefCnstPrntDualPrntOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntDualPrntOutp
   : GqlpModelBase
   , ItestPrntCnstPrntDualPrntOutp
@@ -3442,6 +3795,7 @@ public class testPrntCnstPrntDualPrntOutp
   public ItestPrntCnstPrntDualPrntOutpObject? As_PrntCnstPrntDualPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntDualPrntOutpObject
   : GqlpModelBase
   , ItestPrntCnstPrntDualPrntOutpObject
@@ -3453,6 +3807,7 @@ public class testPrntCnstPrntDualPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntDualPrntOutp
   : testPrntCnstPrntDualPrntOutp
   , ItestAltCnstPrntDualPrntOutp
@@ -3460,6 +3815,7 @@ public class testAltCnstPrntDualPrntOutp
   public ItestAltCnstPrntDualPrntOutpObject? As_AltCnstPrntDualPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntDualPrntOutpObject
   : testPrntCnstPrntDualPrntOutpObject
   , ItestAltCnstPrntDualPrntOutpObject
@@ -3474,6 +3830,7 @@ public class testAltCnstPrntDualPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntEnumDual
   : GqlpModelBase
   , ItestCnstPrntEnumDual
@@ -3482,6 +3839,7 @@ public class testCnstPrntEnumDual
   public ItestCnstPrntEnumDualObject? As_CnstPrntEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntEnumDualObject
   : GqlpModelBase
   , ItestCnstPrntEnumDualObject
@@ -3493,6 +3851,7 @@ public class testCnstPrntEnumDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntEnumDual<TType>
   : GqlpModelBase
   , ItestRefCnstPrntEnumDual<TType>
@@ -3500,6 +3859,7 @@ public class testRefCnstPrntEnumDual<TType>
   public ItestRefCnstPrntEnumDualObject<TType>? As_RefCnstPrntEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntEnumDualObject<TType>
   : GqlpModelBase
   , ItestRefCnstPrntEnumDualObject<TType>
@@ -3514,6 +3874,7 @@ public class testRefCnstPrntEnumDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntEnumInp
   : GqlpModelBase
   , ItestCnstPrntEnumInp
@@ -3522,6 +3883,7 @@ public class testCnstPrntEnumInp
   public ItestCnstPrntEnumInpObject? As_CnstPrntEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntEnumInpObject
   : GqlpModelBase
   , ItestCnstPrntEnumInpObject
@@ -3533,6 +3895,7 @@ public class testCnstPrntEnumInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntEnumInp<TType>
   : GqlpModelBase
   , ItestRefCnstPrntEnumInp<TType>
@@ -3540,6 +3903,7 @@ public class testRefCnstPrntEnumInp<TType>
   public ItestRefCnstPrntEnumInpObject<TType>? As_RefCnstPrntEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntEnumInpObject<TType>
   : GqlpModelBase
   , ItestRefCnstPrntEnumInpObject<TType>
@@ -3554,6 +3918,7 @@ public class testRefCnstPrntEnumInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntEnumOutp
   : GqlpModelBase
   , ItestCnstPrntEnumOutp
@@ -3562,6 +3927,7 @@ public class testCnstPrntEnumOutp
   public ItestCnstPrntEnumOutpObject? As_CnstPrntEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntEnumOutpObject
   : GqlpModelBase
   , ItestCnstPrntEnumOutpObject
@@ -3573,6 +3939,7 @@ public class testCnstPrntEnumOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntEnumOutp<TType>
   : GqlpModelBase
   , ItestRefCnstPrntEnumOutp<TType>
@@ -3580,6 +3947,7 @@ public class testRefCnstPrntEnumOutp<TType>
   public ItestRefCnstPrntEnumOutpObject<TType>? As_RefCnstPrntEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntEnumOutpObject<TType>
   : GqlpModelBase
   , ItestRefCnstPrntEnumOutpObject<TType>
@@ -3594,6 +3962,7 @@ public class testRefCnstPrntEnumOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntObjPrntDual
   : testRefCnstPrntObjPrntDual<ItestAltCnstPrntObjPrntDual>
   , ItestCnstPrntObjPrntDual
@@ -3601,6 +3970,7 @@ public class testCnstPrntObjPrntDual
   public ItestCnstPrntObjPrntDualObject? As_CnstPrntObjPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntObjPrntDualObject
   : testRefCnstPrntObjPrntDualObject<ItestAltCnstPrntObjPrntDual>
   , ItestCnstPrntObjPrntDualObject
@@ -3612,6 +3982,7 @@ public class testCnstPrntObjPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntObjPrntDual<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntObjPrntDual<TRef>
@@ -3620,6 +3991,7 @@ public class testRefCnstPrntObjPrntDual<TRef>
   public ItestRefCnstPrntObjPrntDualObject<TRef>? As_RefCnstPrntObjPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntObjPrntDualObject<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntObjPrntDualObject<TRef>
@@ -3631,6 +4003,7 @@ public class testRefCnstPrntObjPrntDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntObjPrntDual
   : GqlpModelBase
   , ItestPrntCnstPrntObjPrntDual
@@ -3639,6 +4012,7 @@ public class testPrntCnstPrntObjPrntDual
   public ItestPrntCnstPrntObjPrntDualObject? As_PrntCnstPrntObjPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntObjPrntDualObject
   : GqlpModelBase
   , ItestPrntCnstPrntObjPrntDualObject
@@ -3650,6 +4024,7 @@ public class testPrntCnstPrntObjPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntObjPrntDual
   : testPrntCnstPrntObjPrntDual
   , ItestAltCnstPrntObjPrntDual
@@ -3657,6 +4032,7 @@ public class testAltCnstPrntObjPrntDual
   public ItestAltCnstPrntObjPrntDualObject? As_AltCnstPrntObjPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntObjPrntDualObject
   : testPrntCnstPrntObjPrntDualObject
   , ItestAltCnstPrntObjPrntDualObject
@@ -3671,6 +4047,7 @@ public class testAltCnstPrntObjPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntObjPrntInp
   : testRefCnstPrntObjPrntInp<ItestAltCnstPrntObjPrntInp>
   , ItestCnstPrntObjPrntInp
@@ -3678,6 +4055,7 @@ public class testCnstPrntObjPrntInp
   public ItestCnstPrntObjPrntInpObject? As_CnstPrntObjPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntObjPrntInpObject
   : testRefCnstPrntObjPrntInpObject<ItestAltCnstPrntObjPrntInp>
   , ItestCnstPrntObjPrntInpObject
@@ -3689,6 +4067,7 @@ public class testCnstPrntObjPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntObjPrntInp<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntObjPrntInp<TRef>
@@ -3697,6 +4076,7 @@ public class testRefCnstPrntObjPrntInp<TRef>
   public ItestRefCnstPrntObjPrntInpObject<TRef>? As_RefCnstPrntObjPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntObjPrntInpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntObjPrntInpObject<TRef>
@@ -3708,6 +4088,7 @@ public class testRefCnstPrntObjPrntInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntObjPrntInp
   : GqlpModelBase
   , ItestPrntCnstPrntObjPrntInp
@@ -3716,6 +4097,7 @@ public class testPrntCnstPrntObjPrntInp
   public ItestPrntCnstPrntObjPrntInpObject? As_PrntCnstPrntObjPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntObjPrntInpObject
   : GqlpModelBase
   , ItestPrntCnstPrntObjPrntInpObject
@@ -3727,6 +4109,7 @@ public class testPrntCnstPrntObjPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntObjPrntInp
   : testPrntCnstPrntObjPrntInp
   , ItestAltCnstPrntObjPrntInp
@@ -3734,6 +4117,7 @@ public class testAltCnstPrntObjPrntInp
   public ItestAltCnstPrntObjPrntInpObject? As_AltCnstPrntObjPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntObjPrntInpObject
   : testPrntCnstPrntObjPrntInpObject
   , ItestAltCnstPrntObjPrntInpObject
@@ -3748,6 +4132,7 @@ public class testAltCnstPrntObjPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntObjPrntOutp
   : testRefCnstPrntObjPrntOutp<ItestAltCnstPrntObjPrntOutp>
   , ItestCnstPrntObjPrntOutp
@@ -3755,6 +4140,7 @@ public class testCnstPrntObjPrntOutp
   public ItestCnstPrntObjPrntOutpObject? As_CnstPrntObjPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntObjPrntOutpObject
   : testRefCnstPrntObjPrntOutpObject<ItestAltCnstPrntObjPrntOutp>
   , ItestCnstPrntObjPrntOutpObject
@@ -3766,6 +4152,7 @@ public class testCnstPrntObjPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntObjPrntOutp<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntObjPrntOutp<TRef>
@@ -3774,6 +4161,7 @@ public class testRefCnstPrntObjPrntOutp<TRef>
   public ItestRefCnstPrntObjPrntOutpObject<TRef>? As_RefCnstPrntObjPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntObjPrntOutpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntObjPrntOutpObject<TRef>
@@ -3785,6 +4173,7 @@ public class testRefCnstPrntObjPrntOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntObjPrntOutp
   : GqlpModelBase
   , ItestPrntCnstPrntObjPrntOutp
@@ -3793,6 +4182,7 @@ public class testPrntCnstPrntObjPrntOutp
   public ItestPrntCnstPrntObjPrntOutpObject? As_PrntCnstPrntObjPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntObjPrntOutpObject
   : GqlpModelBase
   , ItestPrntCnstPrntObjPrntOutpObject
@@ -3804,6 +4194,7 @@ public class testPrntCnstPrntObjPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntObjPrntOutp
   : testPrntCnstPrntObjPrntOutp
   , ItestAltCnstPrntObjPrntOutp
@@ -3811,6 +4202,7 @@ public class testAltCnstPrntObjPrntOutp
   public ItestAltCnstPrntObjPrntOutpObject? As_AltCnstPrntObjPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntObjPrntOutpObject
   : testPrntCnstPrntObjPrntOutpObject
   , ItestAltCnstPrntObjPrntOutpObject
@@ -3825,6 +4217,7 @@ public class testAltCnstPrntObjPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDual
   : GqlpModelBase
   , ItestFieldDual
@@ -3832,6 +4225,7 @@ public class testFieldDual
   public ItestFieldDualObject? As_FieldDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDualObject
   : GqlpModelBase
   , ItestFieldDualObject
@@ -3846,6 +4240,7 @@ public class testFieldDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldInp
   : GqlpModelBase
   , ItestFieldInp
@@ -3853,6 +4248,7 @@ public class testFieldInp
   public ItestFieldInpObject? As_FieldInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldInpObject
   : GqlpModelBase
   , ItestFieldInpObject
@@ -3867,6 +4263,7 @@ public class testFieldInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldOutp
   : GqlpModelBase
   , ItestFieldOutp
@@ -3874,6 +4271,7 @@ public class testFieldOutp
   public ItestFieldOutpObject? As_FieldOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldOutpObject
   : GqlpModelBase
   , ItestFieldOutpObject
@@ -3888,6 +4286,7 @@ public class testFieldOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDescrDual
   : GqlpModelBase
   , ItestFieldDescrDual
@@ -3895,6 +4294,7 @@ public class testFieldDescrDual
   public ItestFieldDescrDualObject? As_FieldDescrDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDescrDualObject
   : GqlpModelBase
   , ItestFieldDescrDualObject
@@ -3909,6 +4309,7 @@ public class testFieldDescrDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDescrInp
   : GqlpModelBase
   , ItestFieldDescrInp
@@ -3916,6 +4317,7 @@ public class testFieldDescrInp
   public ItestFieldDescrInpObject? As_FieldDescrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDescrInpObject
   : GqlpModelBase
   , ItestFieldDescrInpObject
@@ -3930,6 +4332,7 @@ public class testFieldDescrInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDescrOutp
   : GqlpModelBase
   , ItestFieldDescrOutp
@@ -3937,6 +4340,7 @@ public class testFieldDescrOutp
   public ItestFieldDescrOutpObject? As_FieldDescrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDescrOutpObject
   : GqlpModelBase
   , ItestFieldDescrOutpObject
@@ -3951,6 +4355,7 @@ public class testFieldDescrOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDualDual
   : GqlpModelBase
   , ItestFieldDualDual
@@ -3958,6 +4363,7 @@ public class testFieldDualDual
   public ItestFieldDualDualObject? As_FieldDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDualDualObject
   : GqlpModelBase
   , ItestFieldDualDualObject
@@ -3972,6 +4378,7 @@ public class testFieldDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldDualDual
   : GqlpModelBase
   , ItestFldFieldDualDual
@@ -3980,6 +4387,7 @@ public class testFldFieldDualDual
   public ItestFldFieldDualDualObject? As_FldFieldDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldDualDualObject
   : GqlpModelBase
   , ItestFldFieldDualDualObject
@@ -3994,6 +4402,7 @@ public class testFldFieldDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDualInp
   : GqlpModelBase
   , ItestFieldDualInp
@@ -4001,6 +4410,7 @@ public class testFieldDualInp
   public ItestFieldDualInpObject? As_FieldDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDualInpObject
   : GqlpModelBase
   , ItestFieldDualInpObject
@@ -4015,6 +4425,7 @@ public class testFieldDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldDualInp
   : GqlpModelBase
   , ItestFldFieldDualInp
@@ -4023,6 +4434,7 @@ public class testFldFieldDualInp
   public ItestFldFieldDualInpObject? As_FldFieldDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldDualInpObject
   : GqlpModelBase
   , ItestFldFieldDualInpObject
@@ -4037,6 +4449,7 @@ public class testFldFieldDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDualOutp
   : GqlpModelBase
   , ItestFieldDualOutp
@@ -4044,6 +4457,7 @@ public class testFieldDualOutp
   public ItestFieldDualOutpObject? As_FieldDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldDualOutpObject
   : GqlpModelBase
   , ItestFieldDualOutpObject
@@ -4058,6 +4472,7 @@ public class testFieldDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldDualOutp
   : GqlpModelBase
   , ItestFldFieldDualOutp
@@ -4066,6 +4481,7 @@ public class testFldFieldDualOutp
   public ItestFldFieldDualOutpObject? As_FldFieldDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldDualOutpObject
   : GqlpModelBase
   , ItestFldFieldDualOutpObject
@@ -4080,6 +4496,7 @@ public class testFldFieldDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldEnumDual
   : GqlpModelBase
   , ItestFieldEnumDual
@@ -4087,6 +4504,7 @@ public class testFieldEnumDual
   public ItestFieldEnumDualObject? As_FieldEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldEnumDualObject
   : GqlpModelBase
   , ItestFieldEnumDualObject
@@ -4101,6 +4519,7 @@ public class testFieldEnumDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldEnumInp
   : GqlpModelBase
   , ItestFieldEnumInp
@@ -4108,6 +4527,7 @@ public class testFieldEnumInp
   public ItestFieldEnumInpObject? As_FieldEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldEnumInpObject
   : GqlpModelBase
   , ItestFieldEnumInpObject
@@ -4122,6 +4542,7 @@ public class testFieldEnumInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldEnumOutp
   : GqlpModelBase
   , ItestFieldEnumOutp
@@ -4129,6 +4550,7 @@ public class testFieldEnumOutp
   public ItestFieldEnumOutpObject? As_FieldEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldEnumOutpObject
   : GqlpModelBase
   , ItestFieldEnumOutpObject
@@ -4143,6 +4565,7 @@ public class testFieldEnumOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldEnumPrntDual
   : GqlpModelBase
   , ItestFieldEnumPrntDual
@@ -4150,6 +4573,7 @@ public class testFieldEnumPrntDual
   public ItestFieldEnumPrntDualObject? As_FieldEnumPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldEnumPrntDualObject
   : GqlpModelBase
   , ItestFieldEnumPrntDualObject
@@ -4164,6 +4588,7 @@ public class testFieldEnumPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldEnumPrntInp
   : GqlpModelBase
   , ItestFieldEnumPrntInp
@@ -4171,6 +4596,7 @@ public class testFieldEnumPrntInp
   public ItestFieldEnumPrntInpObject? As_FieldEnumPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldEnumPrntInpObject
   : GqlpModelBase
   , ItestFieldEnumPrntInpObject
@@ -4185,6 +4611,7 @@ public class testFieldEnumPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldEnumPrntOutp
   : GqlpModelBase
   , ItestFieldEnumPrntOutp
@@ -4192,6 +4619,7 @@ public class testFieldEnumPrntOutp
   public ItestFieldEnumPrntOutpObject? As_FieldEnumPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldEnumPrntOutpObject
   : GqlpModelBase
   , ItestFieldEnumPrntOutpObject
@@ -4206,6 +4634,7 @@ public class testFieldEnumPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModEnumDual
   : GqlpModelBase
   , ItestFieldModEnumDual
@@ -4213,6 +4642,7 @@ public class testFieldModEnumDual
   public ItestFieldModEnumDualObject? As_FieldModEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModEnumDualObject
   : GqlpModelBase
   , ItestFieldModEnumDualObject
@@ -4227,6 +4657,7 @@ public class testFieldModEnumDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModEnumInp
   : GqlpModelBase
   , ItestFieldModEnumInp
@@ -4234,6 +4665,7 @@ public class testFieldModEnumInp
   public ItestFieldModEnumInpObject? As_FieldModEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModEnumInpObject
   : GqlpModelBase
   , ItestFieldModEnumInpObject
@@ -4248,6 +4680,7 @@ public class testFieldModEnumInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModEnumOutp
   : GqlpModelBase
   , ItestFieldModEnumOutp
@@ -4255,6 +4688,7 @@ public class testFieldModEnumOutp
   public ItestFieldModEnumOutpObject? As_FieldModEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModEnumOutpObject
   : GqlpModelBase
   , ItestFieldModEnumOutpObject
@@ -4269,6 +4703,7 @@ public class testFieldModEnumOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModParamDual<TMod>
   : GqlpModelBase
   , ItestFieldModParamDual<TMod>
@@ -4276,6 +4711,7 @@ public class testFieldModParamDual<TMod>
   public ItestFieldModParamDualObject<TMod>? As_FieldModParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModParamDualObject<TMod>
   : GqlpModelBase
   , ItestFieldModParamDualObject<TMod>
@@ -4290,6 +4726,7 @@ public class testFieldModParamDualObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldModParamDual
   : GqlpModelBase
   , ItestFldFieldModParamDual
@@ -4298,6 +4735,7 @@ public class testFldFieldModParamDual
   public ItestFldFieldModParamDualObject? As_FldFieldModParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldModParamDualObject
   : GqlpModelBase
   , ItestFldFieldModParamDualObject
@@ -4312,6 +4750,7 @@ public class testFldFieldModParamDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModParamInp<TMod>
   : GqlpModelBase
   , ItestFieldModParamInp<TMod>
@@ -4319,6 +4758,7 @@ public class testFieldModParamInp<TMod>
   public ItestFieldModParamInpObject<TMod>? As_FieldModParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModParamInpObject<TMod>
   : GqlpModelBase
   , ItestFieldModParamInpObject<TMod>
@@ -4333,6 +4773,7 @@ public class testFieldModParamInpObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldModParamInp
   : GqlpModelBase
   , ItestFldFieldModParamInp
@@ -4341,6 +4782,7 @@ public class testFldFieldModParamInp
   public ItestFldFieldModParamInpObject? As_FldFieldModParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldModParamInpObject
   : GqlpModelBase
   , ItestFldFieldModParamInpObject
@@ -4355,6 +4797,7 @@ public class testFldFieldModParamInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModParamOutp<TMod>
   : GqlpModelBase
   , ItestFieldModParamOutp<TMod>
@@ -4362,6 +4805,7 @@ public class testFieldModParamOutp<TMod>
   public ItestFieldModParamOutpObject<TMod>? As_FieldModParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldModParamOutpObject<TMod>
   : GqlpModelBase
   , ItestFieldModParamOutpObject<TMod>
@@ -4376,6 +4820,7 @@ public class testFieldModParamOutpObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldModParamOutp
   : GqlpModelBase
   , ItestFldFieldModParamOutp
@@ -4384,6 +4829,7 @@ public class testFldFieldModParamOutp
   public ItestFldFieldModParamOutpObject? As_FldFieldModParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldModParamOutpObject
   : GqlpModelBase
   , ItestFldFieldModParamOutpObject
@@ -4398,6 +4844,7 @@ public class testFldFieldModParamOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldObjDual
   : GqlpModelBase
   , ItestFieldObjDual
@@ -4405,6 +4852,7 @@ public class testFieldObjDual
   public ItestFieldObjDualObject? As_FieldObjDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldObjDualObject
   : GqlpModelBase
   , ItestFieldObjDualObject
@@ -4419,6 +4867,7 @@ public class testFieldObjDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldObjDual
   : GqlpModelBase
   , ItestFldFieldObjDual
@@ -4427,6 +4876,7 @@ public class testFldFieldObjDual
   public ItestFldFieldObjDualObject? As_FldFieldObjDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldObjDualObject
   : GqlpModelBase
   , ItestFldFieldObjDualObject
@@ -4441,6 +4891,7 @@ public class testFldFieldObjDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldObjInp
   : GqlpModelBase
   , ItestFieldObjInp
@@ -4448,6 +4899,7 @@ public class testFieldObjInp
   public ItestFieldObjInpObject? As_FieldObjInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldObjInpObject
   : GqlpModelBase
   , ItestFieldObjInpObject
@@ -4462,6 +4914,7 @@ public class testFieldObjInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldObjInp
   : GqlpModelBase
   , ItestFldFieldObjInp
@@ -4470,6 +4923,7 @@ public class testFldFieldObjInp
   public ItestFldFieldObjInpObject? As_FldFieldObjInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldObjInpObject
   : GqlpModelBase
   , ItestFldFieldObjInpObject
@@ -4484,6 +4938,7 @@ public class testFldFieldObjInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldObjOutp
   : GqlpModelBase
   , ItestFieldObjOutp
@@ -4491,6 +4946,7 @@ public class testFieldObjOutp
   public ItestFieldObjOutpObject? As_FieldObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldObjOutpObject
   : GqlpModelBase
   , ItestFieldObjOutpObject
@@ -4505,6 +4961,7 @@ public class testFieldObjOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldObjOutp
   : GqlpModelBase
   , ItestFldFieldObjOutp
@@ -4513,6 +4970,7 @@ public class testFldFieldObjOutp
   public ItestFldFieldObjOutpObject? As_FldFieldObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldFieldObjOutpObject
   : GqlpModelBase
   , ItestFldFieldObjOutpObject
@@ -4527,6 +4985,7 @@ public class testFldFieldObjOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldSmplDual
   : GqlpModelBase
   , ItestFieldSmplDual
@@ -4534,6 +4993,7 @@ public class testFieldSmplDual
   public ItestFieldSmplDualObject? As_FieldSmplDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldSmplDualObject
   : GqlpModelBase
   , ItestFieldSmplDualObject
@@ -4548,6 +5008,7 @@ public class testFieldSmplDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldSmplInp
   : GqlpModelBase
   , ItestFieldSmplInp
@@ -4555,6 +5016,7 @@ public class testFieldSmplInp
   public ItestFieldSmplInpObject? As_FieldSmplInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldSmplInpObject
   : GqlpModelBase
   , ItestFieldSmplInpObject
@@ -4569,6 +5031,7 @@ public class testFieldSmplInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldSmplOutp
   : GqlpModelBase
   , ItestFieldSmplOutp
@@ -4576,6 +5039,7 @@ public class testFieldSmplOutp
   public ItestFieldSmplOutpObject? As_FieldSmplOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldSmplOutpObject
   : GqlpModelBase
   , ItestFieldSmplOutpObject
@@ -4590,6 +5054,7 @@ public class testFieldSmplOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldTypeDescrDual
   : GqlpModelBase
   , ItestFieldTypeDescrDual
@@ -4597,6 +5062,7 @@ public class testFieldTypeDescrDual
   public ItestFieldTypeDescrDualObject? As_FieldTypeDescrDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldTypeDescrDualObject
   : GqlpModelBase
   , ItestFieldTypeDescrDualObject
@@ -4611,6 +5077,7 @@ public class testFieldTypeDescrDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldTypeDescrInp
   : GqlpModelBase
   , ItestFieldTypeDescrInp
@@ -4618,6 +5085,7 @@ public class testFieldTypeDescrInp
   public ItestFieldTypeDescrInpObject? As_FieldTypeDescrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldTypeDescrInpObject
   : GqlpModelBase
   , ItestFieldTypeDescrInpObject
@@ -4632,6 +5100,7 @@ public class testFieldTypeDescrInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldTypeDescrOutp
   : GqlpModelBase
   , ItestFieldTypeDescrOutp
@@ -4639,6 +5108,7 @@ public class testFieldTypeDescrOutp
   public ItestFieldTypeDescrOutpObject? As_FieldTypeDescrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldTypeDescrOutpObject
   : GqlpModelBase
   , ItestFieldTypeDescrOutpObject
@@ -4653,6 +5123,7 @@ public class testFieldTypeDescrOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueDual
   : GqlpModelBase
   , ItestFieldValueDual
@@ -4660,6 +5131,7 @@ public class testFieldValueDual
   public ItestFieldValueDualObject? As_FieldValueDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueDualObject
   : GqlpModelBase
   , ItestFieldValueDualObject
@@ -4674,6 +5146,7 @@ public class testFieldValueDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueInp
   : GqlpModelBase
   , ItestFieldValueInp
@@ -4681,6 +5154,7 @@ public class testFieldValueInp
   public ItestFieldValueInpObject? As_FieldValueInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueInpObject
   : GqlpModelBase
   , ItestFieldValueInpObject
@@ -4695,6 +5169,7 @@ public class testFieldValueInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueOutp
   : GqlpModelBase
   , ItestFieldValueOutp
@@ -4702,6 +5177,7 @@ public class testFieldValueOutp
   public ItestFieldValueOutpObject? As_FieldValueOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueOutpObject
   : GqlpModelBase
   , ItestFieldValueOutpObject
@@ -4716,6 +5192,7 @@ public class testFieldValueOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueDescrDual
   : GqlpModelBase
   , ItestFieldValueDescrDual
@@ -4723,6 +5200,7 @@ public class testFieldValueDescrDual
   public ItestFieldValueDescrDualObject? As_FieldValueDescrDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueDescrDualObject
   : GqlpModelBase
   , ItestFieldValueDescrDualObject
@@ -4737,6 +5215,7 @@ public class testFieldValueDescrDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueDescrInp
   : GqlpModelBase
   , ItestFieldValueDescrInp
@@ -4744,6 +5223,7 @@ public class testFieldValueDescrInp
   public ItestFieldValueDescrInpObject? As_FieldValueDescrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueDescrInpObject
   : GqlpModelBase
   , ItestFieldValueDescrInpObject
@@ -4758,6 +5238,7 @@ public class testFieldValueDescrInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueDescrOutp
   : GqlpModelBase
   , ItestFieldValueDescrOutp
@@ -4765,6 +5246,7 @@ public class testFieldValueDescrOutp
   public ItestFieldValueDescrOutpObject? As_FieldValueDescrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldValueDescrOutpObject
   : GqlpModelBase
   , ItestFieldValueDescrOutpObject
@@ -4779,6 +5261,7 @@ public class testFieldValueDescrOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltDual<TType>
   : GqlpModelBase
   , ItestGnrcAltDual<TType>
@@ -4787,6 +5270,7 @@ public class testGnrcAltDual<TType>
   public ItestGnrcAltDualObject<TType>? As_GnrcAltDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltDualObject<TType>
   : GqlpModelBase
   , ItestGnrcAltDualObject<TType>
@@ -4798,6 +5282,7 @@ public class testGnrcAltDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltInp<TType>
   : GqlpModelBase
   , ItestGnrcAltInp<TType>
@@ -4806,6 +5291,7 @@ public class testGnrcAltInp<TType>
   public ItestGnrcAltInpObject<TType>? As_GnrcAltInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltInpObject<TType>
   : GqlpModelBase
   , ItestGnrcAltInpObject<TType>
@@ -4817,6 +5303,7 @@ public class testGnrcAltInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltOutp<TType>
   : GqlpModelBase
   , ItestGnrcAltOutp<TType>
@@ -4825,6 +5312,7 @@ public class testGnrcAltOutp<TType>
   public ItestGnrcAltOutpObject<TType>? As_GnrcAltOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltOutpObject<TType>
   : GqlpModelBase
   , ItestGnrcAltOutpObject<TType>
@@ -4836,6 +5324,7 @@ public class testGnrcAltOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgDual<TType>
   : GqlpModelBase
   , ItestGnrcAltArgDual<TType>
@@ -4844,6 +5333,7 @@ public class testGnrcAltArgDual<TType>
   public ItestGnrcAltArgDualObject<TType>? As_GnrcAltArgDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgDualObject<TType>
   : GqlpModelBase
   , ItestGnrcAltArgDualObject<TType>
@@ -4855,6 +5345,7 @@ public class testGnrcAltArgDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgDual<TRef>
@@ -4863,6 +5354,7 @@ public class testRefGnrcAltArgDual<TRef>
   public ItestRefGnrcAltArgDualObject<TRef>? As_RefGnrcAltArgDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgDualObject<TRef>
@@ -4874,6 +5366,7 @@ public class testRefGnrcAltArgDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgInp<TType>
   : GqlpModelBase
   , ItestGnrcAltArgInp<TType>
@@ -4882,6 +5375,7 @@ public class testGnrcAltArgInp<TType>
   public ItestGnrcAltArgInpObject<TType>? As_GnrcAltArgInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgInpObject<TType>
   : GqlpModelBase
   , ItestGnrcAltArgInpObject<TType>
@@ -4893,6 +5387,7 @@ public class testGnrcAltArgInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgInp<TRef>
@@ -4901,6 +5396,7 @@ public class testRefGnrcAltArgInp<TRef>
   public ItestRefGnrcAltArgInpObject<TRef>? As_RefGnrcAltArgInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgInpObject<TRef>
@@ -4912,6 +5408,7 @@ public class testRefGnrcAltArgInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgOutp<TType>
   : GqlpModelBase
   , ItestGnrcAltArgOutp<TType>
@@ -4920,6 +5417,7 @@ public class testGnrcAltArgOutp<TType>
   public ItestGnrcAltArgOutpObject<TType>? As_GnrcAltArgOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgOutpObject<TType>
   : GqlpModelBase
   , ItestGnrcAltArgOutpObject<TType>
@@ -4931,6 +5429,7 @@ public class testGnrcAltArgOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgOutp<TRef>
@@ -4939,6 +5438,7 @@ public class testRefGnrcAltArgOutp<TRef>
   public ItestRefGnrcAltArgOutpObject<TRef>? As_RefGnrcAltArgOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgOutpObject<TRef>
@@ -4950,6 +5450,7 @@ public class testRefGnrcAltArgOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgDescrDual<TType>
   : GqlpModelBase
   , ItestGnrcAltArgDescrDual<TType>
@@ -4958,6 +5459,7 @@ public class testGnrcAltArgDescrDual<TType>
   public ItestGnrcAltArgDescrDualObject<TType>? As_GnrcAltArgDescrDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgDescrDualObject<TType>
   : GqlpModelBase
   , ItestGnrcAltArgDescrDualObject<TType>
@@ -4969,6 +5471,7 @@ public class testGnrcAltArgDescrDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgDescrDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgDescrDual<TRef>
@@ -4977,6 +5480,7 @@ public class testRefGnrcAltArgDescrDual<TRef>
   public ItestRefGnrcAltArgDescrDualObject<TRef>? As_RefGnrcAltArgDescrDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgDescrDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgDescrDualObject<TRef>
@@ -4988,6 +5492,7 @@ public class testRefGnrcAltArgDescrDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgDescrInp<TType>
   : GqlpModelBase
   , ItestGnrcAltArgDescrInp<TType>
@@ -4996,6 +5501,7 @@ public class testGnrcAltArgDescrInp<TType>
   public ItestGnrcAltArgDescrInpObject<TType>? As_GnrcAltArgDescrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgDescrInpObject<TType>
   : GqlpModelBase
   , ItestGnrcAltArgDescrInpObject<TType>
@@ -5007,6 +5513,7 @@ public class testGnrcAltArgDescrInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgDescrInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgDescrInp<TRef>
@@ -5015,6 +5522,7 @@ public class testRefGnrcAltArgDescrInp<TRef>
   public ItestRefGnrcAltArgDescrInpObject<TRef>? As_RefGnrcAltArgDescrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgDescrInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgDescrInpObject<TRef>
@@ -5026,6 +5534,7 @@ public class testRefGnrcAltArgDescrInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgDescrOutp<TType>
   : GqlpModelBase
   , ItestGnrcAltArgDescrOutp<TType>
@@ -5034,6 +5543,7 @@ public class testGnrcAltArgDescrOutp<TType>
   public ItestGnrcAltArgDescrOutpObject<TType>? As_GnrcAltArgDescrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltArgDescrOutpObject<TType>
   : GqlpModelBase
   , ItestGnrcAltArgDescrOutpObject<TType>
@@ -5045,6 +5555,7 @@ public class testGnrcAltArgDescrOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgDescrOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgDescrOutp<TRef>
@@ -5053,6 +5564,7 @@ public class testRefGnrcAltArgDescrOutp<TRef>
   public ItestRefGnrcAltArgDescrOutpObject<TRef>? As_RefGnrcAltArgDescrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltArgDescrOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltArgDescrOutpObject<TRef>
@@ -5064,6 +5576,7 @@ public class testRefGnrcAltArgDescrOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltDualDual
   : GqlpModelBase
   , ItestGnrcAltDualDual
@@ -5072,6 +5585,7 @@ public class testGnrcAltDualDual
   public ItestGnrcAltDualDualObject? As_GnrcAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltDualDualObject
   : GqlpModelBase
   , ItestGnrcAltDualDualObject
@@ -5083,6 +5597,7 @@ public class testGnrcAltDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltDualDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltDualDual<TRef>
@@ -5091,6 +5606,7 @@ public class testRefGnrcAltDualDual<TRef>
   public ItestRefGnrcAltDualDualObject<TRef>? As_RefGnrcAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltDualDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltDualDualObject<TRef>
@@ -5102,6 +5618,7 @@ public class testRefGnrcAltDualDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltDualDual
   : GqlpModelBase
   , ItestAltGnrcAltDualDual
@@ -5110,6 +5627,7 @@ public class testAltGnrcAltDualDual
   public ItestAltGnrcAltDualDualObject? As_AltGnrcAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltDualDualObject
   : GqlpModelBase
   , ItestAltGnrcAltDualDualObject
@@ -5124,6 +5642,7 @@ public class testAltGnrcAltDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltDualInp
   : GqlpModelBase
   , ItestGnrcAltDualInp
@@ -5132,6 +5651,7 @@ public class testGnrcAltDualInp
   public ItestGnrcAltDualInpObject? As_GnrcAltDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltDualInpObject
   : GqlpModelBase
   , ItestGnrcAltDualInpObject
@@ -5143,6 +5663,7 @@ public class testGnrcAltDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltDualInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltDualInp<TRef>
@@ -5151,6 +5672,7 @@ public class testRefGnrcAltDualInp<TRef>
   public ItestRefGnrcAltDualInpObject<TRef>? As_RefGnrcAltDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltDualInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltDualInpObject<TRef>
@@ -5162,6 +5684,7 @@ public class testRefGnrcAltDualInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltDualInp
   : GqlpModelBase
   , ItestAltGnrcAltDualInp
@@ -5170,6 +5693,7 @@ public class testAltGnrcAltDualInp
   public ItestAltGnrcAltDualInpObject? As_AltGnrcAltDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltDualInpObject
   : GqlpModelBase
   , ItestAltGnrcAltDualInpObject
@@ -5184,6 +5708,7 @@ public class testAltGnrcAltDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltDualOutp
   : GqlpModelBase
   , ItestGnrcAltDualOutp
@@ -5192,6 +5717,7 @@ public class testGnrcAltDualOutp
   public ItestGnrcAltDualOutpObject? As_GnrcAltDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltDualOutpObject
   : GqlpModelBase
   , ItestGnrcAltDualOutpObject
@@ -5203,6 +5729,7 @@ public class testGnrcAltDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltDualOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltDualOutp<TRef>
@@ -5211,6 +5738,7 @@ public class testRefGnrcAltDualOutp<TRef>
   public ItestRefGnrcAltDualOutpObject<TRef>? As_RefGnrcAltDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltDualOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltDualOutpObject<TRef>
@@ -5222,6 +5750,7 @@ public class testRefGnrcAltDualOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltDualOutp
   : GqlpModelBase
   , ItestAltGnrcAltDualOutp
@@ -5230,6 +5759,7 @@ public class testAltGnrcAltDualOutp
   public ItestAltGnrcAltDualOutpObject? As_AltGnrcAltDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltDualOutpObject
   : GqlpModelBase
   , ItestAltGnrcAltDualOutpObject
@@ -5244,6 +5774,7 @@ public class testAltGnrcAltDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModParamDual<TRef,TMod>
   : GqlpModelBase
   , ItestRefGnrcAltModParamDual<TRef,TMod>
@@ -5252,6 +5783,7 @@ public class testRefGnrcAltModParamDual<TRef,TMod>
   public ItestRefGnrcAltModParamDualObject<TRef,TMod>? As_RefGnrcAltModParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModParamDualObject<TRef,TMod>
   : GqlpModelBase
   , ItestRefGnrcAltModParamDualObject<TRef,TMod>
@@ -5263,6 +5795,7 @@ public class testRefGnrcAltModParamDualObject<TRef,TMod>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModParamInp<TRef,TMod>
   : GqlpModelBase
   , ItestRefGnrcAltModParamInp<TRef,TMod>
@@ -5271,6 +5804,7 @@ public class testRefGnrcAltModParamInp<TRef,TMod>
   public ItestRefGnrcAltModParamInpObject<TRef,TMod>? As_RefGnrcAltModParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModParamInpObject<TRef,TMod>
   : GqlpModelBase
   , ItestRefGnrcAltModParamInpObject<TRef,TMod>
@@ -5282,6 +5816,7 @@ public class testRefGnrcAltModParamInpObject<TRef,TMod>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModParamOutp<TRef,TMod>
   : GqlpModelBase
   , ItestRefGnrcAltModParamOutp<TRef,TMod>
@@ -5290,6 +5825,7 @@ public class testRefGnrcAltModParamOutp<TRef,TMod>
   public ItestRefGnrcAltModParamOutpObject<TRef,TMod>? As_RefGnrcAltModParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModParamOutpObject<TRef,TMod>
   : GqlpModelBase
   , ItestRefGnrcAltModParamOutpObject<TRef,TMod>
@@ -5301,6 +5837,7 @@ public class testRefGnrcAltModParamOutpObject<TRef,TMod>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModStrDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltModStrDual<TRef>
@@ -5309,6 +5846,7 @@ public class testRefGnrcAltModStrDual<TRef>
   public ItestRefGnrcAltModStrDualObject<TRef>? As_RefGnrcAltModStrDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModStrDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltModStrDualObject<TRef>
@@ -5320,6 +5858,7 @@ public class testRefGnrcAltModStrDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModStrInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltModStrInp<TRef>
@@ -5328,6 +5867,7 @@ public class testRefGnrcAltModStrInp<TRef>
   public ItestRefGnrcAltModStrInpObject<TRef>? As_RefGnrcAltModStrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModStrInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltModStrInpObject<TRef>
@@ -5339,6 +5879,7 @@ public class testRefGnrcAltModStrInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModStrOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltModStrOutp<TRef>
@@ -5347,6 +5888,7 @@ public class testRefGnrcAltModStrOutp<TRef>
   public ItestRefGnrcAltModStrOutpObject<TRef>? As_RefGnrcAltModStrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltModStrOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltModStrOutpObject<TRef>
@@ -5358,6 +5900,7 @@ public class testRefGnrcAltModStrOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltParamDual
   : GqlpModelBase
   , ItestGnrcAltParamDual
@@ -5366,6 +5909,7 @@ public class testGnrcAltParamDual
   public ItestGnrcAltParamDualObject? As_GnrcAltParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltParamDualObject
   : GqlpModelBase
   , ItestGnrcAltParamDualObject
@@ -5377,6 +5921,7 @@ public class testGnrcAltParamDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltParamDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltParamDual<TRef>
@@ -5385,6 +5930,7 @@ public class testRefGnrcAltParamDual<TRef>
   public ItestRefGnrcAltParamDualObject<TRef>? As_RefGnrcAltParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltParamDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltParamDualObject<TRef>
@@ -5396,6 +5942,7 @@ public class testRefGnrcAltParamDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltParamDual
   : GqlpModelBase
   , ItestAltGnrcAltParamDual
@@ -5404,6 +5951,7 @@ public class testAltGnrcAltParamDual
   public ItestAltGnrcAltParamDualObject? As_AltGnrcAltParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltParamDualObject
   : GqlpModelBase
   , ItestAltGnrcAltParamDualObject
@@ -5418,6 +5966,7 @@ public class testAltGnrcAltParamDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltParamInp
   : GqlpModelBase
   , ItestGnrcAltParamInp
@@ -5426,6 +5975,7 @@ public class testGnrcAltParamInp
   public ItestGnrcAltParamInpObject? As_GnrcAltParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltParamInpObject
   : GqlpModelBase
   , ItestGnrcAltParamInpObject
@@ -5437,6 +5987,7 @@ public class testGnrcAltParamInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltParamInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltParamInp<TRef>
@@ -5445,6 +5996,7 @@ public class testRefGnrcAltParamInp<TRef>
   public ItestRefGnrcAltParamInpObject<TRef>? As_RefGnrcAltParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltParamInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltParamInpObject<TRef>
@@ -5456,6 +6008,7 @@ public class testRefGnrcAltParamInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltParamInp
   : GqlpModelBase
   , ItestAltGnrcAltParamInp
@@ -5464,6 +6017,7 @@ public class testAltGnrcAltParamInp
   public ItestAltGnrcAltParamInpObject? As_AltGnrcAltParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltParamInpObject
   : GqlpModelBase
   , ItestAltGnrcAltParamInpObject
@@ -5478,6 +6032,7 @@ public class testAltGnrcAltParamInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltParamOutp
   : GqlpModelBase
   , ItestGnrcAltParamOutp
@@ -5486,6 +6041,7 @@ public class testGnrcAltParamOutp
   public ItestGnrcAltParamOutpObject? As_GnrcAltParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltParamOutpObject
   : GqlpModelBase
   , ItestGnrcAltParamOutpObject
@@ -5497,6 +6053,7 @@ public class testGnrcAltParamOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltParamOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltParamOutp<TRef>
@@ -5505,6 +6062,7 @@ public class testRefGnrcAltParamOutp<TRef>
   public ItestRefGnrcAltParamOutpObject<TRef>? As_RefGnrcAltParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltParamOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltParamOutpObject<TRef>
@@ -5516,6 +6074,7 @@ public class testRefGnrcAltParamOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltParamOutp
   : GqlpModelBase
   , ItestAltGnrcAltParamOutp
@@ -5524,6 +6083,7 @@ public class testAltGnrcAltParamOutp
   public ItestAltGnrcAltParamOutpObject? As_AltGnrcAltParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltParamOutpObject
   : GqlpModelBase
   , ItestAltGnrcAltParamOutpObject
@@ -5538,6 +6098,7 @@ public class testAltGnrcAltParamOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltSmplDual
   : GqlpModelBase
   , ItestGnrcAltSmplDual
@@ -5546,6 +6107,7 @@ public class testGnrcAltSmplDual
   public ItestGnrcAltSmplDualObject? As_GnrcAltSmplDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltSmplDualObject
   : GqlpModelBase
   , ItestGnrcAltSmplDualObject
@@ -5557,6 +6119,7 @@ public class testGnrcAltSmplDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltSmplDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltSmplDual<TRef>
@@ -5565,6 +6128,7 @@ public class testRefGnrcAltSmplDual<TRef>
   public ItestRefGnrcAltSmplDualObject<TRef>? As_RefGnrcAltSmplDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltSmplDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltSmplDualObject<TRef>
@@ -5576,6 +6140,7 @@ public class testRefGnrcAltSmplDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltSmplInp
   : GqlpModelBase
   , ItestGnrcAltSmplInp
@@ -5584,6 +6149,7 @@ public class testGnrcAltSmplInp
   public ItestGnrcAltSmplInpObject? As_GnrcAltSmplInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltSmplInpObject
   : GqlpModelBase
   , ItestGnrcAltSmplInpObject
@@ -5595,6 +6161,7 @@ public class testGnrcAltSmplInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltSmplInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltSmplInp<TRef>
@@ -5603,6 +6170,7 @@ public class testRefGnrcAltSmplInp<TRef>
   public ItestRefGnrcAltSmplInpObject<TRef>? As_RefGnrcAltSmplInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltSmplInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltSmplInpObject<TRef>
@@ -5614,6 +6182,7 @@ public class testRefGnrcAltSmplInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltSmplOutp
   : GqlpModelBase
   , ItestGnrcAltSmplOutp
@@ -5622,6 +6191,7 @@ public class testGnrcAltSmplOutp
   public ItestGnrcAltSmplOutpObject? As_GnrcAltSmplOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltSmplOutpObject
   : GqlpModelBase
   , ItestGnrcAltSmplOutpObject
@@ -5633,6 +6203,7 @@ public class testGnrcAltSmplOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltSmplOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltSmplOutp<TRef>
@@ -5641,6 +6212,7 @@ public class testRefGnrcAltSmplOutp<TRef>
   public ItestRefGnrcAltSmplOutpObject<TRef>? As_RefGnrcAltSmplOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltSmplOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltSmplOutpObject<TRef>
@@ -5652,6 +6224,7 @@ public class testRefGnrcAltSmplOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcDescrDual<TType>
   : GqlpModelBase
   , ItestGnrcDescrDual<TType>
@@ -5659,6 +6232,7 @@ public class testGnrcDescrDual<TType>
   public ItestGnrcDescrDualObject<TType>? As_GnrcDescrDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcDescrDualObject<TType>
   : GqlpModelBase
   , ItestGnrcDescrDualObject<TType>
@@ -5673,6 +6247,7 @@ public class testGnrcDescrDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcDescrInp<TType>
   : GqlpModelBase
   , ItestGnrcDescrInp<TType>
@@ -5680,6 +6255,7 @@ public class testGnrcDescrInp<TType>
   public ItestGnrcDescrInpObject<TType>? As_GnrcDescrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcDescrInpObject<TType>
   : GqlpModelBase
   , ItestGnrcDescrInpObject<TType>
@@ -5694,6 +6270,7 @@ public class testGnrcDescrInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcDescrOutp<TType>
   : GqlpModelBase
   , ItestGnrcDescrOutp<TType>
@@ -5701,6 +6278,7 @@ public class testGnrcDescrOutp<TType>
   public ItestGnrcDescrOutpObject<TType>? As_GnrcDescrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcDescrOutpObject<TType>
   : GqlpModelBase
   , ItestGnrcDescrOutpObject<TType>
@@ -5715,6 +6293,7 @@ public class testGnrcDescrOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcEnumDual
   : GqlpModelBase
   , ItestGnrcEnumDual
@@ -5723,6 +6302,7 @@ public class testGnrcEnumDual
   public ItestGnrcEnumDualObject? As_GnrcEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcEnumDualObject
   : GqlpModelBase
   , ItestGnrcEnumDualObject
@@ -5734,6 +6314,7 @@ public class testGnrcEnumDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcEnumDual<TType>
   : GqlpModelBase
   , ItestRefGnrcEnumDual<TType>
@@ -5741,6 +6322,7 @@ public class testRefGnrcEnumDual<TType>
   public ItestRefGnrcEnumDualObject<TType>? As_RefGnrcEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcEnumDualObject<TType>
   : GqlpModelBase
   , ItestRefGnrcEnumDualObject<TType>
@@ -5755,6 +6337,7 @@ public class testRefGnrcEnumDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcEnumInp
   : GqlpModelBase
   , ItestGnrcEnumInp
@@ -5763,6 +6346,7 @@ public class testGnrcEnumInp
   public ItestGnrcEnumInpObject? As_GnrcEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcEnumInpObject
   : GqlpModelBase
   , ItestGnrcEnumInpObject
@@ -5774,6 +6358,7 @@ public class testGnrcEnumInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcEnumInp<TType>
   : GqlpModelBase
   , ItestRefGnrcEnumInp<TType>
@@ -5781,6 +6366,7 @@ public class testRefGnrcEnumInp<TType>
   public ItestRefGnrcEnumInpObject<TType>? As_RefGnrcEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcEnumInpObject<TType>
   : GqlpModelBase
   , ItestRefGnrcEnumInpObject<TType>
@@ -5795,6 +6381,7 @@ public class testRefGnrcEnumInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcEnumOutp
   : GqlpModelBase
   , ItestGnrcEnumOutp
@@ -5803,6 +6390,7 @@ public class testGnrcEnumOutp
   public ItestGnrcEnumOutpObject? As_GnrcEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcEnumOutpObject
   : GqlpModelBase
   , ItestGnrcEnumOutpObject
@@ -5814,6 +6402,7 @@ public class testGnrcEnumOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcEnumOutp<TType>
   : GqlpModelBase
   , ItestRefGnrcEnumOutp<TType>
@@ -5821,6 +6410,7 @@ public class testRefGnrcEnumOutp<TType>
   public ItestRefGnrcEnumOutpObject<TType>? As_RefGnrcEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcEnumOutpObject<TType>
   : GqlpModelBase
   , ItestRefGnrcEnumOutpObject<TType>
@@ -5835,6 +6425,7 @@ public class testRefGnrcEnumOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldDual<TType>
   : GqlpModelBase
   , ItestGnrcFieldDual<TType>
@@ -5842,6 +6433,7 @@ public class testGnrcFieldDual<TType>
   public ItestGnrcFieldDualObject<TType>? As_GnrcFieldDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldDualObject<TType>
   : GqlpModelBase
   , ItestGnrcFieldDualObject<TType>
@@ -5856,6 +6448,7 @@ public class testGnrcFieldDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldInp<TType>
   : GqlpModelBase
   , ItestGnrcFieldInp<TType>
@@ -5863,6 +6456,7 @@ public class testGnrcFieldInp<TType>
   public ItestGnrcFieldInpObject<TType>? As_GnrcFieldInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldInpObject<TType>
   : GqlpModelBase
   , ItestGnrcFieldInpObject<TType>
@@ -5877,6 +6471,7 @@ public class testGnrcFieldInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldOutp<TType>
   : GqlpModelBase
   , ItestGnrcFieldOutp<TType>
@@ -5884,6 +6479,7 @@ public class testGnrcFieldOutp<TType>
   public ItestGnrcFieldOutpObject<TType>? As_GnrcFieldOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldOutpObject<TType>
   : GqlpModelBase
   , ItestGnrcFieldOutpObject<TType>
@@ -5898,6 +6494,7 @@ public class testGnrcFieldOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldArgDual<TType>
   : GqlpModelBase
   , ItestGnrcFieldArgDual<TType>
@@ -5905,6 +6502,7 @@ public class testGnrcFieldArgDual<TType>
   public ItestGnrcFieldArgDualObject<TType>? As_GnrcFieldArgDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldArgDualObject<TType>
   : GqlpModelBase
   , ItestGnrcFieldArgDualObject<TType>
@@ -5919,6 +6517,7 @@ public class testGnrcFieldArgDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldArgDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldArgDual<TRef>
@@ -5927,6 +6526,7 @@ public class testRefGnrcFieldArgDual<TRef>
   public ItestRefGnrcFieldArgDualObject<TRef>? As_RefGnrcFieldArgDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldArgDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldArgDualObject<TRef>
@@ -5938,6 +6538,7 @@ public class testRefGnrcFieldArgDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldArgInp<TType>
   : GqlpModelBase
   , ItestGnrcFieldArgInp<TType>
@@ -5945,6 +6546,7 @@ public class testGnrcFieldArgInp<TType>
   public ItestGnrcFieldArgInpObject<TType>? As_GnrcFieldArgInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldArgInpObject<TType>
   : GqlpModelBase
   , ItestGnrcFieldArgInpObject<TType>
@@ -5959,6 +6561,7 @@ public class testGnrcFieldArgInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldArgInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldArgInp<TRef>
@@ -5967,6 +6570,7 @@ public class testRefGnrcFieldArgInp<TRef>
   public ItestRefGnrcFieldArgInpObject<TRef>? As_RefGnrcFieldArgInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldArgInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldArgInpObject<TRef>
@@ -5978,6 +6582,7 @@ public class testRefGnrcFieldArgInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldArgOutp<TType>
   : GqlpModelBase
   , ItestGnrcFieldArgOutp<TType>
@@ -5985,6 +6590,7 @@ public class testGnrcFieldArgOutp<TType>
   public ItestGnrcFieldArgOutpObject<TType>? As_GnrcFieldArgOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldArgOutpObject<TType>
   : GqlpModelBase
   , ItestGnrcFieldArgOutpObject<TType>
@@ -5999,6 +6605,7 @@ public class testGnrcFieldArgOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldArgOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldArgOutp<TRef>
@@ -6007,6 +6614,7 @@ public class testRefGnrcFieldArgOutp<TRef>
   public ItestRefGnrcFieldArgOutpObject<TRef>? As_RefGnrcFieldArgOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldArgOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldArgOutpObject<TRef>
@@ -6018,6 +6626,7 @@ public class testRefGnrcFieldArgOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldDualDual
   : GqlpModelBase
   , ItestGnrcFieldDualDual
@@ -6025,6 +6634,7 @@ public class testGnrcFieldDualDual
   public ItestGnrcFieldDualDualObject? As_GnrcFieldDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldDualDualObject
   : GqlpModelBase
   , ItestGnrcFieldDualDualObject
@@ -6039,6 +6649,7 @@ public class testGnrcFieldDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldDualDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldDualDual<TRef>
@@ -6047,6 +6658,7 @@ public class testRefGnrcFieldDualDual<TRef>
   public ItestRefGnrcFieldDualDualObject<TRef>? As_RefGnrcFieldDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldDualDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldDualDualObject<TRef>
@@ -6058,6 +6670,7 @@ public class testRefGnrcFieldDualDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldDualDual
   : GqlpModelBase
   , ItestAltGnrcFieldDualDual
@@ -6066,6 +6679,7 @@ public class testAltGnrcFieldDualDual
   public ItestAltGnrcFieldDualDualObject? As_AltGnrcFieldDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldDualDualObject
   : GqlpModelBase
   , ItestAltGnrcFieldDualDualObject
@@ -6080,6 +6694,7 @@ public class testAltGnrcFieldDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldDualInp
   : GqlpModelBase
   , ItestGnrcFieldDualInp
@@ -6087,6 +6702,7 @@ public class testGnrcFieldDualInp
   public ItestGnrcFieldDualInpObject? As_GnrcFieldDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldDualInpObject
   : GqlpModelBase
   , ItestGnrcFieldDualInpObject
@@ -6101,6 +6717,7 @@ public class testGnrcFieldDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldDualInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldDualInp<TRef>
@@ -6109,6 +6726,7 @@ public class testRefGnrcFieldDualInp<TRef>
   public ItestRefGnrcFieldDualInpObject<TRef>? As_RefGnrcFieldDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldDualInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldDualInpObject<TRef>
@@ -6120,6 +6738,7 @@ public class testRefGnrcFieldDualInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldDualInp
   : GqlpModelBase
   , ItestAltGnrcFieldDualInp
@@ -6128,6 +6747,7 @@ public class testAltGnrcFieldDualInp
   public ItestAltGnrcFieldDualInpObject? As_AltGnrcFieldDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldDualInpObject
   : GqlpModelBase
   , ItestAltGnrcFieldDualInpObject
@@ -6142,6 +6762,7 @@ public class testAltGnrcFieldDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldDualOutp
   : GqlpModelBase
   , ItestGnrcFieldDualOutp
@@ -6149,6 +6770,7 @@ public class testGnrcFieldDualOutp
   public ItestGnrcFieldDualOutpObject? As_GnrcFieldDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldDualOutpObject
   : GqlpModelBase
   , ItestGnrcFieldDualOutpObject
@@ -6163,6 +6785,7 @@ public class testGnrcFieldDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldDualOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldDualOutp<TRef>
@@ -6171,6 +6794,7 @@ public class testRefGnrcFieldDualOutp<TRef>
   public ItestRefGnrcFieldDualOutpObject<TRef>? As_RefGnrcFieldDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldDualOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldDualOutpObject<TRef>
@@ -6182,6 +6806,7 @@ public class testRefGnrcFieldDualOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldDualOutp
   : GqlpModelBase
   , ItestAltGnrcFieldDualOutp
@@ -6190,6 +6815,7 @@ public class testAltGnrcFieldDualOutp
   public ItestAltGnrcFieldDualOutpObject? As_AltGnrcFieldDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldDualOutpObject
   : GqlpModelBase
   , ItestAltGnrcFieldDualOutpObject
@@ -6204,6 +6830,7 @@ public class testAltGnrcFieldDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldParamDual
   : GqlpModelBase
   , ItestGnrcFieldParamDual
@@ -6211,6 +6838,7 @@ public class testGnrcFieldParamDual
   public ItestGnrcFieldParamDualObject? As_GnrcFieldParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldParamDualObject
   : GqlpModelBase
   , ItestGnrcFieldParamDualObject
@@ -6225,6 +6853,7 @@ public class testGnrcFieldParamDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldParamDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldParamDual<TRef>
@@ -6233,6 +6862,7 @@ public class testRefGnrcFieldParamDual<TRef>
   public ItestRefGnrcFieldParamDualObject<TRef>? As_RefGnrcFieldParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldParamDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldParamDualObject<TRef>
@@ -6244,6 +6874,7 @@ public class testRefGnrcFieldParamDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldParamDual
   : GqlpModelBase
   , ItestAltGnrcFieldParamDual
@@ -6252,6 +6883,7 @@ public class testAltGnrcFieldParamDual
   public ItestAltGnrcFieldParamDualObject? As_AltGnrcFieldParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldParamDualObject
   : GqlpModelBase
   , ItestAltGnrcFieldParamDualObject
@@ -6266,6 +6898,7 @@ public class testAltGnrcFieldParamDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldParamInp
   : GqlpModelBase
   , ItestGnrcFieldParamInp
@@ -6273,6 +6906,7 @@ public class testGnrcFieldParamInp
   public ItestGnrcFieldParamInpObject? As_GnrcFieldParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldParamInpObject
   : GqlpModelBase
   , ItestGnrcFieldParamInpObject
@@ -6287,6 +6921,7 @@ public class testGnrcFieldParamInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldParamInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldParamInp<TRef>
@@ -6295,6 +6930,7 @@ public class testRefGnrcFieldParamInp<TRef>
   public ItestRefGnrcFieldParamInpObject<TRef>? As_RefGnrcFieldParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldParamInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldParamInpObject<TRef>
@@ -6306,6 +6942,7 @@ public class testRefGnrcFieldParamInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldParamInp
   : GqlpModelBase
   , ItestAltGnrcFieldParamInp
@@ -6314,6 +6951,7 @@ public class testAltGnrcFieldParamInp
   public ItestAltGnrcFieldParamInpObject? As_AltGnrcFieldParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldParamInpObject
   : GqlpModelBase
   , ItestAltGnrcFieldParamInpObject
@@ -6328,6 +6966,7 @@ public class testAltGnrcFieldParamInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldParamOutp
   : GqlpModelBase
   , ItestGnrcFieldParamOutp
@@ -6335,6 +6974,7 @@ public class testGnrcFieldParamOutp
   public ItestGnrcFieldParamOutpObject? As_GnrcFieldParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldParamOutpObject
   : GqlpModelBase
   , ItestGnrcFieldParamOutpObject
@@ -6349,6 +6989,7 @@ public class testGnrcFieldParamOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldParamOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldParamOutp<TRef>
@@ -6357,6 +6998,7 @@ public class testRefGnrcFieldParamOutp<TRef>
   public ItestRefGnrcFieldParamOutpObject<TRef>? As_RefGnrcFieldParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldParamOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldParamOutpObject<TRef>
@@ -6368,6 +7010,7 @@ public class testRefGnrcFieldParamOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldParamOutp
   : GqlpModelBase
   , ItestAltGnrcFieldParamOutp
@@ -6376,6 +7019,7 @@ public class testAltGnrcFieldParamOutp
   public ItestAltGnrcFieldParamOutpObject? As_AltGnrcFieldParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldParamOutpObject
   : GqlpModelBase
   , ItestAltGnrcFieldParamOutpObject
@@ -6390,6 +7034,7 @@ public class testAltGnrcFieldParamOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDual<TType>
   : GqlpModelBase
   , ItestGnrcPrntDual<TType>
@@ -6398,6 +7043,7 @@ public class testGnrcPrntDual<TType>
   public ItestGnrcPrntDualObject<TType>? As_GnrcPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualObject<TType>
   : GqlpModelBase
   , ItestGnrcPrntDualObject<TType>
@@ -6409,6 +7055,7 @@ public class testGnrcPrntDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntInp<TType>
   : GqlpModelBase
   , ItestGnrcPrntInp<TType>
@@ -6417,6 +7064,7 @@ public class testGnrcPrntInp<TType>
   public ItestGnrcPrntInpObject<TType>? As_GnrcPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntInpObject<TType>
   : GqlpModelBase
   , ItestGnrcPrntInpObject<TType>
@@ -6428,6 +7076,7 @@ public class testGnrcPrntInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntOutp<TType>
   : GqlpModelBase
   , ItestGnrcPrntOutp<TType>
@@ -6436,6 +7085,7 @@ public class testGnrcPrntOutp<TType>
   public ItestGnrcPrntOutpObject<TType>? As_GnrcPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntOutpObject<TType>
   : GqlpModelBase
   , ItestGnrcPrntOutpObject<TType>
@@ -6447,6 +7097,7 @@ public class testGnrcPrntOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntArgDual<TType>
   : testRefGnrcPrntArgDual<TType>
   , ItestGnrcPrntArgDual<TType>
@@ -6454,6 +7105,7 @@ public class testGnrcPrntArgDual<TType>
   public ItestGnrcPrntArgDualObject<TType>? As_GnrcPrntArgDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntArgDualObject<TType>
   : testRefGnrcPrntArgDualObject<TType>
   , ItestGnrcPrntArgDualObject<TType>
@@ -6465,6 +7117,7 @@ public class testGnrcPrntArgDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntArgDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntArgDual<TRef>
@@ -6473,6 +7126,7 @@ public class testRefGnrcPrntArgDual<TRef>
   public ItestRefGnrcPrntArgDualObject<TRef>? As_RefGnrcPrntArgDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntArgDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntArgDualObject<TRef>
@@ -6484,6 +7138,7 @@ public class testRefGnrcPrntArgDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntArgInp<TType>
   : testRefGnrcPrntArgInp<TType>
   , ItestGnrcPrntArgInp<TType>
@@ -6491,6 +7146,7 @@ public class testGnrcPrntArgInp<TType>
   public ItestGnrcPrntArgInpObject<TType>? As_GnrcPrntArgInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntArgInpObject<TType>
   : testRefGnrcPrntArgInpObject<TType>
   , ItestGnrcPrntArgInpObject<TType>
@@ -6502,6 +7158,7 @@ public class testGnrcPrntArgInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntArgInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntArgInp<TRef>
@@ -6510,6 +7167,7 @@ public class testRefGnrcPrntArgInp<TRef>
   public ItestRefGnrcPrntArgInpObject<TRef>? As_RefGnrcPrntArgInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntArgInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntArgInpObject<TRef>
@@ -6521,6 +7179,7 @@ public class testRefGnrcPrntArgInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntArgOutp<TType>
   : testRefGnrcPrntArgOutp<TType>
   , ItestGnrcPrntArgOutp<TType>
@@ -6528,6 +7187,7 @@ public class testGnrcPrntArgOutp<TType>
   public ItestGnrcPrntArgOutpObject<TType>? As_GnrcPrntArgOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntArgOutpObject<TType>
   : testRefGnrcPrntArgOutpObject<TType>
   , ItestGnrcPrntArgOutpObject<TType>
@@ -6539,6 +7199,7 @@ public class testGnrcPrntArgOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntArgOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntArgOutp<TRef>
@@ -6547,6 +7208,7 @@ public class testRefGnrcPrntArgOutp<TRef>
   public ItestRefGnrcPrntArgOutpObject<TRef>? As_RefGnrcPrntArgOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntArgOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntArgOutpObject<TRef>
@@ -6558,6 +7220,7 @@ public class testRefGnrcPrntArgOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDescrDual<TType>
   : GqlpModelBase
   , ItestGnrcPrntDescrDual<TType>
@@ -6566,6 +7229,7 @@ public class testGnrcPrntDescrDual<TType>
   public ItestGnrcPrntDescrDualObject<TType>? As_GnrcPrntDescrDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDescrDualObject<TType>
   : GqlpModelBase
   , ItestGnrcPrntDescrDualObject<TType>
@@ -6577,6 +7241,7 @@ public class testGnrcPrntDescrDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDescrInp<TType>
   : GqlpModelBase
   , ItestGnrcPrntDescrInp<TType>
@@ -6585,6 +7250,7 @@ public class testGnrcPrntDescrInp<TType>
   public ItestGnrcPrntDescrInpObject<TType>? As_GnrcPrntDescrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDescrInpObject<TType>
   : GqlpModelBase
   , ItestGnrcPrntDescrInpObject<TType>
@@ -6596,6 +7262,7 @@ public class testGnrcPrntDescrInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDescrOutp<TType>
   : GqlpModelBase
   , ItestGnrcPrntDescrOutp<TType>
@@ -6604,6 +7271,7 @@ public class testGnrcPrntDescrOutp<TType>
   public ItestGnrcPrntDescrOutpObject<TType>? As_GnrcPrntDescrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDescrOutpObject<TType>
   : GqlpModelBase
   , ItestGnrcPrntDescrOutpObject<TType>
@@ -6615,6 +7283,7 @@ public class testGnrcPrntDescrOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualDual
   : testRefGnrcPrntDualDual<ItestAltGnrcPrntDualDual>
   , ItestGnrcPrntDualDual
@@ -6622,6 +7291,7 @@ public class testGnrcPrntDualDual
   public ItestGnrcPrntDualDualObject? As_GnrcPrntDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualDualObject
   : testRefGnrcPrntDualDualObject<ItestAltGnrcPrntDualDual>
   , ItestGnrcPrntDualDualObject
@@ -6633,6 +7303,7 @@ public class testGnrcPrntDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualDual<TRef>
@@ -6641,6 +7312,7 @@ public class testRefGnrcPrntDualDual<TRef>
   public ItestRefGnrcPrntDualDualObject<TRef>? As_RefGnrcPrntDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualDualObject<TRef>
@@ -6652,6 +7324,7 @@ public class testRefGnrcPrntDualDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualDual
   : GqlpModelBase
   , ItestAltGnrcPrntDualDual
@@ -6660,6 +7333,7 @@ public class testAltGnrcPrntDualDual
   public ItestAltGnrcPrntDualDualObject? As_AltGnrcPrntDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualDualObject
   : GqlpModelBase
   , ItestAltGnrcPrntDualDualObject
@@ -6674,6 +7348,7 @@ public class testAltGnrcPrntDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualInp
   : testRefGnrcPrntDualInp<ItestAltGnrcPrntDualInp>
   , ItestGnrcPrntDualInp
@@ -6681,6 +7356,7 @@ public class testGnrcPrntDualInp
   public ItestGnrcPrntDualInpObject? As_GnrcPrntDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualInpObject
   : testRefGnrcPrntDualInpObject<ItestAltGnrcPrntDualInp>
   , ItestGnrcPrntDualInpObject
@@ -6692,6 +7368,7 @@ public class testGnrcPrntDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualInp<TRef>
@@ -6700,6 +7377,7 @@ public class testRefGnrcPrntDualInp<TRef>
   public ItestRefGnrcPrntDualInpObject<TRef>? As_RefGnrcPrntDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualInpObject<TRef>
@@ -6711,6 +7389,7 @@ public class testRefGnrcPrntDualInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualInp
   : GqlpModelBase
   , ItestAltGnrcPrntDualInp
@@ -6719,6 +7398,7 @@ public class testAltGnrcPrntDualInp
   public ItestAltGnrcPrntDualInpObject? As_AltGnrcPrntDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualInpObject
   : GqlpModelBase
   , ItestAltGnrcPrntDualInpObject
@@ -6733,6 +7413,7 @@ public class testAltGnrcPrntDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualOutp
   : testRefGnrcPrntDualOutp<ItestAltGnrcPrntDualOutp>
   , ItestGnrcPrntDualOutp
@@ -6740,6 +7421,7 @@ public class testGnrcPrntDualOutp
   public ItestGnrcPrntDualOutpObject? As_GnrcPrntDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualOutpObject
   : testRefGnrcPrntDualOutpObject<ItestAltGnrcPrntDualOutp>
   , ItestGnrcPrntDualOutpObject
@@ -6751,6 +7433,7 @@ public class testGnrcPrntDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualOutp<TRef>
@@ -6759,6 +7442,7 @@ public class testRefGnrcPrntDualOutp<TRef>
   public ItestRefGnrcPrntDualOutpObject<TRef>? As_RefGnrcPrntDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualOutpObject<TRef>
@@ -6770,6 +7454,7 @@ public class testRefGnrcPrntDualOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualOutp
   : GqlpModelBase
   , ItestAltGnrcPrntDualOutp
@@ -6778,6 +7463,7 @@ public class testAltGnrcPrntDualOutp
   public ItestAltGnrcPrntDualOutpObject? As_AltGnrcPrntDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualOutpObject
   : GqlpModelBase
   , ItestAltGnrcPrntDualOutpObject
@@ -6792,6 +7478,7 @@ public class testAltGnrcPrntDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualPrntDual
   : testRefGnrcPrntDualPrntDual<ItestAltGnrcPrntDualPrntDual>
   , ItestGnrcPrntDualPrntDual
@@ -6799,6 +7486,7 @@ public class testGnrcPrntDualPrntDual
   public ItestGnrcPrntDualPrntDualObject? As_GnrcPrntDualPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualPrntDualObject
   : testRefGnrcPrntDualPrntDualObject<ItestAltGnrcPrntDualPrntDual>
   , ItestGnrcPrntDualPrntDualObject
@@ -6810,6 +7498,7 @@ public class testGnrcPrntDualPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualPrntDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualPrntDual<TRef>
@@ -6818,6 +7507,7 @@ public class testRefGnrcPrntDualPrntDual<TRef>
   public ItestRefGnrcPrntDualPrntDualObject<TRef>? As_RefGnrcPrntDualPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualPrntDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualPrntDualObject<TRef>
@@ -6829,6 +7519,7 @@ public class testRefGnrcPrntDualPrntDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualPrntDual
   : GqlpModelBase
   , ItestAltGnrcPrntDualPrntDual
@@ -6837,6 +7528,7 @@ public class testAltGnrcPrntDualPrntDual
   public ItestAltGnrcPrntDualPrntDualObject? As_AltGnrcPrntDualPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualPrntDualObject
   : GqlpModelBase
   , ItestAltGnrcPrntDualPrntDualObject
@@ -6851,6 +7543,7 @@ public class testAltGnrcPrntDualPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualPrntInp
   : testRefGnrcPrntDualPrntInp<ItestAltGnrcPrntDualPrntInp>
   , ItestGnrcPrntDualPrntInp
@@ -6858,6 +7551,7 @@ public class testGnrcPrntDualPrntInp
   public ItestGnrcPrntDualPrntInpObject? As_GnrcPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualPrntInpObject
   : testRefGnrcPrntDualPrntInpObject<ItestAltGnrcPrntDualPrntInp>
   , ItestGnrcPrntDualPrntInpObject
@@ -6869,6 +7563,7 @@ public class testGnrcPrntDualPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualPrntInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualPrntInp<TRef>
@@ -6877,6 +7572,7 @@ public class testRefGnrcPrntDualPrntInp<TRef>
   public ItestRefGnrcPrntDualPrntInpObject<TRef>? As_RefGnrcPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualPrntInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualPrntInpObject<TRef>
@@ -6888,6 +7584,7 @@ public class testRefGnrcPrntDualPrntInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualPrntInp
   : GqlpModelBase
   , ItestAltGnrcPrntDualPrntInp
@@ -6896,6 +7593,7 @@ public class testAltGnrcPrntDualPrntInp
   public ItestAltGnrcPrntDualPrntInpObject? As_AltGnrcPrntDualPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualPrntInpObject
   : GqlpModelBase
   , ItestAltGnrcPrntDualPrntInpObject
@@ -6910,6 +7608,7 @@ public class testAltGnrcPrntDualPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualPrntOutp
   : testRefGnrcPrntDualPrntOutp<ItestAltGnrcPrntDualPrntOutp>
   , ItestGnrcPrntDualPrntOutp
@@ -6917,6 +7616,7 @@ public class testGnrcPrntDualPrntOutp
   public ItestGnrcPrntDualPrntOutpObject? As_GnrcPrntDualPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntDualPrntOutpObject
   : testRefGnrcPrntDualPrntOutpObject<ItestAltGnrcPrntDualPrntOutp>
   , ItestGnrcPrntDualPrntOutpObject
@@ -6928,6 +7628,7 @@ public class testGnrcPrntDualPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualPrntOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualPrntOutp<TRef>
@@ -6936,6 +7637,7 @@ public class testRefGnrcPrntDualPrntOutp<TRef>
   public ItestRefGnrcPrntDualPrntOutpObject<TRef>? As_RefGnrcPrntDualPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntDualPrntOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntDualPrntOutpObject<TRef>
@@ -6947,6 +7649,7 @@ public class testRefGnrcPrntDualPrntOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualPrntOutp
   : GqlpModelBase
   , ItestAltGnrcPrntDualPrntOutp
@@ -6955,6 +7658,7 @@ public class testAltGnrcPrntDualPrntOutp
   public ItestAltGnrcPrntDualPrntOutpObject? As_AltGnrcPrntDualPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntDualPrntOutpObject
   : GqlpModelBase
   , ItestAltGnrcPrntDualPrntOutpObject
@@ -6969,6 +7673,7 @@ public class testAltGnrcPrntDualPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumChildDual
   : testFieldGnrcPrntEnumChildDual<testParentGnrcPrntEnumChildDual>
   , ItestGnrcPrntEnumChildDual
@@ -6976,6 +7681,7 @@ public class testGnrcPrntEnumChildDual
   public ItestGnrcPrntEnumChildDualObject? As_GnrcPrntEnumChildDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumChildDualObject
   : testFieldGnrcPrntEnumChildDualObject<testParentGnrcPrntEnumChildDual>
   , ItestGnrcPrntEnumChildDualObject
@@ -6988,6 +7694,7 @@ public class testGnrcPrntEnumChildDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumChildDual<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumChildDual<TRef>
@@ -6995,6 +7702,7 @@ public class testFieldGnrcPrntEnumChildDual<TRef>
   public ItestFieldGnrcPrntEnumChildDualObject<TRef>? As_FieldGnrcPrntEnumChildDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumChildDualObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumChildDualObject<TRef>
@@ -7009,6 +7717,7 @@ public class testFieldGnrcPrntEnumChildDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumChildInp
   : testFieldGnrcPrntEnumChildInp<testParentGnrcPrntEnumChildInp>
   , ItestGnrcPrntEnumChildInp
@@ -7016,6 +7725,7 @@ public class testGnrcPrntEnumChildInp
   public ItestGnrcPrntEnumChildInpObject? As_GnrcPrntEnumChildInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumChildInpObject
   : testFieldGnrcPrntEnumChildInpObject<testParentGnrcPrntEnumChildInp>
   , ItestGnrcPrntEnumChildInpObject
@@ -7028,6 +7738,7 @@ public class testGnrcPrntEnumChildInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumChildInp<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumChildInp<TRef>
@@ -7035,6 +7746,7 @@ public class testFieldGnrcPrntEnumChildInp<TRef>
   public ItestFieldGnrcPrntEnumChildInpObject<TRef>? As_FieldGnrcPrntEnumChildInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumChildInpObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumChildInpObject<TRef>
@@ -7049,6 +7761,7 @@ public class testFieldGnrcPrntEnumChildInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumChildOutp
   : testFieldGnrcPrntEnumChildOutp<testParentGnrcPrntEnumChildOutp>
   , ItestGnrcPrntEnumChildOutp
@@ -7056,6 +7769,7 @@ public class testGnrcPrntEnumChildOutp
   public ItestGnrcPrntEnumChildOutpObject? As_GnrcPrntEnumChildOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumChildOutpObject
   : testFieldGnrcPrntEnumChildOutpObject<testParentGnrcPrntEnumChildOutp>
   , ItestGnrcPrntEnumChildOutpObject
@@ -7068,6 +7782,7 @@ public class testGnrcPrntEnumChildOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumChildOutp<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumChildOutp<TRef>
@@ -7075,6 +7790,7 @@ public class testFieldGnrcPrntEnumChildOutp<TRef>
   public ItestFieldGnrcPrntEnumChildOutpObject<TRef>? As_FieldGnrcPrntEnumChildOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumChildOutpObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumChildOutpObject<TRef>
@@ -7089,6 +7805,7 @@ public class testFieldGnrcPrntEnumChildOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumDomDual
   : testFieldGnrcPrntEnumDomDual<ItestDomGnrcPrntEnumDomDual>
   , ItestGnrcPrntEnumDomDual
@@ -7096,6 +7813,7 @@ public class testGnrcPrntEnumDomDual
   public ItestGnrcPrntEnumDomDualObject? As_GnrcPrntEnumDomDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumDomDualObject
   : testFieldGnrcPrntEnumDomDualObject<ItestDomGnrcPrntEnumDomDual>
   , ItestGnrcPrntEnumDomDualObject
@@ -7108,6 +7826,7 @@ public class testGnrcPrntEnumDomDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumDomDual<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumDomDual<TRef>
@@ -7115,6 +7834,7 @@ public class testFieldGnrcPrntEnumDomDual<TRef>
   public ItestFieldGnrcPrntEnumDomDualObject<TRef>? As_FieldGnrcPrntEnumDomDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumDomDualObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumDomDualObject<TRef>
@@ -7129,6 +7849,7 @@ public class testFieldGnrcPrntEnumDomDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomGnrcPrntEnumDomDual
   : GqlpDomainEnum
   , ItestDomGnrcPrntEnumDomDual
@@ -7136,6 +7857,7 @@ public class testDomGnrcPrntEnumDomDual
   public new testEnumGnrcPrntEnumDomDual? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumDomInp
   : testFieldGnrcPrntEnumDomInp<ItestDomGnrcPrntEnumDomInp>
   , ItestGnrcPrntEnumDomInp
@@ -7143,6 +7865,7 @@ public class testGnrcPrntEnumDomInp
   public ItestGnrcPrntEnumDomInpObject? As_GnrcPrntEnumDomInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumDomInpObject
   : testFieldGnrcPrntEnumDomInpObject<ItestDomGnrcPrntEnumDomInp>
   , ItestGnrcPrntEnumDomInpObject
@@ -7155,6 +7878,7 @@ public class testGnrcPrntEnumDomInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumDomInp<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumDomInp<TRef>
@@ -7162,6 +7886,7 @@ public class testFieldGnrcPrntEnumDomInp<TRef>
   public ItestFieldGnrcPrntEnumDomInpObject<TRef>? As_FieldGnrcPrntEnumDomInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumDomInpObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumDomInpObject<TRef>
@@ -7176,6 +7901,7 @@ public class testFieldGnrcPrntEnumDomInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomGnrcPrntEnumDomInp
   : GqlpDomainEnum
   , ItestDomGnrcPrntEnumDomInp
@@ -7183,6 +7909,7 @@ public class testDomGnrcPrntEnumDomInp
   public new testEnumGnrcPrntEnumDomInp? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumDomOutp
   : testFieldGnrcPrntEnumDomOutp<ItestDomGnrcPrntEnumDomOutp>
   , ItestGnrcPrntEnumDomOutp
@@ -7190,6 +7917,7 @@ public class testGnrcPrntEnumDomOutp
   public ItestGnrcPrntEnumDomOutpObject? As_GnrcPrntEnumDomOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumDomOutpObject
   : testFieldGnrcPrntEnumDomOutpObject<ItestDomGnrcPrntEnumDomOutp>
   , ItestGnrcPrntEnumDomOutpObject
@@ -7202,6 +7930,7 @@ public class testGnrcPrntEnumDomOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumDomOutp<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumDomOutp<TRef>
@@ -7209,6 +7938,7 @@ public class testFieldGnrcPrntEnumDomOutp<TRef>
   public ItestFieldGnrcPrntEnumDomOutpObject<TRef>? As_FieldGnrcPrntEnumDomOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumDomOutpObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumDomOutpObject<TRef>
@@ -7223,6 +7953,7 @@ public class testFieldGnrcPrntEnumDomOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomGnrcPrntEnumDomOutp
   : GqlpDomainEnum
   , ItestDomGnrcPrntEnumDomOutp
@@ -7230,6 +7961,7 @@ public class testDomGnrcPrntEnumDomOutp
   public new testEnumGnrcPrntEnumDomOutp? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumPrntDual
   : testFieldGnrcPrntEnumPrntDual<testEnumGnrcPrntEnumPrntDual>
   , ItestGnrcPrntEnumPrntDual
@@ -7237,6 +7969,7 @@ public class testGnrcPrntEnumPrntDual
   public ItestGnrcPrntEnumPrntDualObject? As_GnrcPrntEnumPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumPrntDualObject
   : testFieldGnrcPrntEnumPrntDualObject<testEnumGnrcPrntEnumPrntDual>
   , ItestGnrcPrntEnumPrntDualObject
@@ -7249,6 +7982,7 @@ public class testGnrcPrntEnumPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumPrntDual<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumPrntDual<TRef>
@@ -7256,6 +7990,7 @@ public class testFieldGnrcPrntEnumPrntDual<TRef>
   public ItestFieldGnrcPrntEnumPrntDualObject<TRef>? As_FieldGnrcPrntEnumPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumPrntDualObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumPrntDualObject<TRef>
@@ -7270,6 +8005,7 @@ public class testFieldGnrcPrntEnumPrntDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumPrntInp
   : testFieldGnrcPrntEnumPrntInp<testEnumGnrcPrntEnumPrntInp>
   , ItestGnrcPrntEnumPrntInp
@@ -7277,6 +8013,7 @@ public class testGnrcPrntEnumPrntInp
   public ItestGnrcPrntEnumPrntInpObject? As_GnrcPrntEnumPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumPrntInpObject
   : testFieldGnrcPrntEnumPrntInpObject<testEnumGnrcPrntEnumPrntInp>
   , ItestGnrcPrntEnumPrntInpObject
@@ -7289,6 +8026,7 @@ public class testGnrcPrntEnumPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumPrntInp<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumPrntInp<TRef>
@@ -7296,6 +8034,7 @@ public class testFieldGnrcPrntEnumPrntInp<TRef>
   public ItestFieldGnrcPrntEnumPrntInpObject<TRef>? As_FieldGnrcPrntEnumPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumPrntInpObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumPrntInpObject<TRef>
@@ -7310,6 +8049,7 @@ public class testFieldGnrcPrntEnumPrntInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumPrntOutp
   : testFieldGnrcPrntEnumPrntOutp<testEnumGnrcPrntEnumPrntOutp>
   , ItestGnrcPrntEnumPrntOutp
@@ -7317,6 +8057,7 @@ public class testGnrcPrntEnumPrntOutp
   public ItestGnrcPrntEnumPrntOutpObject? As_GnrcPrntEnumPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumPrntOutpObject
   : testFieldGnrcPrntEnumPrntOutpObject<testEnumGnrcPrntEnumPrntOutp>
   , ItestGnrcPrntEnumPrntOutpObject
@@ -7329,6 +8070,7 @@ public class testGnrcPrntEnumPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumPrntOutp<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumPrntOutp<TRef>
@@ -7336,6 +8078,7 @@ public class testFieldGnrcPrntEnumPrntOutp<TRef>
   public ItestFieldGnrcPrntEnumPrntOutpObject<TRef>? As_FieldGnrcPrntEnumPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumPrntOutpObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumPrntOutpObject<TRef>
@@ -7350,6 +8093,7 @@ public class testFieldGnrcPrntEnumPrntOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamDual
   : testRefGnrcPrntParamDual<ItestAltGnrcPrntParamDual>
   , ItestGnrcPrntParamDual
@@ -7357,6 +8101,7 @@ public class testGnrcPrntParamDual
   public ItestGnrcPrntParamDualObject? As_GnrcPrntParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamDualObject
   : testRefGnrcPrntParamDualObject<ItestAltGnrcPrntParamDual>
   , ItestGnrcPrntParamDualObject
@@ -7368,6 +8113,7 @@ public class testGnrcPrntParamDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamDual<TRef>
@@ -7376,6 +8122,7 @@ public class testRefGnrcPrntParamDual<TRef>
   public ItestRefGnrcPrntParamDualObject<TRef>? As_RefGnrcPrntParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamDualObject<TRef>
@@ -7387,6 +8134,7 @@ public class testRefGnrcPrntParamDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamDual
   : GqlpModelBase
   , ItestAltGnrcPrntParamDual
@@ -7395,6 +8143,7 @@ public class testAltGnrcPrntParamDual
   public ItestAltGnrcPrntParamDualObject? As_AltGnrcPrntParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamDualObject
   : GqlpModelBase
   , ItestAltGnrcPrntParamDualObject
@@ -7409,6 +8158,7 @@ public class testAltGnrcPrntParamDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamInp
   : testRefGnrcPrntParamInp<ItestAltGnrcPrntParamInp>
   , ItestGnrcPrntParamInp
@@ -7416,6 +8166,7 @@ public class testGnrcPrntParamInp
   public ItestGnrcPrntParamInpObject? As_GnrcPrntParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamInpObject
   : testRefGnrcPrntParamInpObject<ItestAltGnrcPrntParamInp>
   , ItestGnrcPrntParamInpObject
@@ -7427,6 +8178,7 @@ public class testGnrcPrntParamInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamInp<TRef>
@@ -7435,6 +8187,7 @@ public class testRefGnrcPrntParamInp<TRef>
   public ItestRefGnrcPrntParamInpObject<TRef>? As_RefGnrcPrntParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamInpObject<TRef>
@@ -7446,6 +8199,7 @@ public class testRefGnrcPrntParamInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamInp
   : GqlpModelBase
   , ItestAltGnrcPrntParamInp
@@ -7454,6 +8208,7 @@ public class testAltGnrcPrntParamInp
   public ItestAltGnrcPrntParamInpObject? As_AltGnrcPrntParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamInpObject
   : GqlpModelBase
   , ItestAltGnrcPrntParamInpObject
@@ -7468,6 +8223,7 @@ public class testAltGnrcPrntParamInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamOutp
   : testRefGnrcPrntParamOutp<ItestAltGnrcPrntParamOutp>
   , ItestGnrcPrntParamOutp
@@ -7475,6 +8231,7 @@ public class testGnrcPrntParamOutp
   public ItestGnrcPrntParamOutpObject? As_GnrcPrntParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamOutpObject
   : testRefGnrcPrntParamOutpObject<ItestAltGnrcPrntParamOutp>
   , ItestGnrcPrntParamOutpObject
@@ -7486,6 +8243,7 @@ public class testGnrcPrntParamOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamOutp<TRef>
@@ -7494,6 +8252,7 @@ public class testRefGnrcPrntParamOutp<TRef>
   public ItestRefGnrcPrntParamOutpObject<TRef>? As_RefGnrcPrntParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamOutpObject<TRef>
@@ -7505,6 +8264,7 @@ public class testRefGnrcPrntParamOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamOutp
   : GqlpModelBase
   , ItestAltGnrcPrntParamOutp
@@ -7513,6 +8273,7 @@ public class testAltGnrcPrntParamOutp
   public ItestAltGnrcPrntParamOutpObject? As_AltGnrcPrntParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamOutpObject
   : GqlpModelBase
   , ItestAltGnrcPrntParamOutpObject
@@ -7527,6 +8288,7 @@ public class testAltGnrcPrntParamOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamPrntDual
   : testRefGnrcPrntParamPrntDual<ItestAltGnrcPrntParamPrntDual>
   , ItestGnrcPrntParamPrntDual
@@ -7534,6 +8296,7 @@ public class testGnrcPrntParamPrntDual
   public ItestGnrcPrntParamPrntDualObject? As_GnrcPrntParamPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamPrntDualObject
   : testRefGnrcPrntParamPrntDualObject<ItestAltGnrcPrntParamPrntDual>
   , ItestGnrcPrntParamPrntDualObject
@@ -7545,6 +8308,7 @@ public class testGnrcPrntParamPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamPrntDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamPrntDual<TRef>
@@ -7553,6 +8317,7 @@ public class testRefGnrcPrntParamPrntDual<TRef>
   public ItestRefGnrcPrntParamPrntDualObject<TRef>? As_RefGnrcPrntParamPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamPrntDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamPrntDualObject<TRef>
@@ -7564,6 +8329,7 @@ public class testRefGnrcPrntParamPrntDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamPrntDual
   : GqlpModelBase
   , ItestAltGnrcPrntParamPrntDual
@@ -7572,6 +8338,7 @@ public class testAltGnrcPrntParamPrntDual
   public ItestAltGnrcPrntParamPrntDualObject? As_AltGnrcPrntParamPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamPrntDualObject
   : GqlpModelBase
   , ItestAltGnrcPrntParamPrntDualObject
@@ -7586,6 +8353,7 @@ public class testAltGnrcPrntParamPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamPrntInp
   : testRefGnrcPrntParamPrntInp<ItestAltGnrcPrntParamPrntInp>
   , ItestGnrcPrntParamPrntInp
@@ -7593,6 +8361,7 @@ public class testGnrcPrntParamPrntInp
   public ItestGnrcPrntParamPrntInpObject? As_GnrcPrntParamPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamPrntInpObject
   : testRefGnrcPrntParamPrntInpObject<ItestAltGnrcPrntParamPrntInp>
   , ItestGnrcPrntParamPrntInpObject
@@ -7604,6 +8373,7 @@ public class testGnrcPrntParamPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamPrntInp<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamPrntInp<TRef>
@@ -7612,6 +8382,7 @@ public class testRefGnrcPrntParamPrntInp<TRef>
   public ItestRefGnrcPrntParamPrntInpObject<TRef>? As_RefGnrcPrntParamPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamPrntInpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamPrntInpObject<TRef>
@@ -7623,6 +8394,7 @@ public class testRefGnrcPrntParamPrntInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamPrntInp
   : GqlpModelBase
   , ItestAltGnrcPrntParamPrntInp
@@ -7631,6 +8403,7 @@ public class testAltGnrcPrntParamPrntInp
   public ItestAltGnrcPrntParamPrntInpObject? As_AltGnrcPrntParamPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamPrntInpObject
   : GqlpModelBase
   , ItestAltGnrcPrntParamPrntInpObject
@@ -7645,6 +8418,7 @@ public class testAltGnrcPrntParamPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamPrntOutp
   : testRefGnrcPrntParamPrntOutp<ItestAltGnrcPrntParamPrntOutp>
   , ItestGnrcPrntParamPrntOutp
@@ -7652,6 +8426,7 @@ public class testGnrcPrntParamPrntOutp
   public ItestGnrcPrntParamPrntOutpObject? As_GnrcPrntParamPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntParamPrntOutpObject
   : testRefGnrcPrntParamPrntOutpObject<ItestAltGnrcPrntParamPrntOutp>
   , ItestGnrcPrntParamPrntOutpObject
@@ -7663,6 +8438,7 @@ public class testGnrcPrntParamPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamPrntOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamPrntOutp<TRef>
@@ -7671,6 +8447,7 @@ public class testRefGnrcPrntParamPrntOutp<TRef>
   public ItestRefGnrcPrntParamPrntOutpObject<TRef>? As_RefGnrcPrntParamPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcPrntParamPrntOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcPrntParamPrntOutpObject<TRef>
@@ -7682,6 +8459,7 @@ public class testRefGnrcPrntParamPrntOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamPrntOutp
   : GqlpModelBase
   , ItestAltGnrcPrntParamPrntOutp
@@ -7690,6 +8468,7 @@ public class testAltGnrcPrntParamPrntOutp
   public ItestAltGnrcPrntParamPrntOutpObject? As_AltGnrcPrntParamPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcPrntParamPrntOutpObject
   : GqlpModelBase
   , ItestAltGnrcPrntParamPrntOutpObject
@@ -7704,6 +8483,7 @@ public class testAltGnrcPrntParamPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntSmplEnumDual
   : testFieldGnrcPrntSmplEnumDual<testEnumGnrcPrntSmplEnumDual>
   , ItestGnrcPrntSmplEnumDual
@@ -7711,6 +8491,7 @@ public class testGnrcPrntSmplEnumDual
   public ItestGnrcPrntSmplEnumDualObject? As_GnrcPrntSmplEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntSmplEnumDualObject
   : testFieldGnrcPrntSmplEnumDualObject<testEnumGnrcPrntSmplEnumDual>
   , ItestGnrcPrntSmplEnumDualObject
@@ -7723,6 +8504,7 @@ public class testGnrcPrntSmplEnumDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntSmplEnumDual<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntSmplEnumDual<TRef>
@@ -7730,6 +8512,7 @@ public class testFieldGnrcPrntSmplEnumDual<TRef>
   public ItestFieldGnrcPrntSmplEnumDualObject<TRef>? As_FieldGnrcPrntSmplEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntSmplEnumDualObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntSmplEnumDualObject<TRef>
@@ -7744,6 +8527,7 @@ public class testFieldGnrcPrntSmplEnumDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntSmplEnumInp
   : testFieldGnrcPrntSmplEnumInp<testEnumGnrcPrntSmplEnumInp>
   , ItestGnrcPrntSmplEnumInp
@@ -7751,6 +8535,7 @@ public class testGnrcPrntSmplEnumInp
   public ItestGnrcPrntSmplEnumInpObject? As_GnrcPrntSmplEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntSmplEnumInpObject
   : testFieldGnrcPrntSmplEnumInpObject<testEnumGnrcPrntSmplEnumInp>
   , ItestGnrcPrntSmplEnumInpObject
@@ -7763,6 +8548,7 @@ public class testGnrcPrntSmplEnumInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntSmplEnumInp<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntSmplEnumInp<TRef>
@@ -7770,6 +8556,7 @@ public class testFieldGnrcPrntSmplEnumInp<TRef>
   public ItestFieldGnrcPrntSmplEnumInpObject<TRef>? As_FieldGnrcPrntSmplEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntSmplEnumInpObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntSmplEnumInpObject<TRef>
@@ -7784,6 +8571,7 @@ public class testFieldGnrcPrntSmplEnumInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntSmplEnumOutp
   : testFieldGnrcPrntSmplEnumOutp<testEnumGnrcPrntSmplEnumOutp>
   , ItestGnrcPrntSmplEnumOutp
@@ -7791,6 +8579,7 @@ public class testGnrcPrntSmplEnumOutp
   public ItestGnrcPrntSmplEnumOutpObject? As_GnrcPrntSmplEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntSmplEnumOutpObject
   : testFieldGnrcPrntSmplEnumOutpObject<testEnumGnrcPrntSmplEnumOutp>
   , ItestGnrcPrntSmplEnumOutpObject
@@ -7803,6 +8592,7 @@ public class testGnrcPrntSmplEnumOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntSmplEnumOutp<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntSmplEnumOutp<TRef>
@@ -7810,6 +8600,7 @@ public class testFieldGnrcPrntSmplEnumOutp<TRef>
   public ItestFieldGnrcPrntSmplEnumOutpObject<TRef>? As_FieldGnrcPrntSmplEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntSmplEnumOutpObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntSmplEnumOutpObject<TRef>
@@ -7824,6 +8615,7 @@ public class testFieldGnrcPrntSmplEnumOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntStrDomDual
   : testFieldGnrcPrntStrDomDual<ItestDomGnrcPrntStrDomDual>
   , ItestGnrcPrntStrDomDual
@@ -7831,6 +8623,7 @@ public class testGnrcPrntStrDomDual
   public ItestGnrcPrntStrDomDualObject? As_GnrcPrntStrDomDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntStrDomDualObject
   : testFieldGnrcPrntStrDomDualObject<ItestDomGnrcPrntStrDomDual>
   , ItestGnrcPrntStrDomDualObject
@@ -7843,6 +8636,7 @@ public class testGnrcPrntStrDomDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntStrDomDual<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntStrDomDual<TRef>
@@ -7850,6 +8644,7 @@ public class testFieldGnrcPrntStrDomDual<TRef>
   public ItestFieldGnrcPrntStrDomDualObject<TRef>? As_FieldGnrcPrntStrDomDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntStrDomDualObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntStrDomDualObject<TRef>
@@ -7864,12 +8659,14 @@ public class testFieldGnrcPrntStrDomDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomGnrcPrntStrDomDual
   : GqlpDomainString
   , ItestDomGnrcPrntStrDomDual
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntStrDomInp
   : testFieldGnrcPrntStrDomInp<ItestDomGnrcPrntStrDomInp>
   , ItestGnrcPrntStrDomInp
@@ -7877,6 +8674,7 @@ public class testGnrcPrntStrDomInp
   public ItestGnrcPrntStrDomInpObject? As_GnrcPrntStrDomInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntStrDomInpObject
   : testFieldGnrcPrntStrDomInpObject<ItestDomGnrcPrntStrDomInp>
   , ItestGnrcPrntStrDomInpObject
@@ -7889,6 +8687,7 @@ public class testGnrcPrntStrDomInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntStrDomInp<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntStrDomInp<TRef>
@@ -7896,6 +8695,7 @@ public class testFieldGnrcPrntStrDomInp<TRef>
   public ItestFieldGnrcPrntStrDomInpObject<TRef>? As_FieldGnrcPrntStrDomInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntStrDomInpObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntStrDomInpObject<TRef>
@@ -7910,12 +8710,14 @@ public class testFieldGnrcPrntStrDomInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomGnrcPrntStrDomInp
   : GqlpDomainString
   , ItestDomGnrcPrntStrDomInp
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntStrDomOutp
   : testFieldGnrcPrntStrDomOutp<ItestDomGnrcPrntStrDomOutp>
   , ItestGnrcPrntStrDomOutp
@@ -7923,6 +8725,7 @@ public class testGnrcPrntStrDomOutp
   public ItestGnrcPrntStrDomOutpObject? As_GnrcPrntStrDomOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntStrDomOutpObject
   : testFieldGnrcPrntStrDomOutpObject<ItestDomGnrcPrntStrDomOutp>
   , ItestGnrcPrntStrDomOutpObject
@@ -7935,6 +8738,7 @@ public class testGnrcPrntStrDomOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntStrDomOutp<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntStrDomOutp<TRef>
@@ -7942,6 +8746,7 @@ public class testFieldGnrcPrntStrDomOutp<TRef>
   public ItestFieldGnrcPrntStrDomOutpObject<TRef>? As_FieldGnrcPrntStrDomOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntStrDomOutpObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntStrDomOutpObject<TRef>
@@ -7956,12 +8761,14 @@ public class testFieldGnrcPrntStrDomOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomGnrcPrntStrDomOutp
   : GqlpDomainString
   , ItestDomGnrcPrntStrDomOutp
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcValueDual
   : GqlpModelBase
   , ItestGnrcValueDual
@@ -7970,6 +8777,7 @@ public class testGnrcValueDual
   public ItestGnrcValueDualObject? As_GnrcValueDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcValueDualObject
   : GqlpModelBase
   , ItestGnrcValueDualObject
@@ -7981,6 +8789,7 @@ public class testGnrcValueDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcValueDual<TType>
   : GqlpModelBase
   , ItestRefGnrcValueDual<TType>
@@ -7988,6 +8797,7 @@ public class testRefGnrcValueDual<TType>
   public ItestRefGnrcValueDualObject<TType>? As_RefGnrcValueDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcValueDualObject<TType>
   : GqlpModelBase
   , ItestRefGnrcValueDualObject<TType>
@@ -8002,6 +8812,7 @@ public class testRefGnrcValueDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcValueInp
   : GqlpModelBase
   , ItestGnrcValueInp
@@ -8010,6 +8821,7 @@ public class testGnrcValueInp
   public ItestGnrcValueInpObject? As_GnrcValueInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcValueInpObject
   : GqlpModelBase
   , ItestGnrcValueInpObject
@@ -8021,6 +8833,7 @@ public class testGnrcValueInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcValueInp<TType>
   : GqlpModelBase
   , ItestRefGnrcValueInp<TType>
@@ -8028,6 +8841,7 @@ public class testRefGnrcValueInp<TType>
   public ItestRefGnrcValueInpObject<TType>? As_RefGnrcValueInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcValueInpObject<TType>
   : GqlpModelBase
   , ItestRefGnrcValueInpObject<TType>
@@ -8042,6 +8856,7 @@ public class testRefGnrcValueInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcValueOutp
   : GqlpModelBase
   , ItestGnrcValueOutp
@@ -8050,6 +8865,7 @@ public class testGnrcValueOutp
   public ItestGnrcValueOutpObject? As_GnrcValueOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcValueOutpObject
   : GqlpModelBase
   , ItestGnrcValueOutpObject
@@ -8061,6 +8877,7 @@ public class testGnrcValueOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcValueOutp<TType>
   : GqlpModelBase
   , ItestRefGnrcValueOutp<TType>
@@ -8068,6 +8885,7 @@ public class testRefGnrcValueOutp<TType>
   public ItestRefGnrcValueOutpObject<TType>? As_RefGnrcValueOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcValueOutpObject<TType>
   : GqlpModelBase
   , ItestRefGnrcValueOutpObject<TType>
@@ -8082,6 +8900,7 @@ public class testRefGnrcValueOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldDescrNmbr
   : GqlpModelBase
   , ItestInpFieldDescrNmbr
@@ -8089,6 +8908,7 @@ public class testInpFieldDescrNmbr
   public ItestInpFieldDescrNmbrObject? As_InpFieldDescrNmbr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldDescrNmbrObject
   : GqlpModelBase
   , ItestInpFieldDescrNmbrObject
@@ -8103,6 +8923,7 @@ public class testInpFieldDescrNmbrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldEnum
   : GqlpModelBase
   , ItestInpFieldEnum
@@ -8110,6 +8931,7 @@ public class testInpFieldEnum
   public ItestInpFieldEnumObject? As_InpFieldEnum { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldEnumObject
   : GqlpModelBase
   , ItestInpFieldEnumObject
@@ -8124,6 +8946,7 @@ public class testInpFieldEnumObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldNull
   : GqlpModelBase
   , ItestInpFieldNull
@@ -8131,6 +8954,7 @@ public class testInpFieldNull
   public ItestInpFieldNullObject? As_InpFieldNull { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldNullObject
   : GqlpModelBase
   , ItestInpFieldNullObject
@@ -8143,6 +8967,7 @@ public class testInpFieldNullObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldInpFieldNull
   : GqlpModelBase
   , ItestFldInpFieldNull
@@ -8150,6 +8975,7 @@ public class testFldInpFieldNull
   public ItestFldInpFieldNullObject? As_FldInpFieldNull { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldInpFieldNullObject
   : GqlpModelBase
   , ItestFldInpFieldNullObject
@@ -8161,6 +8987,7 @@ public class testFldInpFieldNullObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldNmbr
   : GqlpModelBase
   , ItestInpFieldNmbr
@@ -8168,6 +8995,7 @@ public class testInpFieldNmbr
   public ItestInpFieldNmbrObject? As_InpFieldNmbr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldNmbrObject
   : GqlpModelBase
   , ItestInpFieldNmbrObject
@@ -8182,6 +9010,7 @@ public class testInpFieldNmbrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldNmbrDescr
   : GqlpModelBase
   , ItestInpFieldNmbrDescr
@@ -8189,6 +9018,7 @@ public class testInpFieldNmbrDescr
   public ItestInpFieldNmbrDescrObject? As_InpFieldNmbrDescr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldNmbrDescrObject
   : GqlpModelBase
   , ItestInpFieldNmbrDescrObject
@@ -8203,6 +9033,7 @@ public class testInpFieldNmbrDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldStr
   : GqlpModelBase
   , ItestInpFieldStr
@@ -8210,6 +9041,7 @@ public class testInpFieldStr
   public ItestInpFieldStrObject? As_InpFieldStr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInpFieldStrObject
   : GqlpModelBase
   , ItestInpFieldStrObject
@@ -8224,6 +9056,7 @@ public class testInpFieldStrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpDescrParam
   : GqlpModelBase
   , ItestOutpDescrParam
@@ -8231,6 +9064,7 @@ public class testOutpDescrParam
   public ItestOutpDescrParamObject? As_OutpDescrParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpDescrParamObject
   : GqlpModelBase
   , ItestOutpDescrParamObject
@@ -8246,6 +9080,7 @@ public class testOutpDescrParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpDescrParam
   : GqlpModelBase
   , ItestFldOutpDescrParam
@@ -8253,6 +9088,7 @@ public class testFldOutpDescrParam
   public ItestFldOutpDescrParamObject? As_FldOutpDescrParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpDescrParamObject
   : GqlpModelBase
   , ItestFldOutpDescrParamObject
@@ -8264,6 +9100,7 @@ public class testFldOutpDescrParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpDescrParam
   : GqlpModelBase
   , ItestInOutpDescrParam
@@ -8272,6 +9109,7 @@ public class testInOutpDescrParam
   public ItestInOutpDescrParamObject? As_InOutpDescrParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpDescrParamObject
   : GqlpModelBase
   , ItestInOutpDescrParamObject
@@ -8286,6 +9124,7 @@ public class testInOutpDescrParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpParam
   : GqlpModelBase
   , ItestOutpParam
@@ -8293,6 +9132,7 @@ public class testOutpParam
   public ItestOutpParamObject? As_OutpParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpParamObject
   : GqlpModelBase
   , ItestOutpParamObject
@@ -8308,6 +9148,7 @@ public class testOutpParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpParam
   : GqlpModelBase
   , ItestFldOutpParam
@@ -8315,6 +9156,7 @@ public class testFldOutpParam
   public ItestFldOutpParamObject? As_FldOutpParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpParamObject
   : GqlpModelBase
   , ItestFldOutpParamObject
@@ -8326,6 +9168,7 @@ public class testFldOutpParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpParam
   : GqlpModelBase
   , ItestInOutpParam
@@ -8334,6 +9177,7 @@ public class testInOutpParam
   public ItestInOutpParamObject? As_InOutpParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpParamObject
   : GqlpModelBase
   , ItestInOutpParamObject
@@ -8348,6 +9192,7 @@ public class testInOutpParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpParamDescr
   : GqlpModelBase
   , ItestOutpParamDescr
@@ -8355,6 +9200,7 @@ public class testOutpParamDescr
   public ItestOutpParamDescrObject? As_OutpParamDescr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpParamDescrObject
   : GqlpModelBase
   , ItestOutpParamDescrObject
@@ -8370,6 +9216,7 @@ public class testOutpParamDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpParamDescr
   : GqlpModelBase
   , ItestFldOutpParamDescr
@@ -8377,6 +9224,7 @@ public class testFldOutpParamDescr
   public ItestFldOutpParamDescrObject? As_FldOutpParamDescr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpParamDescrObject
   : GqlpModelBase
   , ItestFldOutpParamDescrObject
@@ -8388,6 +9236,7 @@ public class testFldOutpParamDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpParamDescr
   : GqlpModelBase
   , ItestInOutpParamDescr
@@ -8396,6 +9245,7 @@ public class testInOutpParamDescr
   public ItestInOutpParamDescrObject? As_InOutpParamDescr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpParamDescrObject
   : GqlpModelBase
   , ItestInOutpParamDescrObject
@@ -8410,6 +9260,7 @@ public class testInOutpParamDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpParamModDmn
   : GqlpModelBase
   , ItestOutpParamModDmn
@@ -8417,6 +9268,7 @@ public class testOutpParamModDmn
   public ItestOutpParamModDmnObject? As_OutpParamModDmn { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpParamModDmnObject
   : GqlpModelBase
   , ItestOutpParamModDmnObject
@@ -8432,6 +9284,7 @@ public class testOutpParamModDmnObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpParamModDmn
   : GqlpModelBase
   , ItestInOutpParamModDmn
@@ -8440,6 +9293,7 @@ public class testInOutpParamModDmn
   public ItestInOutpParamModDmnObject? As_InOutpParamModDmn { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpParamModDmnObject
   : GqlpModelBase
   , ItestInOutpParamModDmnObject
@@ -8454,12 +9308,14 @@ public class testInOutpParamModDmnObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomOutpParamModDmn
   : GqlpDomainNumber
   , ItestDomOutpParamModDmn
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpParamModParam<TMod>
   : GqlpModelBase
   , ItestOutpParamModParam<TMod>
@@ -8467,6 +9323,7 @@ public class testOutpParamModParam<TMod>
   public ItestOutpParamModParamObject<TMod>? As_OutpParamModParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpParamModParamObject<TMod>
   : GqlpModelBase
   , ItestOutpParamModParamObject<TMod>
@@ -8482,6 +9339,7 @@ public class testOutpParamModParamObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpParamModParam
   : GqlpModelBase
   , ItestInOutpParamModParam
@@ -8490,6 +9348,7 @@ public class testInOutpParamModParam
   public ItestInOutpParamModParamObject? As_InOutpParamModParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpParamModParamObject
   : GqlpModelBase
   , ItestInOutpParamModParamObject
@@ -8504,12 +9363,14 @@ public class testInOutpParamModParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomOutpParamModParam
   : GqlpDomainNumber
   , ItestDomOutpParamModParam
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpParamTypeDescr
   : GqlpModelBase
   , ItestOutpParamTypeDescr
@@ -8517,6 +9378,7 @@ public class testOutpParamTypeDescr
   public ItestOutpParamTypeDescrObject? As_OutpParamTypeDescr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpParamTypeDescrObject
   : GqlpModelBase
   , ItestOutpParamTypeDescrObject
@@ -8532,6 +9394,7 @@ public class testOutpParamTypeDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpParamTypeDescr
   : GqlpModelBase
   , ItestFldOutpParamTypeDescr
@@ -8539,6 +9402,7 @@ public class testFldOutpParamTypeDescr
   public ItestFldOutpParamTypeDescrObject? As_FldOutpParamTypeDescr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpParamTypeDescrObject
   : GqlpModelBase
   , ItestFldOutpParamTypeDescrObject
@@ -8550,6 +9414,7 @@ public class testFldOutpParamTypeDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpParamTypeDescr
   : GqlpModelBase
   , ItestInOutpParamTypeDescr
@@ -8558,6 +9423,7 @@ public class testInOutpParamTypeDescr
   public ItestInOutpParamTypeDescrObject? As_InOutpParamTypeDescr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpParamTypeDescrObject
   : GqlpModelBase
   , ItestInOutpParamTypeDescrObject
@@ -8572,6 +9438,7 @@ public class testInOutpParamTypeDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpPrntGnrc
   : GqlpModelBase
   , ItestOutpPrntGnrc
@@ -8580,6 +9447,7 @@ public class testOutpPrntGnrc
   public ItestOutpPrntGnrcObject? As_OutpPrntGnrc { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpPrntGnrcObject
   : GqlpModelBase
   , ItestOutpPrntGnrcObject
@@ -8591,6 +9459,7 @@ public class testOutpPrntGnrcObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefOutpPrntGnrc<TType>
   : GqlpModelBase
   , ItestRefOutpPrntGnrc<TType>
@@ -8598,6 +9467,7 @@ public class testRefOutpPrntGnrc<TType>
   public ItestRefOutpPrntGnrcObject<TType>? As_RefOutpPrntGnrc { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefOutpPrntGnrcObject<TType>
   : GqlpModelBase
   , ItestRefOutpPrntGnrcObject<TType>
@@ -8612,6 +9482,7 @@ public class testRefOutpPrntGnrcObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpPrntParam
   : testPrntOutpPrntParam
   , ItestOutpPrntParam
@@ -8619,6 +9490,7 @@ public class testOutpPrntParam
   public ItestOutpPrntParamObject? As_OutpPrntParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpPrntParamObject
   : testPrntOutpPrntParamObject
   , ItestOutpPrntParamObject
@@ -8634,6 +9506,7 @@ public class testOutpPrntParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntOutpPrntParam
   : GqlpModelBase
   , ItestPrntOutpPrntParam
@@ -8641,6 +9514,7 @@ public class testPrntOutpPrntParam
   public ItestPrntOutpPrntParamObject? As_PrntOutpPrntParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntOutpPrntParamObject
   : GqlpModelBase
   , ItestPrntOutpPrntParamObject
@@ -8656,6 +9530,7 @@ public class testPrntOutpPrntParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpPrntParam
   : GqlpModelBase
   , ItestFldOutpPrntParam
@@ -8663,6 +9538,7 @@ public class testFldOutpPrntParam
   public ItestFldOutpPrntParamObject? As_FldOutpPrntParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpPrntParamObject
   : GqlpModelBase
   , ItestFldOutpPrntParamObject
@@ -8674,6 +9550,7 @@ public class testFldOutpPrntParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpPrntParam
   : GqlpModelBase
   , ItestInOutpPrntParam
@@ -8682,6 +9559,7 @@ public class testInOutpPrntParam
   public ItestInOutpPrntParamObject? As_InOutpPrntParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpPrntParamObject
   : GqlpModelBase
   , ItestInOutpPrntParamObject
@@ -8696,6 +9574,7 @@ public class testInOutpPrntParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntOutpPrntParamIn
   : GqlpModelBase
   , ItestPrntOutpPrntParamIn
@@ -8704,6 +9583,7 @@ public class testPrntOutpPrntParamIn
   public ItestPrntOutpPrntParamInObject? As_PrntOutpPrntParamIn { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntOutpPrntParamInObject
   : GqlpModelBase
   , ItestPrntOutpPrntParamInObject
@@ -8718,6 +9598,7 @@ public class testPrntOutpPrntParamInObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDual
   : testRefPrntDual
   , ItestPrntDual
@@ -8725,6 +9606,7 @@ public class testPrntDual
   public ItestPrntDualObject? As_PrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDualObject
   : testRefPrntDualObject
   , ItestPrntDualObject
@@ -8737,6 +9619,7 @@ public class testPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDual
   : GqlpModelBase
   , ItestRefPrntDual
@@ -8745,6 +9628,7 @@ public class testRefPrntDual
   public ItestRefPrntDualObject? As_RefPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDualObject
   : GqlpModelBase
   , ItestRefPrntDualObject
@@ -8759,6 +9643,7 @@ public class testRefPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntInp
   : testRefPrntInp
   , ItestPrntInp
@@ -8766,6 +9651,7 @@ public class testPrntInp
   public ItestPrntInpObject? As_PrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntInpObject
   : testRefPrntInpObject
   , ItestPrntInpObject
@@ -8778,6 +9664,7 @@ public class testPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntInp
   : GqlpModelBase
   , ItestRefPrntInp
@@ -8786,6 +9673,7 @@ public class testRefPrntInp
   public ItestRefPrntInpObject? As_RefPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntInpObject
   : GqlpModelBase
   , ItestRefPrntInpObject
@@ -8800,6 +9688,7 @@ public class testRefPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntOutp
   : testRefPrntOutp
   , ItestPrntOutp
@@ -8807,6 +9696,7 @@ public class testPrntOutp
   public ItestPrntOutpObject? As_PrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntOutpObject
   : testRefPrntOutpObject
   , ItestPrntOutpObject
@@ -8819,6 +9709,7 @@ public class testPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntOutp
   : GqlpModelBase
   , ItestRefPrntOutp
@@ -8827,6 +9718,7 @@ public class testRefPrntOutp
   public ItestRefPrntOutpObject? As_RefPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntOutpObject
   : GqlpModelBase
   , ItestRefPrntOutpObject
@@ -8841,6 +9733,7 @@ public class testRefPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntAltDual
   : testRefPrntAltDual
   , ItestPrntAltDual
@@ -8849,6 +9742,7 @@ public class testPrntAltDual
   public ItestPrntAltDualObject? As_PrntAltDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntAltDualObject
   : testRefPrntAltDualObject
   , ItestPrntAltDualObject
@@ -8861,6 +9755,7 @@ public class testPrntAltDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntAltDual
   : GqlpModelBase
   , ItestRefPrntAltDual
@@ -8869,6 +9764,7 @@ public class testRefPrntAltDual
   public ItestRefPrntAltDualObject? As_RefPrntAltDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntAltDualObject
   : GqlpModelBase
   , ItestRefPrntAltDualObject
@@ -8883,6 +9779,7 @@ public class testRefPrntAltDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntAltInp
   : testRefPrntAltInp
   , ItestPrntAltInp
@@ -8891,6 +9788,7 @@ public class testPrntAltInp
   public ItestPrntAltInpObject? As_PrntAltInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntAltInpObject
   : testRefPrntAltInpObject
   , ItestPrntAltInpObject
@@ -8903,6 +9801,7 @@ public class testPrntAltInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntAltInp
   : GqlpModelBase
   , ItestRefPrntAltInp
@@ -8911,6 +9810,7 @@ public class testRefPrntAltInp
   public ItestRefPrntAltInpObject? As_RefPrntAltInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntAltInpObject
   : GqlpModelBase
   , ItestRefPrntAltInpObject
@@ -8925,6 +9825,7 @@ public class testRefPrntAltInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntAltOutp
   : testRefPrntAltOutp
   , ItestPrntAltOutp
@@ -8933,6 +9834,7 @@ public class testPrntAltOutp
   public ItestPrntAltOutpObject? As_PrntAltOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntAltOutpObject
   : testRefPrntAltOutpObject
   , ItestPrntAltOutpObject
@@ -8945,6 +9847,7 @@ public class testPrntAltOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntAltOutp
   : GqlpModelBase
   , ItestRefPrntAltOutp
@@ -8953,6 +9856,7 @@ public class testRefPrntAltOutp
   public ItestRefPrntAltOutpObject? As_RefPrntAltOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntAltOutpObject
   : GqlpModelBase
   , ItestRefPrntAltOutpObject
@@ -8967,6 +9871,7 @@ public class testRefPrntAltOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDescrDual
   : testRefPrntDescrDual
   , ItestPrntDescrDual
@@ -8974,6 +9879,7 @@ public class testPrntDescrDual
   public ItestPrntDescrDualObject? As_PrntDescrDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDescrDualObject
   : testRefPrntDescrDualObject
   , ItestPrntDescrDualObject
@@ -8986,6 +9892,7 @@ public class testPrntDescrDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDescrDual
   : GqlpModelBase
   , ItestRefPrntDescrDual
@@ -8994,6 +9901,7 @@ public class testRefPrntDescrDual
   public ItestRefPrntDescrDualObject? As_RefPrntDescrDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDescrDualObject
   : GqlpModelBase
   , ItestRefPrntDescrDualObject
@@ -9008,6 +9916,7 @@ public class testRefPrntDescrDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDescrInp
   : testRefPrntDescrInp
   , ItestPrntDescrInp
@@ -9015,6 +9924,7 @@ public class testPrntDescrInp
   public ItestPrntDescrInpObject? As_PrntDescrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDescrInpObject
   : testRefPrntDescrInpObject
   , ItestPrntDescrInpObject
@@ -9027,6 +9937,7 @@ public class testPrntDescrInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDescrInp
   : GqlpModelBase
   , ItestRefPrntDescrInp
@@ -9035,6 +9946,7 @@ public class testRefPrntDescrInp
   public ItestRefPrntDescrInpObject? As_RefPrntDescrInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDescrInpObject
   : GqlpModelBase
   , ItestRefPrntDescrInpObject
@@ -9049,6 +9961,7 @@ public class testRefPrntDescrInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDescrOutp
   : testRefPrntDescrOutp
   , ItestPrntDescrOutp
@@ -9056,6 +9969,7 @@ public class testPrntDescrOutp
   public ItestPrntDescrOutpObject? As_PrntDescrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDescrOutpObject
   : testRefPrntDescrOutpObject
   , ItestPrntDescrOutpObject
@@ -9068,6 +9982,7 @@ public class testPrntDescrOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDescrOutp
   : GqlpModelBase
   , ItestRefPrntDescrOutp
@@ -9076,6 +9991,7 @@ public class testRefPrntDescrOutp
   public ItestRefPrntDescrOutpObject? As_RefPrntDescrOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDescrOutpObject
   : GqlpModelBase
   , ItestRefPrntDescrOutpObject
@@ -9090,6 +10006,7 @@ public class testRefPrntDescrOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDualDual
   : testRefPrntDualDual
   , ItestPrntDualDual
@@ -9097,6 +10014,7 @@ public class testPrntDualDual
   public ItestPrntDualDualObject? As_PrntDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDualDualObject
   : testRefPrntDualDualObject
   , ItestPrntDualDualObject
@@ -9109,6 +10027,7 @@ public class testPrntDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDualDual
   : GqlpModelBase
   , ItestRefPrntDualDual
@@ -9117,6 +10036,7 @@ public class testRefPrntDualDual
   public ItestRefPrntDualDualObject? As_RefPrntDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDualDualObject
   : GqlpModelBase
   , ItestRefPrntDualDualObject
@@ -9131,6 +10051,7 @@ public class testRefPrntDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDualInp
   : testRefPrntDualInp
   , ItestPrntDualInp
@@ -9138,6 +10059,7 @@ public class testPrntDualInp
   public ItestPrntDualInpObject? As_PrntDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDualInpObject
   : testRefPrntDualInpObject
   , ItestPrntDualInpObject
@@ -9150,6 +10072,7 @@ public class testPrntDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDualInp
   : GqlpModelBase
   , ItestRefPrntDualInp
@@ -9158,6 +10081,7 @@ public class testRefPrntDualInp
   public ItestRefPrntDualInpObject? As_RefPrntDualInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDualInpObject
   : GqlpModelBase
   , ItestRefPrntDualInpObject
@@ -9172,6 +10096,7 @@ public class testRefPrntDualInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDualOutp
   : testRefPrntDualOutp
   , ItestPrntDualOutp
@@ -9179,6 +10104,7 @@ public class testPrntDualOutp
   public ItestPrntDualOutpObject? As_PrntDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDualOutpObject
   : testRefPrntDualOutpObject
   , ItestPrntDualOutpObject
@@ -9191,6 +10117,7 @@ public class testPrntDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDualOutp
   : GqlpModelBase
   , ItestRefPrntDualOutp
@@ -9199,6 +10126,7 @@ public class testRefPrntDualOutp
   public ItestRefPrntDualOutpObject? As_RefPrntDualOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntDualOutpObject
   : GqlpModelBase
   , ItestRefPrntDualOutpObject
@@ -9213,6 +10141,7 @@ public class testRefPrntDualOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntFieldDual
   : testRefPrntFieldDual
   , ItestPrntFieldDual
@@ -9220,6 +10149,7 @@ public class testPrntFieldDual
   public ItestPrntFieldDualObject? As_PrntFieldDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntFieldDualObject
   : testRefPrntFieldDualObject
   , ItestPrntFieldDualObject
@@ -9235,6 +10165,7 @@ public class testPrntFieldDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntFieldDual
   : GqlpModelBase
   , ItestRefPrntFieldDual
@@ -9243,6 +10174,7 @@ public class testRefPrntFieldDual
   public ItestRefPrntFieldDualObject? As_RefPrntFieldDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntFieldDualObject
   : GqlpModelBase
   , ItestRefPrntFieldDualObject
@@ -9257,6 +10189,7 @@ public class testRefPrntFieldDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntFieldInp
   : testRefPrntFieldInp
   , ItestPrntFieldInp
@@ -9264,6 +10197,7 @@ public class testPrntFieldInp
   public ItestPrntFieldInpObject? As_PrntFieldInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntFieldInpObject
   : testRefPrntFieldInpObject
   , ItestPrntFieldInpObject
@@ -9279,6 +10213,7 @@ public class testPrntFieldInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntFieldInp
   : GqlpModelBase
   , ItestRefPrntFieldInp
@@ -9287,6 +10222,7 @@ public class testRefPrntFieldInp
   public ItestRefPrntFieldInpObject? As_RefPrntFieldInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntFieldInpObject
   : GqlpModelBase
   , ItestRefPrntFieldInpObject
@@ -9301,6 +10237,7 @@ public class testRefPrntFieldInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntFieldOutp
   : testRefPrntFieldOutp
   , ItestPrntFieldOutp
@@ -9308,6 +10245,7 @@ public class testPrntFieldOutp
   public ItestPrntFieldOutpObject? As_PrntFieldOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntFieldOutpObject
   : testRefPrntFieldOutpObject
   , ItestPrntFieldOutpObject
@@ -9323,6 +10261,7 @@ public class testPrntFieldOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntFieldOutp
   : GqlpModelBase
   , ItestRefPrntFieldOutp
@@ -9331,6 +10270,7 @@ public class testRefPrntFieldOutp
   public ItestRefPrntFieldOutpObject? As_RefPrntFieldOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntFieldOutpObject
   : GqlpModelBase
   , ItestRefPrntFieldOutpObject
@@ -9345,6 +10285,7 @@ public class testRefPrntFieldOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamDiffDual<TA>
   : testRefPrntParamDiffDual<TA>
   , ItestPrntParamDiffDual<TA>
@@ -9352,6 +10293,7 @@ public class testPrntParamDiffDual<TA>
   public ItestPrntParamDiffDualObject<TA>? As_PrntParamDiffDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamDiffDualObject<TA>
   : testRefPrntParamDiffDualObject<TA>
   , ItestPrntParamDiffDualObject<TA>
@@ -9366,6 +10308,7 @@ public class testPrntParamDiffDualObject<TA>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamDiffDual<TB>
   : GqlpModelBase
   , ItestRefPrntParamDiffDual<TB>
@@ -9374,6 +10317,7 @@ public class testRefPrntParamDiffDual<TB>
   public ItestRefPrntParamDiffDualObject<TB>? As_RefPrntParamDiffDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamDiffDualObject<TB>
   : GqlpModelBase
   , ItestRefPrntParamDiffDualObject<TB>
@@ -9385,6 +10329,7 @@ public class testRefPrntParamDiffDualObject<TB>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamDiffInp<TA>
   : testRefPrntParamDiffInp<TA>
   , ItestPrntParamDiffInp<TA>
@@ -9392,6 +10337,7 @@ public class testPrntParamDiffInp<TA>
   public ItestPrntParamDiffInpObject<TA>? As_PrntParamDiffInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamDiffInpObject<TA>
   : testRefPrntParamDiffInpObject<TA>
   , ItestPrntParamDiffInpObject<TA>
@@ -9406,6 +10352,7 @@ public class testPrntParamDiffInpObject<TA>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamDiffInp<TB>
   : GqlpModelBase
   , ItestRefPrntParamDiffInp<TB>
@@ -9414,6 +10361,7 @@ public class testRefPrntParamDiffInp<TB>
   public ItestRefPrntParamDiffInpObject<TB>? As_RefPrntParamDiffInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamDiffInpObject<TB>
   : GqlpModelBase
   , ItestRefPrntParamDiffInpObject<TB>
@@ -9425,6 +10373,7 @@ public class testRefPrntParamDiffInpObject<TB>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamDiffOutp<TA>
   : testRefPrntParamDiffOutp<TA>
   , ItestPrntParamDiffOutp<TA>
@@ -9432,6 +10381,7 @@ public class testPrntParamDiffOutp<TA>
   public ItestPrntParamDiffOutpObject<TA>? As_PrntParamDiffOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamDiffOutpObject<TA>
   : testRefPrntParamDiffOutpObject<TA>
   , ItestPrntParamDiffOutpObject<TA>
@@ -9446,6 +10396,7 @@ public class testPrntParamDiffOutpObject<TA>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamDiffOutp<TB>
   : GqlpModelBase
   , ItestRefPrntParamDiffOutp<TB>
@@ -9454,6 +10405,7 @@ public class testRefPrntParamDiffOutp<TB>
   public ItestRefPrntParamDiffOutpObject<TB>? As_RefPrntParamDiffOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamDiffOutpObject<TB>
   : GqlpModelBase
   , ItestRefPrntParamDiffOutpObject<TB>
@@ -9465,6 +10417,7 @@ public class testRefPrntParamDiffOutpObject<TB>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamSameDual<TA>
   : testRefPrntParamSameDual<TA>
   , ItestPrntParamSameDual<TA>
@@ -9472,6 +10425,7 @@ public class testPrntParamSameDual<TA>
   public ItestPrntParamSameDualObject<TA>? As_PrntParamSameDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamSameDualObject<TA>
   : testRefPrntParamSameDualObject<TA>
   , ItestPrntParamSameDualObject<TA>
@@ -9486,6 +10440,7 @@ public class testPrntParamSameDualObject<TA>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamSameDual<TA>
   : GqlpModelBase
   , ItestRefPrntParamSameDual<TA>
@@ -9494,6 +10449,7 @@ public class testRefPrntParamSameDual<TA>
   public ItestRefPrntParamSameDualObject<TA>? As_RefPrntParamSameDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamSameDualObject<TA>
   : GqlpModelBase
   , ItestRefPrntParamSameDualObject<TA>
@@ -9505,6 +10461,7 @@ public class testRefPrntParamSameDualObject<TA>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamSameInp<TA>
   : testRefPrntParamSameInp<TA>
   , ItestPrntParamSameInp<TA>
@@ -9512,6 +10469,7 @@ public class testPrntParamSameInp<TA>
   public ItestPrntParamSameInpObject<TA>? As_PrntParamSameInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamSameInpObject<TA>
   : testRefPrntParamSameInpObject<TA>
   , ItestPrntParamSameInpObject<TA>
@@ -9526,6 +10484,7 @@ public class testPrntParamSameInpObject<TA>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamSameInp<TA>
   : GqlpModelBase
   , ItestRefPrntParamSameInp<TA>
@@ -9534,6 +10493,7 @@ public class testRefPrntParamSameInp<TA>
   public ItestRefPrntParamSameInpObject<TA>? As_RefPrntParamSameInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamSameInpObject<TA>
   : GqlpModelBase
   , ItestRefPrntParamSameInpObject<TA>
@@ -9545,6 +10505,7 @@ public class testRefPrntParamSameInpObject<TA>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamSameOutp<TA>
   : testRefPrntParamSameOutp<TA>
   , ItestPrntParamSameOutp<TA>
@@ -9552,6 +10513,7 @@ public class testPrntParamSameOutp<TA>
   public ItestPrntParamSameOutpObject<TA>? As_PrntParamSameOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntParamSameOutpObject<TA>
   : testRefPrntParamSameOutpObject<TA>
   , ItestPrntParamSameOutpObject<TA>
@@ -9566,6 +10528,7 @@ public class testPrntParamSameOutpObject<TA>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamSameOutp<TA>
   : GqlpModelBase
   , ItestRefPrntParamSameOutp<TA>
@@ -9574,6 +10537,7 @@ public class testRefPrntParamSameOutp<TA>
   public ItestRefPrntParamSameOutpObject<TA>? As_RefPrntParamSameOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefPrntParamSameOutpObject<TA>
   : GqlpModelBase
   , ItestRefPrntParamSameOutpObject<TA>
@@ -9585,6 +10549,7 @@ public class testRefPrntParamSameOutpObject<TA>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgr
   : GqlpModelBase
   , ItestCtgr
@@ -9592,6 +10557,7 @@ public class testCtgr
   public ItestCtgrObject? As_Ctgr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrObject
   : GqlpModelBase
   , ItestCtgrObject
@@ -9603,6 +10569,7 @@ public class testCtgrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrAlias
   : GqlpModelBase
   , ItestCtgrAlias
@@ -9610,6 +10577,7 @@ public class testCtgrAlias
   public ItestCtgrAliasObject? As_CtgrAlias { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrAliasObject
   : GqlpModelBase
   , ItestCtgrAliasObject
@@ -9621,6 +10589,7 @@ public class testCtgrAliasObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrDescr
   : GqlpModelBase
   , ItestCtgrDescr
@@ -9628,6 +10597,7 @@ public class testCtgrDescr
   public ItestCtgrDescrObject? As_CtgrDescr { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrDescrObject
   : GqlpModelBase
   , ItestCtgrDescrObject
@@ -9639,6 +10609,7 @@ public class testCtgrDescrObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrMod
   : GqlpModelBase
   , ItestCtgrMod
@@ -9646,6 +10617,7 @@ public class testCtgrMod
   public ItestCtgrModObject? As_CtgrMod { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCtgrModObject
   : GqlpModelBase
   , ItestCtgrModObject
@@ -9657,6 +10629,7 @@ public class testCtgrModObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInDrctParam
   : GqlpModelBase
   , ItestInDrctParam
@@ -9664,6 +10637,7 @@ public class testInDrctParam
   public ItestInDrctParamObject? As_InDrctParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInDrctParamObject
   : GqlpModelBase
   , ItestInDrctParamObject
@@ -9675,30 +10649,35 @@ public class testInDrctParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnAlias
   : GqlpDomainNumber
   , ItestDmnAlias
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnBool
   : GqlpDomainBoolean
   , ItestDmnBool
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnBoolDiff
   : GqlpDomainBoolean
   , ItestDmnBoolDiff
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnBoolSame
   : GqlpDomainBoolean
   , ItestDmnBoolSame
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumDiff
   : GqlpDomainEnum
   , ItestDmnEnumDiff
@@ -9706,6 +10685,7 @@ public class testDmnEnumDiff
   public new bool? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumSame
   : GqlpDomainEnum
   , ItestDmnEnumSame
@@ -9713,42 +10693,49 @@ public class testDmnEnumSame
   public new bool? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnNmbr
   : GqlpDomainNumber
   , ItestDmnNmbr
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnNmbrDiff
   : GqlpDomainNumber
   , ItestDmnNmbrDiff
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnNmbrSame
   : GqlpDomainNumber
   , ItestDmnNmbrSame
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnStr
   : GqlpDomainString
   , ItestDmnStr
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnStrDiff
   : GqlpDomainString
   , ItestDmnStrDiff
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnStrSame
   : GqlpDomainString
   , ItestDmnStrSame
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjDual
   : GqlpModelBase
   , ItestObjDual
@@ -9756,6 +10743,7 @@ public class testObjDual
   public ItestObjDualObject? As_ObjDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjDualObject
   : GqlpModelBase
   , ItestObjDualObject
@@ -9767,6 +10755,7 @@ public class testObjDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjInp
   : GqlpModelBase
   , ItestObjInp
@@ -9774,6 +10763,7 @@ public class testObjInp
   public ItestObjInpObject? As_ObjInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjInpObject
   : GqlpModelBase
   , ItestObjInpObject
@@ -9785,6 +10775,7 @@ public class testObjInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjOutp
   : GqlpModelBase
   , ItestObjOutp
@@ -9792,6 +10783,7 @@ public class testObjOutp
   public ItestObjOutpObject? As_ObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjOutpObject
   : GqlpModelBase
   , ItestObjOutpObject
@@ -9803,6 +10795,7 @@ public class testObjOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAliasDual
   : GqlpModelBase
   , ItestObjAliasDual
@@ -9810,6 +10803,7 @@ public class testObjAliasDual
   public ItestObjAliasDualObject? As_ObjAliasDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAliasDualObject
   : GqlpModelBase
   , ItestObjAliasDualObject
@@ -9821,6 +10815,7 @@ public class testObjAliasDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAliasInp
   : GqlpModelBase
   , ItestObjAliasInp
@@ -9828,6 +10823,7 @@ public class testObjAliasInp
   public ItestObjAliasInpObject? As_ObjAliasInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAliasInpObject
   : GqlpModelBase
   , ItestObjAliasInpObject
@@ -9839,6 +10835,7 @@ public class testObjAliasInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAliasOutp
   : GqlpModelBase
   , ItestObjAliasOutp
@@ -9846,6 +10843,7 @@ public class testObjAliasOutp
   public ItestObjAliasOutpObject? As_ObjAliasOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAliasOutpObject
   : GqlpModelBase
   , ItestObjAliasOutpObject
@@ -9857,6 +10855,7 @@ public class testObjAliasOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltDual
   : GqlpModelBase
   , ItestObjAltDual
@@ -9865,6 +10864,7 @@ public class testObjAltDual
   public ItestObjAltDualObject? As_ObjAltDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltDualObject
   : GqlpModelBase
   , ItestObjAltDualObject
@@ -9876,6 +10876,7 @@ public class testObjAltDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltDualType
   : GqlpModelBase
   , ItestObjAltDualType
@@ -9883,6 +10884,7 @@ public class testObjAltDualType
   public ItestObjAltDualTypeObject? As_ObjAltDualType { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltDualTypeObject
   : GqlpModelBase
   , ItestObjAltDualTypeObject
@@ -9894,6 +10896,7 @@ public class testObjAltDualTypeObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltInp
   : GqlpModelBase
   , ItestObjAltInp
@@ -9902,6 +10905,7 @@ public class testObjAltInp
   public ItestObjAltInpObject? As_ObjAltInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltInpObject
   : GqlpModelBase
   , ItestObjAltInpObject
@@ -9913,6 +10917,7 @@ public class testObjAltInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltInpType
   : GqlpModelBase
   , ItestObjAltInpType
@@ -9920,6 +10925,7 @@ public class testObjAltInpType
   public ItestObjAltInpTypeObject? As_ObjAltInpType { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltInpTypeObject
   : GqlpModelBase
   , ItestObjAltInpTypeObject
@@ -9931,6 +10937,7 @@ public class testObjAltInpTypeObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltOutp
   : GqlpModelBase
   , ItestObjAltOutp
@@ -9939,6 +10946,7 @@ public class testObjAltOutp
   public ItestObjAltOutpObject? As_ObjAltOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltOutpObject
   : GqlpModelBase
   , ItestObjAltOutpObject
@@ -9950,6 +10958,7 @@ public class testObjAltOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltOutpType
   : GqlpModelBase
   , ItestObjAltOutpType
@@ -9957,6 +10966,7 @@ public class testObjAltOutpType
   public ItestObjAltOutpTypeObject? As_ObjAltOutpType { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltOutpTypeObject
   : GqlpModelBase
   , ItestObjAltOutpTypeObject
@@ -9968,6 +10978,7 @@ public class testObjAltOutpTypeObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltEnumDual
   : GqlpModelBase
   , ItestObjAltEnumDual
@@ -9977,6 +10988,7 @@ public class testObjAltEnumDual
   public ItestObjAltEnumDualObject? As_ObjAltEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltEnumDualObject
   : GqlpModelBase
   , ItestObjAltEnumDualObject
@@ -9988,6 +11000,7 @@ public class testObjAltEnumDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltEnumInp
   : GqlpModelBase
   , ItestObjAltEnumInp
@@ -9997,6 +11010,7 @@ public class testObjAltEnumInp
   public ItestObjAltEnumInpObject? As_ObjAltEnumInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltEnumInpObject
   : GqlpModelBase
   , ItestObjAltEnumInpObject
@@ -10008,6 +11022,7 @@ public class testObjAltEnumInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltEnumOutp
   : GqlpModelBase
   , ItestObjAltEnumOutp
@@ -10017,6 +11032,7 @@ public class testObjAltEnumOutp
   public ItestObjAltEnumOutpObject? As_ObjAltEnumOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjAltEnumOutpObject
   : GqlpModelBase
   , ItestObjAltEnumOutpObject
@@ -10028,6 +11044,7 @@ public class testObjAltEnumOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjCnstDual<TType>
   : GqlpModelBase
   , ItestObjCnstDual<TType>
@@ -10035,6 +11052,7 @@ public class testObjCnstDual<TType>
   public ItestObjCnstDualObject<TType>? As_ObjCnstDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjCnstDualObject<TType>
   : GqlpModelBase
   , ItestObjCnstDualObject<TType>
@@ -10052,6 +11070,7 @@ public class testObjCnstDualObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjCnstInp<TType>
   : GqlpModelBase
   , ItestObjCnstInp<TType>
@@ -10059,6 +11078,7 @@ public class testObjCnstInp<TType>
   public ItestObjCnstInpObject<TType>? As_ObjCnstInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjCnstInpObject<TType>
   : GqlpModelBase
   , ItestObjCnstInpObject<TType>
@@ -10076,6 +11096,7 @@ public class testObjCnstInpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjCnstOutp<TType>
   : GqlpModelBase
   , ItestObjCnstOutp<TType>
@@ -10083,6 +11104,7 @@ public class testObjCnstOutp<TType>
   public ItestObjCnstOutpObject<TType>? As_ObjCnstOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjCnstOutpObject<TType>
   : GqlpModelBase
   , ItestObjCnstOutpObject<TType>
@@ -10100,6 +11122,7 @@ public class testObjCnstOutpObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldDual
   : GqlpModelBase
   , ItestObjFieldDual
@@ -10107,6 +11130,7 @@ public class testObjFieldDual
   public ItestObjFieldDualObject? As_ObjFieldDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldDualObject
   : GqlpModelBase
   , ItestObjFieldDualObject
@@ -10121,6 +11145,7 @@ public class testObjFieldDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldDual
   : GqlpModelBase
   , ItestFldObjFieldDual
@@ -10128,6 +11153,7 @@ public class testFldObjFieldDual
   public ItestFldObjFieldDualObject? As_FldObjFieldDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldDualObject
   : GqlpModelBase
   , ItestFldObjFieldDualObject
@@ -10139,6 +11165,7 @@ public class testFldObjFieldDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldInp
   : GqlpModelBase
   , ItestObjFieldInp
@@ -10146,6 +11173,7 @@ public class testObjFieldInp
   public ItestObjFieldInpObject? As_ObjFieldInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldInpObject
   : GqlpModelBase
   , ItestObjFieldInpObject
@@ -10160,6 +11188,7 @@ public class testObjFieldInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldInp
   : GqlpModelBase
   , ItestFldObjFieldInp
@@ -10167,6 +11196,7 @@ public class testFldObjFieldInp
   public ItestFldObjFieldInpObject? As_FldObjFieldInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldInpObject
   : GqlpModelBase
   , ItestFldObjFieldInpObject
@@ -10178,6 +11208,7 @@ public class testFldObjFieldInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldOutp
   : GqlpModelBase
   , ItestObjFieldOutp
@@ -10185,6 +11216,7 @@ public class testObjFieldOutp
   public ItestObjFieldOutpObject? As_ObjFieldOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldOutpObject
   : GqlpModelBase
   , ItestObjFieldOutpObject
@@ -10199,6 +11231,7 @@ public class testObjFieldOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldOutp
   : GqlpModelBase
   , ItestFldObjFieldOutp
@@ -10206,6 +11239,7 @@ public class testFldObjFieldOutp
   public ItestFldObjFieldOutpObject? As_FldObjFieldOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldOutpObject
   : GqlpModelBase
   , ItestFldObjFieldOutpObject
@@ -10217,6 +11251,7 @@ public class testFldObjFieldOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldAliasDual
   : GqlpModelBase
   , ItestObjFieldAliasDual
@@ -10224,6 +11259,7 @@ public class testObjFieldAliasDual
   public ItestObjFieldAliasDualObject? As_ObjFieldAliasDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldAliasDualObject
   : GqlpModelBase
   , ItestObjFieldAliasDualObject
@@ -10238,6 +11274,7 @@ public class testObjFieldAliasDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldAliasDual
   : GqlpModelBase
   , ItestFldObjFieldAliasDual
@@ -10245,6 +11282,7 @@ public class testFldObjFieldAliasDual
   public ItestFldObjFieldAliasDualObject? As_FldObjFieldAliasDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldAliasDualObject
   : GqlpModelBase
   , ItestFldObjFieldAliasDualObject
@@ -10256,6 +11294,7 @@ public class testFldObjFieldAliasDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldAliasInp
   : GqlpModelBase
   , ItestObjFieldAliasInp
@@ -10263,6 +11302,7 @@ public class testObjFieldAliasInp
   public ItestObjFieldAliasInpObject? As_ObjFieldAliasInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldAliasInpObject
   : GqlpModelBase
   , ItestObjFieldAliasInpObject
@@ -10277,6 +11317,7 @@ public class testObjFieldAliasInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldAliasInp
   : GqlpModelBase
   , ItestFldObjFieldAliasInp
@@ -10284,6 +11325,7 @@ public class testFldObjFieldAliasInp
   public ItestFldObjFieldAliasInpObject? As_FldObjFieldAliasInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldAliasInpObject
   : GqlpModelBase
   , ItestFldObjFieldAliasInpObject
@@ -10295,6 +11337,7 @@ public class testFldObjFieldAliasInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldAliasOutp
   : GqlpModelBase
   , ItestObjFieldAliasOutp
@@ -10302,6 +11345,7 @@ public class testObjFieldAliasOutp
   public ItestObjFieldAliasOutpObject? As_ObjFieldAliasOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldAliasOutpObject
   : GqlpModelBase
   , ItestObjFieldAliasOutpObject
@@ -10316,6 +11360,7 @@ public class testObjFieldAliasOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldAliasOutp
   : GqlpModelBase
   , ItestFldObjFieldAliasOutp
@@ -10323,6 +11368,7 @@ public class testFldObjFieldAliasOutp
   public ItestFldObjFieldAliasOutpObject? As_FldObjFieldAliasOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldObjFieldAliasOutpObject
   : GqlpModelBase
   , ItestFldObjFieldAliasOutpObject
@@ -10334,6 +11380,7 @@ public class testFldObjFieldAliasOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumAliasDual
   : GqlpModelBase
   , ItestObjFieldEnumAliasDual
@@ -10341,6 +11388,7 @@ public class testObjFieldEnumAliasDual
   public ItestObjFieldEnumAliasDualObject? As_ObjFieldEnumAliasDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumAliasDualObject
   : GqlpModelBase
   , ItestObjFieldEnumAliasDualObject
@@ -10355,6 +11403,7 @@ public class testObjFieldEnumAliasDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumAliasInp
   : GqlpModelBase
   , ItestObjFieldEnumAliasInp
@@ -10362,6 +11411,7 @@ public class testObjFieldEnumAliasInp
   public ItestObjFieldEnumAliasInpObject? As_ObjFieldEnumAliasInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumAliasInpObject
   : GqlpModelBase
   , ItestObjFieldEnumAliasInpObject
@@ -10376,6 +11426,7 @@ public class testObjFieldEnumAliasInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumAliasOutp
   : GqlpModelBase
   , ItestObjFieldEnumAliasOutp
@@ -10383,6 +11434,7 @@ public class testObjFieldEnumAliasOutp
   public ItestObjFieldEnumAliasOutpObject? As_ObjFieldEnumAliasOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumAliasOutpObject
   : GqlpModelBase
   , ItestObjFieldEnumAliasOutpObject
@@ -10397,6 +11449,7 @@ public class testObjFieldEnumAliasOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumValueDual
   : GqlpModelBase
   , ItestObjFieldEnumValueDual
@@ -10404,6 +11457,7 @@ public class testObjFieldEnumValueDual
   public ItestObjFieldEnumValueDualObject? As_ObjFieldEnumValueDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumValueDualObject
   : GqlpModelBase
   , ItestObjFieldEnumValueDualObject
@@ -10418,6 +11472,7 @@ public class testObjFieldEnumValueDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumValueInp
   : GqlpModelBase
   , ItestObjFieldEnumValueInp
@@ -10425,6 +11480,7 @@ public class testObjFieldEnumValueInp
   public ItestObjFieldEnumValueInpObject? As_ObjFieldEnumValueInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumValueInpObject
   : GqlpModelBase
   , ItestObjFieldEnumValueInpObject
@@ -10439,6 +11495,7 @@ public class testObjFieldEnumValueInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumValueOutp
   : GqlpModelBase
   , ItestObjFieldEnumValueOutp
@@ -10446,6 +11503,7 @@ public class testObjFieldEnumValueOutp
   public ItestObjFieldEnumValueOutpObject? As_ObjFieldEnumValueOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldEnumValueOutpObject
   : GqlpModelBase
   , ItestObjFieldEnumValueOutpObject
@@ -10460,6 +11518,7 @@ public class testObjFieldEnumValueOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldTypeAliasDual
   : GqlpModelBase
   , ItestObjFieldTypeAliasDual
@@ -10467,6 +11526,7 @@ public class testObjFieldTypeAliasDual
   public ItestObjFieldTypeAliasDualObject? As_ObjFieldTypeAliasDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldTypeAliasDualObject
   : GqlpModelBase
   , ItestObjFieldTypeAliasDualObject
@@ -10481,6 +11541,7 @@ public class testObjFieldTypeAliasDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldTypeAliasInp
   : GqlpModelBase
   , ItestObjFieldTypeAliasInp
@@ -10488,6 +11549,7 @@ public class testObjFieldTypeAliasInp
   public ItestObjFieldTypeAliasInpObject? As_ObjFieldTypeAliasInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldTypeAliasInpObject
   : GqlpModelBase
   , ItestObjFieldTypeAliasInpObject
@@ -10502,6 +11564,7 @@ public class testObjFieldTypeAliasInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldTypeAliasOutp
   : GqlpModelBase
   , ItestObjFieldTypeAliasOutp
@@ -10509,6 +11572,7 @@ public class testObjFieldTypeAliasOutp
   public ItestObjFieldTypeAliasOutpObject? As_ObjFieldTypeAliasOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjFieldTypeAliasOutpObject
   : GqlpModelBase
   , ItestObjFieldTypeAliasOutpObject
@@ -10523,6 +11587,7 @@ public class testObjFieldTypeAliasOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamDual<TTest,TType>
   : GqlpModelBase
   , ItestObjParamDual<TTest,TType>
@@ -10530,6 +11595,7 @@ public class testObjParamDual<TTest,TType>
   public ItestObjParamDualObject<TTest,TType>? As_ObjParamDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamDualObject<TTest,TType>
   : GqlpModelBase
   , ItestObjParamDualObject<TTest,TType>
@@ -10547,6 +11613,7 @@ public class testObjParamDualObject<TTest,TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamInp<TTest,TType>
   : GqlpModelBase
   , ItestObjParamInp<TTest,TType>
@@ -10554,6 +11621,7 @@ public class testObjParamInp<TTest,TType>
   public ItestObjParamInpObject<TTest,TType>? As_ObjParamInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamInpObject<TTest,TType>
   : GqlpModelBase
   , ItestObjParamInpObject<TTest,TType>
@@ -10571,6 +11639,7 @@ public class testObjParamInpObject<TTest,TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamOutp<TTest,TType>
   : GqlpModelBase
   , ItestObjParamOutp<TTest,TType>
@@ -10578,6 +11647,7 @@ public class testObjParamOutp<TTest,TType>
   public ItestObjParamOutpObject<TTest,TType>? As_ObjParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamOutpObject<TTest,TType>
   : GqlpModelBase
   , ItestObjParamOutpObject<TTest,TType>
@@ -10595,6 +11665,7 @@ public class testObjParamOutpObject<TTest,TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamDupDual<TTest>
   : GqlpModelBase
   , ItestObjParamDupDual<TTest>
@@ -10602,6 +11673,7 @@ public class testObjParamDupDual<TTest>
   public ItestObjParamDupDualObject<TTest>? As_ObjParamDupDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamDupDualObject<TTest>
   : GqlpModelBase
   , ItestObjParamDupDualObject<TTest>
@@ -10619,6 +11691,7 @@ public class testObjParamDupDualObject<TTest>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamDupInp<TTest>
   : GqlpModelBase
   , ItestObjParamDupInp<TTest>
@@ -10626,6 +11699,7 @@ public class testObjParamDupInp<TTest>
   public ItestObjParamDupInpObject<TTest>? As_ObjParamDupInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamDupInpObject<TTest>
   : GqlpModelBase
   , ItestObjParamDupInpObject<TTest>
@@ -10643,6 +11717,7 @@ public class testObjParamDupInpObject<TTest>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamDupOutp<TTest>
   : GqlpModelBase
   , ItestObjParamDupOutp<TTest>
@@ -10650,6 +11725,7 @@ public class testObjParamDupOutp<TTest>
   public ItestObjParamDupOutpObject<TTest>? As_ObjParamDupOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjParamDupOutpObject<TTest>
   : GqlpModelBase
   , ItestObjParamDupOutpObject<TTest>
@@ -10667,6 +11743,7 @@ public class testObjParamDupOutpObject<TTest>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjPrntDual
   : testRefObjPrntDual
   , ItestObjPrntDual
@@ -10674,6 +11751,7 @@ public class testObjPrntDual
   public ItestObjPrntDualObject? As_ObjPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjPrntDualObject
   : testRefObjPrntDualObject
   , ItestObjPrntDualObject
@@ -10685,6 +11763,7 @@ public class testObjPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefObjPrntDual
   : GqlpModelBase
   , ItestRefObjPrntDual
@@ -10692,6 +11771,7 @@ public class testRefObjPrntDual
   public ItestRefObjPrntDualObject? As_RefObjPrntDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefObjPrntDualObject
   : GqlpModelBase
   , ItestRefObjPrntDualObject
@@ -10703,6 +11783,7 @@ public class testRefObjPrntDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjPrntInp
   : testRefObjPrntInp
   , ItestObjPrntInp
@@ -10710,6 +11791,7 @@ public class testObjPrntInp
   public ItestObjPrntInpObject? As_ObjPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjPrntInpObject
   : testRefObjPrntInpObject
   , ItestObjPrntInpObject
@@ -10721,6 +11803,7 @@ public class testObjPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefObjPrntInp
   : GqlpModelBase
   , ItestRefObjPrntInp
@@ -10728,6 +11811,7 @@ public class testRefObjPrntInp
   public ItestRefObjPrntInpObject? As_RefObjPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefObjPrntInpObject
   : GqlpModelBase
   , ItestRefObjPrntInpObject
@@ -10739,6 +11823,7 @@ public class testRefObjPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjPrntOutp
   : testRefObjPrntOutp
   , ItestObjPrntOutp
@@ -10746,6 +11831,7 @@ public class testObjPrntOutp
   public ItestObjPrntOutpObject? As_ObjPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testObjPrntOutpObject
   : testRefObjPrntOutpObject
   , ItestObjPrntOutpObject
@@ -10757,6 +11843,7 @@ public class testObjPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefObjPrntOutp
   : GqlpModelBase
   , ItestRefObjPrntOutp
@@ -10764,6 +11851,7 @@ public class testRefObjPrntOutp
   public ItestRefObjPrntOutpObject? As_RefObjPrntOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefObjPrntOutpObject
   : GqlpModelBase
   , ItestRefObjPrntOutpObject
@@ -10775,6 +11863,7 @@ public class testRefObjPrntOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOp
   : GqlpModelBase
   , ItestOp
@@ -10782,6 +11871,7 @@ public class testOp
   public ItestOpObject? As_Op { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOpObject
   : GqlpModelBase
   , ItestOpObject
@@ -10793,6 +11883,7 @@ public class testOpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpFieldParam
   : GqlpModelBase
   , ItestOutpFieldParam
@@ -10800,6 +11891,7 @@ public class testOutpFieldParam
   public ItestOutpFieldParamObject? As_OutpFieldParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpFieldParamObject
   : GqlpModelBase
   , ItestOutpFieldParamObject
@@ -10815,6 +11907,7 @@ public class testOutpFieldParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpFieldParam1
   : GqlpModelBase
   , ItestOutpFieldParam1
@@ -10822,6 +11915,7 @@ public class testOutpFieldParam1
   public ItestOutpFieldParam1Object? As_OutpFieldParam1 { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpFieldParam1Object
   : GqlpModelBase
   , ItestOutpFieldParam1Object
@@ -10833,6 +11927,7 @@ public class testOutpFieldParam1Object
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpFieldParam2
   : GqlpModelBase
   , ItestOutpFieldParam2
@@ -10840,6 +11935,7 @@ public class testOutpFieldParam2
   public ItestOutpFieldParam2Object? As_OutpFieldParam2 { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpFieldParam2Object
   : GqlpModelBase
   , ItestOutpFieldParam2Object
@@ -10851,6 +11947,7 @@ public class testOutpFieldParam2Object
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpFieldParam
   : GqlpModelBase
   , ItestFldOutpFieldParam
@@ -10858,6 +11955,7 @@ public class testFldOutpFieldParam
   public ItestFldOutpFieldParamObject? As_FldOutpFieldParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpFieldParamObject
   : GqlpModelBase
   , ItestFldOutpFieldParamObject
@@ -10911,36 +12009,42 @@ public class testPrntUnionSamePrnt
   public T AsA<T>() => (T)_value!;
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnBoolDescr
   : GqlpDomainBoolean
   , ItestDmnBoolDescr
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnBoolPrnt
   : testPrntDmnBoolPrnt
   , ItestDmnBoolPrnt
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDmnBoolPrnt
   : GqlpDomainBoolean
   , ItestPrntDmnBoolPrnt
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnBoolPrntDescr
   : testPrntDmnBoolPrntDescr
   , ItestDmnBoolPrntDescr
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDmnBoolPrntDescr
   : GqlpDomainBoolean
   , ItestPrntDmnBoolPrntDescr
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumAll
   : GqlpDomainEnum
   , ItestDmnEnumAll
@@ -10948,6 +12052,7 @@ public class testDmnEnumAll
   public new testEnumDmnEnumAll? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumAllDescr
   : GqlpDomainEnum
   , ItestDmnEnumAllDescr
@@ -10955,6 +12060,7 @@ public class testDmnEnumAllDescr
   public new testEnumDmnEnumAllDescr? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumAllPrnt
   : GqlpDomainEnum
   , ItestDmnEnumAllPrnt
@@ -10962,6 +12068,7 @@ public class testDmnEnumAllPrnt
   public new testEnumDmnEnumAllPrnt? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumDescr
   : GqlpDomainEnum
   , ItestDmnEnumDescr
@@ -10969,6 +12076,7 @@ public class testDmnEnumDescr
   public new testEnumDmnEnumDescr? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumExcl
   : GqlpDomainEnum
   , ItestDmnEnumExcl
@@ -10976,12 +12084,14 @@ public class testDmnEnumExcl
   public new testEnumDmnEnumExcl? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumExclPrnt
   : GqlpDomainEnum
   , ItestDmnEnumExclPrnt
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumLabel
   : GqlpDomainEnum
   , ItestDmnEnumLabel
@@ -10989,6 +12099,7 @@ public class testDmnEnumLabel
   public new testEnumDmnEnumLabel? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumPrnt
   : testPrntDmnEnumPrnt
   , ItestDmnEnumPrnt
@@ -10996,6 +12107,7 @@ public class testDmnEnumPrnt
   public new testEnumDmnEnumPrnt? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDmnEnumPrnt
   : GqlpDomainEnum
   , ItestPrntDmnEnumPrnt
@@ -11003,6 +12115,7 @@ public class testPrntDmnEnumPrnt
   public new testEnumDmnEnumPrnt? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumPrntDescr
   : testPrntDmnEnumPrntDescr
   , ItestDmnEnumPrntDescr
@@ -11010,6 +12123,7 @@ public class testDmnEnumPrntDescr
   public new testEnumDmnEnumPrntDescr? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDmnEnumPrntDescr
   : GqlpDomainEnum
   , ItestPrntDmnEnumPrntDescr
@@ -11017,18 +12131,21 @@ public class testPrntDmnEnumPrntDescr
   public new testEnumDmnEnumPrntDescr? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumUnq
   : GqlpDomainEnum
   , ItestDmnEnumUnq
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumUnqPrnt
   : GqlpDomainEnum
   , ItestDmnEnumUnqPrnt
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumValue
   : GqlpDomainEnum
   , ItestDmnEnumValue
@@ -11036,6 +12153,7 @@ public class testDmnEnumValue
   public new testEnumDmnEnumValue? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnEnumValuePrnt
   : GqlpDomainEnum
   , ItestDmnEnumValuePrnt
@@ -11043,102 +12161,119 @@ public class testDmnEnumValuePrnt
   public new testEnumDmnEnumValuePrnt? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnNmbrDescr
   : GqlpDomainNumber
   , ItestDmnNmbrDescr
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnNmbrPrnt
   : testPrntDmnNmbrPrnt
   , ItestDmnNmbrPrnt
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDmnNmbrPrnt
   : GqlpDomainNumber
   , ItestPrntDmnNmbrPrnt
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRegexDmnNmbrPrnt
   : GqlpDomainNumber
   , ItestRegexDmnNmbrPrnt
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnNmbrPrntDescr
   : testPrntDmnNmbrPrntDescr
   , ItestDmnNmbrPrntDescr
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDmnNmbrPrntDescr
   : GqlpDomainNumber
   , ItestPrntDmnNmbrPrntDescr
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnNmbrPstv
   : GqlpDomainNumber
   , ItestDmnNmbrPstv
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnNmbrRange
   : GqlpDomainNumber
   , ItestDmnNmbrRange
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRegexDmnNmbrRange
   : GqlpDomainNumber
   , ItestRegexDmnNmbrRange
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnStrDescr
   : GqlpDomainString
   , ItestDmnStrDescr
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnStrNonEmpty
   : GqlpDomainString
   , ItestDmnStrNonEmpty
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRegexDmnStrNonEmpty
   : GqlpDomainString
   , ItestRegexDmnStrNonEmpty
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnStrPrnt
   : testPrntDmnStrPrnt
   , ItestDmnStrPrnt
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDmnStrPrnt
   : GqlpDomainString
   , ItestPrntDmnStrPrnt
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRegexDmnStrPrnt
   : GqlpDomainString
   , ItestRegexDmnStrPrnt
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDmnStrPrntDescr
   : testPrntDmnStrPrntDescr
   , ItestDmnStrPrntDescr
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntDmnStrPrntDescr
   : GqlpDomainString
   , ItestPrntDmnStrPrntDescr

@@ -2,6 +2,9 @@
 // Generated from {CurrentDirectory}union-diff.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
@@ -21,9 +24,10 @@ internal class testUnionDiffEncoder(
   internal static testUnionDiffEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_union_diffEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_union_diffEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_union_diffEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_union_diffEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestUnionDiff>(testUnionDiffEncoder.Factory);
 }

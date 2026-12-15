@@ -6,17 +6,22 @@ dual AltAltDual { alt: Number | String }
 // Generated from Schema alt+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltDualDecoder : NullDecoder<ICmptAltDualObject>
 {
 
   internal static CmptAltDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltAltDualDecoder : NullDecoder<ICmptAltAltDualObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -24,10 +29,11 @@ internal class CmptAltAltDualDecoder : NullDecoder<ICmptAltAltDualObject>
   internal static CmptAltAltDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_alt_DualDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_alt_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_alt_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_alt_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptAltDualObject>(CmptAltDualDecoder.Factory)
       .AddDecoder<ICmptAltAltDualObject>(CmptAltAltDualDecoder.Factory);
 }

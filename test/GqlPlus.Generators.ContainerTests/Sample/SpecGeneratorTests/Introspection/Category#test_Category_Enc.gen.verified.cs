@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Category.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Category;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_CategoriesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_CategoriesObject>
@@ -20,6 +24,7 @@ internal class test_CategoriesEncoder(
   internal static test_CategoriesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_CategoryEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_CategoryObject>
@@ -36,6 +41,7 @@ internal class test_CategoryEncoder(
   internal static test_CategoryEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ResolutionEncoder : IEncoder<test_Resolution>
 {
   public IGqlpValue Encode(test_Resolution input)
@@ -44,10 +50,11 @@ internal class test_ResolutionEncoder : IEncoder<test_Resolution>
   internal static test_ResolutionEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_CategoryEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_CategoryEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_CategoryEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_CategoryEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<Itest_CategoriesObject>(test_CategoriesEncoder.Factory)
       .AddEncoder<Itest_CategoryObject>(test_CategoryEncoder.Factory)
       .AddEncoder<test_Resolution>(test_ResolutionEncoder.Factory);

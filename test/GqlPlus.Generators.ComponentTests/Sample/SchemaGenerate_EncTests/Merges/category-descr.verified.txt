@@ -9,11 +9,15 @@ output CtgrDescr { }
 // Generated from Schema category-descr
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_category-descr, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_category_descr;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCtgrDescrEncoder : IEncoder<ICmptCtgrDescrObject>
 {
   public IGqlpValue Encode(ICmptCtgrDescrObject input)
@@ -22,9 +26,10 @@ internal class CmptCtgrDescrEncoder : IEncoder<ICmptCtgrDescrObject>
   internal static CmptCtgrDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_category_descrEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_category_descrEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_category_descrEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_category_descrEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCtgrDescrObject>(CmptCtgrDescrEncoder.Factory);
 }

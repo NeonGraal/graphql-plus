@@ -7,11 +7,15 @@ output DescrBtwn { }
 // Generated from Schema descr-between
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_descr-between, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_descr_between;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDescrBtwn
   : Schema_descr-between
   , ICmptDescrBtwn
@@ -19,6 +23,7 @@ public class CmptDescrBtwn
   public ICmptDescrBtwnObject? As_DescrBtwn { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDescrBtwnObject
   : Schema_descr-between
   , ICmptDescrBtwnObject

@@ -5,17 +5,22 @@ dual FieldSmplDual { field: Number }
 // Generated from Schema field-simple+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_field-simple+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_simple_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldSmplDual
   : Schema_field-simple+Dual
 {
   ICmptFieldSmplDualObject? As_FieldSmplDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldSmplDualObject
   : Schema_field-simple+Dual
 {

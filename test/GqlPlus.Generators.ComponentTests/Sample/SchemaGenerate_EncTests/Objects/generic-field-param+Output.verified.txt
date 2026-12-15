@@ -7,11 +7,15 @@ output AltGnrcFieldParamOutp { alt: Number | String }
 // Generated from Schema generic-field-param+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-field-param+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_field_param_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcFieldParamOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptGnrcFieldParamOutpObject>
@@ -24,12 +28,14 @@ internal class CmptGnrcFieldParamOutpEncoder(
   internal static CmptGnrcFieldParamOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefGnrcFieldParamOutpEncoder<TRef> : IEncoder<ICmptRefGnrcFieldParamOutpObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefGnrcFieldParamOutpObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltGnrcFieldParamOutpEncoder : IEncoder<ICmptAltGnrcFieldParamOutpObject>
 {
   public IGqlpValue Encode(ICmptAltGnrcFieldParamOutpObject input)
@@ -39,10 +45,11 @@ internal class CmptAltGnrcFieldParamOutpEncoder : IEncoder<ICmptAltGnrcFieldPara
   internal static CmptAltGnrcFieldParamOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_field_param_OutputEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_generic_field_param_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_generic_field_param_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_generic_field_param_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptGnrcFieldParamOutpObject>(CmptGnrcFieldParamOutpEncoder.Factory)
       .AddEncoder<ICmptAltGnrcFieldParamOutpObject>(CmptAltGnrcFieldParamOutpEncoder.Factory);
 }

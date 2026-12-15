@@ -20,6 +20,9 @@ output FullOprSlctInln {
 // Generated from Schema operation-selection-inline
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_operation-selection-inline, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Category catOprSlctInln

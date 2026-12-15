@@ -16,11 +16,15 @@ output AddrOprSlct {
 // Generated from Schema operation-selection
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_operation-selection, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_selection;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCatOprSlct
   : Schema_operation-selection
   , ICmptCatOprSlct
@@ -28,6 +32,7 @@ public class CmptCatOprSlct
   public ICmptCatOprSlctObject? As_CatOprSlct { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCatOprSlctObject
   : Schema_operation-selection
   , ICmptCatOprSlctObject
@@ -48,6 +53,7 @@ public class CmptCatOprSlctObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAddrOprSlct
   : Schema_operation-selection
   , ICmptAddrOprSlct
@@ -55,6 +61,7 @@ public class CmptAddrOprSlct
   public ICmptAddrOprSlctObject? As_AddrOprSlct { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAddrOprSlctObject
   : Schema_operation-selection
   , ICmptAddrOprSlctObject

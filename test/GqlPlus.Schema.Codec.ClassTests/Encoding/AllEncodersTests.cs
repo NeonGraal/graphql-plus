@@ -32,9 +32,10 @@ public class AllEncodersTests
   public void AllEncoders_EncoderFactories_ReturnNotNull()
   {
     IEncoderRepository repo = _services.GetRequiredService<IEncoderRepository>();
-    EncoderRepositoryBuilder builder = _services.GetRequiredService<EncoderRepositoryBuilder>();
+    BaseRepositoryBuilder<IEncoderRepository> builder = _services.GetRequiredService<IEncoderRepositoryBuilder>()
+      .ShouldBeAssignableTo<BaseRepositoryBuilder<IEncoderRepository>>();
 
-    repo.ShouldSatisfyAllConditions([.. builder.Encoders.Values.Select(CheckEncoder)]);
+    repo.ShouldSatisfyAllConditions([.. builder.AllFactories.Select(entry => CheckEncoder(entry.Value))]);
   }
 
   [Fact]

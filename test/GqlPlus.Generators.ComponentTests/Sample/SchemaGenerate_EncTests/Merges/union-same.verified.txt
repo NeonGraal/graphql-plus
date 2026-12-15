@@ -6,6 +6,9 @@ union UnionSame { Boolean }
 // Generated from Schema union-same
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_union-same, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
@@ -23,9 +26,10 @@ internal class CmptUnionSameEncoder(
   internal static CmptUnionSameEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Schema_union_sameEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_union_sameEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_union_sameEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_union_sameEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptUnionSame>(CmptUnionSameEncoder.Factory);
 }

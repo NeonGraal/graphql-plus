@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}output-parent-param.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_output_parent_param;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpPrntParam
   : testPrntOutpPrntParam
   , ItestOutpPrntParam
@@ -14,6 +18,7 @@ public class testOutpPrntParam
   public ItestOutpPrntParamObject? As_OutpPrntParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpPrntParamObject
   : testPrntOutpPrntParamObject
   , ItestOutpPrntParamObject
@@ -29,6 +34,7 @@ public class testOutpPrntParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntOutpPrntParam
   : GqlpModelBase
   , ItestPrntOutpPrntParam
@@ -36,6 +42,7 @@ public class testPrntOutpPrntParam
   public ItestPrntOutpPrntParamObject? As_PrntOutpPrntParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntOutpPrntParamObject
   : GqlpModelBase
   , ItestPrntOutpPrntParamObject
@@ -51,6 +58,7 @@ public class testPrntOutpPrntParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpPrntParam
   : GqlpModelBase
   , ItestFldOutpPrntParam
@@ -58,6 +66,7 @@ public class testFldOutpPrntParam
   public ItestFldOutpPrntParamObject? As_FldOutpPrntParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpPrntParamObject
   : GqlpModelBase
   , ItestFldOutpPrntParamObject
@@ -69,6 +78,7 @@ public class testFldOutpPrntParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpPrntParam
   : GqlpModelBase
   , ItestInOutpPrntParam
@@ -77,6 +87,7 @@ public class testInOutpPrntParam
   public ItestInOutpPrntParamObject? As_InOutpPrntParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpPrntParamObject
   : GqlpModelBase
   , ItestInOutpPrntParamObject
@@ -91,6 +102,7 @@ public class testInOutpPrntParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntOutpPrntParamIn
   : GqlpModelBase
   , ItestPrntOutpPrntParamIn
@@ -99,6 +111,7 @@ public class testPrntOutpPrntParamIn
   public ItestPrntOutpPrntParamInObject? As_PrntOutpPrntParamIn { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntOutpPrntParamInObject
   : GqlpModelBase
   , ItestPrntOutpPrntParamInObject

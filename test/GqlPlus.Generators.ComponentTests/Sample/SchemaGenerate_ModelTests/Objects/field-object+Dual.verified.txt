@@ -6,11 +6,15 @@ dual FldFieldObjDual { field: Number | String }
 // Generated from Schema field-object+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-object+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_object_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldObjDual
   : Schema_field-object+Dual
   , ICmptFieldObjDual
@@ -18,6 +22,7 @@ public class CmptFieldObjDual
   public ICmptFieldObjDualObject? As_FieldObjDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldObjDualObject
   : Schema_field-object+Dual
   , ICmptFieldObjDualObject
@@ -32,6 +37,7 @@ public class CmptFieldObjDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldFieldObjDual
   : Schema_field-object+Dual
   , ICmptFldFieldObjDual
@@ -40,6 +46,7 @@ public class CmptFldFieldObjDual
   public ICmptFldFieldObjDualObject? As_FldFieldObjDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldFieldObjDualObject
   : Schema_field-object+Dual
   , ICmptFldFieldObjDualObject

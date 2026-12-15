@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt+Output.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_Output;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltOutp
   : IGqlpInterfaceBase
 {
@@ -14,11 +18,13 @@ public interface ItestAltOutp
   ItestAltOutpObject? As_AltOutp { get; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltOutpObject
   : IGqlpInterfaceBase
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltAltOutp
   : IGqlpInterfaceBase
 {
@@ -26,6 +32,7 @@ public interface ItestAltAltOutp
   ItestAltAltOutpObject? As_AltAltOutp { get; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface ItestAltAltOutpObject
   : IGqlpInterfaceBase
 {

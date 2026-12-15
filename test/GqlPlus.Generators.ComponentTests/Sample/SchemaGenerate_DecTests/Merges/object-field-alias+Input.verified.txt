@@ -7,11 +7,15 @@ input FldObjFieldAliasInp { }
 // Generated from Schema object-field-alias+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-field-alias+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_field_alias_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptObjFieldAliasInpDecoder : NullDecoder<ICmptObjFieldAliasInpObject>
 {
   public ICmptFldObjFieldAliasInp Field { get; set; } = default!;
@@ -19,16 +23,18 @@ internal class CmptObjFieldAliasInpDecoder : NullDecoder<ICmptObjFieldAliasInpOb
   internal static CmptObjFieldAliasInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldObjFieldAliasInpDecoder : NullDecoder<ICmptFldObjFieldAliasInpObject>
 {
 
   internal static CmptFldObjFieldAliasInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_object_field_alias_InputDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_object_field_alias_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_object_field_alias_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_object_field_alias_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptObjFieldAliasInpObject>(CmptObjFieldAliasInpDecoder.Factory)
       .AddDecoder<ICmptFldObjFieldAliasInpObject>(CmptFldObjFieldAliasInpDecoder.Factory);
 }

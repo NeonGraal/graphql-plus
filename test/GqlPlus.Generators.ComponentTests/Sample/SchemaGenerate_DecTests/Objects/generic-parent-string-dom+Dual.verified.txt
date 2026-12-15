@@ -7,32 +7,39 @@ domain DomGnrcPrntStrDomDual { string /\w+/ }
 // Generated from Schema generic-parent-string-dom+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-string-dom+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_string_dom_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcPrntStrDomDualDecoder : NullDecoder<ICmptGnrcPrntStrDomDualObject>
 {
 
   internal static CmptGnrcPrntStrDomDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldGnrcPrntStrDomDualDecoder<TRef>
 {
   public TRef Field { get; set; } = default!;
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDomGnrcPrntStrDomDualDecoder : NullDecoder<ICmptDomGnrcPrntStrDomDual>
 {
 
   internal static CmptDomGnrcPrntStrDomDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_parent_string_dom_DualDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_generic_parent_string_dom_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_generic_parent_string_dom_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_generic_parent_string_dom_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptGnrcPrntStrDomDualObject>(CmptGnrcPrntStrDomDualDecoder.Factory)
       .AddDecoder<ICmptDomGnrcPrntStrDomDual>(CmptDomGnrcPrntStrDomDualDecoder.Factory);
 }

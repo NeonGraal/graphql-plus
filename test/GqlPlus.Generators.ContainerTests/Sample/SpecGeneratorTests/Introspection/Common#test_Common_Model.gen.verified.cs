@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Common.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Common;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Type
   : GqlpModelBase
   , Itest_Type
@@ -25,6 +29,7 @@ public class test_Type
   public Itest_TypeObject? As__Type { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeObject
   : GqlpModelBase
   , Itest_TypeObject
@@ -36,6 +41,7 @@ public class test_TypeObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseType<TTypeKind>
   : test_Aliased
   , Itest_BaseType<TTypeKind>
@@ -43,6 +49,7 @@ public class test_BaseType<TTypeKind>
   public Itest_BaseTypeObject<TTypeKind>? As__BaseType { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_BaseTypeObject<TTypeKind>
   : test_AliasedObject
   , Itest_BaseTypeObject<TTypeKind>
@@ -57,6 +64,7 @@ public class test_BaseTypeObject<TTypeKind>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ChildType<TTypeKind,TParent>
   : test_BaseType<TTypeKind>
   , Itest_ChildType<TTypeKind,TParent>
@@ -64,6 +72,7 @@ public class test_ChildType<TTypeKind,TParent>
   public Itest_ChildTypeObject<TTypeKind,TParent>? As__ChildType { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ChildTypeObject<TTypeKind,TParent>
   : test_BaseTypeObject<TTypeKind>
   , Itest_ChildTypeObject<TTypeKind,TParent>
@@ -79,6 +88,7 @@ public class test_ChildTypeObject<TTypeKind,TParent>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ParentType<TTypeKind,TItem,TAllItem>
   : test_ChildType<TTypeKind, Itest_Named>
   , Itest_ParentType<TTypeKind,TItem,TAllItem>
@@ -86,6 +96,7 @@ public class test_ParentType<TTypeKind,TItem,TAllItem>
   public Itest_ParentTypeObject<TTypeKind,TItem,TAllItem>? As__ParentType { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ParentTypeObject<TTypeKind,TItem,TAllItem>
   : test_ChildTypeObject<TTypeKind, Itest_Named>
   , Itest_ParentTypeObject<TTypeKind,TItem,TAllItem>
@@ -105,6 +116,7 @@ public class test_ParentTypeObject<TTypeKind,TItem,TAllItem>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeRef<TTypeKind>
   : test_Named
   , Itest_TypeRef<TTypeKind>
@@ -112,6 +124,7 @@ public class test_TypeRef<TTypeKind>
   public Itest_TypeRefObject<TTypeKind>? As__TypeRef { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeRefObject<TTypeKind>
   : test_NamedObject
   , Itest_TypeRefObject<TTypeKind>
@@ -126,6 +139,7 @@ public class test_TypeRefObject<TTypeKind>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeSimple
   : GqlpModelBase
   , Itest_TypeSimple
@@ -137,6 +151,7 @@ public class test_TypeSimple
   public Itest_TypeSimpleObject? As__TypeSimple { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeSimpleObject
   : GqlpModelBase
   , Itest_TypeSimpleObject

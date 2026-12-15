@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-alt-dual+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_dual_Output;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGnrcAltDualOutpEncoder : IEncoder<ItestGnrcAltDualOutpObject>
 {
   public IGqlpValue Encode(ItestGnrcAltDualOutpObject input)
@@ -15,12 +19,14 @@ internal class testGnrcAltDualOutpEncoder : IEncoder<ItestGnrcAltDualOutpObject>
   internal static testGnrcAltDualOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefGnrcAltDualOutpEncoder<TRef> : IEncoder<ItestRefGnrcAltDualOutpObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefGnrcAltDualOutpObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltGnrcAltDualOutpEncoder : IEncoder<ItestAltGnrcAltDualOutpObject>
 {
   public IGqlpValue Encode(ItestAltGnrcAltDualOutpObject input)
@@ -30,10 +36,11 @@ internal class testAltGnrcAltDualOutpEncoder : IEncoder<ItestAltGnrcAltDualOutpO
   internal static testAltGnrcAltDualOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_generic_alt_dual_OutputEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_generic_alt_dual_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_generic_alt_dual_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_generic_alt_dual_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestGnrcAltDualOutpObject>(testGnrcAltDualOutpEncoder.Factory)
       .AddEncoder<ItestAltGnrcAltDualOutpObject>(testAltGnrcAltDualOutpEncoder.Factory);
 }

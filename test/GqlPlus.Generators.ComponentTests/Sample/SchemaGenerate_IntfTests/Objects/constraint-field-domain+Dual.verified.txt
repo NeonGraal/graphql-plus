@@ -7,34 +7,42 @@ domain DomCnstFieldDmnDual { String /\w+/ }
 // Generated from Schema constraint-field-domain+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-field-domain+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_domain_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstFieldDmnDual
   : ICmptRefCnstFieldDmnDual<ICmptDomCnstFieldDmnDual>
 {
   ICmptCnstFieldDmnDualObject? As_CnstFieldDmnDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstFieldDmnDualObject
   : ICmptRefCnstFieldDmnDualObject<ICmptDomCnstFieldDmnDual>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstFieldDmnDual<TRef>
   : Schema_constraint-field-domain+Dual
 {
   ICmptRefCnstFieldDmnDualObject<TRef>? As_RefCnstFieldDmnDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstFieldDmnDualObject<TRef>
   : Schema_constraint-field-domain+Dual
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDomCnstFieldDmnDual
   : IGqlpDomainString
 {

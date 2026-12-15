@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-parent-enum-dom+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_enum_dom_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumDomDual
   : testFieldGnrcPrntEnumDomDual<ItestDomGnrcPrntEnumDomDual>
   , ItestGnrcPrntEnumDomDual
@@ -14,6 +18,7 @@ public class testGnrcPrntEnumDomDual
   public ItestGnrcPrntEnumDomDualObject? As_GnrcPrntEnumDomDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcPrntEnumDomDualObject
   : testFieldGnrcPrntEnumDomDualObject<ItestDomGnrcPrntEnumDomDual>
   , ItestGnrcPrntEnumDomDualObject
@@ -26,6 +31,7 @@ public class testGnrcPrntEnumDomDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumDomDual<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumDomDual<TRef>
@@ -33,6 +39,7 @@ public class testFieldGnrcPrntEnumDomDual<TRef>
   public ItestFieldGnrcPrntEnumDomDualObject<TRef>? As_FieldGnrcPrntEnumDomDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldGnrcPrntEnumDomDualObject<TRef>
   : GqlpModelBase
   , ItestFieldGnrcPrntEnumDomDualObject<TRef>
@@ -47,6 +54,7 @@ public class testFieldGnrcPrntEnumDomDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomGnrcPrntEnumDomDual
   : GqlpDomainEnum
   , ItestDomGnrcPrntEnumDomDual

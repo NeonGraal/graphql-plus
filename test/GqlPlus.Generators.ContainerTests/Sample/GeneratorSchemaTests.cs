@@ -22,7 +22,7 @@ public class GeneratorSchemaTests
 
     string testFile = test.Replace("!", "-", StringComparison.Ordinal) + ".graphql+";
 
-    GeneratorDriver driver = new GqlpGenerator()
+    GeneratorDriver driver = new GqlpGenerator().SetGeneratorVersion("1.0.0")
       .Generate(GeneratorSource, testFile.AdditionalString(input), [typeof(GqlpGeneratorType)], options, true);
 
     await driver.AttachAndVerify(CustomSettings(label, "Generator", test, section, scrubEmptyLines: false));

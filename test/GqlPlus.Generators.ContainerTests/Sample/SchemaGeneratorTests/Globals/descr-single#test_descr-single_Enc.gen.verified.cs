@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}descr-single.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_descr_single;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDescrSnglEncoder : IEncoder<ItestDescrSnglObject>
 {
   public IGqlpValue Encode(ItestDescrSnglObject input)
@@ -15,9 +19,10 @@ internal class testDescrSnglEncoder : IEncoder<ItestDescrSnglObject>
   internal static testDescrSnglEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_descr_singleEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_descr_singleEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_descr_singleEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_descr_singleEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDescrSnglObject>(testDescrSnglEncoder.Factory);
 }

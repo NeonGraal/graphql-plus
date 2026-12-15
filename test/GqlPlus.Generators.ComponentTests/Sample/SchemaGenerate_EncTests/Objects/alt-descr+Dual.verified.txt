@@ -5,11 +5,15 @@ dual AltDescrDual { | "Test" "Descr" String }
 // Generated from Schema alt-descr+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-descr+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_descr_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltDescrDualEncoder : IEncoder<ICmptAltDescrDualObject>
 {
   public IGqlpValue Encode(ICmptAltDescrDualObject input)
@@ -18,9 +22,10 @@ internal class CmptAltDescrDualEncoder : IEncoder<ICmptAltDescrDualObject>
   internal static CmptAltDescrDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_alt_descr_DualEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_alt_descr_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_alt_descr_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_alt_descr_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptAltDescrDualObject>(CmptAltDescrDualEncoder.Factory);
 }

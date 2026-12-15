@@ -8,11 +8,15 @@ domain JustCnstDomEnumDual { enum EnumCnstDomEnumDual.cnstDomEnumDual }
 // Generated from Schema constraint-dom-enum+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-dom-enum+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_dom_enum_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstDomEnumDual
   : Schema_constraint-dom-enum+Dual
 {
@@ -20,29 +24,34 @@ public interface ICmptCnstDomEnumDual
   ICmptCnstDomEnumDualObject? As_CnstDomEnumDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstDomEnumDualObject
   : Schema_constraint-dom-enum+Dual
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstDomEnumDual<TType>
   : Schema_constraint-dom-enum+Dual
 {
   ICmptRefCnstDomEnumDualObject<TType>? As_RefCnstDomEnumDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstDomEnumDualObject<TType>
   : Schema_constraint-dom-enum+Dual
 {
   TType Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumCnstDomEnumDual
 {
   cnstDomEnumDual,
   other,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptJustCnstDomEnumDual
   : IGqlpDomainEnum
 {

@@ -3,6 +3,7 @@ using GqlPlus.Ast.Schema;
 namespace GqlPlus.Matching;
 
 public interface IMatcherRepositoryBuilder
+  : IRepositoryBuilder<IMatcherRepository>
 {
   IMatcherRepositoryBuilder AddMatcher<T>(Factory<IMatcher<T>, IMatcherRepository> factory);
 

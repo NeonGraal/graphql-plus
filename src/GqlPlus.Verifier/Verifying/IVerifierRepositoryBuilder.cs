@@ -7,6 +7,7 @@ using GqlPlus.Verifying.Schema.Simple;
 namespace GqlPlus.Verifying;
 
 public interface IVerifierRepositoryBuilder
+  : IRepositoryBuilder<IVerifierRepository>
 {
   IVerifierRepositoryBuilder AddVerify<T>(Factory<IVerify<T>, IVerifierRepository> factory);
 

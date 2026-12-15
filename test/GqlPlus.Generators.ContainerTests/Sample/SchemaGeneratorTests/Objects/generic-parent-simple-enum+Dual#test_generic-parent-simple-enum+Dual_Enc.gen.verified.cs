@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-parent-simple-enum+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_parent_simple_enum_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGnrcPrntSmplEnumDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestGnrcPrntSmplEnumDualObject>
@@ -18,6 +22,7 @@ internal class testGnrcPrntSmplEnumDualEncoder(
   internal static testGnrcPrntSmplEnumDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFieldGnrcPrntSmplEnumDualEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ItestFieldGnrcPrntSmplEnumDualObject<TRef>>
@@ -28,6 +33,7 @@ internal class testFieldGnrcPrntSmplEnumDualEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumGnrcPrntSmplEnumDualEncoder : IEncoder<testEnumGnrcPrntSmplEnumDual>
 {
   public IGqlpValue Encode(testEnumGnrcPrntSmplEnumDual input)
@@ -36,10 +42,11 @@ internal class testEnumGnrcPrntSmplEnumDualEncoder : IEncoder<testEnumGnrcPrntSm
   internal static testEnumGnrcPrntSmplEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_generic_parent_simple_enum_DualEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_generic_parent_simple_enum_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_generic_parent_simple_enum_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_generic_parent_simple_enum_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestGnrcPrntSmplEnumDualObject>(testGnrcPrntSmplEnumDualEncoder.Factory)
       .AddEncoder<testEnumGnrcPrntSmplEnumDual>(testEnumGnrcPrntSmplEnumDualEncoder.Factory);
 }

@@ -14,6 +14,9 @@ output _Schema { }
 // Generated from Schema default
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_default, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Category query

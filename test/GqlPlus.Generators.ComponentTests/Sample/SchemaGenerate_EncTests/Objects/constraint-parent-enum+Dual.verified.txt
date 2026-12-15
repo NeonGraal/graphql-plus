@@ -8,11 +8,15 @@ enum ParentCnstPrntEnumDual { parentCnstPrntEnumDual }
 // Generated from Schema constraint-parent-enum+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-parent-enum+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_enum_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstPrntEnumDualEncoder : IEncoder<ICmptCnstPrntEnumDualObject>
 {
   public IGqlpValue Encode(ICmptCnstPrntEnumDualObject input)
@@ -21,6 +25,7 @@ internal class CmptCnstPrntEnumDualEncoder : IEncoder<ICmptCnstPrntEnumDualObjec
   internal static CmptCnstPrntEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstPrntEnumDualEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefCnstPrntEnumDualObject<TType>>
@@ -31,6 +36,7 @@ internal class CmptRefCnstPrntEnumDualEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumCnstPrntEnumDualEncoder : IEncoder<CmptEnumCnstPrntEnumDual>
 {
   public IGqlpValue Encode(CmptEnumCnstPrntEnumDual input)
@@ -39,6 +45,7 @@ internal class CmptEnumCnstPrntEnumDualEncoder : IEncoder<CmptEnumCnstPrntEnumDu
   internal static CmptEnumCnstPrntEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptParentCnstPrntEnumDualEncoder : IEncoder<CmptParentCnstPrntEnumDual>
 {
   public IGqlpValue Encode(CmptParentCnstPrntEnumDual input)
@@ -47,10 +54,11 @@ internal class CmptParentCnstPrntEnumDualEncoder : IEncoder<CmptParentCnstPrntEn
   internal static CmptParentCnstPrntEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_parent_enum_DualEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_constraint_parent_enum_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_parent_enum_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_parent_enum_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstPrntEnumDualObject>(CmptCnstPrntEnumDualEncoder.Factory)
       .AddEncoder<CmptEnumCnstPrntEnumDual>(CmptEnumCnstPrntEnumDualEncoder.Factory)
       .AddEncoder<CmptParentCnstPrntEnumDual>(CmptParentCnstPrntEnumDualEncoder.Factory);

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Full.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Full;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Request
   : GqlpModelBase
   , Itest_Request
@@ -15,6 +19,7 @@ public class test_Request
   public Itest_RequestObject? As__Request { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_RequestObject
   : GqlpModelBase
   , Itest_RequestObject
@@ -32,12 +37,14 @@ public class test_RequestObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Identifier
   : GqlpDomainString
   , Itest_Identifier
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Collections
   : GqlpModelBase
   , Itest_Collections
@@ -48,6 +55,7 @@ public class test_Collections
   public Itest_CollectionsObject? As__Collections { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_CollectionsObject
   : GqlpModelBase
   , Itest_CollectionsObject
@@ -59,6 +67,7 @@ public class test_CollectionsObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifierKeyed<TModifierKind>
   : test_Modifier<TModifierKind>
   , Itest_ModifierKeyed<TModifierKind>
@@ -66,6 +75,7 @@ public class test_ModifierKeyed<TModifierKind>
   public Itest_ModifierKeyedObject<TModifierKind>? As__ModifierKeyed { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifierKeyedObject<TModifierKind>
   : test_ModifierObject<TModifierKind>
   , Itest_ModifierKeyedObject<TModifierKind>
@@ -84,6 +94,7 @@ public class test_ModifierKeyedObject<TModifierKind>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Modifiers
   : GqlpModelBase
   , Itest_Modifiers
@@ -93,6 +104,7 @@ public class test_Modifiers
   public Itest_ModifiersObject? As__Modifiers { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifiersObject
   : GqlpModelBase
   , Itest_ModifiersObject
@@ -104,6 +116,7 @@ public class test_ModifiersObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Modifier<TModifierKind>
   : GqlpModelBase
   , Itest_Modifier<TModifierKind>
@@ -111,6 +124,7 @@ public class test_Modifier<TModifierKind>
   public Itest_ModifierObject<TModifierKind>? As__Modifier { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ModifierObject<TModifierKind>
   : GqlpModelBase
   , Itest_ModifierObject<TModifierKind>

@@ -7,11 +7,15 @@ output Dscrs { }
 // Generated from Schema descrs
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_descrs, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_descrs;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDscrs
   : Schema_descrs
   , ICmptDscrs
@@ -19,6 +23,7 @@ public class CmptDscrs
   public ICmptDscrsObject? As_Dscrs { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDscrsObject
   : Schema_descrs
   , ICmptDscrsObject

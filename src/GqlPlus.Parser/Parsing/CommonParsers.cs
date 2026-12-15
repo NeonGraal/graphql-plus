@@ -21,6 +21,7 @@ public static class CommonParsers
     if (descriptor?.ImplementationInstance is not ParserRepositoryBuilder builder) {
       builder = new();
       services.AddSingleton(builder);
+      services.AddSingleton<IParserRepositoryBuilder>(builder);
     }
 
     config?.Invoke(builder);

@@ -3,14 +3,16 @@ using GqlPlus.Ast.Schema;
 namespace GqlPlus.Merging;
 
 internal class MergerRepositoryBuilder
-  : BaseFactory<IMergerRepository>, IMergerRepositoryBuilder
+  : BaseRepositoryBuilder<IMergerRepository>
+  , IMergerRepositoryBuilder
 {
   internal readonly FactoryDict Mergers = [];
   internal readonly FactoryDict AllMergers = [];
   internal readonly Dictionary<Type, List<Type>> AllMergerTypes = [];
 
-  public IEnumerable<KeyValuePair<Type, Factory<object, IMergerRepository>>> AllFactories
+  public override IEnumerable<KeyValuePair<Type, Factory<object, IMergerRepository>>> AllFactories
     => [.. Mergers, .. AllMergers];
+  public override KeyValuePair<Type, FactoryList>[] KeyedLists => [];
 
   public IMergerRepositoryBuilder AddMerge<T>(Factory<IMerge<T>, IMergerRepository> factory)
     where T : IAstError

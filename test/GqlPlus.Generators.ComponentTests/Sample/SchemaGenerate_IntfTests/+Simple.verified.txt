@@ -1,42 +1,52 @@
 ﻿// Generated from Schema +Simple
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_+Simple, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_Simple;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnBoolDescr
   : IGqlpDomainBoolean
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnBoolPrnt
   : ICmptPrntDmnBoolPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntDmnBoolPrnt
   : IGqlpDomainBoolean
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnBoolPrntDescr
   : ICmptPrntDmnBoolPrntDescr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntDmnBoolPrntDescr
   : IGqlpDomainBoolean
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumAll
   : IGqlpDomainEnum
 {
   new CmptEnumDmnEnumAll? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumAll
 {
   dmnEnumAll,
@@ -44,12 +54,14 @@ public enum CmptEnumDmnEnumAll
   dmnEnumAllValue,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumAllDescr
   : IGqlpDomainEnum
 {
   new CmptEnumDmnEnumAllDescr? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumAllDescr
 {
   dmnEnumAllDescr,
@@ -57,12 +69,14 @@ public enum CmptEnumDmnEnumAllDescr
   dmnEnumAllDescrValue,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumAllPrnt
   : IGqlpDomainEnum
 {
   new CmptEnumDmnEnumAllPrnt? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumAllPrnt
 {
   prnt_dmnEnumAllPrnt = CmptPrntDmnEnumAllPrnt.prnt_dmnEnumAllPrnt,
@@ -71,29 +85,34 @@ public enum CmptEnumDmnEnumAllPrnt
   dmnEnumAllPrntValue,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntDmnEnumAllPrnt
 {
   prnt_dmnEnumAllPrnt,
   dmnEnumAllPrntPrnt,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumDescr
   : IGqlpDomainEnum
 {
   new CmptEnumDmnEnumDescr? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumDescr
 {
   dmnEnumDescr,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumExcl
   : IGqlpDomainEnum
 {
   new CmptEnumDmnEnumExcl? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumExcl
 {
   dmnEnumExcl,
@@ -101,11 +120,13 @@ public enum CmptEnumDmnEnumExcl
   dmnEnumExclValue,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumExclPrnt
   : IGqlpDomainEnum
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumExclPrnt
 {
   prnt_dmnEnumExclPrnt = CmptPrntDmnEnumExclPrnt.prnt_dmnEnumExclPrnt,
@@ -114,64 +135,75 @@ public enum CmptEnumDmnEnumExclPrnt
   dmnEnumExclPrntValue,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntDmnEnumExclPrnt
 {
   prnt_dmnEnumExclPrnt,
   dmnEnumExclPrntPrnt,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumLabel
   : IGqlpDomainEnum
 {
   new CmptEnumDmnEnumLabel? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumLabel
 {
   dmnEnumLabel,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumPrnt
   : ICmptPrntDmnEnumPrnt
 {
   new CmptEnumDmnEnumPrnt? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntDmnEnumPrnt
   : IGqlpDomainEnum
 {
   new CmptEnumDmnEnumPrnt? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumPrnt
 {
   enum_dmnEnumPrnt,
   prnt_dmnEnumPrnt,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumPrntDescr
   : ICmptPrntDmnEnumPrntDescr
 {
   new CmptEnumDmnEnumPrntDescr? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntDmnEnumPrntDescr
   : IGqlpDomainEnum
 {
   new CmptEnumDmnEnumPrntDescr? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumPrntDescr
 {
   enum_dmnEnumPrntDescr,
   prnt_dmnEnumPrntDescr,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumUnq
   : IGqlpDomainEnum
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumUnq
 {
   enum_dmnEnumUnq,
@@ -179,6 +211,7 @@ public enum CmptEnumDmnEnumUnq
   dmnEnumUnqValue,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptDupDmnEnumUnq
 {
   dmnEnumUnq,
@@ -186,11 +219,13 @@ public enum CmptDupDmnEnumUnq
   dmnEnumUnqDup,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumUnqPrnt
   : IGqlpDomainEnum
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumUnqPrnt
 {
   dmnEnumUnqPrnt = CmptPrntDmnEnumUnqPrnt.dmnEnumUnqPrnt,
@@ -200,6 +235,7 @@ public enum CmptEnumDmnEnumUnqPrnt
   dmnEnumUnqPrntValue,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntDmnEnumUnqPrnt
 {
   dmnEnumUnqPrnt,
@@ -207,6 +243,7 @@ public enum CmptPrntDmnEnumUnqPrnt
   dmnEnumUnqPrntPrnt,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptDupDmnEnumUnqPrnt
 {
   dmnEnumUnqPrnt,
@@ -214,135 +251,161 @@ public enum CmptDupDmnEnumUnqPrnt
   dmnEnumUnqPrntDup,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumValue
   : IGqlpDomainEnum
 {
   new CmptEnumDmnEnumValue? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumValue
 {
   dmnEnumValue,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumValuePrnt
   : IGqlpDomainEnum
 {
   new CmptEnumDmnEnumValuePrnt? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumValuePrnt
 {
   prnt_dmnEnumValuePrnt = CmptPrntDmnEnumValuePrnt.prnt_dmnEnumValuePrnt,
   dmnEnumValuePrnt,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntDmnEnumValuePrnt
 {
   prnt_dmnEnumValuePrnt,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnNmbrDescr
   : IGqlpDomainNumber
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnNmbrPrnt
   : ICmptPrntDmnNmbrPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntDmnNmbrPrnt
   : IGqlpDomainNumber
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRegexDmnNmbrPrnt
   : IGqlpDomainNumber
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnNmbrPrntDescr
   : ICmptPrntDmnNmbrPrntDescr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntDmnNmbrPrntDescr
   : IGqlpDomainNumber
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnNmbrPstv
   : IGqlpDomainNumber
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnNmbrRange
   : IGqlpDomainNumber
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRegexDmnNmbrRange
   : IGqlpDomainNumber
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnStrDescr
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnStrNonEmpty
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRegexDmnStrNonEmpty
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnStrPrnt
   : ICmptPrntDmnStrPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntDmnStrPrnt
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRegexDmnStrPrnt
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnStrPrntDescr
   : ICmptPrntDmnStrPrntDescr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntDmnStrPrntDescr
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDescr
 {
   enumDescr,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumPrnt
 {
   prnt_enumPrnt = CmptPrntEnumPrnt.prnt_enumPrnt,
   enumPrnt,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntEnumPrnt
 {
   prnt_enumPrnt,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumPrntAlias
 {
   prnt_enumPrntAlias = CmptPrntEnumPrntAlias.prnt_enumPrntAlias,
@@ -351,22 +414,26 @@ public enum CmptEnumPrntAlias
   enumPrntAlias = prnt_enumPrntAlias,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntEnumPrntAlias
 {
   prnt_enumPrntAlias,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumPrntDescr
 {
   prnt_enumPrntDescr = CmptPrntEnumPrntDescr.prnt_enumPrntDescr,
   enumPrntDescr,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntEnumPrntDescr
 {
   prnt_enumPrntDescr,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumPrntDup
 {
   prnt_enumPrntDup = CmptPrntEnumPrntDup.prnt_enumPrntDup,
@@ -374,6 +441,7 @@ public enum CmptEnumPrntDup
   enumPrntDup,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntEnumPrntDup
 {
   prnt_enumPrntDup,

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-enum+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_enum_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstEnumDualEncoder : IEncoder<ItestCnstEnumDualObject>
 {
   public IGqlpValue Encode(ItestCnstEnumDualObject input)
@@ -15,6 +19,7 @@ internal class testCnstEnumDualEncoder : IEncoder<ItestCnstEnumDualObject>
   internal static testCnstEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstEnumDualEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefCnstEnumDualObject<TType>>
@@ -25,6 +30,7 @@ internal class testRefCnstEnumDualEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumCnstEnumDualEncoder : IEncoder<testEnumCnstEnumDual>
 {
   public IGqlpValue Encode(testEnumCnstEnumDual input)
@@ -33,10 +39,11 @@ internal class testEnumCnstEnumDualEncoder : IEncoder<testEnumCnstEnumDual>
   internal static testEnumCnstEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_constraint_enum_DualEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_constraint_enum_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_constraint_enum_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_constraint_enum_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCnstEnumDualObject>(testCnstEnumDualEncoder.Factory)
       .AddEncoder<testEnumCnstEnumDual>(testEnumCnstEnumDualEncoder.Factory);
 }

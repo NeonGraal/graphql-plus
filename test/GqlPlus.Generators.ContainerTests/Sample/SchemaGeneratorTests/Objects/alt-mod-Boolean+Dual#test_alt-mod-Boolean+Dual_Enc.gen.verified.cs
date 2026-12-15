@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt-mod-Boolean+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_mod_Boolean_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltModBoolDualEncoder : IEncoder<ItestAltModBoolDualObject>
 {
   public IGqlpValue Encode(ItestAltModBoolDualObject input)
@@ -15,6 +19,7 @@ internal class testAltModBoolDualEncoder : IEncoder<ItestAltModBoolDualObject>
   internal static testAltModBoolDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltAltModBoolDualEncoder : IEncoder<ItestAltAltModBoolDualObject>
 {
   public IGqlpValue Encode(ItestAltAltModBoolDualObject input)
@@ -24,10 +29,11 @@ internal class testAltAltModBoolDualEncoder : IEncoder<ItestAltAltModBoolDualObj
   internal static testAltAltModBoolDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_alt_mod_Boolean_DualEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_alt_mod_Boolean_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_alt_mod_Boolean_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_alt_mod_Boolean_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestAltModBoolDualObject>(testAltModBoolDualEncoder.Factory)
       .AddEncoder<ItestAltAltModBoolDualObject>(testAltAltModBoolDualEncoder.Factory);
 }

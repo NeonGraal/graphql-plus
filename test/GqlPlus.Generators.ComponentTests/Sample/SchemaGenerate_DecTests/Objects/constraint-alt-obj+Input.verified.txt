@@ -8,27 +8,34 @@ input AltCnstAltObjInp { :PrntCnstAltObjInp alt: Number }
 // Generated from Schema constraint-alt-obj+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-alt-obj+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_obj_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstAltObjInpDecoder : NullDecoder<ICmptCnstAltObjInpObject>
 {
 
   internal static CmptCnstAltObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstAltObjInpDecoder<TRef>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntCnstAltObjInpDecoder : NullDecoder<ICmptPrntCnstAltObjInpObject>
 {
 
   internal static CmptPrntCnstAltObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltCnstAltObjInpDecoder : NullDecoder<ICmptAltCnstAltObjInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -36,10 +43,11 @@ internal class CmptAltCnstAltObjInpDecoder : NullDecoder<ICmptAltCnstAltObjInpOb
   internal static CmptAltCnstAltObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_alt_obj_InputDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_constraint_alt_obj_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_alt_obj_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_alt_obj_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptCnstAltObjInpObject>(CmptCnstAltObjInpDecoder.Factory)
       .AddDecoder<ICmptPrntCnstAltObjInpObject>(CmptPrntCnstAltObjInpDecoder.Factory)
       .AddDecoder<ICmptAltCnstAltObjInpObject>(CmptAltCnstAltObjInpDecoder.Factory);

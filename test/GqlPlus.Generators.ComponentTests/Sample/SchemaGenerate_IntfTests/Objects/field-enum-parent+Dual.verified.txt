@@ -7,29 +7,36 @@ enum PrntFieldEnumPrntDual { prnt_fieldEnumPrntDual }
 // Generated from Schema field-enum-parent+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_field-enum-parent+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_enum_parent_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldEnumPrntDual
   : Schema_field-enum-parent+Dual
 {
   ICmptFieldEnumPrntDualObject? As_FieldEnumPrntDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldEnumPrntDualObject
   : Schema_field-enum-parent+Dual
 {
   CmptEnumFieldEnumPrntDual Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumFieldEnumPrntDual
 {
   prnt_fieldEnumPrntDual = CmptPrntFieldEnumPrntDual.prnt_fieldEnumPrntDual,
   fieldEnumPrntDual,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntFieldEnumPrntDual
 {
   prnt_fieldEnumPrntDual,

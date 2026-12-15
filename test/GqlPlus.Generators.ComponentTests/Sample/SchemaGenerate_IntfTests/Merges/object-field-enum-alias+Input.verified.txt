@@ -6,17 +6,22 @@ input ObjFieldEnumAliasInp { field [field2] = true }
 // Generated from Schema object-field-enum-alias+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-field-enum-alias+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_field_enum_alias_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldEnumAliasInp
   : Schema_object-field-enum-alias+Input
 {
   ICmptObjFieldEnumAliasInpObject? As_ObjFieldEnumAliasInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldEnumAliasInpObject
   : Schema_object-field-enum-alias+Input
 {

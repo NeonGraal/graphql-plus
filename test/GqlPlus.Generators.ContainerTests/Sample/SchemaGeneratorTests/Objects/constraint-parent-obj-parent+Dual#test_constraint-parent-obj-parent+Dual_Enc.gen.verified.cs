@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-parent-obj-parent+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_parent_obj_parent_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstPrntObjPrntDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCnstPrntObjPrntDualObject>
@@ -18,12 +22,14 @@ internal class testCnstPrntObjPrntDualEncoder(
   internal static testCnstPrntObjPrntDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstPrntObjPrntDualEncoder<TRef> : IEncoder<ItestRefCnstPrntObjPrntDualObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefCnstPrntObjPrntDualObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntCnstPrntObjPrntDualEncoder : IEncoder<ItestPrntCnstPrntObjPrntDualObject>
 {
   public IGqlpValue Encode(ItestPrntCnstPrntObjPrntDualObject input)
@@ -32,6 +38,7 @@ internal class testPrntCnstPrntObjPrntDualEncoder : IEncoder<ItestPrntCnstPrntOb
   internal static testPrntCnstPrntObjPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltCnstPrntObjPrntDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestAltCnstPrntObjPrntDualObject>
@@ -44,10 +51,11 @@ internal class testAltCnstPrntObjPrntDualEncoder(
   internal static testAltCnstPrntObjPrntDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_constraint_parent_obj_parent_DualEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_constraint_parent_obj_parent_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_constraint_parent_obj_parent_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_constraint_parent_obj_parent_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCnstPrntObjPrntDualObject>(testCnstPrntObjPrntDualEncoder.Factory)
       .AddEncoder<ItestPrntCnstPrntObjPrntDualObject>(testPrntCnstPrntObjPrntDualEncoder.Factory)
       .AddEncoder<ItestAltCnstPrntObjPrntDualObject>(testAltCnstPrntObjPrntDualEncoder.Factory);

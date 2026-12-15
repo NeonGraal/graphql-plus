@@ -7,7 +7,6 @@ using GqlPlus.Verifying.Schema.Globals;
 using GqlPlus.Verifying.Schema.Objects;
 using GqlPlus.Verifying.Schema.Simple;
 using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.DependencyInjection.Extensions;
 
 namespace GqlPlus.Verifying;
 
@@ -67,13 +66,9 @@ public static class AllVerifiers
       .AddVerifyUsageIdentified(VerifyFragmentUsage.Factory);
 
   public static IServiceCollection AddVerifiers(this IServiceCollection services, Action<IVerifierRepositoryBuilder> config)
-  {
-    VerifierRepositoryBuilder builder = new();
-    config?.Invoke(builder);
-    services.AddSingleton(builder);
-    services.TryAddSingleton<IVerifierRepository, VerifierRepository>();
-    return services;
-  }
+    => services
+      .AddSingletonFor<IVerifierRepositoryBuilder, VerifierRepositoryBuilder>(new VerifierRepositoryBuilder().FluentInterface(config))
+      .AddSingleton<IVerifierRepository, VerifierRepository>();
 
   private static IVerifierRepositoryBuilder AddVerifyUsageIdentified<TUsage, TIdentified>(
     this IVerifierRepositoryBuilder builder,

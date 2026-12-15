@@ -6,11 +6,15 @@ output CtgrOutpDict { }
 // Generated from Schema category-output-dict
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_category-output-dict, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_category_output_dict;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCtgrOutpDictEncoder : IEncoder<ICmptCtgrOutpDictObject>
 {
   public IGqlpValue Encode(ICmptCtgrOutpDictObject input)
@@ -19,9 +23,10 @@ internal class CmptCtgrOutpDictEncoder : IEncoder<ICmptCtgrOutpDictObject>
   internal static CmptCtgrOutpDictEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_category_output_dictEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_category_output_dictEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_category_output_dictEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_category_output_dictEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCtgrOutpDictObject>(CmptCtgrOutpDictEncoder.Factory);
 }

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-field-param+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_field_param_Output;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldParamOutp
   : GqlpModelBase
   , ItestGnrcFieldParamOutp
@@ -14,6 +18,7 @@ public class testGnrcFieldParamOutp
   public ItestGnrcFieldParamOutpObject? As_GnrcFieldParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcFieldParamOutpObject
   : GqlpModelBase
   , ItestGnrcFieldParamOutpObject
@@ -28,6 +33,7 @@ public class testGnrcFieldParamOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldParamOutp<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldParamOutp<TRef>
@@ -36,6 +42,7 @@ public class testRefGnrcFieldParamOutp<TRef>
   public ItestRefGnrcFieldParamOutpObject<TRef>? As_RefGnrcFieldParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcFieldParamOutpObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcFieldParamOutpObject<TRef>
@@ -47,6 +54,7 @@ public class testRefGnrcFieldParamOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldParamOutp
   : GqlpModelBase
   , ItestAltGnrcFieldParamOutp
@@ -55,6 +63,7 @@ public class testAltGnrcFieldParamOutp
   public ItestAltGnrcFieldParamOutpObject? As_AltGnrcFieldParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcFieldParamOutpObject
   : GqlpModelBase
   , ItestAltGnrcFieldParamOutpObject

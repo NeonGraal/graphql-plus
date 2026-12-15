@@ -6,17 +6,22 @@ output ObjFieldTypeAliasOutp { field: String }
 // Generated from Schema object-field-type-alias+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-field-type-alias+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_field_type_alias_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldTypeAliasOutp
   : Schema_object-field-type-alias+Output
 {
   ICmptObjFieldTypeAliasOutpObject? As_ObjFieldTypeAliasOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldTypeAliasOutpObject
   : Schema_object-field-type-alias+Output
 {

@@ -7,11 +7,15 @@ output ObjAltOutpType { }
 // Generated from Schema object-alt+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-alt+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_alt_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltOutp
   : Schema_object-alt+Output
   , ICmptObjAltOutp
@@ -20,6 +24,7 @@ public class CmptObjAltOutp
   public ICmptObjAltOutpObject? As_ObjAltOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltOutpObject
   : Schema_object-alt+Output
   , ICmptObjAltOutpObject
@@ -31,6 +36,7 @@ public class CmptObjAltOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltOutpType
   : Schema_object-alt+Output
   , ICmptObjAltOutpType
@@ -38,6 +44,7 @@ public class CmptObjAltOutpType
   public ICmptObjAltOutpTypeObject? As_ObjAltOutpType { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltOutpTypeObject
   : Schema_object-alt+Output
   , ICmptObjAltOutpTypeObject

@@ -5,11 +5,15 @@ dual CnstAltDual<$type:Number> { | $type }
 // Generated from Schema constraint-alt+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-alt+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstAltDual<TType>
   : Schema_constraint-alt+Dual
   , ICmptCnstAltDual<TType>
@@ -18,6 +22,7 @@ public class CmptCnstAltDual<TType>
   public ICmptCnstAltDualObject<TType>? As_CnstAltDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstAltDualObject<TType>
   : Schema_constraint-alt+Dual
   , ICmptCnstAltDualObject<TType>

@@ -29,6 +29,9 @@ output All {
 // Generated from Schema all
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_all, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Category all

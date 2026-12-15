@@ -6,22 +6,28 @@ output RefGnrcPrntArgOutp<$ref:String> { | $ref }
 // Generated from Schema generic-parent-arg+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-parent-arg+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_arg_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntArgOutp<TType>
   : ICmptRefGnrcPrntArgOutp<TType>
 {
   ICmptGnrcPrntArgOutpObject<TType>? As_GnrcPrntArgOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntArgOutpObject<TType>
   : ICmptRefGnrcPrntArgOutpObject<TType>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcPrntArgOutp<TRef>
   : Schema_generic-parent-arg+Output
 {
@@ -29,6 +35,7 @@ public interface ICmptRefGnrcPrntArgOutp<TRef>
   ICmptRefGnrcPrntArgOutpObject<TRef>? As_RefGnrcPrntArgOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcPrntArgOutpObject<TRef>
   : Schema_generic-parent-arg+Output
 {

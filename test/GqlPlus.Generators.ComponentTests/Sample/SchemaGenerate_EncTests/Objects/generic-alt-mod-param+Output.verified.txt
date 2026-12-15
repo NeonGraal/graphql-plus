@@ -5,11 +5,15 @@ output RefGnrcAltModParamOutp<$ref:String $mod:String> { | $ref[$mod] }
 // Generated from Schema generic-alt-mod-param+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-alt-mod-param+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_mod_param_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefGnrcAltModParamOutpEncoder<TRef,TMod> : IEncoder<ICmptRefGnrcAltModParamOutpObject<TRef,TMod>>
 {
   public IGqlpValue Encode(ICmptRefGnrcAltModParamOutpObject<TRef,TMod> input)

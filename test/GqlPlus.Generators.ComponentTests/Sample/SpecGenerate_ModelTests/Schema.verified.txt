@@ -26,11 +26,15 @@ dual _Any { }
 // Generated from Spec Schema
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Schema, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Schema;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Req<TT>
   : Spec_Schema
   , ICmpt_Req<TT>
@@ -39,6 +43,7 @@ public class Cmpt_Req<TT>
   public ICmpt_ReqObject<TT>? As__Req { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_ReqObject<TT>
   : Spec_Schema
   , ICmpt_ReqObject<TT>
@@ -50,6 +55,7 @@ public class Cmpt_ReqObject<TT>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Opt<TT>
   : Spec_Schema
   , ICmpt_Opt<TT>
@@ -59,6 +65,7 @@ public class Cmpt_Opt<TT>
   public ICmpt_OptObject<TT>? As__Opt { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OptObject<TT>
   : Spec_Schema
   , ICmpt_OptObject<TT>
@@ -70,6 +77,7 @@ public class Cmpt_OptObject<TT>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_List<TT>
   : Spec_Schema
   , ICmpt_List<TT>
@@ -78,6 +86,7 @@ public class Cmpt_List<TT>
   public ICmpt_ListObject<TT>? As__List { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_ListObject<TT>
   : Spec_Schema
   , ICmpt_ListObject<TT>
@@ -89,6 +98,7 @@ public class Cmpt_ListObject<TT>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Dict<TK,TT>
   : Spec_Schema
   , ICmpt_Dict<TK,TT>
@@ -97,6 +107,7 @@ public class Cmpt_Dict<TK,TT>
   public ICmpt_DictObject<TK,TT>? As__Dict { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_DictObject<TK,TT>
   : Spec_Schema
   , ICmpt_DictObject<TK,TT>
@@ -108,6 +119,7 @@ public class Cmpt_DictObject<TK,TT>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Map<TT>
   : Spec_Schema
   , ICmpt_Map<TT>
@@ -116,6 +128,7 @@ public class Cmpt_Map<TT>
   public ICmpt_MapObject<TT>? As__Map { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_MapObject<TT>
   : Spec_Schema
   , ICmpt_MapObject<TT>
@@ -127,6 +140,7 @@ public class Cmpt_MapObject<TT>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Array<TT>
   : Spec_Schema
   , ICmpt_Array<TT>
@@ -135,6 +149,7 @@ public class Cmpt_Array<TT>
   public ICmpt_ArrayObject<TT>? As__Array { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_ArrayObject<TT>
   : Spec_Schema
   , ICmpt_ArrayObject<TT>
@@ -146,6 +161,7 @@ public class Cmpt_ArrayObject<TT>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_IfElse<TT>
   : Spec_Schema
   , ICmpt_IfElse<TT>
@@ -154,6 +170,7 @@ public class Cmpt_IfElse<TT>
   public ICmpt_IfElseObject<TT>? As__IfElse { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_IfElseObject<TT>
   : Spec_Schema
   , ICmpt_IfElseObject<TT>
@@ -165,6 +182,7 @@ public class Cmpt_IfElseObject<TT>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Set<TK>
   : Spec_Schema
   , ICmpt_Set<TK>
@@ -173,6 +191,7 @@ public class Cmpt_Set<TK>
   public ICmpt_SetObject<TK>? As__Set { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_SetObject<TK>
   : Spec_Schema
   , ICmpt_SetObject<TK>
@@ -184,6 +203,7 @@ public class Cmpt_SetObject<TK>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Mask<TK>
   : Spec_Schema
   , ICmpt_Mask<TK>
@@ -192,6 +212,7 @@ public class Cmpt_Mask<TK>
   public ICmpt_MaskObject<TK>? As__Mask { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_MaskObject<TK>
   : Spec_Schema
   , ICmpt_MaskObject<TK>
@@ -212,6 +233,7 @@ public class Cmpt_Key
   public T AsA<T>() => (T)_value!;
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class object
   : Spec_Schema
   , object
@@ -219,6 +241,7 @@ public class object
   public objectObject? As__Any { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class objectObject
   : Spec_Schema
   , objectObject

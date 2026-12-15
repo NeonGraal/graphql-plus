@@ -7,17 +7,22 @@ output CatOprDmnArg { }
 // Generated from Schema operation-domain-arg
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_operation-domain-arg, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_domain_arg;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCatOprDmnArg
   : Schema_operation-domain-arg
 {
   ICmptCatOprDmnArgObject? As_CatOprDmnArg { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCatOprDmnArgObject
   : Schema_operation-domain-arg
 {

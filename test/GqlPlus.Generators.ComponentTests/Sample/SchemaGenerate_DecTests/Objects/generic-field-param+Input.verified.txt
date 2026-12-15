@@ -7,11 +7,15 @@ input AltGnrcFieldParamInp { alt: Number | String }
 // Generated from Schema generic-field-param+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-field-param+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_field_param_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcFieldParamInpDecoder : NullDecoder<ICmptGnrcFieldParamInpObject>
 {
   public ICmptRefGnrcFieldParamInp<ICmptAltGnrcFieldParamInp> Field { get; set; } = default!;
@@ -19,10 +23,12 @@ internal class CmptGnrcFieldParamInpDecoder : NullDecoder<ICmptGnrcFieldParamInp
   internal static CmptGnrcFieldParamInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefGnrcFieldParamInpDecoder<TRef>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltGnrcFieldParamInpDecoder : NullDecoder<ICmptAltGnrcFieldParamInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -30,10 +36,11 @@ internal class CmptAltGnrcFieldParamInpDecoder : NullDecoder<ICmptAltGnrcFieldPa
   internal static CmptAltGnrcFieldParamInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_field_param_InputDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_generic_field_param_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_generic_field_param_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_generic_field_param_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptGnrcFieldParamInpObject>(CmptGnrcFieldParamInpDecoder.Factory)
       .AddDecoder<ICmptAltGnrcFieldParamInpObject>(CmptAltGnrcFieldParamInpDecoder.Factory);
 }

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Operation.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Operation;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Operation
   : GqlpModelBase
   , Itest_Operation
@@ -15,6 +19,7 @@ public class test_Operation
   public Itest_OperationObject? As__Operation { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OperationObject
   : GqlpModelBase
   , Itest_OperationObject
@@ -41,12 +46,14 @@ public class test_OperationObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_Path
   : GqlpDomainString
   , Itest_Path
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpDirectives
   : GqlpModelBase
   , Itest_OpDirectives
@@ -54,6 +61,7 @@ public class test_OpDirectives
   public Itest_OpDirectivesObject? As__OpDirectives { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpDirectivesObject
   : GqlpModelBase
   , Itest_OpDirectivesObject
@@ -74,6 +82,7 @@ public class test_OpDirectivesObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpVariable
   : test_OpDirectives
   , Itest_OpVariable
@@ -81,6 +90,7 @@ public class test_OpVariable
   public Itest_OpVariableObject? As__OpVariable { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpVariableObject
   : test_OpDirectivesObject
   , Itest_OpVariableObject
@@ -100,6 +110,7 @@ public class test_OpVariableObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpDirective
   : GqlpModelBase
   , Itest_OpDirective
@@ -107,6 +118,7 @@ public class test_OpDirective
   public Itest_OpDirectiveObject? As__OpDirective { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpDirectiveObject
   : GqlpModelBase
   , Itest_OpDirectiveObject
@@ -122,6 +134,7 @@ public class test_OpDirectiveObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpFragment
   : test_OpDirectives
   , Itest_OpFragment
@@ -129,6 +142,7 @@ public class test_OpFragment
   public Itest_OpFragmentObject? As__OpFragment { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpFragmentObject
   : test_OpDirectivesObject
   , Itest_OpFragmentObject
@@ -144,6 +158,7 @@ public class test_OpFragmentObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpResult
   : GqlpModelBase
   , Itest_OpResult
@@ -151,6 +166,7 @@ public class test_OpResult
   public Itest_OpResultObject? As__OpResult { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpResultObject
   : GqlpModelBase
   , Itest_OpResultObject
@@ -164,6 +180,7 @@ public class test_OpResultObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgument
   : GqlpModelBase
   , Itest_OpArgument
@@ -174,6 +191,7 @@ public class test_OpArgument
   public Itest_OpArgumentObject? As__OpArgument { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgumentObject
   : GqlpModelBase
   , Itest_OpArgumentObject
@@ -185,6 +203,7 @@ public class test_OpArgumentObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgValue
   : GqlpModelBase
   , Itest_OpArgValue
@@ -193,6 +212,7 @@ public class test_OpArgValue
   public Itest_OpArgValueObject? As__OpArgValue { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgValueObject
   : GqlpModelBase
   , Itest_OpArgValueObject
@@ -207,6 +227,7 @@ public class test_OpArgValueObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgList
   : GqlpModelBase
   , Itest_OpArgList
@@ -215,6 +236,7 @@ public class test_OpArgList
   public Itest_OpArgListObject? As__OpArgList { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgListObject
   : GqlpModelBase
   , Itest_OpArgListObject
@@ -226,6 +248,7 @@ public class test_OpArgListObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgMap
   : GqlpModelBase
   , Itest_OpArgMap
@@ -234,6 +257,7 @@ public class test_OpArgMap
   public Itest_OpArgMapObject? As__OpArgMap { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_OpArgMapObject
   : GqlpModelBase
   , Itest_OpArgMapObject

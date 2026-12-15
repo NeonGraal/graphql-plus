@@ -6,17 +6,22 @@ enum EnumDmnEnumExcl { dmnEnumExcl enum_dmnEnumExcl dmnEnumExclValue }
 // Generated from Schema domain-enum-exclude
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-enum-exclude, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_exclude;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnEnumExclDecoder : NullDecoder<ICmptDmnEnumExcl>
 {
 
   internal static CmptDmnEnumExclDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumDmnEnumExclDecoder : NullDecoder<CmptEnumDmnEnumExcl>
 {
   public string dmnEnumExcl { get; set; } = default!;
@@ -26,10 +31,11 @@ internal class CmptEnumDmnEnumExclDecoder : NullDecoder<CmptEnumDmnEnumExcl>
   internal static CmptEnumDmnEnumExclDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_enum_excludeDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_domain_enum_excludeDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_excludeDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_excludeDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptDmnEnumExcl>(CmptDmnEnumExclDecoder.Factory)
       .AddDecoder<CmptEnumDmnEnumExcl>(CmptEnumDmnEnumExclDecoder.Factory);
 }

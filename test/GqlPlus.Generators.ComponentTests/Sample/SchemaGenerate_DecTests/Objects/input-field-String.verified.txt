@@ -5,11 +5,15 @@ input InpFieldStr { field: String = 'default' }
 // Generated from Schema input-field-String
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_input-field-String, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_input_field_String;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInpFieldStrDecoder : NullDecoder<ICmptInpFieldStrObject>
 {
   public string Field { get; set; } = default!;
@@ -17,9 +21,10 @@ internal class CmptInpFieldStrDecoder : NullDecoder<ICmptInpFieldStrObject>
   internal static CmptInpFieldStrDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_input_field_StringDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_input_field_StringDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_input_field_StringDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_input_field_StringDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptInpFieldStrObject>(CmptInpFieldStrDecoder.Factory);
 }

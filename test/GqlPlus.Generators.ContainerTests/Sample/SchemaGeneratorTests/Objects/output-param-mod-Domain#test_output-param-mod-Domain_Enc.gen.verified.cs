@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}output-param-mod-Domain.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_output_param_mod_Domain;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testOutpParamModDmnEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestOutpParamModDmnObject>
@@ -19,6 +23,7 @@ internal class testOutpParamModDmnEncoder(
   internal static testOutpParamModDmnEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testInOutpParamModDmnEncoder : IEncoder<ItestInOutpParamModDmnObject>
 {
   public IGqlpValue Encode(ItestInOutpParamModDmnObject input)
@@ -28,6 +33,7 @@ internal class testInOutpParamModDmnEncoder : IEncoder<ItestInOutpParamModDmnObj
   internal static testInOutpParamModDmnEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDomOutpParamModDmnEncoder : IEncoder<ItestDomOutpParamModDmn>
 {
   public IGqlpValue Encode(ItestDomOutpParamModDmn input)
@@ -36,10 +42,11 @@ internal class testDomOutpParamModDmnEncoder : IEncoder<ItestDomOutpParamModDmn>
   internal static testDomOutpParamModDmnEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_output_param_mod_DomainEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_output_param_mod_DomainEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_output_param_mod_DomainEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_output_param_mod_DomainEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestOutpParamModDmnObject>(testOutpParamModDmnEncoder.Factory)
       .AddEncoder<ItestInOutpParamModDmnObject>(testInOutpParamModDmnEncoder.Factory)
       .AddEncoder<ItestDomOutpParamModDmn>(testDomOutpParamModDmnEncoder.Factory);

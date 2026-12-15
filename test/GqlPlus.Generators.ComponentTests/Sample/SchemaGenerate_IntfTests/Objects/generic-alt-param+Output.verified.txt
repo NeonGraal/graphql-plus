@@ -7,11 +7,15 @@ output AltGnrcAltParamOutp { alt: Number | String }
 // Generated from Schema generic-alt-param+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-alt-param+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_param_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltParamOutp
   : Schema_generic-alt-param+Output
 {
@@ -19,11 +23,13 @@ public interface ICmptGnrcAltParamOutp
   ICmptGnrcAltParamOutpObject? As_GnrcAltParamOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltParamOutpObject
   : Schema_generic-alt-param+Output
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltParamOutp<TRef>
   : Schema_generic-alt-param+Output
 {
@@ -31,11 +37,13 @@ public interface ICmptRefGnrcAltParamOutp<TRef>
   ICmptRefGnrcAltParamOutpObject<TRef>? As_RefGnrcAltParamOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltParamOutpObject<TRef>
   : Schema_generic-alt-param+Output
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltGnrcAltParamOutp
   : Schema_generic-alt-param+Output
 {
@@ -43,6 +51,7 @@ public interface ICmptAltGnrcAltParamOutp
   ICmptAltGnrcAltParamOutpObject? As_AltGnrcAltParamOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltGnrcAltParamOutpObject
   : Schema_generic-alt-param+Output
 {

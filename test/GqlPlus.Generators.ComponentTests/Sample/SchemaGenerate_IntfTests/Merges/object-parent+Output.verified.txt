@@ -7,28 +7,35 @@ output RefObjPrntOutp { }
 // Generated from Schema object-parent+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-parent+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_parent_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjPrntOutp
   : ICmptRefObjPrntOutp
 {
   ICmptObjPrntOutpObject? As_ObjPrntOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjPrntOutpObject
   : ICmptRefObjPrntOutpObject
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefObjPrntOutp
   : Schema_object-parent+Output
 {
   ICmptRefObjPrntOutpObject? As_RefObjPrntOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefObjPrntOutpObject
   : Schema_object-parent+Output
 {

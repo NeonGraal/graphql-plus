@@ -7,11 +7,15 @@ enum PrntDmnEnumValuePrnt { prnt_dmnEnumValuePrnt }
 // Generated from Schema domain-enum-value-parent
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-enum-value-parent, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_value_parent;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnEnumValuePrntEncoder : IEncoder<ICmptDmnEnumValuePrnt>
 {
   public IGqlpValue Encode(ICmptDmnEnumValuePrnt input)
@@ -20,6 +24,7 @@ internal class CmptDmnEnumValuePrntEncoder : IEncoder<ICmptDmnEnumValuePrnt>
   internal static CmptDmnEnumValuePrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumDmnEnumValuePrntEncoder : IEncoder<CmptEnumDmnEnumValuePrnt>
 {
   public IGqlpValue Encode(CmptEnumDmnEnumValuePrnt input)
@@ -28,6 +33,7 @@ internal class CmptEnumDmnEnumValuePrntEncoder : IEncoder<CmptEnumDmnEnumValuePr
   internal static CmptEnumDmnEnumValuePrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntDmnEnumValuePrntEncoder : IEncoder<CmptPrntDmnEnumValuePrnt>
 {
   public IGqlpValue Encode(CmptPrntDmnEnumValuePrnt input)
@@ -36,10 +42,11 @@ internal class CmptPrntDmnEnumValuePrntEncoder : IEncoder<CmptPrntDmnEnumValuePr
   internal static CmptPrntDmnEnumValuePrntEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_enum_value_parentEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_domain_enum_value_parentEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_domain_enum_value_parentEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_domain_enum_value_parentEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptDmnEnumValuePrnt>(CmptDmnEnumValuePrntEncoder.Factory)
       .AddEncoder<CmptEnumDmnEnumValuePrnt>(CmptEnumDmnEnumValuePrntEncoder.Factory)
       .AddEncoder<CmptPrntDmnEnumValuePrnt>(CmptPrntDmnEnumValuePrntEncoder.Factory);

@@ -6,24 +6,30 @@ input RefGnrcAltSmplInp<$ref:String> { | $ref }
 // Generated from Schema generic-alt-simple+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-alt-simple+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_simple_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcAltSmplInpDecoder : NullDecoder<ICmptGnrcAltSmplInpObject>
 {
 
   internal static CmptGnrcAltSmplInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefGnrcAltSmplInpDecoder<TRef>
 {
 }
 
-internal static class Cmpt_Schema_generic_alt_simple_InputDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_generic_alt_simple_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_generic_alt_simple_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_generic_alt_simple_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptGnrcAltSmplInpObject>(CmptGnrcAltSmplInpDecoder.Factory);
 }

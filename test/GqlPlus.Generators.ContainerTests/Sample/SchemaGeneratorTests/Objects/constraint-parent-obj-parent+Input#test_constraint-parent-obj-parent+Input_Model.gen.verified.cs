@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-parent-obj-parent+Input.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_parent_obj_parent_Input;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntObjPrntInp
   : testRefCnstPrntObjPrntInp<ItestAltCnstPrntObjPrntInp>
   , ItestCnstPrntObjPrntInp
@@ -14,6 +18,7 @@ public class testCnstPrntObjPrntInp
   public ItestCnstPrntObjPrntInpObject? As_CnstPrntObjPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstPrntObjPrntInpObject
   : testRefCnstPrntObjPrntInpObject<ItestAltCnstPrntObjPrntInp>
   , ItestCnstPrntObjPrntInpObject
@@ -25,6 +30,7 @@ public class testCnstPrntObjPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntObjPrntInp<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntObjPrntInp<TRef>
@@ -33,6 +39,7 @@ public class testRefCnstPrntObjPrntInp<TRef>
   public ItestRefCnstPrntObjPrntInpObject<TRef>? As_RefCnstPrntObjPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstPrntObjPrntInpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstPrntObjPrntInpObject<TRef>
@@ -44,6 +51,7 @@ public class testRefCnstPrntObjPrntInpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntObjPrntInp
   : GqlpModelBase
   , ItestPrntCnstPrntObjPrntInp
@@ -52,6 +60,7 @@ public class testPrntCnstPrntObjPrntInp
   public ItestPrntCnstPrntObjPrntInpObject? As_PrntCnstPrntObjPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstPrntObjPrntInpObject
   : GqlpModelBase
   , ItestPrntCnstPrntObjPrntInpObject
@@ -63,6 +72,7 @@ public class testPrntCnstPrntObjPrntInpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntObjPrntInp
   : testPrntCnstPrntObjPrntInp
   , ItestAltCnstPrntObjPrntInp
@@ -70,6 +80,7 @@ public class testAltCnstPrntObjPrntInp
   public ItestAltCnstPrntObjPrntInpObject? As_AltCnstPrntObjPrntInp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstPrntObjPrntInpObject
   : testPrntCnstPrntObjPrntInpObject
   , ItestAltCnstPrntObjPrntInpObject

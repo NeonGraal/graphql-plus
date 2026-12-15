@@ -2,20 +2,25 @@
 // Generated from {CurrentDirectory}domain-number-positive.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_number_positive;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnNmbrPstvDecoder : NullDecoder<ItestDmnNmbrPstv>
 {
 
   internal static testDmnNmbrPstvDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_domain_number_positiveDecoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_domain_number_positiveDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_domain_number_positiveDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_domain_number_positiveDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestDmnNmbrPstv>(testDmnNmbrPstvDecoder.Factory);
 }

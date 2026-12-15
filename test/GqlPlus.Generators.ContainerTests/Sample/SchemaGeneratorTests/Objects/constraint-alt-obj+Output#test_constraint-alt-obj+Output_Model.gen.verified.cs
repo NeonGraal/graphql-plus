@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-alt-obj+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_obj_Output;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltObjOutp
   : GqlpModelBase
   , ItestCnstAltObjOutp
@@ -15,6 +19,7 @@ public class testCnstAltObjOutp
   public ItestCnstAltObjOutpObject? As_CnstAltObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstAltObjOutpObject
   : GqlpModelBase
   , ItestCnstAltObjOutpObject
@@ -26,6 +31,7 @@ public class testCnstAltObjOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltObjOutp<TRef>
   : GqlpModelBase
   , ItestRefCnstAltObjOutp<TRef>
@@ -34,6 +40,7 @@ public class testRefCnstAltObjOutp<TRef>
   public ItestRefCnstAltObjOutpObject<TRef>? As_RefCnstAltObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstAltObjOutpObject<TRef>
   : GqlpModelBase
   , ItestRefCnstAltObjOutpObject<TRef>
@@ -45,6 +52,7 @@ public class testRefCnstAltObjOutpObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltObjOutp
   : GqlpModelBase
   , ItestPrntCnstAltObjOutp
@@ -53,6 +61,7 @@ public class testPrntCnstAltObjOutp
   public ItestPrntCnstAltObjOutpObject? As_PrntCnstAltObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testPrntCnstAltObjOutpObject
   : GqlpModelBase
   , ItestPrntCnstAltObjOutpObject
@@ -64,6 +73,7 @@ public class testPrntCnstAltObjOutpObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltObjOutp
   : testPrntCnstAltObjOutp
   , ItestAltCnstAltObjOutp
@@ -71,6 +81,7 @@ public class testAltCnstAltObjOutp
   public ItestAltCnstAltObjOutpObject? As_AltCnstAltObjOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltCnstAltObjOutpObject
   : testPrntCnstAltObjOutpObject
   , ItestAltCnstAltObjOutpObject

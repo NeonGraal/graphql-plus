@@ -18,11 +18,15 @@ enum _Resolution { Parallel Sequential Single }
 // Generated from Spec Category
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Category, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Category;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_CategoriesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_CategoriesObject>
@@ -36,6 +40,7 @@ internal class Cmpt_CategoriesEncoder(
   internal static Cmpt_CategoriesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_CategoryEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_CategoryObject>
@@ -52,6 +57,7 @@ internal class Cmpt_CategoryEncoder(
   internal static Cmpt_CategoryEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ResolutionEncoder : IEncoder<Cmpt_Resolution>
 {
   public IGqlpValue Encode(Cmpt_Resolution input)
@@ -60,10 +66,11 @@ internal class Cmpt_ResolutionEncoder : IEncoder<Cmpt_Resolution>
   internal static Cmpt_ResolutionEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Spec_CategoryEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Spec_CategoryEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Spec_CategoryEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Spec_CategoryEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmpt_CategoriesObject>(Cmpt_CategoriesEncoder.Factory)
       .AddEncoder<ICmpt_CategoryObject>(Cmpt_CategoryEncoder.Factory)
       .AddEncoder<Cmpt_Resolution>(Cmpt_ResolutionEncoder.Factory);

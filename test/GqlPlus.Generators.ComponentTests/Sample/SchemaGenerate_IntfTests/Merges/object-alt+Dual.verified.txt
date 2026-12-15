@@ -7,11 +7,15 @@ dual ObjAltDualType { }
 // Generated from Schema object-alt+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-alt+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_alt_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjAltDual
   : Schema_object-alt+Dual
 {
@@ -19,17 +23,20 @@ public interface ICmptObjAltDual
   ICmptObjAltDualObject? As_ObjAltDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjAltDualObject
   : Schema_object-alt+Dual
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjAltDualType
   : Schema_object-alt+Dual
 {
   ICmptObjAltDualTypeObject? As_ObjAltDualType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjAltDualTypeObject
   : Schema_object-alt+Dual
 {

@@ -6,11 +6,15 @@ input RefGnrcAltArgDescrInp<$ref:String> { | $ref }
 // Generated from Schema generic-alt-arg-descr+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-alt-arg-descr+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_arg_descr_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltArgDescrInp<TType>
   : Schema_generic-alt-arg-descr+Input
 {
@@ -18,11 +22,13 @@ public interface ICmptGnrcAltArgDescrInp<TType>
   ICmptGnrcAltArgDescrInpObject<TType>? As_GnrcAltArgDescrInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltArgDescrInpObject<TType>
   : Schema_generic-alt-arg-descr+Input
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltArgDescrInp<TRef>
   : Schema_generic-alt-arg-descr+Input
 {
@@ -30,6 +36,7 @@ public interface ICmptRefGnrcAltArgDescrInp<TRef>
   ICmptRefGnrcAltArgDescrInpObject<TRef>? As_RefGnrcAltArgDescrInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltArgDescrInpObject<TRef>
   : Schema_generic-alt-arg-descr+Input
 {

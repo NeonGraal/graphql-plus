@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-field-param+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_field_param_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testGnrcFieldParamDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestGnrcFieldParamDualObject>
@@ -19,12 +23,14 @@ internal class testGnrcFieldParamDualEncoder(
   internal static testGnrcFieldParamDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefGnrcFieldParamDualEncoder<TRef> : IEncoder<ItestRefGnrcFieldParamDualObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefGnrcFieldParamDualObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltGnrcFieldParamDualEncoder : IEncoder<ItestAltGnrcFieldParamDualObject>
 {
   public IGqlpValue Encode(ItestAltGnrcFieldParamDualObject input)
@@ -34,10 +40,11 @@ internal class testAltGnrcFieldParamDualEncoder : IEncoder<ItestAltGnrcFieldPara
   internal static testAltGnrcFieldParamDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_generic_field_param_DualEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_generic_field_param_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_generic_field_param_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_generic_field_param_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestGnrcFieldParamDualObject>(testGnrcFieldParamDualEncoder.Factory)
       .AddEncoder<ItestAltGnrcFieldParamDualObject>(testAltGnrcFieldParamDualEncoder.Factory);
 }

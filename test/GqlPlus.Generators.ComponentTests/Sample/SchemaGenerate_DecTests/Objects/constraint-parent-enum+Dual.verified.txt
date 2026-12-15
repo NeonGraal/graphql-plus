@@ -8,22 +8,28 @@ enum ParentCnstPrntEnumDual { parentCnstPrntEnumDual }
 // Generated from Schema constraint-parent-enum+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-parent-enum+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_enum_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstPrntEnumDualDecoder : NullDecoder<ICmptCnstPrntEnumDualObject>
 {
 
   internal static CmptCnstPrntEnumDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstPrntEnumDualDecoder<TType>
 {
   public TType Field { get; set; } = default!;
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumCnstPrntEnumDualDecoder : NullDecoder<CmptEnumCnstPrntEnumDual>
 {
   public string parentCnstPrntEnumDual { get; set; } = default!;
@@ -32,6 +38,7 @@ internal class CmptEnumCnstPrntEnumDualDecoder : NullDecoder<CmptEnumCnstPrntEnu
   internal static CmptEnumCnstPrntEnumDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptParentCnstPrntEnumDualDecoder : NullDecoder<CmptParentCnstPrntEnumDual>
 {
   public string parentCnstPrntEnumDual { get; set; } = default!;
@@ -39,10 +46,11 @@ internal class CmptParentCnstPrntEnumDualDecoder : NullDecoder<CmptParentCnstPrn
   internal static CmptParentCnstPrntEnumDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_parent_enum_DualDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_constraint_parent_enum_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_parent_enum_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_parent_enum_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptCnstPrntEnumDualObject>(CmptCnstPrntEnumDualDecoder.Factory)
       .AddDecoder<CmptEnumCnstPrntEnumDual>(CmptEnumCnstPrntEnumDualDecoder.Factory)
       .AddDecoder<CmptParentCnstPrntEnumDual>(CmptParentCnstPrntEnumDualDecoder.Factory);

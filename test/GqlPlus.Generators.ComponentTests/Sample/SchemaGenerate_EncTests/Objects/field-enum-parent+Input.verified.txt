@@ -7,11 +7,15 @@ enum PrntFieldEnumPrntInp { prnt_fieldEnumPrntInp }
 // Generated from Schema field-enum-parent+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-enum-parent+Input, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_enum_parent_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldEnumPrntInpEncoder : IEncoder<ICmptFieldEnumPrntInpObject>
 {
   public IGqlpValue Encode(ICmptFieldEnumPrntInpObject input)
@@ -21,6 +25,7 @@ internal class CmptFieldEnumPrntInpEncoder : IEncoder<ICmptFieldEnumPrntInpObjec
   internal static CmptFieldEnumPrntInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumFieldEnumPrntInpEncoder : IEncoder<CmptEnumFieldEnumPrntInp>
 {
   public IGqlpValue Encode(CmptEnumFieldEnumPrntInp input)
@@ -29,6 +34,7 @@ internal class CmptEnumFieldEnumPrntInpEncoder : IEncoder<CmptEnumFieldEnumPrntI
   internal static CmptEnumFieldEnumPrntInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntFieldEnumPrntInpEncoder : IEncoder<CmptPrntFieldEnumPrntInp>
 {
   public IGqlpValue Encode(CmptPrntFieldEnumPrntInp input)
@@ -37,10 +43,11 @@ internal class CmptPrntFieldEnumPrntInpEncoder : IEncoder<CmptPrntFieldEnumPrntI
   internal static CmptPrntFieldEnumPrntInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_enum_parent_InputEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_field_enum_parent_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_field_enum_parent_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_field_enum_parent_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptFieldEnumPrntInpObject>(CmptFieldEnumPrntInpEncoder.Factory)
       .AddEncoder<CmptEnumFieldEnumPrntInp>(CmptEnumFieldEnumPrntInpEncoder.Factory)
       .AddEncoder<CmptPrntFieldEnumPrntInp>(CmptPrntFieldEnumPrntInpEncoder.Factory);

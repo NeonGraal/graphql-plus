@@ -3,7 +3,7 @@ using Microsoft.Extensions.Logging;
 
 namespace GqlPlus.Factories;
 
-public class BaseRepository<TRepo>(
+public abstract class BaseRepository<TRepo>(
   ILoggerFactory loggerFactory
 ) : BaseFactory<TRepo>
   , IRepository

@@ -6,6 +6,9 @@ directive @DrctAlias [DirA2] { field }
 // Generated from Schema directive-alias
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_directive-alias, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Directive DrctAlias

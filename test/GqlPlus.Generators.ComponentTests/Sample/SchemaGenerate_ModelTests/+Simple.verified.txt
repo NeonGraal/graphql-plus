@@ -1,41 +1,50 @@
 ﻿// Generated from Schema +Simple
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_+Simple, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_Simple;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnBoolDescr
   : GqlpDomainBoolean
   , ICmptDmnBoolDescr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnBoolPrnt
   : CmptPrntDmnBoolPrnt
   , ICmptDmnBoolPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDmnBoolPrnt
   : GqlpDomainBoolean
   , ICmptPrntDmnBoolPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnBoolPrntDescr
   : CmptPrntDmnBoolPrntDescr
   , ICmptDmnBoolPrntDescr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDmnBoolPrntDescr
   : GqlpDomainBoolean
   , ICmptPrntDmnBoolPrntDescr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumAll
   : GqlpDomainEnum
   , ICmptDmnEnumAll
@@ -43,6 +52,7 @@ public class CmptDmnEnumAll
   public new CmptEnumDmnEnumAll? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumAllDescr
   : GqlpDomainEnum
   , ICmptDmnEnumAllDescr
@@ -50,6 +60,7 @@ public class CmptDmnEnumAllDescr
   public new CmptEnumDmnEnumAllDescr? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumAllPrnt
   : GqlpDomainEnum
   , ICmptDmnEnumAllPrnt
@@ -57,6 +68,7 @@ public class CmptDmnEnumAllPrnt
   public new CmptEnumDmnEnumAllPrnt? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumDescr
   : GqlpDomainEnum
   , ICmptDmnEnumDescr
@@ -64,6 +76,7 @@ public class CmptDmnEnumDescr
   public new CmptEnumDmnEnumDescr? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumExcl
   : GqlpDomainEnum
   , ICmptDmnEnumExcl
@@ -71,12 +84,14 @@ public class CmptDmnEnumExcl
   public new CmptEnumDmnEnumExcl? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumExclPrnt
   : GqlpDomainEnum
   , ICmptDmnEnumExclPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumLabel
   : GqlpDomainEnum
   , ICmptDmnEnumLabel
@@ -84,6 +99,7 @@ public class CmptDmnEnumLabel
   public new CmptEnumDmnEnumLabel? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumPrnt
   : CmptPrntDmnEnumPrnt
   , ICmptDmnEnumPrnt
@@ -91,6 +107,7 @@ public class CmptDmnEnumPrnt
   public new CmptEnumDmnEnumPrnt? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDmnEnumPrnt
   : GqlpDomainEnum
   , ICmptPrntDmnEnumPrnt
@@ -98,6 +115,7 @@ public class CmptPrntDmnEnumPrnt
   public new CmptEnumDmnEnumPrnt? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumPrntDescr
   : CmptPrntDmnEnumPrntDescr
   , ICmptDmnEnumPrntDescr
@@ -105,6 +123,7 @@ public class CmptDmnEnumPrntDescr
   public new CmptEnumDmnEnumPrntDescr? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDmnEnumPrntDescr
   : GqlpDomainEnum
   , ICmptPrntDmnEnumPrntDescr
@@ -112,18 +131,21 @@ public class CmptPrntDmnEnumPrntDescr
   public new CmptEnumDmnEnumPrntDescr? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumUnq
   : GqlpDomainEnum
   , ICmptDmnEnumUnq
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumUnqPrnt
   : GqlpDomainEnum
   , ICmptDmnEnumUnqPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumValue
   : GqlpDomainEnum
   , ICmptDmnEnumValue
@@ -131,6 +153,7 @@ public class CmptDmnEnumValue
   public new CmptEnumDmnEnumValue? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumValuePrnt
   : GqlpDomainEnum
   , ICmptDmnEnumValuePrnt
@@ -138,102 +161,119 @@ public class CmptDmnEnumValuePrnt
   public new CmptEnumDmnEnumValuePrnt? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnNmbrDescr
   : GqlpDomainNumber
   , ICmptDmnNmbrDescr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnNmbrPrnt
   : CmptPrntDmnNmbrPrnt
   , ICmptDmnNmbrPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDmnNmbrPrnt
   : GqlpDomainNumber
   , ICmptPrntDmnNmbrPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRegexDmnNmbrPrnt
   : GqlpDomainNumber
   , ICmptRegexDmnNmbrPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnNmbrPrntDescr
   : CmptPrntDmnNmbrPrntDescr
   , ICmptDmnNmbrPrntDescr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDmnNmbrPrntDescr
   : GqlpDomainNumber
   , ICmptPrntDmnNmbrPrntDescr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnNmbrPstv
   : GqlpDomainNumber
   , ICmptDmnNmbrPstv
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnNmbrRange
   : GqlpDomainNumber
   , ICmptDmnNmbrRange
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRegexDmnNmbrRange
   : GqlpDomainNumber
   , ICmptRegexDmnNmbrRange
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnStrDescr
   : GqlpDomainString
   , ICmptDmnStrDescr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnStrNonEmpty
   : GqlpDomainString
   , ICmptDmnStrNonEmpty
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRegexDmnStrNonEmpty
   : GqlpDomainString
   , ICmptRegexDmnStrNonEmpty
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnStrPrnt
   : CmptPrntDmnStrPrnt
   , ICmptDmnStrPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDmnStrPrnt
   : GqlpDomainString
   , ICmptPrntDmnStrPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRegexDmnStrPrnt
   : GqlpDomainString
   , ICmptRegexDmnStrPrnt
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnStrPrntDescr
   : CmptPrntDmnStrPrntDescr
   , ICmptDmnStrPrntDescr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDmnStrPrntDescr
   : GqlpDomainString
   , ICmptPrntDmnStrPrntDescr

@@ -5,17 +5,22 @@ dual FieldTypeDescrDual { field: "Test" "Descr" Number }
 // Generated from Schema field-type-descr+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_field-type-descr+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_type_descr_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldTypeDescrDual
   : Schema_field-type-descr+Dual
 {
   ICmptFieldTypeDescrDualObject? As_FieldTypeDescrDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldTypeDescrDualObject
   : Schema_field-type-descr+Dual
 {

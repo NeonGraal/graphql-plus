@@ -8,11 +8,15 @@ domain JustCnstDomEnumOutp { enum EnumCnstDomEnumOutp.cnstDomEnumOutp }
 // Generated from Schema constraint-dom-enum+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-dom-enum+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_dom_enum_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstDomEnumOutp
   : Schema_constraint-dom-enum+Output
   , ICmptCnstDomEnumOutp
@@ -21,6 +25,7 @@ public class CmptCnstDomEnumOutp
   public ICmptCnstDomEnumOutpObject? As_CnstDomEnumOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstDomEnumOutpObject
   : Schema_constraint-dom-enum+Output
   , ICmptCnstDomEnumOutpObject
@@ -32,6 +37,7 @@ public class CmptCnstDomEnumOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstDomEnumOutp<TType>
   : Schema_constraint-dom-enum+Output
   , ICmptRefCnstDomEnumOutp<TType>
@@ -39,6 +45,7 @@ public class CmptRefCnstDomEnumOutp<TType>
   public ICmptRefCnstDomEnumOutpObject<TType>? As_RefCnstDomEnumOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstDomEnumOutpObject<TType>
   : Schema_constraint-dom-enum+Output
   , ICmptRefCnstDomEnumOutpObject<TType>
@@ -53,6 +60,7 @@ public class CmptRefCnstDomEnumOutpObject<TType>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptJustCnstDomEnumOutp
   : GqlpDomainEnum
   , ICmptJustCnstDomEnumOutp

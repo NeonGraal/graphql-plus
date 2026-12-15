@@ -7,11 +7,15 @@ output CatOprCtgr { }
 // Generated from Schema operation-category
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_operation-category, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_category;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCatOprCtgrEncoder : IEncoder<ICmptCatOprCtgrObject>
 {
   public IGqlpValue Encode(ICmptCatOprCtgrObject input)
@@ -20,9 +24,10 @@ internal class CmptCatOprCtgrEncoder : IEncoder<ICmptCatOprCtgrObject>
   internal static CmptCatOprCtgrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_operation_categoryEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_operation_categoryEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_operation_categoryEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_operation_categoryEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCatOprCtgrObject>(CmptCatOprCtgrEncoder.Factory);
 }

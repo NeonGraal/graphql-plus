@@ -6,11 +6,15 @@ output CtgrOutpOptl { }
 // Generated from Schema category-output-optional
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_category-output-optional, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_category_output_optional;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCtgrOutpOptlEncoder : IEncoder<ICmptCtgrOutpOptlObject>
 {
   public IGqlpValue Encode(ICmptCtgrOutpOptlObject input)
@@ -19,9 +23,10 @@ internal class CmptCtgrOutpOptlEncoder : IEncoder<ICmptCtgrOutpOptlObject>
   internal static CmptCtgrOutpOptlEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_category_output_optionalEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_category_output_optionalEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_category_output_optionalEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_category_output_optionalEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCtgrOutpOptlObject>(CmptCtgrOutpOptlEncoder.Factory);
 }

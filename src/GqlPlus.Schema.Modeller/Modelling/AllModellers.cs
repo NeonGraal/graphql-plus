@@ -1,16 +1,13 @@
 using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.DependencyInjection.Extensions;
 
 namespace GqlPlus.Modelling;
 
 public static class AllModellers
 {
   public static IServiceCollection AddModellers(this IServiceCollection services, Action<IModellerRepositoryBuilder> config)
-  {
-    services.AddSingleton(new ModellerRepositoryBuilder().FluentInterface(config));
-    services.TryAddSingleton<IModellerRepository, ModellerRepository>();
-    return services;
-  }
+    => services
+      .AddSingletonFor<IModellerRepositoryBuilder, ModellerRepositoryBuilder>(new ModellerRepositoryBuilder().FluentInterface(config))
+      .AddSingleton<IModellerRepository, ModellerRepository>();
 
   internal static IModellerRepositoryBuilder AddSchemaModellers(this IModellerRepositoryBuilder builder)
     => builder.ThrowIfNull()

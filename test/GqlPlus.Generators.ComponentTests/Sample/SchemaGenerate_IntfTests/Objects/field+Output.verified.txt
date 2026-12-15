@@ -5,17 +5,22 @@ output FieldOutp { field: String }
 // Generated from Schema field+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_field+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldOutp
   : Schema_field+Output
 {
   ICmptFieldOutpObject? As_FieldOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldOutpObject
   : Schema_field+Output
 {

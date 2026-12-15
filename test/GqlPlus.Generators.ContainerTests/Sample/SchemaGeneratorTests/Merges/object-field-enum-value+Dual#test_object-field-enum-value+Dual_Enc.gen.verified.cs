@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}object-field-enum-value+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_object_field_enum_value_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testObjFieldEnumValueDualEncoder : IEncoder<ItestObjFieldEnumValueDualObject>
 {
   public IGqlpValue Encode(ItestObjFieldEnumValueDualObject input)
@@ -16,9 +20,10 @@ internal class testObjFieldEnumValueDualEncoder : IEncoder<ItestObjFieldEnumValu
   internal static testObjFieldEnumValueDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_object_field_enum_value_DualEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_object_field_enum_value_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_object_field_enum_value_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_object_field_enum_value_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestObjFieldEnumValueDualObject>(testObjFieldEnumValueDualEncoder.Factory);
 }

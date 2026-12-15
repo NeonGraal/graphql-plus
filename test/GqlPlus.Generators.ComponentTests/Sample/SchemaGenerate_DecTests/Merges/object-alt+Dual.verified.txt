@@ -7,27 +7,33 @@ dual ObjAltDualType { }
 // Generated from Schema object-alt+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-alt+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_alt_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptObjAltDualDecoder : NullDecoder<ICmptObjAltDualObject>
 {
 
   internal static CmptObjAltDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptObjAltDualTypeDecoder : NullDecoder<ICmptObjAltDualTypeObject>
 {
 
   internal static CmptObjAltDualTypeDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_object_alt_DualDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_object_alt_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_object_alt_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_object_alt_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptObjAltDualObject>(CmptObjAltDualDecoder.Factory)
       .AddDecoder<ICmptObjAltDualTypeObject>(CmptObjAltDualTypeDecoder.Factory);
 }

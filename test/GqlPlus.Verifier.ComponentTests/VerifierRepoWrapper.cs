@@ -20,25 +20,10 @@ internal sealed class VerifierRepoWrapper(
 
   public ILoggerFactory LoggerFactory => repo.LoggerFactory;
 
-  public static void WriteTree(string label,
-    ILoggerFactory loggerFactory,
-    Action<IVerifierRepositoryBuilder> configureVerifiers,
-    Action<IMatcherRepositoryBuilder>? configureMatchers = null,
-    Action<IMergerRepositoryBuilder>? configureMergers = null)
+  public static void WriteTree(string label, ComponentFixture fixture)
   {
-    VerifierRepositoryBuilder repoBuilder = new();
-    configureVerifiers(repoBuilder);
-
-    MatcherRepositoryBuilder matcherBuilder = new();
-    configureMatchers?.Invoke(matcherBuilder);
-
-    MergerRepositoryBuilder mergerBuilder = new();
-    configureMergers?.Invoke(mergerBuilder);
-
-    MatcherRepository matchers = new(matcherBuilder, loggerFactory);
-    MergerRepository mergers = new(mergerBuilder, loggerFactory);
-    VerifierRepoWrapper repo = new(new VerifierRepository(repoBuilder, loggerFactory, matchers, mergers));
-    repo.WriteFactories(label + "Verifier", repoBuilder.AllFactories);
+    VerifierRepoWrapper wrapper = new(fixture.GetService<IVerifierRepository>());
+    wrapper.WriteFactories(label + "Verifier", fixture.GetService<IVerifierRepositoryBuilder>());
   }
 
   public AliasVerifier<T>.D AliasedFor<T>([CallerMemberName] string callerName = "")

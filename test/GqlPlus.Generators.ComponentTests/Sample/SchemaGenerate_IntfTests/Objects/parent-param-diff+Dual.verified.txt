@@ -6,23 +6,29 @@ dual RefPrntParamDiffDual<$b:String> { | $b }
 // Generated from Schema parent-param-diff+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_parent-param-diff+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_param_diff_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntParamDiffDual<TA>
   : ICmptRefPrntParamDiffDual<TA>
 {
   ICmptPrntParamDiffDualObject<TA>? As_PrntParamDiffDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntParamDiffDualObject<TA>
   : ICmptRefPrntParamDiffDualObject<TA>
 {
   TA Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntParamDiffDual<TB>
   : Schema_parent-param-diff+Dual
 {
@@ -30,6 +36,7 @@ public interface ICmptRefPrntParamDiffDual<TB>
   ICmptRefPrntParamDiffDualObject<TB>? As_RefPrntParamDiffDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntParamDiffDualObject<TB>
   : Schema_parent-param-diff+Dual
 {

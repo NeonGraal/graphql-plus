@@ -6,17 +6,22 @@ dual ObjFieldTypeAliasDual { field: String }
 // Generated from Schema object-field-type-alias+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-field-type-alias+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_field_type_alias_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldTypeAliasDual
   : Schema_object-field-type-alias+Dual
 {
   ICmptObjFieldTypeAliasDualObject? As_ObjFieldTypeAliasDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldTypeAliasDualObject
   : Schema_object-field-type-alias+Dual
 {

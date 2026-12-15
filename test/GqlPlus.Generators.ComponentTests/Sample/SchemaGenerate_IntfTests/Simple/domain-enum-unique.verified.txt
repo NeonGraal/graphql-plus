@@ -7,16 +7,21 @@ enum DupDmnEnumUnq { dmnEnumUnq dup_dmnEnumUnq dmnEnumUnqDup }
 // Generated from Schema domain-enum-unique
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_domain-enum-unique, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_unique;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumUnq
   : IGqlpDomainEnum
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumUnq
 {
   enum_dmnEnumUnq,
@@ -24,6 +29,7 @@ public enum CmptEnumDmnEnumUnq
   dmnEnumUnqValue,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptDupDmnEnumUnq
 {
   dmnEnumUnq,

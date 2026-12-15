@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}enum-value-alias.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_enum_value_alias;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumValueAliasEncoder : IEncoder<testEnumValueAlias>
 {
   public IGqlpValue Encode(testEnumValueAlias input)
@@ -15,9 +19,10 @@ internal class testEnumValueAliasEncoder : IEncoder<testEnumValueAlias>
   internal static testEnumValueAliasEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_enum_value_aliasEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_enum_value_aliasEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_enum_value_aliasEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_enum_value_aliasEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<testEnumValueAlias>(testEnumValueAliasEncoder.Factory);
 }

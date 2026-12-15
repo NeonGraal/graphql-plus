@@ -6,11 +6,15 @@ dual ObjAltEnumDual { ! false }
 // Generated from Schema object-alt-enum+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-alt-enum+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_alt_enum_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjAltEnumDual
   : Schema_object-alt-enum+Dual
 {
@@ -19,6 +23,7 @@ public interface ICmptObjAltEnumDual
   ICmptObjAltEnumDualObject? As_ObjAltEnumDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjAltEnumDualObject
   : Schema_object-alt-enum+Dual
 {

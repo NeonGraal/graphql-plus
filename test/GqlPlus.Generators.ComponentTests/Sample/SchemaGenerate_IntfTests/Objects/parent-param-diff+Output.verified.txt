@@ -6,23 +6,29 @@ output RefPrntParamDiffOutp<$b:String> { | $b }
 // Generated from Schema parent-param-diff+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_parent-param-diff+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_param_diff_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntParamDiffOutp<TA>
   : ICmptRefPrntParamDiffOutp<TA>
 {
   ICmptPrntParamDiffOutpObject<TA>? As_PrntParamDiffOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntParamDiffOutpObject<TA>
   : ICmptRefPrntParamDiffOutpObject<TA>
 {
   TA Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntParamDiffOutp<TB>
   : Schema_parent-param-diff+Output
 {
@@ -30,6 +36,7 @@ public interface ICmptRefPrntParamDiffOutp<TB>
   ICmptRefPrntParamDiffOutpObject<TB>? As_RefPrntParamDiffOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntParamDiffOutpObject<TB>
   : Schema_parent-param-diff+Output
 {

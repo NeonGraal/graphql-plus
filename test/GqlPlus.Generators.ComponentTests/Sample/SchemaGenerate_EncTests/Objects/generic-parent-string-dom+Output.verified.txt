@@ -7,11 +7,15 @@ domain DomGnrcPrntStrDomOutp { string /\w+/ }
 // Generated from Schema generic-parent-string-dom+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-string-dom+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_string_dom_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcPrntStrDomOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptGnrcPrntStrDomOutpObject>
@@ -23,6 +27,7 @@ internal class CmptGnrcPrntStrDomOutpEncoder(
   internal static CmptGnrcPrntStrDomOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldGnrcPrntStrDomOutpEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptFieldGnrcPrntStrDomOutpObject<TRef>>
@@ -33,6 +38,7 @@ internal class CmptFieldGnrcPrntStrDomOutpEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDomGnrcPrntStrDomOutpEncoder : IEncoder<ICmptDomGnrcPrntStrDomOutp>
 {
   public IGqlpValue Encode(ICmptDomGnrcPrntStrDomOutp input)
@@ -41,10 +47,11 @@ internal class CmptDomGnrcPrntStrDomOutpEncoder : IEncoder<ICmptDomGnrcPrntStrDo
   internal static CmptDomGnrcPrntStrDomOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_parent_string_dom_OutputEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_generic_parent_string_dom_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_generic_parent_string_dom_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_generic_parent_string_dom_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptGnrcPrntStrDomOutpObject>(CmptGnrcPrntStrDomOutpEncoder.Factory)
       .AddEncoder<ICmptDomGnrcPrntStrDomOutp>(CmptDomGnrcPrntStrDomOutpEncoder.Factory);
 }

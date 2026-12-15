@@ -6,17 +6,22 @@ output FldFieldModParamOutp { field: Number | String }
 // Generated from Schema field-mod-param+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-mod-param+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_mod_param_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldModParamOutpEncoder<TMod> : IEncoder<ICmptFieldModParamOutpObject<TMod>>
 {
   public IGqlpValue Encode(ICmptFieldModParamOutpObject<TMod> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldFieldModParamOutpEncoder : IEncoder<ICmptFldFieldModParamOutpObject>
 {
   public IGqlpValue Encode(ICmptFldFieldModParamOutpObject input)
@@ -26,9 +31,10 @@ internal class CmptFldFieldModParamOutpEncoder : IEncoder<ICmptFldFieldModParamO
   internal static CmptFldFieldModParamOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_mod_param_OutputEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_field_mod_param_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_field_mod_param_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_field_mod_param_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptFldFieldModParamOutpObject>(CmptFldFieldModParamOutpEncoder.Factory);
 }

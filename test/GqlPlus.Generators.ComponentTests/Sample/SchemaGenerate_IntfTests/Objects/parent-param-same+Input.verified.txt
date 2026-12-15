@@ -6,23 +6,29 @@ input RefPrntParamSameInp<$a:String> { | $a }
 // Generated from Schema parent-param-same+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_parent-param-same+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_param_same_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntParamSameInp<TA>
   : ICmptRefPrntParamSameInp<TA>
 {
   ICmptPrntParamSameInpObject<TA>? As_PrntParamSameInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntParamSameInpObject<TA>
   : ICmptRefPrntParamSameInpObject<TA>
 {
   TA Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntParamSameInp<TA>
   : Schema_parent-param-same+Input
 {
@@ -30,6 +36,7 @@ public interface ICmptRefPrntParamSameInp<TA>
   ICmptRefPrntParamSameInpObject<TA>? As_RefPrntParamSameInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntParamSameInpObject<TA>
   : Schema_parent-param-same+Input
 {

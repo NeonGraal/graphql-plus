@@ -8,11 +8,15 @@ enum ParentGnrcPrntEnumPrntInp { gnrcPrntEnumPrntInpParent }
 // Generated from Schema generic-parent-enum-parent+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-enum-parent+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_enum_parent_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntEnumPrntInp
   : CmptFieldGnrcPrntEnumPrntInp<CmptEnumGnrcPrntEnumPrntInp>
   , ICmptGnrcPrntEnumPrntInp
@@ -20,6 +24,7 @@ public class CmptGnrcPrntEnumPrntInp
   public ICmptGnrcPrntEnumPrntInpObject? As_GnrcPrntEnumPrntInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntEnumPrntInpObject
   : CmptFieldGnrcPrntEnumPrntInpObject<CmptEnumGnrcPrntEnumPrntInp>
   , ICmptGnrcPrntEnumPrntInpObject
@@ -32,6 +37,7 @@ public class CmptGnrcPrntEnumPrntInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldGnrcPrntEnumPrntInp<TRef>
   : Schema_generic-parent-enum-parent+Input
   , ICmptFieldGnrcPrntEnumPrntInp<TRef>
@@ -39,6 +45,7 @@ public class CmptFieldGnrcPrntEnumPrntInp<TRef>
   public ICmptFieldGnrcPrntEnumPrntInpObject<TRef>? As_FieldGnrcPrntEnumPrntInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFieldGnrcPrntEnumPrntInpObject<TRef>
   : Schema_generic-parent-enum-parent+Input
   , ICmptFieldGnrcPrntEnumPrntInpObject<TRef>

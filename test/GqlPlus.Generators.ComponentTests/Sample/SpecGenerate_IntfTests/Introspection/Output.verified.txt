@@ -12,28 +12,35 @@ output _OutputFieldType {
 // Generated from Spec Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Spec_Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OutputField
   : ICmpt_ObjField<ICmpt_ObjFieldType>
 {
   ICmpt_OutputFieldObject? As__OutputField { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OutputFieldObject
   : ICmpt_ObjFieldObject<ICmpt_ObjFieldType>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OutputFieldType
   : ICmpt_ObjFieldType
 {
   ICmpt_OutputFieldTypeObject? As__OutputFieldType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_OutputFieldTypeObject
   : ICmpt_ObjFieldTypeObject
 {

@@ -37,17 +37,22 @@ input _TypeFilter {
 // Generated from Spec Declarations
 //   with GeneratorOption: BaseType: Interface, BaseName: Spec_Declarations, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Declarations;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Schema
   : ICmpt_Named
 {
   ICmpt_SchemaObject? As__Schema { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_SchemaObject
   : ICmpt_NamedObject
 {
@@ -63,11 +68,13 @@ public interface ICmpt_SchemaObject
   IDictionary<ICmpt_Name, ICmpt_Setting>? Settings();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Name
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Filter
   : Spec_Declarations
 {
@@ -75,6 +82,7 @@ public interface ICmpt_Filter
   ICmpt_FilterObject? As__Filter { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_FilterObject
   : Spec_Declarations
 {
@@ -85,29 +93,34 @@ public interface ICmpt_FilterObject
   bool? ReturnReferencedTypes { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_NameFilter
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_CategoryFilter
   : ICmpt_Filter
 {
   ICmpt_CategoryFilterObject? As__CategoryFilter { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_CategoryFilterObject
   : ICmpt_FilterObject
 {
   ICollection<ICmpt_Resolution> Resolutions { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeFilter
   : ICmpt_Filter
 {
   ICmpt_TypeFilterObject? As__TypeFilter { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeFilterObject
   : ICmpt_FilterObject
 {

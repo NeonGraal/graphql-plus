@@ -7,11 +7,15 @@ output DescrBtwn { }
 // Generated from Schema descr-between
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_descr-between, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_descr_between;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDescrBtwnEncoder : IEncoder<ICmptDescrBtwnObject>
 {
   public IGqlpValue Encode(ICmptDescrBtwnObject input)
@@ -20,9 +24,10 @@ internal class CmptDescrBtwnEncoder : IEncoder<ICmptDescrBtwnObject>
   internal static CmptDescrBtwnEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_descr_betweenEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_descr_betweenEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_descr_betweenEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_descr_betweenEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptDescrBtwnObject>(CmptDescrBtwnEncoder.Factory);
 }

@@ -21,7 +21,7 @@ public abstract class GqlpValue(string? tag = null)
     => Combine(GetType().GetHashCode(), StringComparer.Ordinal.GetHashCode(Tag), ValueHash());
 
   protected static int Combine(params int[] hashes)
-    => hashes.Aggregate(17, (h, v) => unchecked((h * 31) + v));
+    => hashes.Aggregate(17, (h, v) => unchecked(h * 31 + v));
 
   protected virtual bool ValueEquals(GqlpValue other) => true;
   protected virtual int ValueHash() => 0;

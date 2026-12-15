@@ -99,11 +99,15 @@ output _OpSpread {
 // Generated from Spec Operation
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Operation, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Operation;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OperationsEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OperationsObject>
@@ -117,6 +121,7 @@ internal class Cmpt_OperationsEncoder(
   internal static Cmpt_OperationsEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpDirectivesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpDirectivesObject>
@@ -130,6 +135,7 @@ internal class Cmpt_OpDirectivesEncoder(
   internal static Cmpt_OpDirectivesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OperationEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OperationObject>
@@ -149,6 +155,7 @@ internal class Cmpt_OperationEncoder(
   internal static Cmpt_OperationEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpVariableEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpVariableObject>
@@ -166,6 +173,7 @@ internal class Cmpt_OpVariableEncoder(
   internal static Cmpt_OpVariableEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpDirectiveEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpDirectiveObject>
@@ -179,6 +187,7 @@ internal class Cmpt_OpDirectiveEncoder(
   internal static Cmpt_OpDirectiveEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpFragmentEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpFragmentObject>
@@ -192,6 +201,7 @@ internal class Cmpt_OpFragmentEncoder(
   internal static Cmpt_OpFragmentEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpArgumentEncoder : IEncoder<ICmpt_OpArgumentObject>
 {
   public IGqlpValue Encode(ICmpt_OpArgumentObject input)
@@ -200,6 +210,7 @@ internal class Cmpt_OpArgumentEncoder : IEncoder<ICmpt_OpArgumentObject>
   internal static Cmpt_OpArgumentEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpArgValueEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpArgValueObject>
@@ -212,6 +223,7 @@ internal class Cmpt_OpArgValueEncoder(
   internal static Cmpt_OpArgValueEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpArgListEncoder : IEncoder<ICmpt_OpArgListObject>
 {
   public IGqlpValue Encode(ICmpt_OpArgListObject input)
@@ -220,6 +232,7 @@ internal class Cmpt_OpArgListEncoder : IEncoder<ICmpt_OpArgListObject>
   internal static Cmpt_OpArgListEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpArgMapEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpArgMapObject>
@@ -234,6 +247,7 @@ internal class Cmpt_OpArgMapEncoder(
   internal static Cmpt_OpArgMapEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpResultEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpResultObject>
@@ -248,6 +262,7 @@ internal class Cmpt_OpResultEncoder(
   internal static Cmpt_OpResultEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_PathEncoder : IEncoder<ICmpt_Path>
 {
   public IGqlpValue Encode(ICmpt_Path input)
@@ -256,6 +271,7 @@ internal class Cmpt_PathEncoder : IEncoder<ICmpt_Path>
   internal static Cmpt_PathEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpSelectionEncoder : IEncoder<ICmpt_OpSelectionObject>
 {
   public IGqlpValue Encode(ICmpt_OpSelectionObject input)
@@ -264,6 +280,7 @@ internal class Cmpt_OpSelectionEncoder : IEncoder<ICmpt_OpSelectionObject>
   internal static Cmpt_OpSelectionEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptOpSelectionBaseEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptOpSelectionBaseObject>
@@ -278,6 +295,7 @@ internal class CmptOpSelectionBaseEncoder(
   internal static CmptOpSelectionBaseEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpFieldEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpFieldObject>
@@ -293,6 +311,7 @@ internal class Cmpt_OpFieldEncoder(
   internal static Cmpt_OpFieldEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpInlineEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpInlineObject>
@@ -306,6 +325,7 @@ internal class Cmpt_OpInlineEncoder(
   internal static Cmpt_OpInlineEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_OpSpreadEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_OpSpreadObject>
@@ -318,10 +338,11 @@ internal class Cmpt_OpSpreadEncoder(
   internal static Cmpt_OpSpreadEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Spec_OperationEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Spec_OperationEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Spec_OperationEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Spec_OperationEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmpt_OperationsObject>(Cmpt_OperationsEncoder.Factory)
       .AddEncoder<ICmpt_OpDirectivesObject>(Cmpt_OpDirectivesEncoder.Factory)
       .AddEncoder<ICmpt_OperationObject>(Cmpt_OperationEncoder.Factory)

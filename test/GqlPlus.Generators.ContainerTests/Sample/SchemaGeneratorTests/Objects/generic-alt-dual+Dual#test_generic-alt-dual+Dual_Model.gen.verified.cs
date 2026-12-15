@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-alt-dual+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_alt_dual_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltDualDual
   : GqlpModelBase
   , ItestGnrcAltDualDual
@@ -15,6 +19,7 @@ public class testGnrcAltDualDual
   public ItestGnrcAltDualDualObject? As_GnrcAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcAltDualDualObject
   : GqlpModelBase
   , ItestGnrcAltDualDualObject
@@ -26,6 +31,7 @@ public class testGnrcAltDualDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltDualDual<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltDualDual<TRef>
@@ -34,6 +40,7 @@ public class testRefGnrcAltDualDual<TRef>
   public ItestRefGnrcAltDualDualObject<TRef>? As_RefGnrcAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcAltDualDualObject<TRef>
   : GqlpModelBase
   , ItestRefGnrcAltDualDualObject<TRef>
@@ -45,6 +52,7 @@ public class testRefGnrcAltDualDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltDualDual
   : GqlpModelBase
   , ItestAltGnrcAltDualDual
@@ -53,6 +61,7 @@ public class testAltGnrcAltDualDual
   public ItestAltGnrcAltDualDualObject? As_AltGnrcAltDualDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltGnrcAltDualDualObject
   : GqlpModelBase
   , ItestAltGnrcAltDualDualObject

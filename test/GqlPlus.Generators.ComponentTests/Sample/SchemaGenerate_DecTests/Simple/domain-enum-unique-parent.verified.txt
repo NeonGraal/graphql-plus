@@ -8,17 +8,22 @@ enum DupDmnEnumUnqPrnt { dmnEnumUnqPrnt dup_dmnEnumUnqPrnt dmnEnumUnqPrntDup }
 // Generated from Schema domain-enum-unique-parent
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-enum-unique-parent, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_unique_parent;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnEnumUnqPrntDecoder : NullDecoder<ICmptDmnEnumUnqPrnt>
 {
 
   internal static CmptDmnEnumUnqPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumDmnEnumUnqPrntDecoder : NullDecoder<CmptEnumDmnEnumUnqPrnt>
 {
   public string dmnEnumUnqPrnt { get; set; } = default!;
@@ -30,6 +35,7 @@ internal class CmptEnumDmnEnumUnqPrntDecoder : NullDecoder<CmptEnumDmnEnumUnqPrn
   internal static CmptEnumDmnEnumUnqPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntDmnEnumUnqPrntDecoder : NullDecoder<CmptPrntDmnEnumUnqPrnt>
 {
   public string dmnEnumUnqPrnt { get; set; } = default!;
@@ -39,6 +45,7 @@ internal class CmptPrntDmnEnumUnqPrntDecoder : NullDecoder<CmptPrntDmnEnumUnqPrn
   internal static CmptPrntDmnEnumUnqPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDupDmnEnumUnqPrntDecoder : NullDecoder<CmptDupDmnEnumUnqPrnt>
 {
   public string dmnEnumUnqPrnt { get; set; } = default!;
@@ -48,10 +55,11 @@ internal class CmptDupDmnEnumUnqPrntDecoder : NullDecoder<CmptDupDmnEnumUnqPrnt>
   internal static CmptDupDmnEnumUnqPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_enum_unique_parentDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_domain_enum_unique_parentDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_unique_parentDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_unique_parentDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptDmnEnumUnqPrnt>(CmptDmnEnumUnqPrntDecoder.Factory)
       .AddDecoder<CmptEnumDmnEnumUnqPrnt>(CmptEnumDmnEnumUnqPrntDecoder.Factory)
       .AddDecoder<CmptPrntDmnEnumUnqPrnt>(CmptPrntDmnEnumUnqPrntDecoder.Factory)

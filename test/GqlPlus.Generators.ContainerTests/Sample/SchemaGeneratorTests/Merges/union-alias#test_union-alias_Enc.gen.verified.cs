@@ -2,6 +2,9 @@
 // Generated from {CurrentDirectory}union-alias.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
@@ -21,9 +24,10 @@ internal class testUnionAliasEncoder(
   internal static testUnionAliasEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_union_aliasEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_union_aliasEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_union_aliasEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_union_aliasEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestUnionAlias>(testUnionAliasEncoder.Factory);
 }

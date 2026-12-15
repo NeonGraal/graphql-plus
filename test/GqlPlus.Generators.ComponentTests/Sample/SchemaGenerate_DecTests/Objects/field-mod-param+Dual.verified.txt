@@ -6,16 +6,21 @@ dual FldFieldModParamDual { field: Number | String }
 // Generated from Schema field-mod-param+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-mod-param+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_mod_param_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldModParamDualDecoder<TMod>
 {
   public IDictionary<TMod, ICmptFldFieldModParamDual> Field { get; set; } = default!;
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldFieldModParamDualDecoder : NullDecoder<ICmptFldFieldModParamDualObject>
 {
   public decimal Field { get; set; } = default!;
@@ -23,9 +28,10 @@ internal class CmptFldFieldModParamDualDecoder : NullDecoder<ICmptFldFieldModPar
   internal static CmptFldFieldModParamDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_mod_param_DualDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_field_mod_param_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_field_mod_param_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_field_mod_param_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptFldFieldModParamDualObject>(CmptFldFieldModParamDualDecoder.Factory);
 }

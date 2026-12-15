@@ -7,7 +7,8 @@ using GqlPlus.Verifying.Schema.Simple;
 namespace GqlPlus.Verifying;
 
 internal class VerifierRepositoryBuilder
-  : BaseFactory<IVerifierRepository>, IVerifierRepositoryBuilder
+  : BaseRepositoryBuilder<IVerifierRepository>
+  , IVerifierRepositoryBuilder
 {
   internal readonly FactoryDict Verifiers = [];
   internal readonly FactoryDict Aliased = [];
@@ -15,10 +16,11 @@ internal class VerifierRepositoryBuilder
   internal readonly FactoryDict Identified = [];
   internal readonly FactoryList Domains = [];
 
-  public IEnumerable<KeyValuePair<Type, Factory<object, IVerifierRepository>>> AllFactories
+  public override IEnumerable<KeyValuePair<Type, Factory<object, IVerifierRepository>>> AllFactories
     => [
       .. Verifiers, .. Aliased, .. Usages, .. Identified,
       .. Domains.Select(FactoryKeyValue<IVerifyDomain>)];
+  public override KeyValuePair<Type, FactoryList>[] KeyedLists => [];
 
   public IVerifierRepositoryBuilder AddVerify<T>(Factory<IVerify<T>, IVerifierRepository> factory)
     => this.FluentAction(b => b.Verifiers[typeof(T)] = factory);

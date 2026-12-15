@@ -6,6 +6,9 @@ directive @DrctDescr { all }
 // Generated from Schema directive-descr
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_directive-descr, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Directive DrctDescr

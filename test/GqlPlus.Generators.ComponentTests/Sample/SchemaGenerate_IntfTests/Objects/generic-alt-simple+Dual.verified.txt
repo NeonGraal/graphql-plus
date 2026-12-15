@@ -6,11 +6,15 @@ dual RefGnrcAltSmplDual<$ref:String> { | $ref }
 // Generated from Schema generic-alt-simple+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-alt-simple+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_simple_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltSmplDual
   : Schema_generic-alt-simple+Dual
 {
@@ -18,11 +22,13 @@ public interface ICmptGnrcAltSmplDual
   ICmptGnrcAltSmplDualObject? As_GnrcAltSmplDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltSmplDualObject
   : Schema_generic-alt-simple+Dual
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltSmplDual<TRef>
   : Schema_generic-alt-simple+Dual
 {
@@ -30,6 +36,7 @@ public interface ICmptRefGnrcAltSmplDual<TRef>
   ICmptRefGnrcAltSmplDualObject<TRef>? As_RefGnrcAltSmplDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefGnrcAltSmplDualObject<TRef>
   : Schema_generic-alt-simple+Dual
 {

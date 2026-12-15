@@ -6,11 +6,15 @@ domain DmnEnumSame { enum true }
 // Generated from Schema domain-enum-same
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_domain-enum-same, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_same;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumSame
   : IGqlpDomainEnum
 {

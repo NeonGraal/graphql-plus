@@ -5,11 +5,15 @@ dual GnrcAltDual<$type:String> { | $type }
 // Generated from Schema generic-alt+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-alt+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_alt_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltDual<TType>
   : Schema_generic-alt+Dual
 {
@@ -17,6 +21,7 @@ public interface ICmptGnrcAltDual<TType>
   ICmptGnrcAltDualObject<TType>? As_GnrcAltDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcAltDualObject<TType>
   : Schema_generic-alt+Dual
 {

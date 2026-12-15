@@ -7,29 +7,36 @@ enum PrntFieldEnumPrntInp { prnt_fieldEnumPrntInp }
 // Generated from Schema field-enum-parent+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_field-enum-parent+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_enum_parent_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldEnumPrntInp
   : Schema_field-enum-parent+Input
 {
   ICmptFieldEnumPrntInpObject? As_FieldEnumPrntInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldEnumPrntInpObject
   : Schema_field-enum-parent+Input
 {
   CmptEnumFieldEnumPrntInp Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumFieldEnumPrntInp
 {
   prnt_fieldEnumPrntInp = CmptPrntFieldEnumPrntInp.prnt_fieldEnumPrntInp,
   fieldEnumPrntInp,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntFieldEnumPrntInp
 {
   prnt_fieldEnumPrntInp,

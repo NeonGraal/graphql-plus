@@ -5,11 +5,15 @@ dual GnrcPrntDescrDual<$type:_Dual> { :"Parent comment"$type }
 // Generated from Schema generic-parent-descr+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-descr+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_descr_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntDescrDual<TType>
   : Schema_generic-parent-descr+Dual
   , ICmptGnrcPrntDescrDual<TType>
@@ -18,6 +22,7 @@ public class CmptGnrcPrntDescrDual<TType>
   public ICmptGnrcPrntDescrDualObject<TType>? As_GnrcPrntDescrDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntDescrDualObject<TType>
   : Schema_generic-parent-descr+Dual
   , ICmptGnrcPrntDescrDualObject<TType>

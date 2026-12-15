@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}domain-enum-all-parent.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_all_parent;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnEnumAllPrntDecoder : NullDecoder<ItestDmnEnumAllPrnt>
 {
 
   internal static testDmnEnumAllPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumDmnEnumAllPrntDecoder : NullDecoder<testEnumDmnEnumAllPrnt>
 {
   public string prnt_dmnEnumAllPrnt { get; set; } = default!;
@@ -23,6 +28,7 @@ internal class testEnumDmnEnumAllPrntDecoder : NullDecoder<testEnumDmnEnumAllPrn
   internal static testEnumDmnEnumAllPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntDmnEnumAllPrntDecoder : NullDecoder<testPrntDmnEnumAllPrnt>
 {
   public string prnt_dmnEnumAllPrnt { get; set; } = default!;
@@ -31,10 +37,11 @@ internal class testPrntDmnEnumAllPrntDecoder : NullDecoder<testPrntDmnEnumAllPrn
   internal static testPrntDmnEnumAllPrntDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_domain_enum_all_parentDecoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_domain_enum_all_parentDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_domain_enum_all_parentDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_domain_enum_all_parentDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestDmnEnumAllPrnt>(testDmnEnumAllPrntDecoder.Factory)
       .AddDecoder<testEnumDmnEnumAllPrnt>(testEnumDmnEnumAllPrntDecoder.Factory)
       .AddDecoder<testPrntDmnEnumAllPrnt>(testPrntDmnEnumAllPrntDecoder.Factory);

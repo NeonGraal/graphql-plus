@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-alt-dual+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_alt_dual_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstAltDualDualEncoder : IEncoder<ItestCnstAltDualDualObject>
 {
   public IGqlpValue Encode(ItestCnstAltDualDualObject input)
@@ -15,12 +19,14 @@ internal class testCnstAltDualDualEncoder : IEncoder<ItestCnstAltDualDualObject>
   internal static testCnstAltDualDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstAltDualDualEncoder<TRef> : IEncoder<ItestRefCnstAltDualDualObject<TRef>>
 {
   public IGqlpValue Encode(ItestRefCnstAltDualDualObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntCnstAltDualDualEncoder : IEncoder<ItestPrntCnstAltDualDualObject>
 {
   public IGqlpValue Encode(ItestPrntCnstAltDualDualObject input)
@@ -29,6 +35,7 @@ internal class testPrntCnstAltDualDualEncoder : IEncoder<ItestPrntCnstAltDualDua
   internal static testPrntCnstAltDualDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltCnstAltDualDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestAltCnstAltDualDualObject>
@@ -41,10 +48,11 @@ internal class testAltCnstAltDualDualEncoder(
   internal static testAltCnstAltDualDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_constraint_alt_dual_DualEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_constraint_alt_dual_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_constraint_alt_dual_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_constraint_alt_dual_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCnstAltDualDualObject>(testCnstAltDualDualEncoder.Factory)
       .AddEncoder<ItestPrntCnstAltDualDualObject>(testPrntCnstAltDualDualEncoder.Factory)
       .AddEncoder<ItestAltCnstAltDualDualObject>(testAltCnstAltDualDualEncoder.Factory);

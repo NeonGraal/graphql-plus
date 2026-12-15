@@ -7,11 +7,15 @@ enum PrntDmnEnumAllPrnt { prnt_dmnEnumAllPrnt dmnEnumAllPrntPrnt }
 // Generated from Schema domain-enum-all-parent
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-enum-all-parent, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_all_parent;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnEnumAllPrntEncoder : IEncoder<ICmptDmnEnumAllPrnt>
 {
   public IGqlpValue Encode(ICmptDmnEnumAllPrnt input)
@@ -20,6 +24,7 @@ internal class CmptDmnEnumAllPrntEncoder : IEncoder<ICmptDmnEnumAllPrnt>
   internal static CmptDmnEnumAllPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumDmnEnumAllPrntEncoder : IEncoder<CmptEnumDmnEnumAllPrnt>
 {
   public IGqlpValue Encode(CmptEnumDmnEnumAllPrnt input)
@@ -28,6 +33,7 @@ internal class CmptEnumDmnEnumAllPrntEncoder : IEncoder<CmptEnumDmnEnumAllPrnt>
   internal static CmptEnumDmnEnumAllPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntDmnEnumAllPrntEncoder : IEncoder<CmptPrntDmnEnumAllPrnt>
 {
   public IGqlpValue Encode(CmptPrntDmnEnumAllPrnt input)
@@ -36,10 +42,11 @@ internal class CmptPrntDmnEnumAllPrntEncoder : IEncoder<CmptPrntDmnEnumAllPrnt>
   internal static CmptPrntDmnEnumAllPrntEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_enum_all_parentEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_domain_enum_all_parentEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_domain_enum_all_parentEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_domain_enum_all_parentEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptDmnEnumAllPrnt>(CmptDmnEnumAllPrntEncoder.Factory)
       .AddEncoder<CmptEnumDmnEnumAllPrnt>(CmptEnumDmnEnumAllPrntEncoder.Factory)
       .AddEncoder<CmptPrntDmnEnumAllPrnt>(CmptPrntDmnEnumAllPrntEncoder.Factory);

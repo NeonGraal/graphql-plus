@@ -7,11 +7,15 @@ domain DomCnstAltDmnInp { String /\w+/ }
 // Generated from Schema constraint-alt-domain+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-alt-domain+Input, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_domain_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstAltDmnInpEncoder : IEncoder<ICmptCnstAltDmnInpObject>
 {
   public IGqlpValue Encode(ICmptCnstAltDmnInpObject input)
@@ -20,12 +24,14 @@ internal class CmptCnstAltDmnInpEncoder : IEncoder<ICmptCnstAltDmnInpObject>
   internal static CmptCnstAltDmnInpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstAltDmnInpEncoder<TRef> : IEncoder<ICmptRefCnstAltDmnInpObject<TRef>>
 {
   public IGqlpValue Encode(ICmptRefCnstAltDmnInpObject<TRef> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDomCnstAltDmnInpEncoder : IEncoder<ICmptDomCnstAltDmnInp>
 {
   public IGqlpValue Encode(ICmptDomCnstAltDmnInp input)
@@ -34,10 +40,11 @@ internal class CmptDomCnstAltDmnInpEncoder : IEncoder<ICmptDomCnstAltDmnInp>
   internal static CmptDomCnstAltDmnInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_alt_domain_InputEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_constraint_alt_domain_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_alt_domain_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_alt_domain_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstAltDmnInpObject>(CmptCnstAltDmnInpEncoder.Factory)
       .AddEncoder<ICmptDomCnstAltDmnInp>(CmptDomCnstAltDmnInpEncoder.Factory);
 }

@@ -2,16 +2,21 @@
 // Generated from {CurrentDirectory}parent-param-diff+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_param_diff_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntParamDiffDualDecoder<TA>
 {
   public TA Field { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefPrntParamDiffDualDecoder<TB>
 {
 }

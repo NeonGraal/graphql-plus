@@ -6,11 +6,15 @@ output ObjCnstOutp<$type:String> { str: $type }
 // Generated from Schema object-constraint+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-constraint+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_constraint_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjCnstOutp<TType>
   : Schema_object-constraint+Output
   , ICmptObjCnstOutp<TType>
@@ -18,6 +22,7 @@ public class CmptObjCnstOutp<TType>
   public ICmptObjCnstOutpObject<TType>? As_ObjCnstOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjCnstOutpObject<TType>
   : Schema_object-constraint+Output
   , ICmptObjCnstOutpObject<TType>

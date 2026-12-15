@@ -5,11 +5,15 @@ output AltDescrOutp { | "Test" "Descr" String }
 // Generated from Schema alt-descr+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-descr+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_descr_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltDescrOutp
   : Schema_alt-descr+Output
   , ICmptAltDescrOutp
@@ -18,6 +22,7 @@ public class CmptAltDescrOutp
   public ICmptAltDescrOutpObject? As_AltDescrOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltDescrOutpObject
   : Schema_alt-descr+Output
   , ICmptAltDescrOutpObject

@@ -5,11 +5,15 @@ enum EnumDescr { "Enum" "Descr" enumDescr }
 // Generated from Schema enum-descr
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_enum-descr, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_enum_descr;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumDescrEncoder : IEncoder<CmptEnumDescr>
 {
   public IGqlpValue Encode(CmptEnumDescr input)
@@ -18,9 +22,10 @@ internal class CmptEnumDescrEncoder : IEncoder<CmptEnumDescr>
   internal static CmptEnumDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_enum_descrEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_enum_descrEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_enum_descrEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_enum_descrEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<CmptEnumDescr>(CmptEnumDescrEncoder.Factory);
 }

@@ -7,11 +7,15 @@ enum EnumGnrcValueInp { gnrcValueInp }
 // Generated from Schema generic-value+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-value+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_value_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcValueInp
   : Schema_generic-value+Input
   , ICmptGnrcValueInp
@@ -20,6 +24,7 @@ public class CmptGnrcValueInp
   public ICmptGnrcValueInpObject? As_GnrcValueInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcValueInpObject
   : Schema_generic-value+Input
   , ICmptGnrcValueInpObject
@@ -31,6 +36,7 @@ public class CmptGnrcValueInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcValueInp<TType>
   : Schema_generic-value+Input
   , ICmptRefGnrcValueInp<TType>
@@ -38,6 +44,7 @@ public class CmptRefGnrcValueInp<TType>
   public ICmptRefGnrcValueInpObject<TType>? As_RefGnrcValueInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcValueInpObject<TType>
   : Schema_generic-value+Input
   , ICmptRefGnrcValueInpObject<TType>

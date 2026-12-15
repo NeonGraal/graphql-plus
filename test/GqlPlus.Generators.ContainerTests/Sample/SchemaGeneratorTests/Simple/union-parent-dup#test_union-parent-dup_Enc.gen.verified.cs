@@ -2,6 +2,9 @@
 // Generated from {CurrentDirectory}union-parent-dup.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
@@ -31,10 +34,11 @@ internal class testPrntUnionPrntDupEncoder(
   internal static testPrntUnionPrntDupEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_union_parent_dupEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_union_parent_dupEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_union_parent_dupEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_union_parent_dupEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestUnionPrntDup>(testUnionPrntDupEncoder.Factory)
       .AddEncoder<ItestPrntUnionPrntDup>(testPrntUnionPrntDupEncoder.Factory);
 }

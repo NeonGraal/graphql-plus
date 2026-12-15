@@ -6,11 +6,15 @@ output Descr { }
 // Generated from Schema descr
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_descr, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_descr;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDescrEncoder : IEncoder<ICmptDescrObject>
 {
   public IGqlpValue Encode(ICmptDescrObject input)
@@ -19,9 +23,10 @@ internal class CmptDescrEncoder : IEncoder<ICmptDescrObject>
   internal static CmptDescrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_descrEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_descrEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_descrEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_descrEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptDescrObject>(CmptDescrEncoder.Factory);
 }

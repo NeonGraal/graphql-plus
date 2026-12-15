@@ -7,11 +7,15 @@ enum PrntFieldEnumPrntDual { prnt_fieldEnumPrntDual }
 // Generated from Schema field-enum-parent+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-enum-parent+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_enum_parent_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldEnumPrntDualEncoder : IEncoder<ICmptFieldEnumPrntDualObject>
 {
   public IGqlpValue Encode(ICmptFieldEnumPrntDualObject input)
@@ -21,6 +25,7 @@ internal class CmptFieldEnumPrntDualEncoder : IEncoder<ICmptFieldEnumPrntDualObj
   internal static CmptFieldEnumPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumFieldEnumPrntDualEncoder : IEncoder<CmptEnumFieldEnumPrntDual>
 {
   public IGqlpValue Encode(CmptEnumFieldEnumPrntDual input)
@@ -29,6 +34,7 @@ internal class CmptEnumFieldEnumPrntDualEncoder : IEncoder<CmptEnumFieldEnumPrnt
   internal static CmptEnumFieldEnumPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntFieldEnumPrntDualEncoder : IEncoder<CmptPrntFieldEnumPrntDual>
 {
   public IGqlpValue Encode(CmptPrntFieldEnumPrntDual input)
@@ -37,10 +43,11 @@ internal class CmptPrntFieldEnumPrntDualEncoder : IEncoder<CmptPrntFieldEnumPrnt
   internal static CmptPrntFieldEnumPrntDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_enum_parent_DualEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_field_enum_parent_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_field_enum_parent_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_field_enum_parent_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptFieldEnumPrntDualObject>(CmptFieldEnumPrntDualEncoder.Factory)
       .AddEncoder<CmptEnumFieldEnumPrntDual>(CmptEnumFieldEnumPrntDualEncoder.Factory)
       .AddEncoder<CmptPrntFieldEnumPrntDual>(CmptPrntFieldEnumPrntDualEncoder.Factory);

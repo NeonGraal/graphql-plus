@@ -5,11 +5,15 @@ output AltDescrOutp { | "Test" "Descr" String }
 // Generated from Schema alt-descr+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-descr+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_descr_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltDescrOutpEncoder : IEncoder<ICmptAltDescrOutpObject>
 {
   public IGqlpValue Encode(ICmptAltDescrOutpObject input)
@@ -18,9 +22,10 @@ internal class CmptAltDescrOutpEncoder : IEncoder<ICmptAltDescrOutpObject>
   internal static CmptAltDescrOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_alt_descr_OutputEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_alt_descr_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_alt_descr_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_alt_descr_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptAltDescrOutpObject>(CmptAltDescrOutpEncoder.Factory);
 }

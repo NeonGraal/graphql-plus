@@ -12,14 +12,10 @@ internal sealed class EncoderRepoWrapper(
 
   public ILoggerFactory LoggerFactory => repo.LoggerFactory;
 
-  public static void WriteTree(ILoggerFactory loggerFactory,
-    Action<IEncoderRepositoryBuilder> configureEncoders)
+  public static void WriteTree(ComponentFixture fixture)
   {
-    EncoderRepositoryBuilder repoBuilder = new();
-    configureEncoders(repoBuilder);
-
-    EncoderRepoWrapper repo = new(new EncoderRepository(repoBuilder, loggerFactory));
-    repo.WriteFactories("Encoder", repoBuilder.AllFactories);
+    EncoderRepoWrapper wrapper = new(fixture.GetService<IEncoderRepository>());
+    wrapper.WriteFactories("Encoder", fixture.GetService<IEncoderRepositoryBuilder>());
   }
 
   public Encoder<T>.D EncoderFor<T>([CallerMemberName] string callerName = "")

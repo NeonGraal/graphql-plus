@@ -7,6 +7,9 @@ union PrntUnionSamePrnt { String }
 // Generated from Schema union-same-parent
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_union-same-parent, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
@@ -36,10 +39,11 @@ internal class CmptPrntUnionSamePrntEncoder(
   internal static CmptPrntUnionSamePrntEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Schema_union_same_parentEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_union_same_parentEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_union_same_parentEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_union_same_parentEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptUnionSamePrnt>(CmptUnionSamePrntEncoder.Factory)
       .AddEncoder<ICmptPrntUnionSamePrnt>(CmptPrntUnionSamePrntEncoder.Factory);
 }

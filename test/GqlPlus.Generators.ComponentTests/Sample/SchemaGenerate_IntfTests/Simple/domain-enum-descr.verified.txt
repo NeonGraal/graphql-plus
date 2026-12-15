@@ -6,17 +6,22 @@ enum EnumDmnEnumDescr { dmnEnumDescr }
 // Generated from Schema domain-enum-descr
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_domain-enum-descr, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_descr;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumDescr
   : IGqlpDomainEnum
 {
   new CmptEnumDmnEnumDescr? Value { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumDescr
 {
   dmnEnumDescr,

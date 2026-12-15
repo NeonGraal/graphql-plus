@@ -166,7 +166,7 @@ public static class RenderSimpleYaml
     => value is GqlpList { Flow: true } or GqlpMap { Flow: true };
 
   private static bool ScalarIsEmpty(IGqlpScalar value)
-    => (value.Kind is GqlpScalarKind.Text or GqlpScalarKind.Identifier) && string.IsNullOrEmpty(value.Text);
+    => value.Kind is GqlpScalarKind.Text or GqlpScalarKind.Identifier && string.IsNullOrEmpty(value.Text);
 
   private static string ScalarText(IGqlpScalar value)
     => value.Kind switch {

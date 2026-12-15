@@ -6,11 +6,15 @@ input AltAltModBoolInp { alt: Number | String }
 // Generated from Schema alt-mod-Boolean+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_alt-mod-Boolean+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_mod_Boolean_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltModBoolInp
   : Schema_alt-mod-Boolean+Input
 {
@@ -18,11 +22,13 @@ public interface ICmptAltModBoolInp
   ICmptAltModBoolInpObject? As_AltModBoolInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltModBoolInpObject
   : Schema_alt-mod-Boolean+Input
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltAltModBoolInp
   : Schema_alt-mod-Boolean+Input
 {
@@ -30,6 +36,7 @@ public interface ICmptAltAltModBoolInp
   ICmptAltAltModBoolInpObject? As_AltAltModBoolInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltAltModBoolInpObject
   : Schema_alt-mod-Boolean+Input
 {

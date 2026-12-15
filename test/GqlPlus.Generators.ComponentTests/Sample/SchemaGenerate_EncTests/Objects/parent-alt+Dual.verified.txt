@@ -6,11 +6,15 @@ dual RefPrntAltDual {  parent: Number | String }
 // Generated from Schema parent-alt+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent-alt+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_alt_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntAltDualEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptPrntAltDualObject>
@@ -22,6 +26,7 @@ internal class CmptPrntAltDualEncoder(
   internal static CmptPrntAltDualEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefPrntAltDualEncoder : IEncoder<ICmptRefPrntAltDualObject>
 {
   public IGqlpValue Encode(ICmptRefPrntAltDualObject input)
@@ -31,10 +36,11 @@ internal class CmptRefPrntAltDualEncoder : IEncoder<ICmptRefPrntAltDualObject>
   internal static CmptRefPrntAltDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_parent_alt_DualEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_parent_alt_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_parent_alt_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_parent_alt_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptPrntAltDualObject>(CmptPrntAltDualEncoder.Factory)
       .AddEncoder<ICmptRefPrntAltDualObject>(CmptRefPrntAltDualEncoder.Factory);
 }

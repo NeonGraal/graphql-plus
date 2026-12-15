@@ -7,11 +7,15 @@ domain DomCnstAltDmnOutp { String /\w+/ }
 // Generated from Schema constraint-alt-domain+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-alt-domain+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_domain_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstAltDmnOutp
   : Schema_constraint-alt-domain+Output
 {
@@ -19,11 +23,13 @@ public interface ICmptCnstAltDmnOutp
   ICmptCnstAltDmnOutpObject? As_CnstAltDmnOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstAltDmnOutpObject
   : Schema_constraint-alt-domain+Output
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstAltDmnOutp<TRef>
   : Schema_constraint-alt-domain+Output
 {
@@ -31,11 +37,13 @@ public interface ICmptRefCnstAltDmnOutp<TRef>
   ICmptRefCnstAltDmnOutpObject<TRef>? As_RefCnstAltDmnOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstAltDmnOutpObject<TRef>
   : Schema_constraint-alt-domain+Output
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDomCnstAltDmnOutp
   : IGqlpDomainString
 {

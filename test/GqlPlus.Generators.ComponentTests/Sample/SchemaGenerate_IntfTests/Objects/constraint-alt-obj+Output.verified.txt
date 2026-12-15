@@ -8,11 +8,15 @@ output AltCnstAltObjOutp { :PrntCnstAltObjOutp alt: Number }
 // Generated from Schema constraint-alt-obj+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-alt-obj+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_obj_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstAltObjOutp
   : Schema_constraint-alt-obj+Output
 {
@@ -20,11 +24,13 @@ public interface ICmptCnstAltObjOutp
   ICmptCnstAltObjOutpObject? As_CnstAltObjOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstAltObjOutpObject
   : Schema_constraint-alt-obj+Output
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstAltObjOutp<TRef>
   : Schema_constraint-alt-obj+Output
 {
@@ -32,11 +38,13 @@ public interface ICmptRefCnstAltObjOutp<TRef>
   ICmptRefCnstAltObjOutpObject<TRef>? As_RefCnstAltObjOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstAltObjOutpObject<TRef>
   : Schema_constraint-alt-obj+Output
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstAltObjOutp
   : Schema_constraint-alt-obj+Output
 {
@@ -44,17 +52,20 @@ public interface ICmptPrntCnstAltObjOutp
   ICmptPrntCnstAltObjOutpObject? As_PrntCnstAltObjOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstAltObjOutpObject
   : Schema_constraint-alt-obj+Output
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstAltObjOutp
   : ICmptPrntCnstAltObjOutp
 {
   ICmptAltCnstAltObjOutpObject? As_AltCnstAltObjOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstAltObjOutpObject
   : ICmptPrntCnstAltObjOutpObject
 {

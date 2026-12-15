@@ -8,22 +8,28 @@ domain DomGnrcPrntEnumDomDual { enum gnrcPrntEnumDomDualLabel }
 // Generated from Schema generic-parent-enum-dom+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-enum-dom+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_enum_dom_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcPrntEnumDomDualDecoder : NullDecoder<ICmptGnrcPrntEnumDomDualObject>
 {
 
   internal static CmptGnrcPrntEnumDomDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldGnrcPrntEnumDomDualDecoder<TRef>
 {
   public TRef Field { get; set; } = default!;
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumGnrcPrntEnumDomDualDecoder : NullDecoder<CmptEnumGnrcPrntEnumDomDual>
 {
   public string gnrcPrntEnumDomDualLabel { get; set; } = default!;
@@ -32,16 +38,18 @@ internal class CmptEnumGnrcPrntEnumDomDualDecoder : NullDecoder<CmptEnumGnrcPrnt
   internal static CmptEnumGnrcPrntEnumDomDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDomGnrcPrntEnumDomDualDecoder : NullDecoder<ICmptDomGnrcPrntEnumDomDual>
 {
 
   internal static CmptDomGnrcPrntEnumDomDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_parent_enum_dom_DualDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_generic_parent_enum_dom_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_generic_parent_enum_dom_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_generic_parent_enum_dom_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptGnrcPrntEnumDomDualObject>(CmptGnrcPrntEnumDomDualDecoder.Factory)
       .AddDecoder<CmptEnumGnrcPrntEnumDomDual>(CmptEnumGnrcPrntEnumDomDualDecoder.Factory)
       .AddDecoder<ICmptDomGnrcPrntEnumDomDual>(CmptDomGnrcPrntEnumDomDualDecoder.Factory);

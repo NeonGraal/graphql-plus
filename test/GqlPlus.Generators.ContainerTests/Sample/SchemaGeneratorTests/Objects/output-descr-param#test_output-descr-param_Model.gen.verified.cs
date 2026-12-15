@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}output-descr-param.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_output_descr_param;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpDescrParam
   : GqlpModelBase
   , ItestOutpDescrParam
@@ -14,6 +18,7 @@ public class testOutpDescrParam
   public ItestOutpDescrParamObject? As_OutpDescrParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testOutpDescrParamObject
   : GqlpModelBase
   , ItestOutpDescrParamObject
@@ -29,6 +34,7 @@ public class testOutpDescrParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpDescrParam
   : GqlpModelBase
   , ItestFldOutpDescrParam
@@ -36,6 +42,7 @@ public class testFldOutpDescrParam
   public ItestFldOutpDescrParamObject? As_FldOutpDescrParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFldOutpDescrParamObject
   : GqlpModelBase
   , ItestFldOutpDescrParamObject
@@ -47,6 +54,7 @@ public class testFldOutpDescrParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpDescrParam
   : GqlpModelBase
   , ItestInOutpDescrParam
@@ -55,6 +63,7 @@ public class testInOutpDescrParam
   public ItestInOutpDescrParamObject? As_InOutpDescrParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testInOutpDescrParamObject
   : GqlpModelBase
   , ItestInOutpDescrParamObject

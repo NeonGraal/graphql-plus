@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}-Object.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp__Object;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ObjectKindEncoder : IEncoder<Itest_ObjectKind>
 {
   public IGqlpValue Encode(Itest_ObjectKind input)
@@ -15,6 +19,7 @@ internal class test_ObjectKindEncoder : IEncoder<Itest_ObjectKind>
   internal static test_ObjectKindEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_TypeObjectEncoder<TObjectKind,TField>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_TypeObjectObject<TObjectKind,TField>>
@@ -34,6 +39,7 @@ internal class test_TypeObjectEncoder<TObjectKind,TField>(
       .AddList("allAlternates", input.AllAlternates, _itest_ObjectFor2);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ObjTypeParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ObjTypeParamObject>
@@ -47,6 +53,7 @@ internal class test_ObjTypeParamEncoder(
   internal static test_ObjTypeParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ObjBaseEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ObjBaseObject>
@@ -60,6 +67,7 @@ internal class test_ObjBaseEncoder(
   internal static test_ObjBaseEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ObjTypeArgEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ObjTypeArgObject>
@@ -73,6 +81,7 @@ internal class test_ObjTypeArgEncoder(
   internal static test_ObjTypeArgEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_TypeParamEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_TypeParamObject>
@@ -86,6 +95,7 @@ internal class test_TypeParamEncoder(
   internal static test_TypeParamEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ObjAlternateEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ObjAlternateObject>
@@ -100,6 +110,7 @@ internal class test_ObjAlternateEncoder(
   internal static test_ObjAlternateEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ObjAlternateEnumEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ObjAlternateEnumObject>
@@ -113,6 +124,7 @@ internal class test_ObjAlternateEnumEncoder(
   internal static test_ObjAlternateEnumEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ObjectForEncoder<TFor>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ObjectForObject<TFor>>
@@ -123,6 +135,7 @@ internal class test_ObjectForEncoder<TFor>(
       .AddEncoded("objectType", input.ObjectType, _itest_Name);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ObjFieldEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ObjFieldObject<TType>>
@@ -134,6 +147,7 @@ internal class test_ObjFieldEncoder<TType>(
       .AddEncoded("type", input.Type, _type);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ObjFieldTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ObjFieldTypeObject>
@@ -147,6 +161,7 @@ internal class test_ObjFieldTypeEncoder(
   internal static test_ObjFieldTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ObjFieldEnumEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_ObjFieldEnumObject>
@@ -160,12 +175,14 @@ internal class test_ObjFieldEnumEncoder(
   internal static test_ObjFieldEnumEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ForParamEncoder<TType> : IEncoder<Itest_ForParamObject<TType>>
 {
   public IGqlpValue Encode(Itest_ForParamObject<TType> input)
     => new GqlpUnit();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DualFieldEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_DualFieldObject>
@@ -177,6 +194,7 @@ internal class test_DualFieldEncoder(
   internal static test_DualFieldEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_InputFieldEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_InputFieldObject>
@@ -188,6 +206,7 @@ internal class test_InputFieldEncoder(
   internal static test_InputFieldEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_InputFieldTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_InputFieldTypeObject>
@@ -201,6 +220,7 @@ internal class test_InputFieldTypeEncoder(
   internal static test_InputFieldTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OutputFieldEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OutputFieldObject>
@@ -212,6 +232,7 @@ internal class test_OutputFieldEncoder(
   internal static test_OutputFieldEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OutputFieldTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OutputFieldTypeObject>
@@ -225,10 +246,11 @@ internal class test_OutputFieldTypeEncoder(
   internal static test_OutputFieldTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test__ObjectEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test__ObjectEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest__ObjectEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest__ObjectEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<Itest_ObjectKind>(test_ObjectKindEncoder.Factory)
       .AddEncoder<Itest_ObjTypeParamObject>(test_ObjTypeParamEncoder.Factory)
       .AddEncoder<Itest_ObjBaseObject>(test_ObjBaseEncoder.Factory)

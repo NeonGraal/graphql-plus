@@ -6,6 +6,9 @@ output CtgrOutpList { }
 // Generated from Schema category-output-list
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_category-output-list, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Category ctgrOutpList

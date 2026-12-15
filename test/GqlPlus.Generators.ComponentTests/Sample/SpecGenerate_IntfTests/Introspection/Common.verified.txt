@@ -49,11 +49,15 @@ dual _TypeSimple {
 // Generated from Spec Common
 //   with GeneratorOption: BaseType: Interface, BaseName: Spec_Common, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Common;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_Type
   : Spec_Common
 {
@@ -71,41 +75,48 @@ public interface ICmpt_Type
   ICmpt_TypeObject? As__Type { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeObject
   : Spec_Common
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_BaseType<TTypeKind>
   : ICmpt_Aliased
 {
   ICmpt_BaseTypeObject<TTypeKind>? As__BaseType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_BaseTypeObject<TTypeKind>
   : ICmpt_AliasedObject
 {
   TTypeKind TypeKind { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ChildType<TTypeKind,TParent>
   : ICmpt_BaseType<TTypeKind>
 {
   ICmpt_ChildTypeObject<TTypeKind,TParent>? As__ChildType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ChildTypeObject<TTypeKind,TParent>
   : ICmpt_BaseTypeObject<TTypeKind>
 {
   TParent Parent { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ParentType<TTypeKind,TItem,TAllItem>
   : ICmpt_ChildType<TTypeKind, ICmpt_Named>
 {
   ICmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>? As__ParentType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>
   : ICmpt_ChildTypeObject<TTypeKind, ICmpt_Named>
 {
@@ -113,6 +124,7 @@ public interface ICmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>
   ICollection<TAllItem> AllItems { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_SimpleKind
 {
   Basic,
@@ -122,6 +134,7 @@ public enum Cmpt_SimpleKind
   Union,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum Cmpt_TypeKind
 {
   Basic = Cmpt_SimpleKind.Basic,
@@ -134,18 +147,21 @@ public enum Cmpt_TypeKind
   Output,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeRef<TTypeKind>
   : ICmpt_Named
 {
   ICmpt_TypeRefObject<TTypeKind>? As__TypeRef { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeRefObject<TTypeKind>
   : ICmpt_NamedObject
 {
   TTypeKind TypeKind { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeSimple
   : Spec_Common
 {
@@ -156,6 +172,7 @@ public interface ICmpt_TypeSimple
   ICmpt_TypeSimpleObject? As__TypeSimple { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_TypeSimpleObject
   : Spec_Common
 {

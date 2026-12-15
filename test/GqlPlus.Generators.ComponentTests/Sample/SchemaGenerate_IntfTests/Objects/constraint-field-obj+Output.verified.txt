@@ -8,34 +8,42 @@ output AltCnstFieldObjOutp { :PrntCnstFieldObjOutp alt: Number }
 // Generated from Schema constraint-field-obj+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-field-obj+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_obj_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstFieldObjOutp
   : ICmptRefCnstFieldObjOutp<ICmptAltCnstFieldObjOutp>
 {
   ICmptCnstFieldObjOutpObject? As_CnstFieldObjOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstFieldObjOutpObject
   : ICmptRefCnstFieldObjOutpObject<ICmptAltCnstFieldObjOutp>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstFieldObjOutp<TRef>
   : Schema_constraint-field-obj+Output
 {
   ICmptRefCnstFieldObjOutpObject<TRef>? As_RefCnstFieldObjOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstFieldObjOutpObject<TRef>
   : Schema_constraint-field-obj+Output
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstFieldObjOutp
   : Schema_constraint-field-obj+Output
 {
@@ -43,17 +51,20 @@ public interface ICmptPrntCnstFieldObjOutp
   ICmptPrntCnstFieldObjOutpObject? As_PrntCnstFieldObjOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntCnstFieldObjOutpObject
   : Schema_constraint-field-obj+Output
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstFieldObjOutp
   : ICmptPrntCnstFieldObjOutp
 {
   ICmptAltCnstFieldObjOutpObject? As_AltCnstFieldObjOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltCnstFieldObjOutpObject
   : ICmptPrntCnstFieldObjOutpObject
 {

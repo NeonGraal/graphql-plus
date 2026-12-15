@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Option.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Option;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_SettingEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_SettingObject>
@@ -20,9 +24,10 @@ internal class test_SettingEncoder(
   internal static test_SettingEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_OptionEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_OptionEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_OptionEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_OptionEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<Itest_SettingObject>(test_SettingEncoder.Factory);
 }

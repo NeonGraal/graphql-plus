@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Base.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Base;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjectKind
   : GqlpDomainEnum
   , Itest_ObjectKind
@@ -14,6 +18,7 @@ public class test_ObjectKind
   public new test_TypeKind? Value { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeObject<TObjectKind,TField>
   : test_ChildType<TObjectKind, Itest_ObjBase>
   , Itest_TypeObject<TObjectKind,TField>
@@ -21,6 +26,7 @@ public class test_TypeObject<TObjectKind,TField>
   public Itest_TypeObjectObject<TObjectKind,TField>? As__TypeObject { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeObjectObject<TObjectKind,TField>
   : test_ChildTypeObject<TObjectKind, Itest_ObjBase>
   , Itest_TypeObjectObject<TObjectKind,TField>
@@ -47,6 +53,7 @@ public class test_TypeObjectObject<TObjectKind,TField>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjTypeParam
   : test_Named
   , Itest_ObjTypeParam
@@ -54,6 +61,7 @@ public class test_ObjTypeParam
   public Itest_ObjTypeParamObject? As__ObjTypeParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjTypeParamObject
   : test_NamedObject
   , Itest_ObjTypeParamObject
@@ -68,6 +76,7 @@ public class test_ObjTypeParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjBase
   : test_Named
   , Itest_ObjBase
@@ -76,6 +85,7 @@ public class test_ObjBase
   public Itest_ObjBaseObject? As__ObjBase { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjBaseObject
   : test_NamedObject
   , Itest_ObjBaseObject
@@ -90,6 +100,7 @@ public class test_ObjBaseObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjTypeArg
   : test_TypeRef<Itest_TypeKind>
   , Itest_ObjTypeArg
@@ -98,6 +109,7 @@ public class test_ObjTypeArg
   public Itest_ObjTypeArgObject? As__ObjTypeArg { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjTypeArgObject
   : test_TypeRefObject<Itest_TypeKind>
   , Itest_ObjTypeArgObject
@@ -110,6 +122,7 @@ public class test_ObjTypeArgObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeParam
   : test_Described
   , Itest_TypeParam
@@ -117,6 +130,7 @@ public class test_TypeParam
   public Itest_TypeParamObject? As__TypeParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_TypeParamObject
   : test_DescribedObject
   , Itest_TypeParamObject
@@ -131,6 +145,7 @@ public class test_TypeParamObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjAlternate
   : GqlpModelBase
   , Itest_ObjAlternate
@@ -139,6 +154,7 @@ public class test_ObjAlternate
   public Itest_ObjAlternateObject? As__ObjAlternate { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjAlternateObject
   : GqlpModelBase
   , Itest_ObjAlternateObject
@@ -156,6 +172,7 @@ public class test_ObjAlternateObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjAlternateEnum
   : test_TypeRef<Itest_TypeKind>
   , Itest_ObjAlternateEnum
@@ -163,6 +180,7 @@ public class test_ObjAlternateEnum
   public Itest_ObjAlternateEnumObject? As__ObjAlternateEnum { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjAlternateEnumObject
   : test_TypeRefObject<Itest_TypeKind>
   , Itest_ObjAlternateEnumObject
@@ -177,6 +195,7 @@ public class test_ObjAlternateEnumObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjectFor<TFor>
   : GqlpModelBase
   , Itest_ObjectFor<TFor>
@@ -185,6 +204,7 @@ public class test_ObjectFor<TFor>
   public Itest_ObjectForObject<TFor>? As__ObjectFor { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjectForObject<TFor>
   : GqlpModelBase
   , Itest_ObjectForObject<TFor>
@@ -199,6 +219,7 @@ public class test_ObjectForObject<TFor>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjField<TType>
   : test_Aliased
   , Itest_ObjField<TType>
@@ -206,6 +227,7 @@ public class test_ObjField<TType>
   public Itest_ObjFieldObject<TType>? As__ObjField { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjFieldObject<TType>
   : test_AliasedObject
   , Itest_ObjFieldObject<TType>
@@ -220,6 +242,7 @@ public class test_ObjFieldObject<TType>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjFieldType
   : test_ObjBase
   , Itest_ObjFieldType
@@ -228,6 +251,7 @@ public class test_ObjFieldType
   public Itest_ObjFieldTypeObject? As__ObjFieldType { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjFieldTypeObject
   : test_ObjBaseObject
   , Itest_ObjFieldTypeObject
@@ -243,6 +267,7 @@ public class test_ObjFieldTypeObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjFieldEnum
   : test_TypeRef<Itest_TypeKind>
   , Itest_ObjFieldEnum
@@ -250,6 +275,7 @@ public class test_ObjFieldEnum
   public Itest_ObjFieldEnumObject? As__ObjFieldEnum { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ObjFieldEnumObject
   : test_TypeRefObject<Itest_TypeKind>
   , Itest_ObjFieldEnumObject
@@ -264,6 +290,7 @@ public class test_ObjFieldEnumObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ForParam<TType>
   : GqlpModelBase
   , Itest_ForParam<TType>
@@ -273,6 +300,7 @@ public class test_ForParam<TType>
   public Itest_ForParamObject<TType>? As__ForParam { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class test_ForParamObject<TType>
   : GqlpModelBase
   , Itest_ForParamObject<TType>

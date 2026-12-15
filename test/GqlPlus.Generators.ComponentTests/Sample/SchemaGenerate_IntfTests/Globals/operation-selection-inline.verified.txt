@@ -20,17 +20,22 @@ output FullOprSlctInln {
 // Generated from Schema operation-selection-inline
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_operation-selection-inline, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_selection_inline;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCatOprSlctInln
   : Schema_operation-selection-inline
 {
   ICmptCatOprSlctInlnObject? As_CatOprSlctInln { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCatOprSlctInlnObject
   : Schema_operation-selection-inline
 {
@@ -39,6 +44,7 @@ public interface ICmptCatOprSlctInlnObject
   ICmptAddrOprSlctInln Address { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAddrOprSlctInln
   : Schema_operation-selection-inline
 {
@@ -47,17 +53,20 @@ public interface ICmptAddrOprSlctInln
   ICmptAddrOprSlctInlnObject? As_AddrOprSlctInln { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAddrOprSlctInlnObject
   : Schema_operation-selection-inline
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFullOprSlctInln
   : Schema_operation-selection-inline
 {
   ICmptFullOprSlctInlnObject? As_FullOprSlctInln { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFullOprSlctInlnObject
   : Schema_operation-selection-inline
 {

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Names.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Names;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_AliasedEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_AliasedObject>
@@ -20,6 +24,7 @@ internal class test_AliasedEncoder(
   internal static test_AliasedEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_NamedEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_NamedObject>
@@ -33,6 +38,7 @@ internal class test_NamedEncoder(
   internal static test_NamedEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_DescribedEncoder : IEncoder<Itest_DescribedObject>
 {
   public IGqlpValue Encode(Itest_DescribedObject input)
@@ -42,6 +48,7 @@ internal class test_DescribedEncoder : IEncoder<Itest_DescribedObject>
   internal static test_DescribedEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_AndTypeEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_AndTypeObject>
@@ -55,10 +62,11 @@ internal class test_AndTypeEncoder(
   internal static test_AndTypeEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_NamesEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_NamesEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_NamesEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_NamesEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<Itest_AliasedObject>(test_AliasedEncoder.Factory)
       .AddEncoder<Itest_NamedObject>(test_NamedEncoder.Factory)
       .AddEncoder<Itest_DescribedObject>(test_DescribedEncoder.Factory)

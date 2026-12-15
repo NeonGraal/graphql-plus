@@ -8,11 +8,15 @@ output AltCnstFieldObjOutp { :PrntCnstFieldObjOutp alt: Number }
 // Generated from Schema constraint-field-obj+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-field-obj+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_obj_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstFieldObjOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptCnstFieldObjOutpObject>
@@ -24,6 +28,7 @@ internal class CmptCnstFieldObjOutpEncoder(
   internal static CmptCnstFieldObjOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstFieldObjOutpEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefCnstFieldObjOutpObject<TRef>>
@@ -34,6 +39,7 @@ internal class CmptRefCnstFieldObjOutpEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntCnstFieldObjOutpEncoder : IEncoder<ICmptPrntCnstFieldObjOutpObject>
 {
   public IGqlpValue Encode(ICmptPrntCnstFieldObjOutpObject input)
@@ -42,6 +48,7 @@ internal class CmptPrntCnstFieldObjOutpEncoder : IEncoder<ICmptPrntCnstFieldObjO
   internal static CmptPrntCnstFieldObjOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltCnstFieldObjOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptAltCnstFieldObjOutpObject>
@@ -54,10 +61,11 @@ internal class CmptAltCnstFieldObjOutpEncoder(
   internal static CmptAltCnstFieldObjOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Schema_constraint_field_obj_OutputEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_constraint_field_obj_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_field_obj_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_field_obj_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstFieldObjOutpObject>(CmptCnstFieldObjOutpEncoder.Factory)
       .AddEncoder<ICmptPrntCnstFieldObjOutpObject>(CmptPrntCnstFieldObjOutpEncoder.Factory)
       .AddEncoder<ICmptAltCnstFieldObjOutpObject>(CmptAltCnstFieldObjOutpEncoder.Factory);

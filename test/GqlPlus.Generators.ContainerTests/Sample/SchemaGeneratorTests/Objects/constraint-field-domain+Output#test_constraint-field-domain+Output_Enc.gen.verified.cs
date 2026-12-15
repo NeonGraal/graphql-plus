@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-field-domain+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_domain_Output;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCnstFieldDmnOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCnstFieldDmnOutpObject>
@@ -18,6 +22,7 @@ internal class testCnstFieldDmnOutpEncoder(
   internal static testCnstFieldDmnOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefCnstFieldDmnOutpEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ItestRefCnstFieldDmnOutpObject<TRef>>
@@ -28,6 +33,7 @@ internal class testRefCnstFieldDmnOutpEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDomCnstFieldDmnOutpEncoder : IEncoder<ItestDomCnstFieldDmnOutp>
 {
   public IGqlpValue Encode(ItestDomCnstFieldDmnOutp input)
@@ -36,10 +42,11 @@ internal class testDomCnstFieldDmnOutpEncoder : IEncoder<ItestDomCnstFieldDmnOut
   internal static testDomCnstFieldDmnOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_constraint_field_domain_OutputEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_constraint_field_domain_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_constraint_field_domain_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_constraint_field_domain_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCnstFieldDmnOutpObject>(testCnstFieldDmnOutpEncoder.Factory)
       .AddEncoder<ItestDomCnstFieldDmnOutp>(testDomCnstFieldDmnOutpEncoder.Factory);
 }

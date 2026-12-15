@@ -6,11 +6,15 @@ output RefPrntDescrOutp { parent: Number | String }
 // Generated from Schema parent-descr+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent-descr+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_descr_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDescrOutp
   : CmptRefPrntDescrOutp
   , ICmptPrntDescrOutp
@@ -18,6 +22,7 @@ public class CmptPrntDescrOutp
   public ICmptPrntDescrOutpObject? As_PrntDescrOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntDescrOutpObject
   : CmptRefPrntDescrOutpObject
   , ICmptPrntDescrOutpObject
@@ -30,6 +35,7 @@ public class CmptPrntDescrOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntDescrOutp
   : Schema_parent-descr+Output
   , ICmptRefPrntDescrOutp
@@ -38,6 +44,7 @@ public class CmptRefPrntDescrOutp
   public ICmptRefPrntDescrOutpObject? As_RefPrntDescrOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntDescrOutpObject
   : Schema_parent-descr+Output
   , ICmptRefPrntDescrOutpObject

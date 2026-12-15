@@ -8,6 +8,9 @@ output CtgrDscrs { }
 // Generated from Schema category-descrs
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_category-descrs, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Category ctgrDscrs

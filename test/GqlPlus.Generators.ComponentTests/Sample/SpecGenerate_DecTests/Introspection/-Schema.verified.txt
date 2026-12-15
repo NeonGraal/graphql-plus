@@ -51,17 +51,22 @@ dual _Described {
 // Generated from Spec -Schema
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_-Schema, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Schema;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_NameDecoder : NullDecoder<ICmpt_Name>
 {
 
   internal static Cmpt_NameDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_FilterDecoder : NullDecoder<ICmpt_FilterObject>
 {
   public ICollection<ICmpt_NameFilter> Names { get; set; } = default!;
@@ -73,12 +78,14 @@ internal class Cmpt_FilterDecoder : NullDecoder<ICmpt_FilterObject>
   internal static Cmpt_FilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_NameFilterDecoder : NullDecoder<ICmpt_NameFilter>
 {
 
   internal static Cmpt_NameFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_CategoryFilterDecoder : NullDecoder<ICmpt_CategoryFilterObject>
 {
   public ICollection<ICmpt_Resolution> Resolutions { get; set; } = default!;
@@ -86,6 +93,7 @@ internal class Cmpt_CategoryFilterDecoder : NullDecoder<ICmpt_CategoryFilterObje
   internal static Cmpt_CategoryFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeFilterDecoder : NullDecoder<ICmpt_TypeFilterObject>
 {
   public ICollection<ICmpt_TypeKind> Kinds { get; set; } = default!;
@@ -93,6 +101,7 @@ internal class Cmpt_TypeFilterDecoder : NullDecoder<ICmpt_TypeFilterObject>
   internal static Cmpt_TypeFilterDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_AliasedDecoder : NullDecoder<ICmpt_AliasedObject>
 {
   public ICollection<ICmpt_Name> Aliases { get; set; } = default!;
@@ -100,6 +109,7 @@ internal class Cmpt_AliasedDecoder : NullDecoder<ICmpt_AliasedObject>
   internal static Cmpt_AliasedDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_NamedDecoder : NullDecoder<ICmpt_NamedObject>
 {
   public ICmpt_Name Name { get; set; } = default!;
@@ -107,6 +117,7 @@ internal class Cmpt_NamedDecoder : NullDecoder<ICmpt_NamedObject>
   internal static Cmpt_NamedDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DescribedDecoder : NullDecoder<ICmpt_DescribedObject>
 {
   public ICollection<string> Description { get; set; } = default!;
@@ -114,10 +125,11 @@ internal class Cmpt_DescribedDecoder : NullDecoder<ICmpt_DescribedObject>
   internal static Cmpt_DescribedDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Spec_SchemaDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Spec_SchemaDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Spec_SchemaDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Spec_SchemaDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmpt_Name>(Cmpt_NameDecoder.Factory)
       .AddDecoder<ICmpt_FilterObject>(Cmpt_FilterDecoder.Factory)
       .AddDecoder<ICmpt_NameFilter>(Cmpt_NameFilterDecoder.Factory)

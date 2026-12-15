@@ -7,22 +7,28 @@ enum EnumGnrcEnumInp { gnrcEnumInp }
 // Generated from Schema generic-enum+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-enum+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_enum_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcEnumInpDecoder : NullDecoder<ICmptGnrcEnumInpObject>
 {
 
   internal static CmptGnrcEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefGnrcEnumInpDecoder<TType>
 {
   public TType Field { get; set; } = default!;
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumGnrcEnumInpDecoder : NullDecoder<CmptEnumGnrcEnumInp>
 {
   public string gnrcEnumInp { get; set; } = default!;
@@ -30,10 +36,11 @@ internal class CmptEnumGnrcEnumInpDecoder : NullDecoder<CmptEnumGnrcEnumInp>
   internal static CmptEnumGnrcEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_generic_enum_InputDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_generic_enum_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_generic_enum_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_generic_enum_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptGnrcEnumInpObject>(CmptGnrcEnumInpDecoder.Factory)
       .AddDecoder<CmptEnumGnrcEnumInp>(CmptEnumGnrcEnumInpDecoder.Factory);
 }

@@ -6,23 +6,29 @@ dual FldFieldModParamDual { field: Number | String }
 // Generated from Schema field-mod-param+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_field-mod-param+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_mod_param_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldModParamDual<TMod>
   : Schema_field-mod-param+Dual
 {
   ICmptFieldModParamDualObject<TMod>? As_FieldModParamDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldModParamDualObject<TMod>
   : Schema_field-mod-param+Dual
 {
   IDictionary<TMod, ICmptFldFieldModParamDual> Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldFieldModParamDual
   : Schema_field-mod-param+Dual
 {
@@ -30,6 +36,7 @@ public interface ICmptFldFieldModParamDual
   ICmptFldFieldModParamDualObject? As_FldFieldModParamDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldFieldModParamDualObject
   : Schema_field-mod-param+Dual
 {

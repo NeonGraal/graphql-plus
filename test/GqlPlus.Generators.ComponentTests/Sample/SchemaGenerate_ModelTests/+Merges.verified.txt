@@ -1,11 +1,15 @@
 ﻿// Generated from Schema +Merges
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_+Merges, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_Merges;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCtgr
   : Schema_+Merges
   , ICmptCtgr
@@ -13,6 +17,7 @@ public class CmptCtgr
   public ICmptCtgrObject? As_Ctgr { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCtgrObject
   : Schema_+Merges
   , ICmptCtgrObject
@@ -24,6 +29,7 @@ public class CmptCtgrObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCtgrAlias
   : Schema_+Merges
   , ICmptCtgrAlias
@@ -31,6 +37,7 @@ public class CmptCtgrAlias
   public ICmptCtgrAliasObject? As_CtgrAlias { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCtgrAliasObject
   : Schema_+Merges
   , ICmptCtgrAliasObject
@@ -42,6 +49,7 @@ public class CmptCtgrAliasObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCtgrDescr
   : Schema_+Merges
   , ICmptCtgrDescr
@@ -49,6 +57,7 @@ public class CmptCtgrDescr
   public ICmptCtgrDescrObject? As_CtgrDescr { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCtgrDescrObject
   : Schema_+Merges
   , ICmptCtgrDescrObject
@@ -60,6 +69,7 @@ public class CmptCtgrDescrObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCtgrMod
   : Schema_+Merges
   , ICmptCtgrMod
@@ -67,6 +77,7 @@ public class CmptCtgrMod
   public ICmptCtgrModObject? As_CtgrMod { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCtgrModObject
   : Schema_+Merges
   , ICmptCtgrModObject
@@ -78,6 +89,7 @@ public class CmptCtgrModObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInDrctParam
   : Schema_+Merges
   , ICmptInDrctParam
@@ -85,6 +97,7 @@ public class CmptInDrctParam
   public ICmptInDrctParamObject? As_InDrctParam { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInDrctParamObject
   : Schema_+Merges
   , ICmptInDrctParamObject
@@ -96,30 +109,35 @@ public class CmptInDrctParamObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnAlias
   : GqlpDomainNumber
   , ICmptDmnAlias
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnBool
   : GqlpDomainBoolean
   , ICmptDmnBool
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnBoolDiff
   : GqlpDomainBoolean
   , ICmptDmnBoolDiff
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnBoolSame
   : GqlpDomainBoolean
   , ICmptDmnBoolSame
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumDiff
   : GqlpDomainEnum
   , ICmptDmnEnumDiff
@@ -127,6 +145,7 @@ public class CmptDmnEnumDiff
   public new bool? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnEnumSame
   : GqlpDomainEnum
   , ICmptDmnEnumSame
@@ -134,42 +153,49 @@ public class CmptDmnEnumSame
   public new bool? Value { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnNmbr
   : GqlpDomainNumber
   , ICmptDmnNmbr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnNmbrDiff
   : GqlpDomainNumber
   , ICmptDmnNmbrDiff
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnNmbrSame
   : GqlpDomainNumber
   , ICmptDmnNmbrSame
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnStr
   : GqlpDomainString
   , ICmptDmnStr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnStrDiff
   : GqlpDomainString
   , ICmptDmnStrDiff
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnStrSame
   : GqlpDomainString
   , ICmptDmnStrSame
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjDual
   : Schema_+Merges
   , ICmptObjDual
@@ -177,6 +203,7 @@ public class CmptObjDual
   public ICmptObjDualObject? As_ObjDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjDualObject
   : Schema_+Merges
   , ICmptObjDualObject
@@ -188,6 +215,7 @@ public class CmptObjDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjInp
   : Schema_+Merges
   , ICmptObjInp
@@ -195,6 +223,7 @@ public class CmptObjInp
   public ICmptObjInpObject? As_ObjInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjInpObject
   : Schema_+Merges
   , ICmptObjInpObject
@@ -206,6 +235,7 @@ public class CmptObjInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjOutp
   : Schema_+Merges
   , ICmptObjOutp
@@ -213,6 +243,7 @@ public class CmptObjOutp
   public ICmptObjOutpObject? As_ObjOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjOutpObject
   : Schema_+Merges
   , ICmptObjOutpObject
@@ -224,6 +255,7 @@ public class CmptObjOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAliasDual
   : Schema_+Merges
   , ICmptObjAliasDual
@@ -231,6 +263,7 @@ public class CmptObjAliasDual
   public ICmptObjAliasDualObject? As_ObjAliasDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAliasDualObject
   : Schema_+Merges
   , ICmptObjAliasDualObject
@@ -242,6 +275,7 @@ public class CmptObjAliasDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAliasInp
   : Schema_+Merges
   , ICmptObjAliasInp
@@ -249,6 +283,7 @@ public class CmptObjAliasInp
   public ICmptObjAliasInpObject? As_ObjAliasInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAliasInpObject
   : Schema_+Merges
   , ICmptObjAliasInpObject
@@ -260,6 +295,7 @@ public class CmptObjAliasInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAliasOutp
   : Schema_+Merges
   , ICmptObjAliasOutp
@@ -267,6 +303,7 @@ public class CmptObjAliasOutp
   public ICmptObjAliasOutpObject? As_ObjAliasOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAliasOutpObject
   : Schema_+Merges
   , ICmptObjAliasOutpObject
@@ -278,6 +315,7 @@ public class CmptObjAliasOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltDual
   : Schema_+Merges
   , ICmptObjAltDual
@@ -286,6 +324,7 @@ public class CmptObjAltDual
   public ICmptObjAltDualObject? As_ObjAltDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltDualObject
   : Schema_+Merges
   , ICmptObjAltDualObject
@@ -297,6 +336,7 @@ public class CmptObjAltDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltDualType
   : Schema_+Merges
   , ICmptObjAltDualType
@@ -304,6 +344,7 @@ public class CmptObjAltDualType
   public ICmptObjAltDualTypeObject? As_ObjAltDualType { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltDualTypeObject
   : Schema_+Merges
   , ICmptObjAltDualTypeObject
@@ -315,6 +356,7 @@ public class CmptObjAltDualTypeObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltInp
   : Schema_+Merges
   , ICmptObjAltInp
@@ -323,6 +365,7 @@ public class CmptObjAltInp
   public ICmptObjAltInpObject? As_ObjAltInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltInpObject
   : Schema_+Merges
   , ICmptObjAltInpObject
@@ -334,6 +377,7 @@ public class CmptObjAltInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltInpType
   : Schema_+Merges
   , ICmptObjAltInpType
@@ -341,6 +385,7 @@ public class CmptObjAltInpType
   public ICmptObjAltInpTypeObject? As_ObjAltInpType { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltInpTypeObject
   : Schema_+Merges
   , ICmptObjAltInpTypeObject
@@ -352,6 +397,7 @@ public class CmptObjAltInpTypeObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltOutp
   : Schema_+Merges
   , ICmptObjAltOutp
@@ -360,6 +406,7 @@ public class CmptObjAltOutp
   public ICmptObjAltOutpObject? As_ObjAltOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltOutpObject
   : Schema_+Merges
   , ICmptObjAltOutpObject
@@ -371,6 +418,7 @@ public class CmptObjAltOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltOutpType
   : Schema_+Merges
   , ICmptObjAltOutpType
@@ -378,6 +426,7 @@ public class CmptObjAltOutpType
   public ICmptObjAltOutpTypeObject? As_ObjAltOutpType { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltOutpTypeObject
   : Schema_+Merges
   , ICmptObjAltOutpTypeObject
@@ -389,6 +438,7 @@ public class CmptObjAltOutpTypeObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltEnumDual
   : Schema_+Merges
   , ICmptObjAltEnumDual
@@ -398,6 +448,7 @@ public class CmptObjAltEnumDual
   public ICmptObjAltEnumDualObject? As_ObjAltEnumDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltEnumDualObject
   : Schema_+Merges
   , ICmptObjAltEnumDualObject
@@ -409,6 +460,7 @@ public class CmptObjAltEnumDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltEnumInp
   : Schema_+Merges
   , ICmptObjAltEnumInp
@@ -418,6 +470,7 @@ public class CmptObjAltEnumInp
   public ICmptObjAltEnumInpObject? As_ObjAltEnumInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltEnumInpObject
   : Schema_+Merges
   , ICmptObjAltEnumInpObject
@@ -429,6 +482,7 @@ public class CmptObjAltEnumInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltEnumOutp
   : Schema_+Merges
   , ICmptObjAltEnumOutp
@@ -438,6 +492,7 @@ public class CmptObjAltEnumOutp
   public ICmptObjAltEnumOutpObject? As_ObjAltEnumOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjAltEnumOutpObject
   : Schema_+Merges
   , ICmptObjAltEnumOutpObject
@@ -449,6 +504,7 @@ public class CmptObjAltEnumOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjCnstDual<TType>
   : Schema_+Merges
   , ICmptObjCnstDual<TType>
@@ -456,6 +512,7 @@ public class CmptObjCnstDual<TType>
   public ICmptObjCnstDualObject<TType>? As_ObjCnstDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjCnstDualObject<TType>
   : Schema_+Merges
   , ICmptObjCnstDualObject<TType>
@@ -473,6 +530,7 @@ public class CmptObjCnstDualObject<TType>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjCnstInp<TType>
   : Schema_+Merges
   , ICmptObjCnstInp<TType>
@@ -480,6 +538,7 @@ public class CmptObjCnstInp<TType>
   public ICmptObjCnstInpObject<TType>? As_ObjCnstInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjCnstInpObject<TType>
   : Schema_+Merges
   , ICmptObjCnstInpObject<TType>
@@ -497,6 +556,7 @@ public class CmptObjCnstInpObject<TType>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjCnstOutp<TType>
   : Schema_+Merges
   , ICmptObjCnstOutp<TType>
@@ -504,6 +564,7 @@ public class CmptObjCnstOutp<TType>
   public ICmptObjCnstOutpObject<TType>? As_ObjCnstOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjCnstOutpObject<TType>
   : Schema_+Merges
   , ICmptObjCnstOutpObject<TType>
@@ -521,6 +582,7 @@ public class CmptObjCnstOutpObject<TType>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldDual
   : Schema_+Merges
   , ICmptObjFieldDual
@@ -528,6 +590,7 @@ public class CmptObjFieldDual
   public ICmptObjFieldDualObject? As_ObjFieldDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldDualObject
   : Schema_+Merges
   , ICmptObjFieldDualObject
@@ -542,6 +605,7 @@ public class CmptObjFieldDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldDual
   : Schema_+Merges
   , ICmptFldObjFieldDual
@@ -549,6 +613,7 @@ public class CmptFldObjFieldDual
   public ICmptFldObjFieldDualObject? As_FldObjFieldDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldDualObject
   : Schema_+Merges
   , ICmptFldObjFieldDualObject
@@ -560,6 +625,7 @@ public class CmptFldObjFieldDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldInp
   : Schema_+Merges
   , ICmptObjFieldInp
@@ -567,6 +633,7 @@ public class CmptObjFieldInp
   public ICmptObjFieldInpObject? As_ObjFieldInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldInpObject
   : Schema_+Merges
   , ICmptObjFieldInpObject
@@ -581,6 +648,7 @@ public class CmptObjFieldInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldInp
   : Schema_+Merges
   , ICmptFldObjFieldInp
@@ -588,6 +656,7 @@ public class CmptFldObjFieldInp
   public ICmptFldObjFieldInpObject? As_FldObjFieldInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldInpObject
   : Schema_+Merges
   , ICmptFldObjFieldInpObject
@@ -599,6 +668,7 @@ public class CmptFldObjFieldInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldOutp
   : Schema_+Merges
   , ICmptObjFieldOutp
@@ -606,6 +676,7 @@ public class CmptObjFieldOutp
   public ICmptObjFieldOutpObject? As_ObjFieldOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldOutpObject
   : Schema_+Merges
   , ICmptObjFieldOutpObject
@@ -620,6 +691,7 @@ public class CmptObjFieldOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldOutp
   : Schema_+Merges
   , ICmptFldObjFieldOutp
@@ -627,6 +699,7 @@ public class CmptFldObjFieldOutp
   public ICmptFldObjFieldOutpObject? As_FldObjFieldOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldOutpObject
   : Schema_+Merges
   , ICmptFldObjFieldOutpObject
@@ -638,6 +711,7 @@ public class CmptFldObjFieldOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldAliasDual
   : Schema_+Merges
   , ICmptObjFieldAliasDual
@@ -645,6 +719,7 @@ public class CmptObjFieldAliasDual
   public ICmptObjFieldAliasDualObject? As_ObjFieldAliasDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldAliasDualObject
   : Schema_+Merges
   , ICmptObjFieldAliasDualObject
@@ -659,6 +734,7 @@ public class CmptObjFieldAliasDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldAliasDual
   : Schema_+Merges
   , ICmptFldObjFieldAliasDual
@@ -666,6 +742,7 @@ public class CmptFldObjFieldAliasDual
   public ICmptFldObjFieldAliasDualObject? As_FldObjFieldAliasDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldAliasDualObject
   : Schema_+Merges
   , ICmptFldObjFieldAliasDualObject
@@ -677,6 +754,7 @@ public class CmptFldObjFieldAliasDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldAliasInp
   : Schema_+Merges
   , ICmptObjFieldAliasInp
@@ -684,6 +762,7 @@ public class CmptObjFieldAliasInp
   public ICmptObjFieldAliasInpObject? As_ObjFieldAliasInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldAliasInpObject
   : Schema_+Merges
   , ICmptObjFieldAliasInpObject
@@ -698,6 +777,7 @@ public class CmptObjFieldAliasInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldAliasInp
   : Schema_+Merges
   , ICmptFldObjFieldAliasInp
@@ -705,6 +785,7 @@ public class CmptFldObjFieldAliasInp
   public ICmptFldObjFieldAliasInpObject? As_FldObjFieldAliasInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldAliasInpObject
   : Schema_+Merges
   , ICmptFldObjFieldAliasInpObject
@@ -716,6 +797,7 @@ public class CmptFldObjFieldAliasInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldAliasOutp
   : Schema_+Merges
   , ICmptObjFieldAliasOutp
@@ -723,6 +805,7 @@ public class CmptObjFieldAliasOutp
   public ICmptObjFieldAliasOutpObject? As_ObjFieldAliasOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldAliasOutpObject
   : Schema_+Merges
   , ICmptObjFieldAliasOutpObject
@@ -737,6 +820,7 @@ public class CmptObjFieldAliasOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldAliasOutp
   : Schema_+Merges
   , ICmptFldObjFieldAliasOutp
@@ -744,6 +828,7 @@ public class CmptFldObjFieldAliasOutp
   public ICmptFldObjFieldAliasOutpObject? As_FldObjFieldAliasOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldAliasOutpObject
   : Schema_+Merges
   , ICmptFldObjFieldAliasOutpObject
@@ -755,6 +840,7 @@ public class CmptFldObjFieldAliasOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumAliasDual
   : Schema_+Merges
   , ICmptObjFieldEnumAliasDual
@@ -762,6 +848,7 @@ public class CmptObjFieldEnumAliasDual
   public ICmptObjFieldEnumAliasDualObject? As_ObjFieldEnumAliasDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumAliasDualObject
   : Schema_+Merges
   , ICmptObjFieldEnumAliasDualObject
@@ -776,6 +863,7 @@ public class CmptObjFieldEnumAliasDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumAliasInp
   : Schema_+Merges
   , ICmptObjFieldEnumAliasInp
@@ -783,6 +871,7 @@ public class CmptObjFieldEnumAliasInp
   public ICmptObjFieldEnumAliasInpObject? As_ObjFieldEnumAliasInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumAliasInpObject
   : Schema_+Merges
   , ICmptObjFieldEnumAliasInpObject
@@ -797,6 +886,7 @@ public class CmptObjFieldEnumAliasInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumAliasOutp
   : Schema_+Merges
   , ICmptObjFieldEnumAliasOutp
@@ -804,6 +894,7 @@ public class CmptObjFieldEnumAliasOutp
   public ICmptObjFieldEnumAliasOutpObject? As_ObjFieldEnumAliasOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumAliasOutpObject
   : Schema_+Merges
   , ICmptObjFieldEnumAliasOutpObject
@@ -818,6 +909,7 @@ public class CmptObjFieldEnumAliasOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumValueDual
   : Schema_+Merges
   , ICmptObjFieldEnumValueDual
@@ -825,6 +917,7 @@ public class CmptObjFieldEnumValueDual
   public ICmptObjFieldEnumValueDualObject? As_ObjFieldEnumValueDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumValueDualObject
   : Schema_+Merges
   , ICmptObjFieldEnumValueDualObject
@@ -839,6 +932,7 @@ public class CmptObjFieldEnumValueDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumValueInp
   : Schema_+Merges
   , ICmptObjFieldEnumValueInp
@@ -846,6 +940,7 @@ public class CmptObjFieldEnumValueInp
   public ICmptObjFieldEnumValueInpObject? As_ObjFieldEnumValueInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumValueInpObject
   : Schema_+Merges
   , ICmptObjFieldEnumValueInpObject
@@ -860,6 +955,7 @@ public class CmptObjFieldEnumValueInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumValueOutp
   : Schema_+Merges
   , ICmptObjFieldEnumValueOutp
@@ -867,6 +963,7 @@ public class CmptObjFieldEnumValueOutp
   public ICmptObjFieldEnumValueOutpObject? As_ObjFieldEnumValueOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumValueOutpObject
   : Schema_+Merges
   , ICmptObjFieldEnumValueOutpObject
@@ -881,6 +978,7 @@ public class CmptObjFieldEnumValueOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldTypeAliasDual
   : Schema_+Merges
   , ICmptObjFieldTypeAliasDual
@@ -888,6 +986,7 @@ public class CmptObjFieldTypeAliasDual
   public ICmptObjFieldTypeAliasDualObject? As_ObjFieldTypeAliasDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldTypeAliasDualObject
   : Schema_+Merges
   , ICmptObjFieldTypeAliasDualObject
@@ -902,6 +1001,7 @@ public class CmptObjFieldTypeAliasDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldTypeAliasInp
   : Schema_+Merges
   , ICmptObjFieldTypeAliasInp
@@ -909,6 +1009,7 @@ public class CmptObjFieldTypeAliasInp
   public ICmptObjFieldTypeAliasInpObject? As_ObjFieldTypeAliasInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldTypeAliasInpObject
   : Schema_+Merges
   , ICmptObjFieldTypeAliasInpObject
@@ -923,6 +1024,7 @@ public class CmptObjFieldTypeAliasInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldTypeAliasOutp
   : Schema_+Merges
   , ICmptObjFieldTypeAliasOutp
@@ -930,6 +1032,7 @@ public class CmptObjFieldTypeAliasOutp
   public ICmptObjFieldTypeAliasOutpObject? As_ObjFieldTypeAliasOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldTypeAliasOutpObject
   : Schema_+Merges
   , ICmptObjFieldTypeAliasOutpObject
@@ -944,6 +1047,7 @@ public class CmptObjFieldTypeAliasOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamDual<TTest,TType>
   : Schema_+Merges
   , ICmptObjParamDual<TTest,TType>
@@ -951,6 +1055,7 @@ public class CmptObjParamDual<TTest,TType>
   public ICmptObjParamDualObject<TTest,TType>? As_ObjParamDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamDualObject<TTest,TType>
   : Schema_+Merges
   , ICmptObjParamDualObject<TTest,TType>
@@ -968,6 +1073,7 @@ public class CmptObjParamDualObject<TTest,TType>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamInp<TTest,TType>
   : Schema_+Merges
   , ICmptObjParamInp<TTest,TType>
@@ -975,6 +1081,7 @@ public class CmptObjParamInp<TTest,TType>
   public ICmptObjParamInpObject<TTest,TType>? As_ObjParamInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamInpObject<TTest,TType>
   : Schema_+Merges
   , ICmptObjParamInpObject<TTest,TType>
@@ -992,6 +1099,7 @@ public class CmptObjParamInpObject<TTest,TType>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamOutp<TTest,TType>
   : Schema_+Merges
   , ICmptObjParamOutp<TTest,TType>
@@ -999,6 +1107,7 @@ public class CmptObjParamOutp<TTest,TType>
   public ICmptObjParamOutpObject<TTest,TType>? As_ObjParamOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamOutpObject<TTest,TType>
   : Schema_+Merges
   , ICmptObjParamOutpObject<TTest,TType>
@@ -1016,6 +1125,7 @@ public class CmptObjParamOutpObject<TTest,TType>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamDupDual<TTest>
   : Schema_+Merges
   , ICmptObjParamDupDual<TTest>
@@ -1023,6 +1133,7 @@ public class CmptObjParamDupDual<TTest>
   public ICmptObjParamDupDualObject<TTest>? As_ObjParamDupDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamDupDualObject<TTest>
   : Schema_+Merges
   , ICmptObjParamDupDualObject<TTest>
@@ -1040,6 +1151,7 @@ public class CmptObjParamDupDualObject<TTest>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamDupInp<TTest>
   : Schema_+Merges
   , ICmptObjParamDupInp<TTest>
@@ -1047,6 +1159,7 @@ public class CmptObjParamDupInp<TTest>
   public ICmptObjParamDupInpObject<TTest>? As_ObjParamDupInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamDupInpObject<TTest>
   : Schema_+Merges
   , ICmptObjParamDupInpObject<TTest>
@@ -1064,6 +1177,7 @@ public class CmptObjParamDupInpObject<TTest>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamDupOutp<TTest>
   : Schema_+Merges
   , ICmptObjParamDupOutp<TTest>
@@ -1071,6 +1185,7 @@ public class CmptObjParamDupOutp<TTest>
   public ICmptObjParamDupOutpObject<TTest>? As_ObjParamDupOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjParamDupOutpObject<TTest>
   : Schema_+Merges
   , ICmptObjParamDupOutpObject<TTest>
@@ -1088,6 +1203,7 @@ public class CmptObjParamDupOutpObject<TTest>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjPrntDual
   : CmptRefObjPrntDual
   , ICmptObjPrntDual
@@ -1095,6 +1211,7 @@ public class CmptObjPrntDual
   public ICmptObjPrntDualObject? As_ObjPrntDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjPrntDualObject
   : CmptRefObjPrntDualObject
   , ICmptObjPrntDualObject
@@ -1106,6 +1223,7 @@ public class CmptObjPrntDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefObjPrntDual
   : Schema_+Merges
   , ICmptRefObjPrntDual
@@ -1113,6 +1231,7 @@ public class CmptRefObjPrntDual
   public ICmptRefObjPrntDualObject? As_RefObjPrntDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefObjPrntDualObject
   : Schema_+Merges
   , ICmptRefObjPrntDualObject
@@ -1124,6 +1243,7 @@ public class CmptRefObjPrntDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjPrntInp
   : CmptRefObjPrntInp
   , ICmptObjPrntInp
@@ -1131,6 +1251,7 @@ public class CmptObjPrntInp
   public ICmptObjPrntInpObject? As_ObjPrntInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjPrntInpObject
   : CmptRefObjPrntInpObject
   , ICmptObjPrntInpObject
@@ -1142,6 +1263,7 @@ public class CmptObjPrntInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefObjPrntInp
   : Schema_+Merges
   , ICmptRefObjPrntInp
@@ -1149,6 +1271,7 @@ public class CmptRefObjPrntInp
   public ICmptRefObjPrntInpObject? As_RefObjPrntInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefObjPrntInpObject
   : Schema_+Merges
   , ICmptRefObjPrntInpObject
@@ -1160,6 +1283,7 @@ public class CmptRefObjPrntInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjPrntOutp
   : CmptRefObjPrntOutp
   , ICmptObjPrntOutp
@@ -1167,6 +1291,7 @@ public class CmptObjPrntOutp
   public ICmptObjPrntOutpObject? As_ObjPrntOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjPrntOutpObject
   : CmptRefObjPrntOutpObject
   , ICmptObjPrntOutpObject
@@ -1178,6 +1303,7 @@ public class CmptObjPrntOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefObjPrntOutp
   : Schema_+Merges
   , ICmptRefObjPrntOutp
@@ -1185,6 +1311,7 @@ public class CmptRefObjPrntOutp
   public ICmptRefObjPrntOutpObject? As_RefObjPrntOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefObjPrntOutpObject
   : Schema_+Merges
   , ICmptRefObjPrntOutpObject
@@ -1196,6 +1323,7 @@ public class CmptRefObjPrntOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOp
   : Schema_+Merges
   , ICmptOp
@@ -1203,6 +1331,7 @@ public class CmptOp
   public ICmptOpObject? As_Op { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOpObject
   : Schema_+Merges
   , ICmptOpObject
@@ -1214,6 +1343,7 @@ public class CmptOpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpFieldParam
   : Schema_+Merges
   , ICmptOutpFieldParam
@@ -1221,6 +1351,7 @@ public class CmptOutpFieldParam
   public ICmptOutpFieldParamObject? As_OutpFieldParam { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpFieldParamObject
   : Schema_+Merges
   , ICmptOutpFieldParamObject
@@ -1236,6 +1367,7 @@ public class CmptOutpFieldParamObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpFieldParam1
   : Schema_+Merges
   , ICmptOutpFieldParam1
@@ -1243,6 +1375,7 @@ public class CmptOutpFieldParam1
   public ICmptOutpFieldParam1Object? As_OutpFieldParam1 { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpFieldParam1Object
   : Schema_+Merges
   , ICmptOutpFieldParam1Object
@@ -1254,6 +1387,7 @@ public class CmptOutpFieldParam1Object
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpFieldParam2
   : Schema_+Merges
   , ICmptOutpFieldParam2
@@ -1261,6 +1395,7 @@ public class CmptOutpFieldParam2
   public ICmptOutpFieldParam2Object? As_OutpFieldParam2 { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptOutpFieldParam2Object
   : Schema_+Merges
   , ICmptOutpFieldParam2Object
@@ -1272,6 +1407,7 @@ public class CmptOutpFieldParam2Object
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldOutpFieldParam
   : Schema_+Merges
   , ICmptFldOutpFieldParam
@@ -1279,6 +1415,7 @@ public class CmptFldOutpFieldParam
   public ICmptFldOutpFieldParamObject? As_FldOutpFieldParam { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldOutpFieldParamObject
   : Schema_+Merges
   , ICmptFldOutpFieldParamObject

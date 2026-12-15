@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt-simple+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_simple_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAltSmplDualEncoder : IEncoder<ItestAltSmplDualObject>
 {
   public IGqlpValue Encode(ItestAltSmplDualObject input)
@@ -15,9 +19,10 @@ internal class testAltSmplDualEncoder : IEncoder<ItestAltSmplDualObject>
   internal static testAltSmplDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_alt_simple_DualEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_alt_simple_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_alt_simple_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_alt_simple_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestAltSmplDualObject>(testAltSmplDualEncoder.Factory);
 }

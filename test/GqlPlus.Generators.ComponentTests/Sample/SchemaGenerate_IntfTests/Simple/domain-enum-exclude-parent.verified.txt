@@ -7,16 +7,21 @@ enum PrntDmnEnumExclPrnt { prnt_dmnEnumExclPrnt dmnEnumExclPrntPrnt }
 // Generated from Schema domain-enum-exclude-parent
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_domain-enum-exclude-parent, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_exclude_parent;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnEnumExclPrnt
   : IGqlpDomainEnum
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumDmnEnumExclPrnt
 {
   prnt_dmnEnumExclPrnt = CmptPrntDmnEnumExclPrnt.prnt_dmnEnumExclPrnt,
@@ -25,6 +30,7 @@ public enum CmptEnumDmnEnumExclPrnt
   dmnEnumExclPrntValue,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptPrntDmnEnumExclPrnt
 {
   prnt_dmnEnumExclPrnt,

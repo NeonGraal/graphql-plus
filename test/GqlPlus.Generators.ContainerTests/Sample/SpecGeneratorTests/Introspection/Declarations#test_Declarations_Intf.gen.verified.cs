@@ -2,17 +2,22 @@
 // Generated from {CurrentDirectory}Declarations.graphql+
 //   with GeneratorOption: BaseType: Interface, BaseName: IGqlpInterfaceBase, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Declarations;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_Schema
   : Itest_Named
 {
   Itest_SchemaObject? As__Schema { get; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_SchemaObject
   : Itest_NamedObject
 {
@@ -28,11 +33,13 @@ public interface Itest_SchemaObject
   IDictionary<Itest_Name, Itest_Setting>? Settings();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_Name
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_Filter
   : IGqlpInterfaceBase
 {
@@ -40,6 +47,7 @@ public interface Itest_Filter
   Itest_FilterObject? As__Filter { get; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_FilterObject
   : IGqlpInterfaceBase
 {
@@ -50,29 +58,34 @@ public interface Itest_FilterObject
   bool? ReturnReferencedTypes { get; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_NameFilter
   : IGqlpDomainString
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_CategoryFilter
   : Itest_Filter
 {
   Itest_CategoryFilterObject? As__CategoryFilter { get; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_CategoryFilterObject
   : Itest_FilterObject
 {
   ICollection<Itest_Resolution> Resolutions { get; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_TypeFilter
   : Itest_Filter
 {
   Itest_TypeFilterObject? As__TypeFilter { get; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public interface Itest_TypeFilterObject
   : Itest_FilterObject
 {

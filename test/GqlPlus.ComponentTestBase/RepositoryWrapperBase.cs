@@ -27,6 +27,12 @@ public abstract class RepositoryWrapperBase<TInterface, TClass>(
     DiFluid.WriteTree(label + "Repository", _relationships);
   }
 
+  public void WriteFactories(string label, [NotNull] IRepositoryBuilder<TInterface> repoBuilder)
+  {
+    BaseRepositoryBuilder<TInterface> builder = (BaseRepositoryBuilder<TInterface>)repoBuilder;
+    WriteFactories(label, builder.AllFactories, builder.KeyedLists);
+  }
+
   private readonly Map<DiTree> _relationships = [];
   protected abstract TInterface Wrapper { get; }
 

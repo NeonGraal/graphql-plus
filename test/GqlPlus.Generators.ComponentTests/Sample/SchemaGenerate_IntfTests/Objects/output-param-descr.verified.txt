@@ -7,17 +7,22 @@ input InOutpParamDescr { param: Number | String }
 // Generated from Schema output-param-descr
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_output-param-descr, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_param_descr;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptOutpParamDescr
   : Schema_output-param-descr
 {
   ICmptOutpParamDescrObject? As_OutpParamDescr { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptOutpParamDescrObject
   : Schema_output-param-descr
 {
@@ -25,17 +30,20 @@ public interface ICmptOutpParamDescrObject
   ICmptFldOutpParamDescr? Field();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldOutpParamDescr
   : Schema_output-param-descr
 {
   ICmptFldOutpParamDescrObject? As_FldOutpParamDescr { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldOutpParamDescrObject
   : Schema_output-param-descr
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptInOutpParamDescr
   : Schema_output-param-descr
 {
@@ -43,6 +51,7 @@ public interface ICmptInOutpParamDescr
   ICmptInOutpParamDescrObject? As_InOutpParamDescr { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptInOutpParamDescrObject
   : Schema_output-param-descr
 {

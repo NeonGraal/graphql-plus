@@ -16,6 +16,7 @@ public static class AllMergers
     MergerRepositoryBuilder builder = new();
     config?.Invoke(builder);
     services.AddSingleton(builder);
+    services.AddSingleton<IMergerRepositoryBuilder>(builder);
     services.TryAddSingleton<IMergerRepository, MergerRepository>();
     return services;
   }

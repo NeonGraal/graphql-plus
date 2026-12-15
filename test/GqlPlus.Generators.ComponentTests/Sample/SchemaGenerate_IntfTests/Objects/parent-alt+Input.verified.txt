@@ -6,11 +6,15 @@ input RefPrntAltInp {  parent: Number | String }
 // Generated from Schema parent-alt+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_parent-alt+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_alt_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntAltInp
   : ICmptRefPrntAltInp
 {
@@ -18,11 +22,13 @@ public interface ICmptPrntAltInp
   ICmptPrntAltInpObject? As_PrntAltInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptPrntAltInpObject
   : ICmptRefPrntAltInpObject
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntAltInp
   : Schema_parent-alt+Input
 {
@@ -30,6 +36,7 @@ public interface ICmptRefPrntAltInp
   ICmptRefPrntAltInpObject? As_RefPrntAltInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefPrntAltInpObject
   : Schema_parent-alt+Input
 {

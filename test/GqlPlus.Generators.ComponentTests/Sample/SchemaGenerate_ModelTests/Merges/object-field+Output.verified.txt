@@ -7,11 +7,15 @@ output FldObjFieldOutp { }
 // Generated from Schema object-field+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-field+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_field_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldOutp
   : Schema_object-field+Output
   , ICmptObjFieldOutp
@@ -19,6 +23,7 @@ public class CmptObjFieldOutp
   public ICmptObjFieldOutpObject? As_ObjFieldOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldOutpObject
   : Schema_object-field+Output
   , ICmptObjFieldOutpObject
@@ -33,6 +38,7 @@ public class CmptObjFieldOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldOutp
   : Schema_object-field+Output
   , ICmptFldObjFieldOutp
@@ -40,6 +46,7 @@ public class CmptFldObjFieldOutp
   public ICmptFldObjFieldOutpObject? As_FldObjFieldOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldOutpObject
   : Schema_object-field+Output
   , ICmptFldObjFieldOutpObject

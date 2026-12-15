@@ -7,17 +7,22 @@ input InOutpParamTypeDescr { param: Number | String }
 // Generated from Schema output-param-type-descr
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_output-param-type-descr, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_output_param_type_descr;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFldOutpParamTypeDescrDecoder : NullDecoder<ICmptFldOutpParamTypeDescrObject>
 {
 
   internal static CmptFldOutpParamTypeDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptInOutpParamTypeDescrDecoder : NullDecoder<ICmptInOutpParamTypeDescrObject>
 {
   public decimal Param { get; set; } = default!;
@@ -25,10 +30,11 @@ internal class CmptInOutpParamTypeDescrDecoder : NullDecoder<ICmptInOutpParamTyp
   internal static CmptInOutpParamTypeDescrDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_output_param_type_descrDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_output_param_type_descrDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_output_param_type_descrDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_output_param_type_descrDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptFldOutpParamTypeDescrObject>(CmptFldOutpParamTypeDescrDecoder.Factory)
       .AddDecoder<ICmptInOutpParamTypeDescrObject>(CmptInOutpParamTypeDescrDecoder.Factory);
 }

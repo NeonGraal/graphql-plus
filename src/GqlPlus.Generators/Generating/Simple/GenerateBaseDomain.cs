@@ -38,6 +38,7 @@ internal abstract class GenerateBaseDomain<TItem>(
     string typeName = context.TypeName(ast, "");
     string interfaceName = context.TypeName(ast, "I");
     context.Write("");
+    context.WriteAttribute();
     context.Write($"internal class {typeName}Encoder : IEncoder<{interfaceName}>");
     context.Write("{");
     context.Write($"  public IGqlpValue Encode({interfaceName} input)");

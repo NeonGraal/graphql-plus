@@ -8,40 +8,49 @@ domain DomGnrcPrntEnumDomInp { enum gnrcPrntEnumDomInpLabel }
 // Generated from Schema generic-parent-enum-dom+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_generic-parent-enum-dom+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_enum_dom_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntEnumDomInp
   : ICmptFieldGnrcPrntEnumDomInp<ICmptDomGnrcPrntEnumDomInp>
 {
   ICmptGnrcPrntEnumDomInpObject? As_GnrcPrntEnumDomInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptGnrcPrntEnumDomInpObject
   : ICmptFieldGnrcPrntEnumDomInpObject<ICmptDomGnrcPrntEnumDomInp>
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldGnrcPrntEnumDomInp<TRef>
   : Schema_generic-parent-enum-dom+Input
 {
   ICmptFieldGnrcPrntEnumDomInpObject<TRef>? As_FieldGnrcPrntEnumDomInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFieldGnrcPrntEnumDomInpObject<TRef>
   : Schema_generic-parent-enum-dom+Input
 {
   TRef Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumGnrcPrntEnumDomInp
 {
   gnrcPrntEnumDomInpLabel,
   gnrcPrntEnumDomInpOther,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDomGnrcPrntEnumDomInp
   : IGqlpDomainEnum
 {

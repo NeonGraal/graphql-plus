@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Operation.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Operation;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OperationEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OperationObject>
@@ -25,6 +29,7 @@ internal class test_OperationEncoder(
   internal static test_OperationEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_PathEncoder : IEncoder<Itest_Path>
 {
   public IGqlpValue Encode(Itest_Path input)
@@ -33,6 +38,7 @@ internal class test_PathEncoder : IEncoder<Itest_Path>
   internal static test_PathEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpDirectivesEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpDirectivesObject>
@@ -48,6 +54,7 @@ internal class test_OpDirectivesEncoder(
   internal static test_OpDirectivesEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpVariableEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpVariableObject>
@@ -65,6 +72,7 @@ internal class test_OpVariableEncoder(
   internal static test_OpVariableEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpDirectiveEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpDirectiveObject>
@@ -79,6 +87,7 @@ internal class test_OpDirectiveEncoder(
   internal static test_OpDirectiveEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpFragmentEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpFragmentObject>
@@ -92,6 +101,7 @@ internal class test_OpFragmentEncoder(
   internal static test_OpFragmentEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpResultEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpResultObject>
@@ -106,6 +116,7 @@ internal class test_OpResultEncoder(
   internal static test_OpResultEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpArgumentEncoder : IEncoder<Itest_OpArgumentObject>
 {
   public IGqlpValue Encode(Itest_OpArgumentObject input)
@@ -114,6 +125,7 @@ internal class test_OpArgumentEncoder : IEncoder<Itest_OpArgumentObject>
   internal static test_OpArgumentEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpArgValueEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpArgValueObject>
@@ -126,6 +138,7 @@ internal class test_OpArgValueEncoder(
   internal static test_OpArgValueEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpArgListEncoder : IEncoder<Itest_OpArgListObject>
 {
   public IGqlpValue Encode(Itest_OpArgListObject input)
@@ -134,6 +147,7 @@ internal class test_OpArgListEncoder : IEncoder<Itest_OpArgListObject>
   internal static test_OpArgListEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpArgMapEncoder(
   IEncoderRepository encoders
 ) : IEncoder<Itest_OpArgMapObject>
@@ -148,10 +162,11 @@ internal class test_OpArgMapEncoder(
   internal static test_OpArgMapEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_OperationEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_OperationEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_OperationEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_OperationEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<Itest_OperationObject>(test_OperationEncoder.Factory)
       .AddEncoder<Itest_Path>(test_PathEncoder.Factory)
       .AddEncoder<Itest_OpDirectivesObject>(test_OpDirectivesEncoder.Factory)

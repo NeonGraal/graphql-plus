@@ -5,11 +5,15 @@ input AltSmplInp { | String }
 // Generated from Schema alt-simple+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_alt-simple+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_simple_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltSmplInp
   : Schema_alt-simple+Input
   , ICmptAltSmplInp
@@ -18,6 +22,7 @@ public class CmptAltSmplInp
   public ICmptAltSmplInpObject? As_AltSmplInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltSmplInpObject
   : Schema_alt-simple+Input
   , ICmptAltSmplInpObject

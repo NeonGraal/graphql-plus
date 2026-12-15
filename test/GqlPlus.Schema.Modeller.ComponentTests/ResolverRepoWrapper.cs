@@ -1,8 +1,9 @@
 using System.Runtime.CompilerServices;
 using GqlPlus.Models;
+using GqlPlus.Resolving;
 using Microsoft.Extensions.Logging;
 
-namespace GqlPlus.Resolving;
+namespace GqlPlus;
 
 internal sealed class ResolverRepoWrapper(
   IResolverRepository repo
@@ -17,14 +18,10 @@ internal sealed class ResolverRepoWrapper(
     => AddRelationship<ITypeResolver>(callerName)
       .TypeResolvers(callerName);
 
-  public static void WriteTree(ILoggerFactory loggerFactory,
-    Action<IResolverRepositoryBuilder> configureResolvers)
+  public static void WriteTree(ComponentFixture fixture)
   {
-    ResolverRepositoryBuilder repoBuilder = new();
-    configureResolvers(repoBuilder);
-
-    ResolverRepoWrapper repo = new(new ResolverRepository(repoBuilder, loggerFactory));
-    repo.WriteFactories("Resolver", repoBuilder.AllFactories);
+    ResolverRepoWrapper wrapper = new(fixture.GetService<IResolverRepository>());
+    wrapper.WriteFactories("Resolver", fixture.GetService<IResolverRepositoryBuilder>());
   }
 
   public Resolver<T>.D ResolverFor<T>([CallerMemberName] string callerName = "")

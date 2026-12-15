@@ -6,11 +6,15 @@ output ObjFieldEnumAliasOutp { field [field2] = true }
 // Generated from Schema object-field-enum-alias+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-field-enum-alias+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_field_enum_alias_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumAliasOutp
   : Schema_object-field-enum-alias+Output
   , ICmptObjFieldEnumAliasOutp
@@ -18,6 +22,7 @@ public class CmptObjFieldEnumAliasOutp
   public ICmptObjFieldEnumAliasOutpObject? As_ObjFieldEnumAliasOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldEnumAliasOutpObject
   : Schema_object-field-enum-alias+Output
   , ICmptObjFieldEnumAliasOutpObject

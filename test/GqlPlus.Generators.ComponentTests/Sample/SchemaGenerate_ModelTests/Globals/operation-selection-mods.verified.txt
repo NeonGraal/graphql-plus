@@ -16,11 +16,15 @@ output AddrOprSlctMods {
 // Generated from Schema operation-selection-mods
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_operation-selection-mods, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_selection_mods;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCatOprSlctMods
   : Schema_operation-selection-mods
   , ICmptCatOprSlctMods
@@ -28,6 +32,7 @@ public class CmptCatOprSlctMods
   public ICmptCatOprSlctModsObject? As_CatOprSlctMods { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCatOprSlctModsObject
   : Schema_operation-selection-mods
   , ICmptCatOprSlctModsObject
@@ -48,6 +53,7 @@ public class CmptCatOprSlctModsObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAddrOprSlctMods
   : Schema_operation-selection-mods
   , ICmptAddrOprSlctMods
@@ -55,6 +61,7 @@ public class CmptAddrOprSlctMods
   public ICmptAddrOprSlctModsObject? As_AddrOprSlctMods { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAddrOprSlctModsObject
   : Schema_operation-selection-mods
   , ICmptAddrOprSlctModsObject

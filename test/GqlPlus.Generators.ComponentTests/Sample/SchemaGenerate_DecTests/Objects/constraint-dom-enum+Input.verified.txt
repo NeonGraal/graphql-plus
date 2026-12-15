@@ -8,22 +8,28 @@ domain JustCnstDomEnumInp { enum EnumCnstDomEnumInp.cnstDomEnumInp }
 // Generated from Schema constraint-dom-enum+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-dom-enum+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_dom_enum_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstDomEnumInpDecoder : NullDecoder<ICmptCnstDomEnumInpObject>
 {
 
   internal static CmptCnstDomEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstDomEnumInpDecoder<TType>
 {
   public TType Field { get; set; } = default!;
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumCnstDomEnumInpDecoder : NullDecoder<CmptEnumCnstDomEnumInp>
 {
   public string cnstDomEnumInp { get; set; } = default!;
@@ -32,16 +38,18 @@ internal class CmptEnumCnstDomEnumInpDecoder : NullDecoder<CmptEnumCnstDomEnumIn
   internal static CmptEnumCnstDomEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptJustCnstDomEnumInpDecoder : NullDecoder<ICmptJustCnstDomEnumInp>
 {
 
   internal static CmptJustCnstDomEnumInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_dom_enum_InputDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_constraint_dom_enum_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_dom_enum_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_dom_enum_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptCnstDomEnumInpObject>(CmptCnstDomEnumInpDecoder.Factory)
       .AddDecoder<CmptEnumCnstDomEnumInp>(CmptEnumCnstDomEnumInpDecoder.Factory)
       .AddDecoder<ICmptJustCnstDomEnumInp>(CmptJustCnstDomEnumInpDecoder.Factory);

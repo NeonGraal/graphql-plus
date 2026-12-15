@@ -5,11 +5,15 @@ dual CnstAltDual<$type:Number> { | $type }
 // Generated from Schema constraint-alt+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-alt+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_alt_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstAltDualEncoder<TType> : IEncoder<ICmptCnstAltDualObject<TType>>
 {
   public IGqlpValue Encode(ICmptCnstAltDualObject<TType> input)

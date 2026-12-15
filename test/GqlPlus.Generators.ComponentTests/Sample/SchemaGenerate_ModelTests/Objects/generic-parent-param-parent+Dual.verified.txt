@@ -7,11 +7,15 @@ dual AltGnrcPrntParamPrntDual { alt: Number | String }
 // Generated from Schema generic-parent-param-parent+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-param-parent+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_param_parent_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntParamPrntDual
   : CmptRefGnrcPrntParamPrntDual<ICmptAltGnrcPrntParamPrntDual>
   , ICmptGnrcPrntParamPrntDual
@@ -19,6 +23,7 @@ public class CmptGnrcPrntParamPrntDual
   public ICmptGnrcPrntParamPrntDualObject? As_GnrcPrntParamPrntDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntParamPrntDualObject
   : CmptRefGnrcPrntParamPrntDualObject<ICmptAltGnrcPrntParamPrntDual>
   , ICmptGnrcPrntParamPrntDualObject
@@ -30,6 +35,7 @@ public class CmptGnrcPrntParamPrntDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcPrntParamPrntDual<TRef>
   : Schema_generic-parent-param-parent+Dual
   , ICmptRefGnrcPrntParamPrntDual<TRef>
@@ -38,6 +44,7 @@ public class CmptRefGnrcPrntParamPrntDual<TRef>
   public ICmptRefGnrcPrntParamPrntDualObject<TRef>? As_RefGnrcPrntParamPrntDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcPrntParamPrntDualObject<TRef>
   : Schema_generic-parent-param-parent+Dual
   , ICmptRefGnrcPrntParamPrntDualObject<TRef>
@@ -49,6 +56,7 @@ public class CmptRefGnrcPrntParamPrntDualObject<TRef>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltGnrcPrntParamPrntDual
   : Schema_generic-parent-param-parent+Dual
   , ICmptAltGnrcPrntParamPrntDual
@@ -57,6 +65,7 @@ public class CmptAltGnrcPrntParamPrntDual
   public ICmptAltGnrcPrntParamPrntDualObject? As_AltGnrcPrntParamPrntDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltGnrcPrntParamPrntDualObject
   : Schema_generic-parent-param-parent+Dual
   , ICmptAltGnrcPrntParamPrntDualObject

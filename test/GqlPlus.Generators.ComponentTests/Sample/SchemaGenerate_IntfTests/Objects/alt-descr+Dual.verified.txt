@@ -5,11 +5,15 @@ dual AltDescrDual { | "Test" "Descr" String }
 // Generated from Schema alt-descr+Dual
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_alt-descr+Dual, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_descr_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltDescrDual
   : Schema_alt-descr+Dual
 {
@@ -17,6 +21,7 @@ public interface ICmptAltDescrDual
   ICmptAltDescrDualObject? As_AltDescrDual { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltDescrDualObject
   : Schema_alt-descr+Dual
 {

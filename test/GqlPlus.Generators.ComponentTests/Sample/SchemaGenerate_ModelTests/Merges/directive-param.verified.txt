@@ -7,11 +7,15 @@ input InDrctParam { }
 // Generated from Schema directive-param
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_directive-param, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_directive_param;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInDrctParam
   : Schema_directive-param
   , ICmptInDrctParam
@@ -19,6 +23,7 @@ public class CmptInDrctParam
   public ICmptInDrctParamObject? As_InDrctParam { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptInDrctParamObject
   : Schema_directive-param
   , ICmptInDrctParamObject

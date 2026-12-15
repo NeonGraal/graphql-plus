@@ -6,6 +6,9 @@ union UnionDiff { Number }
 // Generated from Schema union-diff
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_union-diff, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 

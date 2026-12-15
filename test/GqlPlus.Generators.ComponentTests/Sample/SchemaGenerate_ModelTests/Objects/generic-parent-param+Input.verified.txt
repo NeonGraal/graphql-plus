@@ -7,11 +7,15 @@ input AltGnrcPrntParamInp { alt: Number | String }
 // Generated from Schema generic-parent-param+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent-param+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_param_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntParamInp
   : CmptRefGnrcPrntParamInp<ICmptAltGnrcPrntParamInp>
   , ICmptGnrcPrntParamInp
@@ -19,6 +23,7 @@ public class CmptGnrcPrntParamInp
   public ICmptGnrcPrntParamInpObject? As_GnrcPrntParamInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptGnrcPrntParamInpObject
   : CmptRefGnrcPrntParamInpObject<ICmptAltGnrcPrntParamInp>
   , ICmptGnrcPrntParamInpObject
@@ -30,6 +35,7 @@ public class CmptGnrcPrntParamInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcPrntParamInp<TRef>
   : Schema_generic-parent-param+Input
   , ICmptRefGnrcPrntParamInp<TRef>
@@ -38,6 +44,7 @@ public class CmptRefGnrcPrntParamInp<TRef>
   public ICmptRefGnrcPrntParamInpObject<TRef>? As_RefGnrcPrntParamInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefGnrcPrntParamInpObject<TRef>
   : Schema_generic-parent-param+Input
   , ICmptRefGnrcPrntParamInpObject<TRef>
@@ -49,6 +56,7 @@ public class CmptRefGnrcPrntParamInpObject<TRef>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltGnrcPrntParamInp
   : Schema_generic-parent-param+Input
   , ICmptAltGnrcPrntParamInp
@@ -57,6 +65,7 @@ public class CmptAltGnrcPrntParamInp
   public ICmptAltGnrcPrntParamInpObject? As_AltGnrcPrntParamInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltGnrcPrntParamInpObject
   : Schema_generic-parent-param+Input
   , ICmptAltGnrcPrntParamInpObject

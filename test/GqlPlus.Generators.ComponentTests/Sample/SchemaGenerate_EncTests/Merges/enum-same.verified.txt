@@ -6,11 +6,15 @@ enum EnumSame { enumSame }
 // Generated from Schema enum-same
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_enum-same, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_enum_same;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumSameEncoder : IEncoder<CmptEnumSame>
 {
   public IGqlpValue Encode(CmptEnumSame input)
@@ -19,9 +23,10 @@ internal class CmptEnumSameEncoder : IEncoder<CmptEnumSame>
   internal static CmptEnumSameEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_enum_sameEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_enum_sameEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_enum_sameEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_enum_sameEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<CmptEnumSame>(CmptEnumSameEncoder.Factory);
 }

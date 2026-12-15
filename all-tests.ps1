@@ -30,7 +30,7 @@ Invoke-InLocation $PSScriptRoot {
   }
 
   if ($buildSucceeded) {
-    foreach ($group in @("class", "component")) {
+    foreach ($group in @("Class", "Component")) {
       try {
         & "$PSScriptRoot/$group-tests.ps1" -Framework $Framework -NoBuild
         if ($LASTEXITCODE -ne 0) {

@@ -13,11 +13,15 @@ output _EnumValue {
 // Generated from Spec Enum
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Enum, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Enum;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_EnumLabelEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_EnumLabelObject>
@@ -31,6 +35,7 @@ internal class Cmpt_EnumLabelEncoder(
   internal static Cmpt_EnumLabelEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_EnumValueEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_EnumValueObject>
@@ -44,10 +49,11 @@ internal class Cmpt_EnumValueEncoder(
   internal static Cmpt_EnumValueEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Spec_EnumEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Spec_EnumEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Spec_EnumEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Spec_EnumEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmpt_EnumLabelObject>(Cmpt_EnumLabelEncoder.Factory)
       .AddEncoder<ICmpt_EnumValueObject>(Cmpt_EnumValueEncoder.Factory);
 }

@@ -7,11 +7,15 @@ domain DomCnstFieldDmnInp { String /\w+/ }
 // Generated from Schema constraint-field-domain+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-field-domain+Input, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_domain_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstFieldDmnInpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmptCnstFieldDmnInpObject>
@@ -23,6 +27,7 @@ internal class CmptCnstFieldDmnInpEncoder(
   internal static CmptCnstFieldDmnInpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstFieldDmnInpEncoder<TRef>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefCnstFieldDmnInpObject<TRef>>
@@ -33,6 +38,7 @@ internal class CmptRefCnstFieldDmnInpEncoder<TRef>(
       .AddEncoded("field", input.Field, _ref);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDomCnstFieldDmnInpEncoder : IEncoder<ICmptDomCnstFieldDmnInp>
 {
   public IGqlpValue Encode(ICmptDomCnstFieldDmnInp input)
@@ -41,10 +47,11 @@ internal class CmptDomCnstFieldDmnInpEncoder : IEncoder<ICmptDomCnstFieldDmnInp>
   internal static CmptDomCnstFieldDmnInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_field_domain_InputEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_constraint_field_domain_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_field_domain_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_field_domain_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstFieldDmnInpObject>(CmptCnstFieldDmnInpEncoder.Factory)
       .AddEncoder<ICmptDomCnstFieldDmnInp>(CmptDomCnstFieldDmnInpEncoder.Factory);
 }

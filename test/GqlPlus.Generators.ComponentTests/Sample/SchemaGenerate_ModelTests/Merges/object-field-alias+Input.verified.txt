@@ -7,11 +7,15 @@ input FldObjFieldAliasInp { }
 // Generated from Schema object-field-alias+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-field-alias+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_field_alias_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldAliasInp
   : Schema_object-field-alias+Input
   , ICmptObjFieldAliasInp
@@ -19,6 +23,7 @@ public class CmptObjFieldAliasInp
   public ICmptObjFieldAliasInpObject? As_ObjFieldAliasInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptObjFieldAliasInpObject
   : Schema_object-field-alias+Input
   , ICmptObjFieldAliasInpObject
@@ -33,6 +38,7 @@ public class CmptObjFieldAliasInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldAliasInp
   : Schema_object-field-alias+Input
   , ICmptFldObjFieldAliasInp
@@ -40,6 +46,7 @@ public class CmptFldObjFieldAliasInp
   public ICmptFldObjFieldAliasInpObject? As_FldObjFieldAliasInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptFldObjFieldAliasInpObject
   : Schema_object-field-alias+Input
   , ICmptFldObjFieldAliasInpObject

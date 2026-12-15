@@ -23,11 +23,15 @@ output _AndType {
 // Generated from Spec Names
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Names, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Names;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_AliasedDecoder : NullDecoder<ICmpt_AliasedObject>
 {
   public ICollection<ICmpt_Name> Aliases { get; set; } = default!;
@@ -35,6 +39,7 @@ internal class Cmpt_AliasedDecoder : NullDecoder<ICmpt_AliasedObject>
   internal static Cmpt_AliasedDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_NamedDecoder : NullDecoder<ICmpt_NamedObject>
 {
   public ICmpt_Name Name { get; set; } = default!;
@@ -42,6 +47,7 @@ internal class Cmpt_NamedDecoder : NullDecoder<ICmpt_NamedObject>
   internal static Cmpt_NamedDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_DescribedDecoder : NullDecoder<ICmpt_DescribedObject>
 {
   public ICollection<string> Description { get; set; } = default!;
@@ -49,10 +55,11 @@ internal class Cmpt_DescribedDecoder : NullDecoder<ICmpt_DescribedObject>
   internal static Cmpt_DescribedDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Spec_NamesDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Spec_NamesDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Spec_NamesDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Spec_NamesDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmpt_AliasedObject>(Cmpt_AliasedDecoder.Factory)
       .AddDecoder<ICmpt_NamedObject>(Cmpt_NamedDecoder.Factory)
       .AddDecoder<ICmpt_DescribedObject>(Cmpt_DescribedDecoder.Factory);

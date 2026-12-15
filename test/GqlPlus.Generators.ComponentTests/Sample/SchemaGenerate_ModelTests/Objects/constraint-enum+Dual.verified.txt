@@ -7,11 +7,15 @@ enum EnumCnstEnumDual { cnstEnumDual }
 // Generated from Schema constraint-enum+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-enum+Dual, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_enum_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstEnumDual
   : Schema_constraint-enum+Dual
   , ICmptCnstEnumDual
@@ -20,6 +24,7 @@ public class CmptCnstEnumDual
   public ICmptCnstEnumDualObject? As_CnstEnumDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstEnumDualObject
   : Schema_constraint-enum+Dual
   , ICmptCnstEnumDualObject
@@ -31,6 +36,7 @@ public class CmptCnstEnumDualObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstEnumDual<TType>
   : Schema_constraint-enum+Dual
   , ICmptRefCnstEnumDual<TType>
@@ -38,6 +44,7 @@ public class CmptRefCnstEnumDual<TType>
   public ICmptRefCnstEnumDualObject<TType>? As_RefCnstEnumDual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstEnumDualObject<TType>
   : Schema_constraint-enum+Dual
   , ICmptRefCnstEnumDualObject<TType>

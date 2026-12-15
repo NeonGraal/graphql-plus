@@ -6,20 +6,25 @@ dual ObjDual { }
 // Generated from Schema object+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptObjDualDecoder : NullDecoder<ICmptObjDualObject>
 {
 
   internal static CmptObjDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_object_DualDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_object_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_object_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_object_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptObjDualObject>(CmptObjDualDecoder.Factory);
 }

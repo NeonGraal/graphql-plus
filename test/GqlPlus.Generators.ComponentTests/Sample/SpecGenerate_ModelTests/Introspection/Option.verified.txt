@@ -8,11 +8,15 @@ output _Setting {
 // Generated from Spec Option
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Option, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Option;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Setting
   : Cmpt_Named
   , ICmpt_Setting
@@ -20,6 +24,7 @@ public class Cmpt_Setting
   public ICmpt_SettingObject? As__Setting { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_SettingObject
   : Cmpt_NamedObject
   , ICmpt_SettingObject

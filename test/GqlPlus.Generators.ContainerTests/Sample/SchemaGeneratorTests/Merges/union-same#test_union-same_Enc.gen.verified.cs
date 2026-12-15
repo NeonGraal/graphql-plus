@@ -2,6 +2,9 @@
 // Generated from {CurrentDirectory}union-same.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
@@ -19,9 +22,10 @@ internal class testUnionSameEncoder(
   internal static testUnionSameEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class test_union_sameEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_union_sameEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_union_sameEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_union_sameEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestUnionSame>(testUnionSameEncoder.Factory);
 }

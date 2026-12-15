@@ -1,4 +1,5 @@
 using GqlPlus.Ast.Operation;
+using GqlPlus.Factories;
 using GqlPlus.Matching;
 using GqlPlus.Merging;
 using GqlPlus.Verifying;
@@ -6,73 +7,14 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace GqlPlus;
 
-public class VerifierRepositoryTests : SubstituteBase
+public class VerifierRepositoryTests
+  : RepositoryTestBase<IVerifierRepository>
 {
-  [Fact]
-  public void MatcherRepository()
-  {
-    IServiceProvider services = new ServiceCollection()
-      .AddLogging()
-      .AddMatchers(b => { })
-      .BuildServiceProvider();
-
-    services.GetService<IMatcherRepository>()
-        .ShouldNotBeNull();
-  }
-
-  [Fact]
-  public void MatchEnum()
-  {
-    // Arrange
-    IServiceProvider services = new ServiceCollection()
-      .AddLogging()
-      .AddMatchers(b => b.AddSchemaMatchers())
-      .BuildServiceProvider();
-
-    Matcher<IAstEnum> enumFactory = services
-      .GetService<IMatcherRepository>()
-      .ShouldNotBeNull()
-      .MatcherFor<IAstEnum>();
-
-    IAstEnum type = A.Of<IAstEnum>();
-    Map<IAstDescribed> types = [];
-    IMessages errors = Messages.New;
-    Map<string> enumValues = [];
-    EnumContext context = new(types, errors, enumValues);
-
-    // Act
-    bool result = enumFactory.Matches(type, "Constraint", context);
-
-    // Assert
-    result.ShouldBeFalse();
-  }
-
-  [Fact]
-  public void VerifierRepository()
-  {
-    IServiceProvider services = new ServiceCollection()
-      .AddLogging()
-      .AddVerifiers(b => { })
-      .AddMatchers(b => { })
-      .AddMergers(b => { })
-      .BuildServiceProvider();
-
-    services.GetService<IVerifierRepository>()
-        .ShouldNotBeNull();
-  }
-
   [Fact]
   public void VerifyOperation()
   {
     // Arrange
-    IServiceProvider services = new ServiceCollection()
-      .AddLogging()
-      .AddVerifiers(v => v.AddOperationVerifiers())
-      .AddMatchers(b => { })
-      .AddMergers(b => { })
-      .BuildServiceProvider();
-
-    Verifier<IAstOperation> verifier = services
+    Verifier<IAstOperation> verifier = Services()
       .GetService<IVerifierRepository>()
       .ShouldNotBeNull()
       .VerifierFor<IAstOperation>();
@@ -91,14 +33,7 @@ public class VerifierRepositoryTests : SubstituteBase
   public void VerifySchema()
   {
     // Arrange
-    IServiceProvider services = new ServiceCollection()
-      .AddLogging()
-      .AddVerifiers(v => v.AddSchemaVerifiers())
-      .AddMatchers(b => { })
-      .AddMergers(b => { })
-      .BuildServiceProvider();
-
-    Verifier<IAstSchema> verifier = services
+    Verifier<IAstSchema> verifier = Services()
       .GetService<IVerifierRepository>()
       .ShouldNotBeNull()
       .VerifierFor<IAstSchema>();
@@ -112,4 +47,13 @@ public class VerifierRepositoryTests : SubstituteBase
     // Assert
     errors.ShouldBeEmpty();
   }
+
+  protected override BaseRepositoryBuilder<IVerifierRepository>? Builder(IServiceProvider services)
+    => services.GetService<VerifierRepositoryBuilder>();
+  protected override void Configure(IServiceCollection services)
+    => services.AddVerifiers(v => v
+        .AddSchemaVerifiers()
+        .AddOperationVerifiers())
+      .AddMatchers(b => { })
+      .AddMergers(b => { });
 }

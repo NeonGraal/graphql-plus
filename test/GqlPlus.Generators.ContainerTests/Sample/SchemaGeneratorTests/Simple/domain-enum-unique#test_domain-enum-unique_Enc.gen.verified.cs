@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-enum-unique.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_enum_unique;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnEnumUnqEncoder : IEncoder<ItestDmnEnumUnq>
 {
   public IGqlpValue Encode(ItestDmnEnumUnq input)
@@ -15,6 +19,7 @@ internal class testDmnEnumUnqEncoder : IEncoder<ItestDmnEnumUnq>
   internal static testDmnEnumUnqEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testEnumDmnEnumUnqEncoder : IEncoder<testEnumDmnEnumUnq>
 {
   public IGqlpValue Encode(testEnumDmnEnumUnq input)
@@ -23,6 +28,7 @@ internal class testEnumDmnEnumUnqEncoder : IEncoder<testEnumDmnEnumUnq>
   internal static testEnumDmnEnumUnqEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDupDmnEnumUnqEncoder : IEncoder<testDupDmnEnumUnq>
 {
   public IGqlpValue Encode(testDupDmnEnumUnq input)
@@ -31,10 +37,11 @@ internal class testDupDmnEnumUnqEncoder : IEncoder<testDupDmnEnumUnq>
   internal static testDupDmnEnumUnqEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_enum_uniqueEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_domain_enum_uniqueEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_enum_uniqueEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_enum_uniqueEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnEnumUnq>(testDmnEnumUnqEncoder.Factory)
       .AddEncoder<testEnumDmnEnumUnq>(testEnumDmnEnumUnqEncoder.Factory)
       .AddEncoder<testDupDmnEnumUnq>(testDupDmnEnumUnqEncoder.Factory);

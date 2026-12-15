@@ -1,6 +1,6 @@
 using Microsoft.Extensions.DependencyInjection;
 
-namespace GqlPlus.Merger;
+namespace GqlPlus;
 
 public sealed class MergerTestServices : IConfiguresServices
 {

@@ -7,11 +7,15 @@ enum DupDmnEnumUnq { dmnEnumUnq dup_dmnEnumUnq dmnEnumUnqDup }
 // Generated from Schema domain-enum-unique
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-enum-unique, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_unique;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnEnumUnqEncoder : IEncoder<ICmptDmnEnumUnq>
 {
   public IGqlpValue Encode(ICmptDmnEnumUnq input)
@@ -20,6 +24,7 @@ internal class CmptDmnEnumUnqEncoder : IEncoder<ICmptDmnEnumUnq>
   internal static CmptDmnEnumUnqEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumDmnEnumUnqEncoder : IEncoder<CmptEnumDmnEnumUnq>
 {
   public IGqlpValue Encode(CmptEnumDmnEnumUnq input)
@@ -28,6 +33,7 @@ internal class CmptEnumDmnEnumUnqEncoder : IEncoder<CmptEnumDmnEnumUnq>
   internal static CmptEnumDmnEnumUnqEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDupDmnEnumUnqEncoder : IEncoder<CmptDupDmnEnumUnq>
 {
   public IGqlpValue Encode(CmptDupDmnEnumUnq input)
@@ -36,10 +42,11 @@ internal class CmptDupDmnEnumUnqEncoder : IEncoder<CmptDupDmnEnumUnq>
   internal static CmptDupDmnEnumUnqEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_enum_uniqueEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_domain_enum_uniqueEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_domain_enum_uniqueEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_domain_enum_uniqueEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptDmnEnumUnq>(CmptDmnEnumUnqEncoder.Factory)
       .AddEncoder<CmptEnumDmnEnumUnq>(CmptEnumDmnEnumUnqEncoder.Factory)
       .AddEncoder<CmptDupDmnEnumUnq>(CmptDupDmnEnumUnqEncoder.Factory);

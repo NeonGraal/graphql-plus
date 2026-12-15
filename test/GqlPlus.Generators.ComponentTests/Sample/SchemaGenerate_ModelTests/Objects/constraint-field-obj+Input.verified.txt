@@ -8,11 +8,15 @@ input AltCnstFieldObjInp { :PrntCnstFieldObjInp alt: Number }
 // Generated from Schema constraint-field-obj+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-field-obj+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_obj_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstFieldObjInp
   : CmptRefCnstFieldObjInp<ICmptAltCnstFieldObjInp>
   , ICmptCnstFieldObjInp
@@ -20,6 +24,7 @@ public class CmptCnstFieldObjInp
   public ICmptCnstFieldObjInpObject? As_CnstFieldObjInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstFieldObjInpObject
   : CmptRefCnstFieldObjInpObject<ICmptAltCnstFieldObjInp>
   , ICmptCnstFieldObjInpObject
@@ -32,6 +37,7 @@ public class CmptCnstFieldObjInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstFieldObjInp<TRef>
   : Schema_constraint-field-obj+Input
   , ICmptRefCnstFieldObjInp<TRef>
@@ -39,6 +45,7 @@ public class CmptRefCnstFieldObjInp<TRef>
   public ICmptRefCnstFieldObjInpObject<TRef>? As_RefCnstFieldObjInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstFieldObjInpObject<TRef>
   : Schema_constraint-field-obj+Input
   , ICmptRefCnstFieldObjInpObject<TRef>
@@ -53,6 +60,7 @@ public class CmptRefCnstFieldObjInpObject<TRef>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstFieldObjInp
   : Schema_constraint-field-obj+Input
   , ICmptPrntCnstFieldObjInp
@@ -61,6 +69,7 @@ public class CmptPrntCnstFieldObjInp
   public ICmptPrntCnstFieldObjInpObject? As_PrntCnstFieldObjInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstFieldObjInpObject
   : Schema_constraint-field-obj+Input
   , ICmptPrntCnstFieldObjInpObject
@@ -72,6 +81,7 @@ public class CmptPrntCnstFieldObjInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstFieldObjInp
   : CmptPrntCnstFieldObjInp
   , ICmptAltCnstFieldObjInp
@@ -79,6 +89,7 @@ public class CmptAltCnstFieldObjInp
   public ICmptAltCnstFieldObjInpObject? As_AltCnstFieldObjInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstFieldObjInpObject
   : CmptPrntCnstFieldObjInpObject
   , ICmptAltCnstFieldObjInpObject

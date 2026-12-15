@@ -1,12 +1,12 @@
 using GqlPlus.Generating;
-using Xunit;
 
 namespace GqlPlus;
 
 [Trait("Generate", "Html")]
-public class GeneratorRepositoryHtmlTests(ITestOutputHelper outputHelper)
+public class GeneratorRepositoryHtmlTests(ComponentFixture<GeneratorTestServices> fixture)
+  : IClassFixture<ComponentFixture<GeneratorTestServices>>
 {
   [Fact]
   public void Generators()
-    => GeneratorRepoWrapper.WriteTree(outputHelper.ToLoggerFactory(), b => b.AddSchemaGenerators());
+    => GeneratorRepoWrapper.WriteTree(fixture);
 }

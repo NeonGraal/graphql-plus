@@ -7,17 +7,22 @@ output Dscrs { }
 // Generated from Schema descrs
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_descrs, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_descrs;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDscrs
   : Schema_descrs
 {
   ICmptDscrsObject? As_Dscrs { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDscrsObject
   : Schema_descrs
 {

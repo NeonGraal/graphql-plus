@@ -16,15 +16,10 @@ internal sealed class MatcherRepoWrapper(
     => AddRelationship<ITypeMatcher>(callerName)
       .TypeMatchers(callerName);
 
-  public static void WriteTree(ILoggerFactory loggerFactory,
-    Action<IMatcherRepositoryBuilder> configureMatchers)
+  public static void WriteTree(ComponentFixture fixture)
   {
-    MatcherRepositoryBuilder repoBuilder = new();
-    configureMatchers(repoBuilder);
-
-    MatcherRepoWrapper wrapper = new(new MatcherRepository(repoBuilder, loggerFactory));
-    wrapper.WriteFactories("Matcher", repoBuilder.Matchers,
-      wrapper.FactoriesKeyValue<ITypeMatcher>(repoBuilder.TypeMatchers.Select(wrapper.FactoryFor<ITypeMatcher>)));
+    MatcherRepoWrapper wrapper = new(fixture.GetService<IMatcherRepository>());
+    wrapper.WriteFactories("Matcher", fixture.GetService<IMatcherRepositoryBuilder>());
   }
 
   public Matcher<T>.D MatcherFor<T>([CallerMemberName] string callerName = "")

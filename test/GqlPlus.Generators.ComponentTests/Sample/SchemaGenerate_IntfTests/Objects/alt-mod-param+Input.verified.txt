@@ -6,11 +6,15 @@ input AltAltModParamInp { alt: Number | String }
 // Generated from Schema alt-mod-param+Input
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_alt-mod-param+Input, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_alt_mod_param_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltModParamInp<TMod>
   : Schema_alt-mod-param+Input
 {
@@ -18,11 +22,13 @@ public interface ICmptAltModParamInp<TMod>
   ICmptAltModParamInpObject<TMod>? As_AltModParamInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltModParamInpObject<TMod>
   : Schema_alt-mod-param+Input
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltAltModParamInp
   : Schema_alt-mod-param+Input
 {
@@ -30,6 +36,7 @@ public interface ICmptAltAltModParamInp
   ICmptAltAltModParamInpObject? As_AltAltModParamInp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptAltAltModParamInpObject
   : Schema_alt-mod-param+Input
 {

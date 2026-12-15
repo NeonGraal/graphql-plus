@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}Enum.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_Enum;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_EnumLabelDecoder : NullDecoder<Itest_EnumLabelObject>
 {
   public Itest_Name EnumType { get; set; } = default!;
@@ -14,9 +18,10 @@ internal class test_EnumLabelDecoder : NullDecoder<Itest_EnumLabelObject>
   internal static test_EnumLabelDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_EnumDecoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_EnumDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_EnumDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_EnumDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<Itest_EnumLabelObject>(test_EnumLabelDecoder.Factory);
 }

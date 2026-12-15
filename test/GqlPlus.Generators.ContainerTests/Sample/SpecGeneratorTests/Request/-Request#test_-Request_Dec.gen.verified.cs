@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}-Request.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp__Request;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_RequestDecoder : NullDecoder<Itest_RequestObject>
 {
   public Itest_Identifier? Category { get; set; } = default!;
@@ -17,30 +21,35 @@ internal class test_RequestDecoder : NullDecoder<Itest_RequestObject>
   internal static test_RequestDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_IdentifierDecoder : NullDecoder<Itest_Identifier>
 {
 
   internal static test_IdentifierDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_CollectionsDecoder : NullDecoder<Itest_CollectionsObject>
 {
 
   internal static test_CollectionsDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ModifierKeyedDecoder<TModifierKind>
 {
   public Itest_Identifier By { get; set; } = default!;
   public bool IsOptional { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ModifiersDecoder : NullDecoder<Itest_ModifiersObject>
 {
 
   internal static test_ModifiersDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ModifierKindDecoder : NullDecoder<test_ModifierKind>
 {
   public string Opt { get; set; } = default!;
@@ -54,11 +63,13 @@ internal class test_ModifierKindDecoder : NullDecoder<test_ModifierKind>
   internal static test_ModifierKindDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_ModifierDecoder<TModifierKind>
 {
   public TModifierKind ModifierKind { get; set; } = default!;
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OperationDecoder : NullDecoder<Itest_OperationObject>
 {
   public ICollection<Itest_OpVariable> Variables { get; set; } = default!;
@@ -70,12 +81,14 @@ internal class test_OperationDecoder : NullDecoder<Itest_OperationObject>
   internal static test_OperationDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_PathDecoder : NullDecoder<Itest_Path>
 {
 
   internal static test_PathDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpDirectivesDecoder : NullDecoder<Itest_OpDirectivesObject>
 {
   public Itest_Identifier Name { get; set; } = default!;
@@ -85,6 +98,7 @@ internal class test_OpDirectivesDecoder : NullDecoder<Itest_OpDirectivesObject>
   internal static test_OpDirectivesDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpVariableDecoder : NullDecoder<Itest_OpVariableObject>
 {
   public Itest_Identifier? Type { get; set; } = default!;
@@ -94,6 +108,7 @@ internal class test_OpVariableDecoder : NullDecoder<Itest_OpVariableObject>
   internal static test_OpVariableDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpDirectiveDecoder : NullDecoder<Itest_OpDirectiveObject>
 {
   public Itest_Identifier Name { get; set; } = default!;
@@ -102,6 +117,7 @@ internal class test_OpDirectiveDecoder : NullDecoder<Itest_OpDirectiveObject>
   internal static test_OpDirectiveDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpFragmentDecoder : NullDecoder<Itest_OpFragmentObject>
 {
   public Itest_Identifier? Type { get; set; } = default!;
@@ -109,6 +125,7 @@ internal class test_OpFragmentDecoder : NullDecoder<Itest_OpFragmentObject>
   internal static test_OpFragmentDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpResultDecoder : NullDecoder<Itest_OpResultObject>
 {
   public Itest_Identifier? Domain { get; set; } = default!;
@@ -117,12 +134,14 @@ internal class test_OpResultDecoder : NullDecoder<Itest_OpResultObject>
   internal static test_OpResultDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpArgumentDecoder : NullDecoder<Itest_OpArgumentObject>
 {
 
   internal static test_OpArgumentDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpArgValueDecoder : NullDecoder<Itest_OpArgValueObject>
 {
   public Itest_Identifier Variable { get; set; } = default!;
@@ -130,12 +149,14 @@ internal class test_OpArgValueDecoder : NullDecoder<Itest_OpArgValueObject>
   internal static test_OpArgValueDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpArgListDecoder : NullDecoder<Itest_OpArgListObject>
 {
 
   internal static test_OpArgListDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpArgMapDecoder : NullDecoder<Itest_OpArgMapObject>
 {
   public Itest_OpArgValue Value { get; set; } = default!;
@@ -144,12 +165,14 @@ internal class test_OpArgMapDecoder : NullDecoder<Itest_OpArgMapObject>
   internal static test_OpArgMapDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpSelectionDecoder : NullDecoder<Itest_OpSelectionObject>
 {
 
   internal static test_OpSelectionDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpFieldDecoder : NullDecoder<Itest_OpFieldObject>
 {
   public Itest_Identifier? FieldAlias { get; set; } = default!;
@@ -159,6 +182,7 @@ internal class test_OpFieldDecoder : NullDecoder<Itest_OpFieldObject>
   internal static test_OpFieldDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpInlineDecoder : NullDecoder<Itest_OpInlineObject>
 {
   public Itest_Identifier? Type { get; set; } = default!;
@@ -167,6 +191,7 @@ internal class test_OpInlineDecoder : NullDecoder<Itest_OpInlineObject>
   internal static test_OpInlineDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class test_OpSpreadDecoder : NullDecoder<Itest_OpSpreadObject>
 {
   public Itest_Identifier Fragment { get; set; } = default!;
@@ -175,10 +200,11 @@ internal class test_OpSpreadDecoder : NullDecoder<Itest_OpSpreadObject>
   internal static test_OpSpreadDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test__RequestDecoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test__RequestDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest__RequestDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest__RequestDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<Itest_RequestObject>(test_RequestDecoder.Factory)
       .AddDecoder<Itest_Identifier>(test_IdentifierDecoder.Factory)
       .AddDecoder<Itest_CollectionsObject>(test_CollectionsDecoder.Factory)

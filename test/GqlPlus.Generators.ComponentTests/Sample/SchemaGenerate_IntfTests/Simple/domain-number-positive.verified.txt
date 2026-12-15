@@ -5,11 +5,15 @@ domain DmnNmbrPstv { Number !<0 }
 // Generated from Schema domain-number-positive
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_domain-number-positive, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_number_positive;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptDmnNmbrPstv
   : IGqlpDomainNumber
 {

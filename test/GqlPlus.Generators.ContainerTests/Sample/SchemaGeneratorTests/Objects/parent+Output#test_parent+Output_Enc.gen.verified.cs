@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}parent+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_parent_Output;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntOutpEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestPrntOutpObject>
@@ -18,6 +22,7 @@ internal class testPrntOutpEncoder(
   internal static testPrntOutpEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testRefPrntOutpEncoder : IEncoder<ItestRefPrntOutpObject>
 {
   public IGqlpValue Encode(ItestRefPrntOutpObject input)
@@ -27,10 +32,11 @@ internal class testRefPrntOutpEncoder : IEncoder<ItestRefPrntOutpObject>
   internal static testRefPrntOutpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_parent_OutputEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_parent_OutputEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_parent_OutputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_parent_OutputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestPrntOutpObject>(testPrntOutpEncoder.Factory)
       .AddEncoder<ItestRefPrntOutpObject>(testRefPrntOutpEncoder.Factory);
 }

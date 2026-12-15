@@ -1,4 +1,3 @@
-using System.Diagnostics.CodeAnalysis;
 using System.Text.RegularExpressions;
 using GqlPlus;
 
@@ -69,6 +68,7 @@ public static class GqlpValueHelper
           new(new GqlpScalar("_line", isIdentifier: true), error.Line.Encode()),
         ], "_At", flow: true)));
       }
+
       fields.Add(new(new GqlpScalar("_kind", isIdentifier: true), error.Kind.EncodeEnum()));
       return new GqlpMap(fields, $"_{msg.Level}");
     }

@@ -78,6 +78,7 @@ internal sealed class UnionEncoderGenerator
 
     context.Write("");
     if (members.Length == 0) {
+      context.WriteAttribute();
       context.Write($"internal class {typeName}Encoder : IEncoder<{interfaceName}>");
       context.Write("{");
       context.Write($"  public IGqlpValue Encode({interfaceName} input)");

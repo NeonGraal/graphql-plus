@@ -49,11 +49,15 @@ dual _TypeSimple {
 // Generated from Spec Common
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Common, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Common;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeEncoder : IEncoder<ICmpt_TypeObject>
 {
   public IGqlpValue Encode(ICmpt_TypeObject input)
@@ -62,6 +66,7 @@ internal class Cmpt_TypeEncoder : IEncoder<ICmpt_TypeObject>
   internal static Cmpt_TypeEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_BaseTypeEncoder<TTypeKind>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_BaseTypeObject<TTypeKind>>
@@ -73,6 +78,7 @@ internal class Cmpt_BaseTypeEncoder<TTypeKind>(
       .AddEncoded("typeKind", input.TypeKind, _typeKind);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ChildTypeEncoder<TTypeKind,TParent>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ChildTypeObject<TTypeKind,TParent>>
@@ -84,6 +90,7 @@ internal class Cmpt_ChildTypeEncoder<TTypeKind,TParent>(
       .AddEncoded("parent", input.Parent, _parent);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_ParentTypeEncoder<TTypeKind,TItem,TAllItem>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_ParentTypeObject<TTypeKind,TItem,TAllItem>>
@@ -97,6 +104,7 @@ internal class Cmpt_ParentTypeEncoder<TTypeKind,TItem,TAllItem>(
       .AddList("allItems", input.AllItems, _allItem);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_SimpleKindEncoder : IEncoder<Cmpt_SimpleKind>
 {
   public IGqlpValue Encode(Cmpt_SimpleKind input)
@@ -105,6 +113,7 @@ internal class Cmpt_SimpleKindEncoder : IEncoder<Cmpt_SimpleKind>
   internal static Cmpt_SimpleKindEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeKindEncoder : IEncoder<Cmpt_TypeKind>
 {
   public IGqlpValue Encode(Cmpt_TypeKind input)
@@ -113,6 +122,7 @@ internal class Cmpt_TypeKindEncoder : IEncoder<Cmpt_TypeKind>
   internal static Cmpt_TypeKindEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeRefEncoder<TTypeKind>(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_TypeRefObject<TTypeKind>>
@@ -124,6 +134,7 @@ internal class Cmpt_TypeRefEncoder<TTypeKind>(
       .AddEncoded("typeKind", input.TypeKind, _typeKind);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_TypeSimpleEncoder : IEncoder<ICmpt_TypeSimpleObject>
 {
   public IGqlpValue Encode(ICmpt_TypeSimpleObject input)
@@ -132,10 +143,11 @@ internal class Cmpt_TypeSimpleEncoder : IEncoder<ICmpt_TypeSimpleObject>
   internal static Cmpt_TypeSimpleEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Spec_CommonEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Spec_CommonEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Spec_CommonEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Spec_CommonEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmpt_TypeObject>(Cmpt_TypeEncoder.Factory)
       .AddEncoder<Cmpt_SimpleKind>(Cmpt_SimpleKindEncoder.Factory)
       .AddEncoder<Cmpt_TypeKind>(Cmpt_TypeKindEncoder.Factory)

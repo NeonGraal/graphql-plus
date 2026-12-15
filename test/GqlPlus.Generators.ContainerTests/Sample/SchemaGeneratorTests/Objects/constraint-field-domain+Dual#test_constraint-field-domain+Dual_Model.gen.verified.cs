@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}constraint-field-domain+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_domain_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDmnDual
   : testRefCnstFieldDmnDual<ItestDomCnstFieldDmnDual>
   , ItestCnstFieldDmnDual
@@ -14,6 +18,7 @@ public class testCnstFieldDmnDual
   public ItestCnstFieldDmnDualObject? As_CnstFieldDmnDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCnstFieldDmnDualObject
   : testRefCnstFieldDmnDualObject<ItestDomCnstFieldDmnDual>
   , ItestCnstFieldDmnDualObject
@@ -26,6 +31,7 @@ public class testCnstFieldDmnDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDmnDual<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDmnDual<TRef>
@@ -33,6 +39,7 @@ public class testRefCnstFieldDmnDual<TRef>
   public ItestRefCnstFieldDmnDualObject<TRef>? As_RefCnstFieldDmnDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefCnstFieldDmnDualObject<TRef>
   : GqlpModelBase
   , ItestRefCnstFieldDmnDualObject<TRef>
@@ -47,6 +54,7 @@ public class testRefCnstFieldDmnDualObject<TRef>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDomCnstFieldDmnDual
   : GqlpDomainString
   , ItestDomCnstFieldDmnDual

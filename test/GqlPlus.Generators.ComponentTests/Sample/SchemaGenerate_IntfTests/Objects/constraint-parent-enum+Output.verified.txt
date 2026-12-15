@@ -8,11 +8,15 @@ enum ParentCnstPrntEnumOutp { parentCnstPrntEnumOutp }
 // Generated from Schema constraint-parent-enum+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_constraint-parent-enum+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_parent_enum_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstPrntEnumOutp
   : Schema_constraint-parent-enum+Output
 {
@@ -20,29 +24,34 @@ public interface ICmptCnstPrntEnumOutp
   ICmptCnstPrntEnumOutpObject? As_CnstPrntEnumOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCnstPrntEnumOutpObject
   : Schema_constraint-parent-enum+Output
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstPrntEnumOutp<TType>
   : Schema_constraint-parent-enum+Output
 {
   ICmptRefCnstPrntEnumOutpObject<TType>? As_RefCnstPrntEnumOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptRefCnstPrntEnumOutpObject<TType>
   : Schema_constraint-parent-enum+Output
 {
   TType Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptEnumCnstPrntEnumOutp
 {
   parentCnstPrntEnumOutp = CmptParentCnstPrntEnumOutp.parentCnstPrntEnumOutp,
   cnstPrntEnumOutp,
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public enum CmptParentCnstPrntEnumOutp
 {
   parentCnstPrntEnumOutp,

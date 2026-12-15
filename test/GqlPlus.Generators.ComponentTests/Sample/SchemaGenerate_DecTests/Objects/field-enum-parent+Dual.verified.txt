@@ -7,11 +7,15 @@ enum PrntFieldEnumPrntDual { prnt_fieldEnumPrntDual }
 // Generated from Schema field-enum-parent+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_field-enum-parent+Dual, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_field_enum_parent_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptFieldEnumPrntDualDecoder : NullDecoder<ICmptFieldEnumPrntDualObject>
 {
   public CmptEnumFieldEnumPrntDual Field { get; set; } = default!;
@@ -19,6 +23,7 @@ internal class CmptFieldEnumPrntDualDecoder : NullDecoder<ICmptFieldEnumPrntDual
   internal static CmptFieldEnumPrntDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumFieldEnumPrntDualDecoder : NullDecoder<CmptEnumFieldEnumPrntDual>
 {
   public string prnt_fieldEnumPrntDual { get; set; } = default!;
@@ -27,6 +32,7 @@ internal class CmptEnumFieldEnumPrntDualDecoder : NullDecoder<CmptEnumFieldEnumP
   internal static CmptEnumFieldEnumPrntDualDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntFieldEnumPrntDualDecoder : NullDecoder<CmptPrntFieldEnumPrntDual>
 {
   public string prnt_fieldEnumPrntDual { get; set; } = default!;
@@ -34,10 +40,11 @@ internal class CmptPrntFieldEnumPrntDualDecoder : NullDecoder<CmptPrntFieldEnumP
   internal static CmptPrntFieldEnumPrntDualDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_field_enum_parent_DualDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_field_enum_parent_DualDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_field_enum_parent_DualDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_field_enum_parent_DualDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptFieldEnumPrntDualObject>(CmptFieldEnumPrntDualDecoder.Factory)
       .AddDecoder<CmptEnumFieldEnumPrntDual>(CmptEnumFieldEnumPrntDualDecoder.Factory)
       .AddDecoder<CmptPrntFieldEnumPrntDual>(CmptPrntFieldEnumPrntDualDecoder.Factory);

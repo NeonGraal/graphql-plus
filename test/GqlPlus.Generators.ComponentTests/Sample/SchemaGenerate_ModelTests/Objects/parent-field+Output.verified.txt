@@ -6,11 +6,15 @@ output RefPrntFieldOutp { parent: Number | String }
 // Generated from Schema parent-field+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent-field+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_field_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntFieldOutp
   : CmptRefPrntFieldOutp
   , ICmptPrntFieldOutp
@@ -18,6 +22,7 @@ public class CmptPrntFieldOutp
   public ICmptPrntFieldOutpObject? As_PrntFieldOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntFieldOutpObject
   : CmptRefPrntFieldOutpObject
   , ICmptPrntFieldOutpObject
@@ -33,6 +38,7 @@ public class CmptPrntFieldOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntFieldOutp
   : Schema_parent-field+Output
   , ICmptRefPrntFieldOutp
@@ -41,6 +47,7 @@ public class CmptRefPrntFieldOutp
   public ICmptRefPrntFieldOutpObject? As_RefPrntFieldOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntFieldOutpObject
   : Schema_parent-field+Output
   , ICmptRefPrntFieldOutpObject

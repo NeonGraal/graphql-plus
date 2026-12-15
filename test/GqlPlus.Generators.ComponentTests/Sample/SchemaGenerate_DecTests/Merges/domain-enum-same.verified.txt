@@ -6,20 +6,25 @@ domain DmnEnumSame { enum true }
 // Generated from Schema domain-enum-same
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-enum-same, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_enum_same;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnEnumSameDecoder : NullDecoder<ICmptDmnEnumSame>
 {
 
   internal static CmptDmnEnumSameDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_enum_sameDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_domain_enum_sameDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_sameDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_domain_enum_sameDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptDmnEnumSame>(CmptDmnEnumSameDecoder.Factory);
 }

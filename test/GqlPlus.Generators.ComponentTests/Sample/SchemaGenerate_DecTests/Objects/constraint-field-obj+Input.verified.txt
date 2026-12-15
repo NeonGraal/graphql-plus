@@ -8,28 +8,35 @@ input AltCnstFieldObjInp { :PrntCnstFieldObjInp alt: Number }
 // Generated from Schema constraint-field-obj+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-field-obj+Input, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_obj_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstFieldObjInpDecoder : NullDecoder<ICmptCnstFieldObjInpObject>
 {
 
   internal static CmptCnstFieldObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstFieldObjInpDecoder<TRef>
 {
   public TRef Field { get; set; } = default!;
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptPrntCnstFieldObjInpDecoder : NullDecoder<ICmptPrntCnstFieldObjInpObject>
 {
 
   internal static CmptPrntCnstFieldObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptAltCnstFieldObjInpDecoder : NullDecoder<ICmptAltCnstFieldObjInpObject>
 {
   public decimal Alt { get; set; } = default!;
@@ -37,10 +44,11 @@ internal class CmptAltCnstFieldObjInpDecoder : NullDecoder<ICmptAltCnstFieldObjI
   internal static CmptAltCnstFieldObjInpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_field_obj_InputDecoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_constraint_field_obj_InputDecoders
 {
-  internal static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_field_obj_InputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder AddCmpt_Schema_constraint_field_obj_InputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ICmptCnstFieldObjInpObject>(CmptCnstFieldObjInpDecoder.Factory)
       .AddDecoder<ICmptPrntCnstFieldObjInpObject>(CmptPrntCnstFieldObjInpDecoder.Factory)
       .AddDecoder<ICmptAltCnstFieldObjInpObject>(CmptAltCnstFieldObjInpDecoder.Factory);

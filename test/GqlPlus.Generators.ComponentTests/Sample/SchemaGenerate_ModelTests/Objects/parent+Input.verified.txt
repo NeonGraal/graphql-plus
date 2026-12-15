@@ -6,11 +6,15 @@ input RefPrntInp { parent: Number | String }
 // Generated from Schema parent+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_parent+Input, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_parent_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntInp
   : CmptRefPrntInp
   , ICmptPrntInp
@@ -18,6 +22,7 @@ public class CmptPrntInp
   public ICmptPrntInpObject? As_PrntInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntInpObject
   : CmptRefPrntInpObject
   , ICmptPrntInpObject
@@ -30,6 +35,7 @@ public class CmptPrntInpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntInp
   : Schema_parent+Input
   , ICmptRefPrntInp
@@ -38,6 +44,7 @@ public class CmptRefPrntInp
   public ICmptRefPrntInpObject? As_RefPrntInp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefPrntInpObject
   : Schema_parent+Input
   , ICmptRefPrntInpObject

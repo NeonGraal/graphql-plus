@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}generic-enum+Dual.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_generic_enum_Dual;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcEnumDual
   : GqlpModelBase
   , ItestGnrcEnumDual
@@ -15,6 +19,7 @@ public class testGnrcEnumDual
   public ItestGnrcEnumDualObject? As_GnrcEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testGnrcEnumDualObject
   : GqlpModelBase
   , ItestGnrcEnumDualObject
@@ -26,6 +31,7 @@ public class testGnrcEnumDualObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcEnumDual<TType>
   : GqlpModelBase
   , ItestRefGnrcEnumDual<TType>
@@ -33,6 +39,7 @@ public class testRefGnrcEnumDual<TType>
   public ItestRefGnrcEnumDualObject<TType>? As_RefGnrcEnumDual { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRefGnrcEnumDualObject<TType>
   : GqlpModelBase
   , ItestRefGnrcEnumDualObject<TType>

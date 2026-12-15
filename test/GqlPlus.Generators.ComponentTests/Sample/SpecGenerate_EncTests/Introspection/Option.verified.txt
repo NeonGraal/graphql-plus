@@ -8,11 +8,15 @@ output _Setting {
 // Generated from Spec Option
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Option, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Option;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class Cmpt_SettingEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ICmpt_SettingObject>
@@ -26,9 +30,10 @@ internal class Cmpt_SettingEncoder(
   internal static Cmpt_SettingEncoder Factory(IEncoderRepository r) => new(r);
 }
 
-internal static class Cmpt_Spec_OptionEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Spec_OptionEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Spec_OptionEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Spec_OptionEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmpt_SettingObject>(Cmpt_SettingEncoder.Factory);
 }

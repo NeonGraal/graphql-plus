@@ -8,17 +8,22 @@ output Op { }
 // Generated from Schema operation-alias
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_operation-alias, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_operation_alias;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptOp
   : Schema_operation-alias
 {
   ICmptOpObject? As_Op { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptOpObject
   : Schema_operation-alias
 {

@@ -33,17 +33,22 @@ union _Simple [Simple] { _Enum _Domain _Union }
 // Generated from Spec Definition
 //   with GeneratorOption: BaseType: Class, BaseName: Spec_Definition, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Definition;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class decimal
   : GqlpDomainNumber
   , decimal
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class string
   : GqlpDomainString
   , string
@@ -77,6 +82,7 @@ public class Cmpt_Key
   public T AsA<T>() => (T)_value!;
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Object
   : Spec_Definition
   , ICmpt_Object
@@ -84,6 +90,7 @@ public class Cmpt_Object
   public ICmpt_ObjectObject? As__Object { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_ObjectObject
   : Spec_Definition
   , ICmpt_ObjectObject
@@ -104,6 +111,7 @@ public class Cmpt_Domain
   public T AsA<T>() => (T)_value!;
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Dual
   : Spec_Definition
   , ICmpt_Dual
@@ -111,6 +119,7 @@ public class Cmpt_Dual
   public ICmpt_DualObject? As__Dual { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_DualObject
   : Spec_Definition
   , ICmpt_DualObject
@@ -131,6 +140,7 @@ public class Cmpt_Enum
   public T AsA<T>() => (T)_value!;
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Input
   : Spec_Definition
   , ICmpt_Input
@@ -138,6 +148,7 @@ public class Cmpt_Input
   public ICmpt_InputObject? As__Input { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_InputObject
   : Spec_Definition
   , ICmpt_InputObject
@@ -149,6 +160,7 @@ public class Cmpt_InputObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_Output
   : Spec_Definition
   , ICmpt_Output
@@ -156,6 +168,7 @@ public class Cmpt_Output
   public ICmpt_OutputObject? As__Output { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class Cmpt_OutputObject
   : Spec_Definition
   , ICmpt_OutputObject

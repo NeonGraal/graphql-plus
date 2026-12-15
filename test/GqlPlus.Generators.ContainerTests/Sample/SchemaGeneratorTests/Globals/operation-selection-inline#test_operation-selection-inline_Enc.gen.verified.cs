@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}operation-selection-inline.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_selection_inline;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testCatOprSlctInlnEncoder(
   IEncoderRepository encoders
 ) : IEncoder<ItestCatOprSlctInlnObject>
@@ -21,6 +25,7 @@ internal class testCatOprSlctInlnEncoder(
   internal static testCatOprSlctInlnEncoder Factory(IEncoderRepository r) => new(r);
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testAddrOprSlctInlnEncoder : IEncoder<ItestAddrOprSlctInlnObject>
 {
   public IGqlpValue Encode(ItestAddrOprSlctInlnObject input)
@@ -29,6 +34,7 @@ internal class testAddrOprSlctInlnEncoder : IEncoder<ItestAddrOprSlctInlnObject>
   internal static testAddrOprSlctInlnEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testFullOprSlctInlnEncoder : IEncoder<ItestFullOprSlctInlnObject>
 {
   public IGqlpValue Encode(ItestFullOprSlctInlnObject input)
@@ -40,10 +46,11 @@ internal class testFullOprSlctInlnEncoder : IEncoder<ItestFullOprSlctInlnObject>
   internal static testFullOprSlctInlnEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_operation_selection_inlineEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_operation_selection_inlineEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_operation_selection_inlineEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_operation_selection_inlineEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestCatOprSlctInlnObject>(testCatOprSlctInlnEncoder.Factory)
       .AddEncoder<ItestAddrOprSlctInlnObject>(testAddrOprSlctInlnEncoder.Factory)
       .AddEncoder<ItestFullOprSlctInlnObject>(testFullOprSlctInlnEncoder.Factory);

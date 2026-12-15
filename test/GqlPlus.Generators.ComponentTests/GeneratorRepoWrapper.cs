@@ -13,13 +13,10 @@ internal sealed class GeneratorRepoWrapper(
 
   public ILoggerFactory LoggerFactory => repo.LoggerFactory;
 
-  public static void WriteTree(ILoggerFactory loggerFactory, Action<IGeneratorRepositoryBuilder> configure)
+  public static void WriteTree(ComponentFixture fixture)
   {
-    GeneratorRepositoryBuilder repoBuilder = new();
-    configure(repoBuilder);
-
-    GeneratorRepoWrapper repo = new(new GeneratorRepository(repoBuilder, loggerFactory));
-    repo.WriteFactories("Generator", repoBuilder.AllFactories);
+    GeneratorRepoWrapper wrapper = new(fixture.GetService<IGeneratorRepository>());
+    wrapper.WriteFactories("Generator", fixture.GetService<IGeneratorRepositoryBuilder>());
   }
 
   public Generator<TAst>.D GeneratorFor<TAst>([CallerMemberName] string callerName = "")

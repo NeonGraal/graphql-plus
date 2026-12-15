@@ -5,11 +5,15 @@ output GnrcPrntOutp<$type:_Dual> { :$type }
 // Generated from Schema generic-parent+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_generic-parent+Output, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_generic_parent_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptGnrcPrntOutpEncoder<TType> : IEncoder<ICmptGnrcPrntOutpObject<TType>>
 {
   public IGqlpValue Encode(ICmptGnrcPrntOutpObject<TType> input)

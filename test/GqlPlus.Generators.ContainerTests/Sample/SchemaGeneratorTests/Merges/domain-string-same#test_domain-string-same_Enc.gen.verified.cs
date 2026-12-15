@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}domain-string-same.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpEncoderBase, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_domain_string_same;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testDmnStrSameEncoder : IEncoder<ItestDmnStrSame>
 {
   public IGqlpValue Encode(ItestDmnStrSame input)
@@ -15,9 +19,10 @@ internal class testDmnStrSameEncoder : IEncoder<ItestDmnStrSame>
   internal static testDmnStrSameEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class test_domain_string_sameEncoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_domain_string_sameEncoders
 {
-  internal static IEncoderRepositoryBuilder Addtest_domain_string_sameEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder Addtest_domain_string_sameEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ItestDmnStrSame>(testDmnStrSameEncoder.Factory);
 }

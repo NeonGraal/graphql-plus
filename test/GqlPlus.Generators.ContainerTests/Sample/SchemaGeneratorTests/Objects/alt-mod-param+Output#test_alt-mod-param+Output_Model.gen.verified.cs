@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}alt-mod-param+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_alt_mod_param_Output;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModParamOutp<TMod>
   : GqlpModelBase
   , ItestAltModParamOutp<TMod>
@@ -15,6 +19,7 @@ public class testAltModParamOutp<TMod>
   public ItestAltModParamOutpObject<TMod>? As_AltModParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltModParamOutpObject<TMod>
   : GqlpModelBase
   , ItestAltModParamOutpObject<TMod>
@@ -26,6 +31,7 @@ public class testAltModParamOutpObject<TMod>
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModParamOutp
   : GqlpModelBase
   , ItestAltAltModParamOutp
@@ -34,6 +40,7 @@ public class testAltAltModParamOutp
   public ItestAltAltModParamOutpObject? As_AltAltModParamOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAltAltModParamOutpObject
   : GqlpModelBase
   , ItestAltAltModParamOutpObject

@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}field+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_field_Output;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldOutp
   : GqlpModelBase
   , ItestFieldOutp
@@ -14,6 +18,7 @@ public class testFieldOutp
   public ItestFieldOutpObject? As_FieldOutp { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testFieldOutpObject
   : GqlpModelBase
   , ItestFieldOutpObject

@@ -6,17 +6,22 @@ domain RegexDmnNmbrRange { Number 4<10 }
 // Generated from Schema domain-number-range
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-number-range, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_number_range;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptDmnNmbrRange
   : GqlpDomainNumber
   , ICmptDmnNmbrRange
 {
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRegexDmnNmbrRange
   : GqlpDomainNumber
   , ICmptRegexDmnNmbrRange

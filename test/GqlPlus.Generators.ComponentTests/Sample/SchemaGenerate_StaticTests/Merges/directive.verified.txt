@@ -6,6 +6,9 @@ directive @Drct { spread }
 // Generated from Schema directive
 //   with GeneratorOption: BaseType: Other, BaseName: Schema_directive, GeneratorType: Static
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 
 Directive Drct

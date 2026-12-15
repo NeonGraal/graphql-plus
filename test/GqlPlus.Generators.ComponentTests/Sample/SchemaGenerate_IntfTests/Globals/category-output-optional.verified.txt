@@ -6,17 +6,22 @@ output CtgrOutpOptl { }
 // Generated from Schema category-output-optional
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_category-output-optional, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_category_output_optional;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCtgrOutpOptl
   : Schema_category-output-optional
 {
   ICmptCtgrOutpOptlObject? As_CtgrOutpOptl { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptCtgrOutpOptlObject
   : Schema_category-output-optional
 {

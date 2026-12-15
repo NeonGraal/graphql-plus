@@ -7,11 +7,15 @@ enum EnumCnstEnumDual { cnstEnumDual }
 // Generated from Schema constraint-enum+Dual
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-enum+Dual, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_enum_Dual;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptCnstEnumDualEncoder : IEncoder<ICmptCnstEnumDualObject>
 {
   public IGqlpValue Encode(ICmptCnstEnumDualObject input)
@@ -20,6 +24,7 @@ internal class CmptCnstEnumDualEncoder : IEncoder<ICmptCnstEnumDualObject>
   internal static CmptCnstEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptRefCnstEnumDualEncoder<TType>(
   IEncoderRepository encoders
 ) : IEncoder<ICmptRefCnstEnumDualObject<TType>>
@@ -30,6 +35,7 @@ internal class CmptRefCnstEnumDualEncoder<TType>(
       .AddEncoded("field", input.Field, _type);
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptEnumCnstEnumDualEncoder : IEncoder<CmptEnumCnstEnumDual>
 {
   public IGqlpValue Encode(CmptEnumCnstEnumDual input)
@@ -38,10 +44,11 @@ internal class CmptEnumCnstEnumDualEncoder : IEncoder<CmptEnumCnstEnumDual>
   internal static CmptEnumCnstEnumDualEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_constraint_enum_DualEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_constraint_enum_DualEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_enum_DualEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_constraint_enum_DualEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptCnstEnumDualObject>(CmptCnstEnumDualEncoder.Factory)
       .AddEncoder<CmptEnumCnstEnumDual>(CmptEnumCnstEnumDualEncoder.Factory);
 }

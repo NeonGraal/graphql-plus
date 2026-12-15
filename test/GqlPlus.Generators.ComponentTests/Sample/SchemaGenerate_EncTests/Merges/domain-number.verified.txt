@@ -7,11 +7,15 @@ domain DmnNmbr { number 5<8 }
 // Generated from Schema domain-number
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_domain-number, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_domain_number;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptDmnNmbrEncoder : IEncoder<ICmptDmnNmbr>
 {
   public IGqlpValue Encode(ICmptDmnNmbr input)
@@ -20,9 +24,10 @@ internal class CmptDmnNmbrEncoder : IEncoder<ICmptDmnNmbr>
   internal static CmptDmnNmbrEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_domain_numberEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_domain_numberEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_domain_numberEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_domain_numberEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptDmnNmbr>(CmptDmnNmbrEncoder.Factory);
 }

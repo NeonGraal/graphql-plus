@@ -1,4 +1,4 @@
-namespace GqlPlus.Modelling;
+namespace GqlPlus;
 
 public class ModellerDiTests(ComponentFixture<ModellerTestServices> fixture)
   : DiChecks(fixture.ServiceCollection), IClassFixture<ComponentFixture<ModellerTestServices>>

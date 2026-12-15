@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}operation-selection-spread.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_operation_selection_spread;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlctSprd
   : GqlpModelBase
   , ItestCatOprSlctSprd
@@ -14,6 +18,7 @@ public class testCatOprSlctSprd
   public ItestCatOprSlctSprdObject? As_CatOprSlctSprd { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCatOprSlctSprdObject
   : GqlpModelBase
   , ItestCatOprSlctSprdObject
@@ -34,6 +39,7 @@ public class testCatOprSlctSprdObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlctSprd
   : GqlpModelBase
   , ItestAddrOprSlctSprd
@@ -41,6 +47,7 @@ public class testAddrOprSlctSprd
   public ItestAddrOprSlctSprdObject? As_AddrOprSlctSprd { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAddrOprSlctSprdObject
   : GqlpModelBase
   , ItestAddrOprSlctSprdObject

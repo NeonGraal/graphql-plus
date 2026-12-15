@@ -1,33 +1,17 @@
+using GqlPlus.Factories;
 using GqlPlus.Modelling;
-using GqlPlus.Resolving;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace GqlPlus;
 
-public class ModellerRepositoryTests : SubstituteBase
+public class ModellerRepositoryTests
+  : RepositoryTestBase<IModellerRepository>
 {
-  [Fact]
-  public void ModellerRepository()
-  {
-    IServiceProvider services = new ServiceCollection()
-      .AddLogging()
-      .AddModellers(b => b.AddSchemaModellers())
-      .BuildServiceProvider();
-
-    services.GetService<IModellerRepository>()
-        .ShouldNotBeNull();
-  }
-
   [Fact]
   public void ModelSchema()
   {
     // Arrange
-    IServiceProvider services = new ServiceCollection()
-      .AddLogging()
-      .AddModellers(b => b.AddSchemaModellers())
-      .BuildServiceProvider();
-
-    Modeller<IAstSchema, SchemaModel> factory = services
+    Modeller<IAstSchema, SchemaModel> factory = Services()
       .GetService<IModellerRepository>()
       .ShouldNotBeNull()
       .ModellerFor<IAstSchema, SchemaModel>();
@@ -42,39 +26,8 @@ public class ModellerRepositoryTests : SubstituteBase
     result.ShouldNotBeNull();
   }
 
-  [Fact]
-  public void ResolverRepository()
-  {
-    IServiceProvider services = new ServiceCollection()
-      .AddLogging()
-      .AddResolvers(b => b.AddSchemaResolvers())
-      .BuildServiceProvider();
-
-    services.GetService<IResolverRepository>()
-        .ShouldNotBeNull();
-  }
-
-  [Fact]
-  public void ResolveSchema()
-  {
-    // Arrange
-    IServiceProvider services = new ServiceCollection()
-      .AddLogging()
-      .AddResolvers(b => b.AddSchemaResolvers())
-      .BuildServiceProvider();
-
-    Resolver<SchemaModel> factory = services
-      .GetService<IResolverRepository>()
-      .ShouldNotBeNull()
-      .ResolverFor<SchemaModel>();
-
-    IResolveContext context = A.Of<IResolveContext>();
-    SchemaModel schema = new("Test", "");
-
-    // Act
-    SchemaModel result = factory.Resolve(schema, context).ShouldNotBeNull();
-
-    // Assert
-    result.ShouldNotBeNull();
-  }
+  protected override BaseRepositoryBuilder<IModellerRepository>? Builder(IServiceProvider services)
+    => services.GetService<ModellerRepositoryBuilder>();
+  protected override void Configure(IServiceCollection services)
+    => services.AddModellers(b => b.AddSchemaModellers());
 }

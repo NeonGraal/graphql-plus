@@ -2,11 +2,15 @@
 // Generated from {CurrentDirectory}StarWars.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpModelBase, GeneratorType: Model
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_StarWars;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testQuery
   : GqlpModelBase
   , ItestQuery
@@ -14,6 +18,7 @@ public class testQuery
   public ItestQueryObject? As_Query { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testQueryObject
   : GqlpModelBase
   , ItestQueryObject
@@ -41,12 +46,14 @@ public class testQueryObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testId
   : GqlpDomainNumber
   , ItestId
 {
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRole
   : GqlpModelBase
   , ItestRole
@@ -54,6 +61,7 @@ public class testRole
   public ItestRoleObject? As_Role { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testRoleObject
   : GqlpModelBase
   , ItestRoleObject
@@ -74,6 +82,7 @@ public class testRoleObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAssociate
   : testRole
   , ItestAssociate
@@ -81,6 +90,7 @@ public class testAssociate
   public ItestAssociateObject? As_Associate { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testAssociateObject
   : testRoleObject
   , ItestAssociateObject
@@ -98,6 +108,7 @@ public class testAssociateObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testHuman
   : testAssociate
   , ItestHuman
@@ -105,6 +116,7 @@ public class testHuman
   public ItestHumanObject? As_Human { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testHumanObject
   : testAssociateObject
   , ItestHumanObject
@@ -121,6 +133,7 @@ public class testHumanObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDroid
   : testAssociate
   , ItestDroid
@@ -128,6 +141,7 @@ public class testDroid
   public ItestDroidObject? As_Droid { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testDroidObject
   : testAssociateObject
   , ItestDroidObject
@@ -146,6 +160,7 @@ public class testDroidObject
   }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCharacter
   : GqlpModelBase
   , ItestCharacter
@@ -155,6 +170,7 @@ public class testCharacter
   public ItestCharacterObject? As_Character { get; set; }
 }
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 public class testCharacterObject
   : GqlpModelBase
   , ItestCharacterObject

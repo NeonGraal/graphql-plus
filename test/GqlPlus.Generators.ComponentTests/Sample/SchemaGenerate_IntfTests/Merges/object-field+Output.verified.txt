@@ -7,29 +7,36 @@ output FldObjFieldOutp { }
 // Generated from Schema object-field+Output
 //   with GeneratorOption: BaseType: Interface, BaseName: Schema_object-field+Output, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_field_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldOutp
   : Schema_object-field+Output
 {
   ICmptObjFieldOutpObject? As_ObjFieldOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptObjFieldOutpObject
   : Schema_object-field+Output
 {
   ICmptFldObjFieldOutp Field { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldObjFieldOutp
   : Schema_object-field+Output
 {
   ICmptFldObjFieldOutpObject? As_FldObjFieldOutp { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmptFldObjFieldOutpObject
   : Schema_object-field+Output
 {

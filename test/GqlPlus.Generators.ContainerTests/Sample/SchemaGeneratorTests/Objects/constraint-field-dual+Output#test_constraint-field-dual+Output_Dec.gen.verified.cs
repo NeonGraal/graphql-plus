@@ -2,20 +2,25 @@
 // Generated from {CurrentDirectory}constraint-field-dual+Output.graphql+
 //   with GeneratorOption: BaseType: Class, BaseName: GqlpDecoderBase, GeneratorType: Dec
 //   and ModelOption: BaseNamespace: Testing, TypePrefix: test, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace GqlPlus.GeneratorTests.Gqlp_constraint_field_dual_Output;
 
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
 internal class testPrntCnstFieldDualOutpDecoder : NullDecoder<ItestPrntCnstFieldDualOutpObject>
 {
 
   internal static testPrntCnstFieldDualOutpDecoder Factory(IDecoderRepository _) => new();
 }
 
-internal static class test_constraint_field_dual_OutputDecoders
+[GeneratedCode("GqlPlus.Generators", "1.0.0")]
+public static class test_constraint_field_dual_OutputDecoders
 {
-  internal static IDecoderRepositoryBuilder Addtest_constraint_field_dual_OutputDecoders(this IDecoderRepositoryBuilder builder)
-    => builder
+  public static IDecoderRepositoryBuilder Addtest_constraint_field_dual_OutputDecoders(this IDecoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddDecoder<ItestPrntCnstFieldDualOutpObject>(testPrntCnstFieldDualOutpDecoder.Factory);
 }

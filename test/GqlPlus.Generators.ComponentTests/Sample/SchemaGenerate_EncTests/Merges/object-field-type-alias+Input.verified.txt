@@ -6,11 +6,15 @@ input ObjFieldTypeAliasInp { field: String }
 // Generated from Schema object-field-type-alias+Input
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_object-field-type-alias+Input, GeneratorType: Enc
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_object_field_type_alias_Input;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 internal class CmptObjFieldTypeAliasInpEncoder : IEncoder<ICmptObjFieldTypeAliasInpObject>
 {
   public IGqlpValue Encode(ICmptObjFieldTypeAliasInpObject input)
@@ -20,9 +24,10 @@ internal class CmptObjFieldTypeAliasInpEncoder : IEncoder<ICmptObjFieldTypeAlias
   internal static CmptObjFieldTypeAliasInpEncoder Factory(IEncoderRepository _) => new();
 }
 
-internal static class Cmpt_Schema_object_field_type_alias_InputEncoders
+[GeneratedCode("TestGenerator", "1.0.0")]
+public static class Cmpt_Schema_object_field_type_alias_InputEncoders
 {
-  internal static IEncoderRepositoryBuilder AddCmpt_Schema_object_field_type_alias_InputEncoders(this IEncoderRepositoryBuilder builder)
-    => builder
+  public static IEncoderRepositoryBuilder AddCmpt_Schema_object_field_type_alias_InputEncoders(this IEncoderRepositoryBuilder builder)
+    => builder.ThrowIfNull()
       .AddEncoder<ICmptObjFieldTypeAliasInpObject>(CmptObjFieldTypeAliasInpEncoder.Factory);
 }

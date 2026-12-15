@@ -13,29 +13,36 @@ output _EnumValue {
 // Generated from Spec Enum
 //   with GeneratorOption: BaseType: Interface, BaseName: Spec_Enum, GeneratorType: Intf
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Spec_Enum;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_EnumLabel
   : ICmpt_Aliased
 {
   ICmpt_EnumLabelObject? As__EnumLabel { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_EnumLabelObject
   : ICmpt_AliasedObject
 {
   ICmpt_Name EnumType { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_EnumValue
   : ICmpt_TypeRef<ICmpt_TypeKind>
 {
   ICmpt_EnumValueObject? As__EnumValue { get; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public interface ICmpt_EnumValueObject
   : ICmpt_TypeRefObject<ICmpt_TypeKind>
 {

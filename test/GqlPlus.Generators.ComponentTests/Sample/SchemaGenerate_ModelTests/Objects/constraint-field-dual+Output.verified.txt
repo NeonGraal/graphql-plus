@@ -8,11 +8,15 @@ output AltCnstFieldDualOutp { :PrntCnstFieldDualOutp alt: Number }
 // Generated from Schema constraint-field-dual+Output
 //   with GeneratorOption: BaseType: Class, BaseName: Schema_constraint-field-dual+Output, GeneratorType: Model
 //   and ModelOption: BaseNamespace: ComponentTests, TypePrefix: Cmpt, NamespaceIncludesBaseName: True
+
+using GqlPlus.Structures;
+using System.CodeDom.Compiler;
 /*
 */
 
 namespace Components.Gqlp_Schema_constraint_field_dual_Output;
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstFieldDualOutp
   : CmptRefCnstFieldDualOutp<ICmptAltCnstFieldDualOutp>
   , ICmptCnstFieldDualOutp
@@ -20,6 +24,7 @@ public class CmptCnstFieldDualOutp
   public ICmptCnstFieldDualOutpObject? As_CnstFieldDualOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptCnstFieldDualOutpObject
   : CmptRefCnstFieldDualOutpObject<ICmptAltCnstFieldDualOutp>
   , ICmptCnstFieldDualOutpObject
@@ -32,6 +37,7 @@ public class CmptCnstFieldDualOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstFieldDualOutp<TRef>
   : Schema_constraint-field-dual+Output
   , ICmptRefCnstFieldDualOutp<TRef>
@@ -39,6 +45,7 @@ public class CmptRefCnstFieldDualOutp<TRef>
   public ICmptRefCnstFieldDualOutpObject<TRef>? As_RefCnstFieldDualOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptRefCnstFieldDualOutpObject<TRef>
   : Schema_constraint-field-dual+Output
   , ICmptRefCnstFieldDualOutpObject<TRef>
@@ -53,6 +60,7 @@ public class CmptRefCnstFieldDualOutpObject<TRef>
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstFieldDualOutp
   : Schema_constraint-field-dual+Output
   , ICmptPrntCnstFieldDualOutp
@@ -61,6 +69,7 @@ public class CmptPrntCnstFieldDualOutp
   public ICmptPrntCnstFieldDualOutpObject? As_PrntCnstFieldDualOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptPrntCnstFieldDualOutpObject
   : Schema_constraint-field-dual+Output
   , ICmptPrntCnstFieldDualOutpObject
@@ -72,6 +81,7 @@ public class CmptPrntCnstFieldDualOutpObject
   }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstFieldDualOutp
   : CmptPrntCnstFieldDualOutp
   , ICmptAltCnstFieldDualOutp
@@ -79,6 +89,7 @@ public class CmptAltCnstFieldDualOutp
   public ICmptAltCnstFieldDualOutpObject? As_AltCnstFieldDualOutp { get; set; }
 }
 
+[GeneratedCode("TestGenerator", "1.0.0")]
 public class CmptAltCnstFieldDualOutpObject
   : CmptPrntCnstFieldDualOutpObject
   , ICmptAltCnstFieldDualOutpObject

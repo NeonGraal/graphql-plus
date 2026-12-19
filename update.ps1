@@ -43,6 +43,9 @@ if (-not $DryRun) {
     dotnet outdated GqlPlus.Containers.slnx -vl major
   }
 
+  Write-Host "Update Dotnet Tools ..."
+  dotnet tool update --all
+
   Write-Host "Check for Deprecated ..."
   dotnet list GqlPlus.slnx package --deprecated | Select-String "no deprecated" -NotMatch
   dotnet list GqlPlus.Containers.slnx package --deprecated | Select-String "no deprecated" -NotMatch

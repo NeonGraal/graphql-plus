@@ -28,7 +28,7 @@ build-all:
     - if: '$CI_PIPELINE_SOURCE != "schedule"'
   before_script:
     - git fetch origin
-    - git checkout -B $CI_COMMIT_REF_NAME origin/$CI_COMMIT_REF_NAME
+    - git checkout -B "$CI_COMMIT_REF_NAME" "$CI_COMMIT_SHA"
   script:
     - dotnet restore GqlPlus.slnx
     - dotnet build GqlPlus.slnx -bl:build.binlog
@@ -65,7 +65,7 @@ test-each:
     - job: build-all
   before_script:
     - git fetch origin
-    - git checkout -B $CI_COMMIT_REF_NAME origin/$CI_COMMIT_REF_NAME
+    - git checkout -B "$CI_COMMIT_REF_NAME" "$CI_COMMIT_SHA"
   script:
     - curl -O --header "$BUILD_TOKEN" "$BUILD_URL"
     - tar -xzf $BUILD_FILE
@@ -100,7 +100,7 @@ package-publish:
     REGISTRY_URL: "$CI_API_V4_URL/projects/$CI_PROJECT_ID/packages/nuget/index.json"
   before_script:
     - git fetch origin
-    - git checkout -B $CI_COMMIT_REF_NAME origin/$CI_COMMIT_REF_NAME
+    - git checkout -B "$CI_COMMIT_REF_NAME" "$CI_COMMIT_SHA"
     - git fetch origin main:refs/remotes/origin/main || true
     - dotnet tool restore --tool-manifest .config/dotnet-tools.json
   script:

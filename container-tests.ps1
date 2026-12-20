@@ -2,7 +2,7 @@
 [CmdletBinding()]
 param (
   [string]$Version = '',
-  [ValidatePattern('^(\d+\.\d+)?$')]
+  [ValidatePattern('^(\d+\.\d+)|All$')]
   [string]$Framework = '11.0',
   [switch]$NoPack,
   [switch]$AutoVerify,
@@ -21,8 +21,7 @@ if ($NoPack -and -not $Version) {
   exit 1
 }
 
-$resultFramework = if ($Framework) { $Framework } else { 'all' }
-$results = if ($ResultsDirectory) { $ResultsDirectory } else { "results-$resultFramework/groups/Container" }
+$results = if ($ResultsDirectory) { $ResultsDirectory } else { "results-$Framework/groups/Container" }
 Clear-GroupTestResults $results
 
 if (-not $NoPack) {
@@ -46,12 +45,16 @@ if ($buildStatus -ne 0) {
   exit $buildStatus
 }
 
-& "$PSScriptRoot/just-tests.ps1" -Group Container -Framework $Framework -Version $Version -ResultsDirectory $results `
-  -AutoVerify:$AutoVerify
+$params = @{
+  "-Group" = "Container"
+  "-Framework" = $Framework
+  "-ResultsDirectory" = $results
+}
+
+& "$PSScriptRoot/just-tests.ps1" @params -Version $Version -AutoVerify:$AutoVerify
 $status = $LASTEXITCODE
 
-& "$PSScriptRoot/make-summary.ps1" -NoCoverage -Framework $resultFramework -Group Container `
-  -ResultsDirectory $results -SummaryPath "$results/summary.md" -ShowFailures -RequireResults
+& "$PSScriptRoot/make-summary.ps1" @params -NoCoverage -SummaryPath "$results/summary.md" -ShowFailures -RequireResults
 if ($LASTEXITCODE -ne 0) {
   $status = 1
 }

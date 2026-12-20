@@ -4,7 +4,7 @@ param (
   [string]$ResultsDirectory = "",
   [ValidateSet("", "Class", "Component", "Container")]
   [string]$Group = "",
-  [ValidatePattern('^(\d+\.\d+)?$')]
+  [ValidatePattern('^(\d+\.\d+)|All$')]
   [string]$Framework = "11.0",
   [switch]$IncludeTests
 )

@@ -6,7 +6,7 @@ param (
   [string]$Filter = "",
   [ValidateSet("Html", "Plain", "Yaml", "Json", "")]
   [string]$Generate = "",
-  [ValidatePattern('^\d+\.\d+$')]
+  [ValidatePattern('^(\d+\.\d+)|All$')]
   [string]$Framework = "11.0",
   [switch]$NoBuild,
   [switch]$Html,

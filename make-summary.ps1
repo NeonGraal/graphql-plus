@@ -2,7 +2,7 @@
 param (
   [ValidateSet("", "All", "Class", "Component", "Container")]
   [string]$Group = "",
-  [ValidatePattern('^(\d+\.\d+)?$')]
+  [ValidatePattern('^(\d+\.\d+)|All$')]
   [string]$Framework = "11.0",
   [string]$ResultsDirectory = "",
   [string]$SummaryPath = "summary.md",

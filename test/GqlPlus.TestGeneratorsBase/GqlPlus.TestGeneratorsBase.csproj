@@ -7,7 +7,7 @@
     <IncludeBuildOutput>false</IncludeBuildOutput>
   </PropertyGroup>
 
-  <ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)'=='net10.0'">
     <PackageReference Include="System.Collections.Immutable" />
   </ItemGroup>
 

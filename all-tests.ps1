@@ -3,8 +3,8 @@
 param (
   [switch]$NoBuild,
   [switch]$Html,
-  [ValidatePattern('^\d+\.\d+$')]
-  [string]$Framework = "11.0"
+  [ValidatePattern('^(\d+\.\d+)|All$')]
+  [string]$Framework = "All"
 )
 
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
@@ -23,7 +23,7 @@ Invoke-InLocation $PSScriptRoot {
     $buildSucceeded = $false
     $status = 1
     Write-Host "Main solution build failed; class and component tests will not run."
-    foreach ($group in @("Class", "Component")) {
+    foreach ($group in @("Class", "Component", "Container")) {
       $outcomes[$group] = "Not run (build failed)"
     }
     $outcomes["HTML links"] = "Not run (build failed)"

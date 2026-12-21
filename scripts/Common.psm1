@@ -62,6 +62,7 @@ function New-DotnetTestArguments {
   #>
   [CmdletBinding()]
   param (
+    [ValidatePattern('^(\d+\.\d+)|All$')]
     [string]$Framework = "11.0",
     [string[]]$EnvironmentVariables = @(),
     [string]$Project = "",
@@ -83,13 +84,13 @@ function New-DotnetTestArguments {
     $dotnetTestArgs += "-p:GqlPlusPackageVersion=$PackageVersion", "-p:GqlPlusUsePackages=true"
   }
 
-  if ($Framework) {
+  if ($Framework -match "\d+\.\d+") {
     $dotnetTestArgs += "--framework", "net$Framework"
     if (-not $ResultsDirectory) {
       $ResultsDirectory = "results-$Framework"
     }
   } elseif (-not $ResultsDirectory) {
-    $ResultsDirectory = "results-all"
+    $ResultsDirectory = "results-All"
   }
 
   $dotnetTestArgs += "--results-directory", $ResultsDirectory, "--no-build"

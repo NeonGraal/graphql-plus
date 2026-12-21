@@ -8,7 +8,7 @@ param (
   [string]$Filter = "",
   [ValidateSet("Html", "Plain", "Yaml", "Json", "")]
   [string]$Generate = "",
-  [ValidatePattern('^(\d+\.\d+)?$')]
+  [ValidatePattern('^(\d+\.\d+)|All$')]
   [string]$Framework = "11.0",
   [string]$Version = "",
   [string]$ResultsDirectory = "",
@@ -24,9 +24,8 @@ param (
 
 Import-Module "$PSScriptRoot\scripts\Common.psm1" -Force
 
-$resultFramework = if ($Framework) { $Framework } else { "all" }
 if (-not $ResultsDirectory) {
-  $ResultsDirectory = "results-$resultFramework/groups/$Group"
+  $ResultsDirectory = "results-$Framework/groups/$Group"
 }
 
 $environment = @("GQLPLUS_NO_ATTACHMENTS=true")

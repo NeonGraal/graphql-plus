@@ -5,7 +5,8 @@
 
   - release/<major>.<minor>: stable "<major>.<minor>.<patch>" where patch is the
     number of commits on the branch that are not on main (commits since the branch base).
-  - anything else: GitVersion prerelease (baseline in GitVersion.yml), e.g. "0.5.0-main.12".
+  - main: stable version from the latest first-parent version tag and subsequent commits.
+  - anything else: GitVersion prerelease (baseline in GitVersion.yml).
 
   Requires full git history; in CI also ensure the main branch is fetched.
 #>
@@ -21,7 +22,44 @@ if (-not $Branch) {
   $Branch = $env:GITHUB_REF_NAME ?? $env:CI_COMMIT_REF_NAME ?? (git branch --show-current)
 }
 
-if ($Branch -match '^release/(\d+)\.(\d+)$') {
+$isVersionTag = $Branch -match '^ver/(0|[1-9]\d*)\.(0|[1-9]\d*)(?:\.(0|[1-9]\d*))?$' -and
+(($env:GITHUB_REF_TYPE -eq 'tag' -and $env:GITHUB_REF_NAME -eq $Branch) -or $env:CI_COMMIT_TAG -eq $Branch)
+if ($Branch -match '^(main|master)$' -or $isVersionTag) {
+  $history = @(git -c log.showSignature=false log --first-parent --decorate=short `
+      '--decorate-refs=refs/tags/ver/*' '--format=%H%x09%D')
+  if ($LASTEXITCODE -ne 0) {
+    throw 'Unable to read main branch history.'
+  }
+
+  $distance = 0
+  $version = $null
+  foreach ($commit in $history) {
+    $decorations = ($commit -split "`t", 2)[1]
+    $latest = $null
+    foreach ($decoration in ($decorations -split ', ')) {
+      if ($decoration -match '^tag: ver/(0|[1-9]\d*)\.(0|[1-9]\d*)(?:\.(0|[1-9]\d*))?$') {
+        $candidate = @{
+          Major = [bigint]::Parse($Matches[1])
+          Minor = [bigint]::Parse($Matches[2])
+          Patch = if ($Matches[3]) { [bigint]::Parse($Matches[3]) } else { [bigint]::Zero }
+        }
+        if (-not $latest -or $candidate.Major -gt $latest.Major -or
+          ($candidate.Major -eq $latest.Major -and $candidate.Minor -gt $latest.Minor) -or
+          ($candidate.Major -eq $latest.Major -and $candidate.Minor -eq $latest.Minor -and $candidate.Patch -gt $latest.Patch)) {
+          $latest = $candidate
+        }
+      }
+    }
+    if ($latest) {
+      $version = "$($latest.Major).$($latest.Minor).$($latest.Patch + $distance)"
+      break
+    }
+    $distance++
+  }
+  if (-not $version) {
+    $version = "0.0.$distance"
+  }
+} elseif ($Branch -match '^release/(\d+)\.(\d+)$') {
   if (-not $MainRef) {
     $MainRef = 'origin/main', 'github/main', 'mercy/main', 'main' |
       Where-Object { git rev-parse --verify --quiet "$_^{commit}" } |

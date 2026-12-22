@@ -41,7 +41,11 @@ if ($Branch -match '^release/(\d+)\.(\d+)$') {
 
   # SemVer's prerelease number does not advance per commit, so use the commit count to keep versions unique.
   $info = $json | ConvertFrom-Json
-  $version = "$($info.MajorMinorPatch)-$($info.PreReleaseLabel).$($info.VersionSourceDistance)"
+  if ($info.PreReleaseLabel) {
+    $version = "$($info.MajorMinorPatch)-$($info.PreReleaseLabel).$($info.VersionSourceDistance)"
+  } else {
+    $version = $info.MajorMinorPatch
+  }
 }
 
 $artifacts = Join-Path $PSScriptRoot '..\artifacts'

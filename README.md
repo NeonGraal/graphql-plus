@@ -48,6 +48,7 @@ The component group generates the HTML pages; run `./check-links.ps1` afterwards
 The aggregate also checks HTML links after the component group.
 Each group writes reports and its summary under `results-<framework>/groups/<group>`; the aggregate writes `summary.md`.
 Run `pwsh ./test/scripts/test-runners.Tests.ps1` to check the script orchestration and solution-filter membership without running the suites.
+Run `pwsh ./test/scripts/gitversion.Tests.ps1` to check package versioning against isolated Git histories.
 
 `./just-tests.ps1 -Group <Class|Component|Container>` runs one group's tests without building, packing or summarising
 (the solution must already be built, and Container needs `-Version` of an already packed feed). The group runners call it
@@ -82,7 +83,10 @@ Codec repository registration (`AddDecoders` and `AddEncoders`) is provided by `
 - When building either of the generator or Star Wars container projects directly, pass `-p:GqlPlusUsePackages=true` and, if needed, `-p:GqlPlusPackageVersion=<version>` so their test helpers also use packages.
 - Versions come from `scripts/Get-Version.ps1` (GitVersion, baseline in `GitVersion.yml`) and need full git history with a `main` ref.
   - `release/<major>.<minor>` branches produce stable versions `<major>.<minor>.<n>`, where `n` is the number of commits since the branch left `main`.
-  - Every other branch produces prereleases like `0.5.0-<branch>.<n>`. `main` never produces a stable version.
+  - `main` produces a stable patch release per first-parent commit. A merge tagged `ver/<major>.<minor>` uses `<major>.<minor>.0`.
+    The wrapper counts first-parent commits since the latest version tag to avoid GitVersion's timestamp-dependent merge calculation.
+    The tag must be available when the version is calculated; tag-push builds also use the stable version.
+  - Other branches produce prereleases like `0.5.0-<branch>.<n>`.
 - GitHub Actions and GitLab CI pack, test and push every branch's packages to their own registries (reading them requires authentication). Prereleases for deleted branches are removed by `scripts/Remove-BranchPackages.ps1` (GitHub delete event / weekly schedule; GitLab scheduled pipeline, which needs a `GITLAB_PACKAGES_TOKEN` variable).
 - The `Publish to nuget.org` GitHub workflow is run manually from a `release/*` branch; it needs the `nuget.org` environment (with required reviewers) and a `NUGET_API_KEY` secret.
 

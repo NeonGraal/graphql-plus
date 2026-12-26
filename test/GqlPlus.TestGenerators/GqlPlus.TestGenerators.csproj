@@ -12,6 +12,7 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.CodeAnalysis.CSharp" />
+    <PackageReference Include="System.Collections.Immutable" VersionOverride="10.0.16" />
   </ItemGroup>
 
   <ItemGroup>

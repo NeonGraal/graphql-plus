@@ -22,7 +22,7 @@
     <PackageVersion Include="PolySharp" Version="1.17.1" />
     <PackageVersion Include="System.Collections.Immutable" Version="11.0.1" />
     <PackageVersion Include="System.Text.Json" Version="11.0.1" />
-    <PackageVersion Include="YamlDotNet" Version="18.1.1" />
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
   <!-- Test framework packages defined in test/Directory.Build.targets -->
   <ItemGroup>
